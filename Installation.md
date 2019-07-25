@@ -10,3 +10,5 @@ Voila, you have now replaced the boring old tab list with a fresh new highly cus
 
 ## Configuration
 * [Edit header / footer contents]()
+* [Sort players by groups]()
+* [Define prefixes, suffixes and belowname]()
