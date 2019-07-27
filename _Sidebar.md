@@ -1,5 +1,6 @@
 ## Getting started
-[Installation](https://github.com/NEZNAMY/TAB/wiki/Installation)
+[Installation](https://github.com/NEZNAMY/TAB/wiki/Installation)  
+[Commands & Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)
 
 ## Configuration
 * [Edit header / footer contents]()
