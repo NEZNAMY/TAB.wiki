@@ -4,6 +4,6 @@
 [Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#permissions)
 
 ## Configuration
-* [Edit header / footer contents]()
-* [Sort players by groups]()
-* [Define prefixes, suffixes and belowname]()
+[Edit header / footer contents]()  
+[Sort players by groups]()  
+[Define prefixes, suffixes and belowname]()
