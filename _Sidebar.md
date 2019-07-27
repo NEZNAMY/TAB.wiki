@@ -1,6 +1,6 @@
 ## Getting started
 [Installation](https://github.com/NEZNAMY/TAB/wiki/Installation)  
-[Commands](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)
+[Commands](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)  
 [Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#permissions)
 
 ## Configuration
