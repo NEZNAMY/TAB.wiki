@@ -3,7 +3,7 @@ Commands available with TAB if the player has the given permission required.
 | Command                                | Permission             | Description                     |
 | -------------------------------------- | ---------------------- | ----------------                |
 | `/tab reload`                            | tab.reload             | Reloads plugin and config files. |
-| `/tab player/group <name> <property> [value]`  | tab.change.[property]  | Changes property of player or group to given value. Empty value deletes it.
+| /tab player/group <name> \<property\> [value]  | tab.change.[property]  | Changes property of player or group to given value. Empty value deletes it.
 | `/tab player/group <name> remove`        | tab.remove             | Removes all settings from the player or group.
 | `/tab debug [player]`                    | tab.debug              | Shows useful information about player, useful to detect misconfiguration.
 | `/tab cpu`                               | tab.cpu                | Shows approximate CPU usage by the plugin.
