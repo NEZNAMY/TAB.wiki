@@ -21,4 +21,4 @@ Commands available with TAB if the player has the given permission required.
 `tab.staff` - Allows user to be counted in `%staffonline%` (and `%canseestaffonline%`) placeholders.  
 
 ## Tips & Tricks
-* Use the debug command whenever something doesn't look like you configured it, it might help find out why.
+* Use the debug command whenever something doesn't look like you configured it, it might help you find out why.
