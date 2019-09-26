@@ -14,5 +14,10 @@ None
 ## Using on BungeeCord
 When using bungeecord, you have two main options to choose from. Either install the plugin on bungeecord, or all bukkit servers. But, which is better ? Here are advantages of both options (advantage of one is disadvantage of the other one).  
 
-BungeeCord only
-* Everything on the same place in one config
+**BungeeCord only**
+* Everything in the same place in one config
+
+**Bukkit only**
+* More features
+* More placeholders, placeholderapi support
+* More permission plugins to choose from 
