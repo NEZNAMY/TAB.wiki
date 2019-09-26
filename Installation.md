@@ -3,13 +3,16 @@ Installing TAB is as simple as installing any other plugin, it doesn't require a
 ## Dependencies
 None
 
+
 ## Soft dependencies (installing these unlocks additional features)
 
 * **PlaceholderAPI** - adds lots of placeholders you can choose from
 
 * Any permission plugin (**LuckPerms / PermissionsEx** / other) - allows you to add players into groups for easier configuration
 
-## See also
-* [Edit header / footer contents]()
-* [Sort players by groups]()
-* [Define prefixes, suffixes and belowname]()
+
+## Using on BungeeCord
+When using bungeecord, you have two main options to choose from. Either install the plugin on bungeecord, or all bukkit servers. But, which is better ? Here are advantages of both options (advantage of one is disadvantage of the other one).  
+
+BungeeCord only
+* Everything on the same place in one config
