@@ -4,7 +4,7 @@ Installing TAB is as simple as installing any other plugin, it doesn't require a
 None.
 
 ### Soft dependencies
-TAB allows you to add more features to TAB by installing voluntary plugins. These plugins are not required for TAB to function, but they provide an extended experience, allowing you to do / show more.
+TAB allows you to add more features by installing voluntary plugins. These plugins are not required for TAB to function, but they provide an extended experience, allowing you to do / show more.
 
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - Show more player and or game / server data.
 * Permission plugin ( [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) / [PermissionsEx](https://dev.bukkit.org/projects/permissionsex) / etc ) - Add players into groups for easier configuration
