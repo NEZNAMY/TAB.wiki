@@ -18,6 +18,9 @@ When using bungeecord, you have two main options to choose from. Either install 
 * Everything in the same place in one config, no need to copy changes into every server  
   
   
+  
+  
+  
 **Bukkit only**
 * More features
 * More placeholders, placeholderapi support
