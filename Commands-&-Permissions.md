@@ -1,4 +1,4 @@
-Commands available with TAB if the player has the given permission required.
+Commands available with TAB if the player has the given permission required.\
 If you have TAB installed on BungeeCord, use /btab instead.
 
 | Command                                | Permission             | Description                     |
