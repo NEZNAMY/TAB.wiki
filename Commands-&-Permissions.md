@@ -2,14 +2,16 @@ Commands available with TAB if the player has the given permission required.
 
 | Command                                | Permission             | Description                     |
 | -------------------------------------- | ---------------------- | ----------------                |
-| `/tab reload`                            | tab.reload             | Reloads plugin and config files. |
-| /tab player/group <name> \<property\> [value]  | tab.change.[property]  | Changes property of player or group to given value. Empty value deletes it.
-| `/tab player/group <name> remove`        | tab.remove             | Removes all settings from the player or group.
-| `/tab debug [player]`                    | tab.debug              | Shows useful information about player, useful to detect misconfiguration.
-| `/tab cpu`                               | tab.cpu                | Shows approximate CPU usage by the plugin.
-| `/tab announce bar <name> <length>`      | tab.announce.bar       | Temporarily shows bossbar `<name>` to all players for `<length>` seconds
-| `/tab ntpreview`                         | tab.ntpreview          | If unlimited nametag mode is enabled shows/hides your own armor stands so you can see how it looks for others.
-| `/tab parse <text>`                      | tab.parse              | Replaces all placeholders in a given text. Can be used to detect if a placeholder is working
+| /tab reload                            | tab.reload             | Reloads plugin and config files. |
+| /tab group \<name\> \<property\> [value]  | tab.change.[property]  | Changes property of a group to given value. Empty value deletes it.
+| /tab player \<name\> \<property\> [value]  | tab.change.[property]  | Changes property of a player to given value. Empty value deletes it.
+| /tab group \<name\> remove             | tab.remove             | Removes all settings from the group.
+| /tab player \<name\> remove            | tab.remove             | Removes all settings from the player.
+| /tab debug [player]                    | tab.debug              | Shows useful information about player, useful to detect misconfiguration.
+| /tab cpu                               | tab.cpu                | Shows approximate CPU usage by the plugin.
+| /tab announce bar \<name\> \<length\>  | tab.announce.bar       | Temporarily shows bossbar `<name>` to all players for `<length>` seconds
+| /tab ntpreview                         | tab.ntpreview          | If unlimited nametag mode is enabled shows/hides your own armor stands so you can see how it looks for others.
+| /tab parse \<text\>                      | tab.parse              | Replaces all placeholders in a given text. Can be used to detect if a placeholder is working
 
 
 ## Additional permissions
