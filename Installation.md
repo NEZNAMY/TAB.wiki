@@ -13,12 +13,12 @@ TAB allows you to add more features to TAB by installing voluntary plugins. Thes
 When using BungeeCord, you have two options. Either install the plugin on the BungeeCord server, or individually on each Bukkit server. But, which is better?
 
 ### Only BungeeCord
-* Everything in the same place in one config, no need to copy changes into every server
+* Everything in one place, no need to copy changes to every server.
 
 ### Only Bukkit
-* More features
-* More placeholders, placeholderapi support
-* More permission plugins to choose from  
+* More features.
+* PlaceholderAPI support.
+* Many more permissions plugin to select from.
 
 ## Tips & Tricks
 * You can load the plugin with Plugman using `/plugman load tab` safely. By using Plugman, then you can update TAB's jar and reload with the need for a restart using the command `/plugman reload tab`.
