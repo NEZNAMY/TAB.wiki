@@ -13,7 +13,7 @@ Commands available with TAB if the player has the given permission required.
 
 
 ## Additional permissions
-**tab.admin** - Allows user to execute all commands.  
+`tab.admin` - Allows user to execute all commands.  
 **tab.bypass** - If per-world-playerlist is enabled as well as this permission, it allows players to see everyone on the server despite per-world-playerlist enabled.  
 **tab.bossbar.<barname>** - Permission to see specific boss bar if permission is required to see it.  
-**tab.staff** - Allows user to be counter in %staffonline (and %canseestaffonline%) placeholders.  
+**tab.staff** - Allows user to be counter in `%staffonline%` (and `%canseestaffonline%`) placeholders.  
