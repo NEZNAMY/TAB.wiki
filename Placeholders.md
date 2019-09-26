@@ -1,1 +1,77 @@
-.
+# Plugin's own placeholders
+
+Basic placeholders provided by the plugin. Most of these placeholders were added because they were requested by people who don't want to install another plugin just to show username. Some of them have configurable output in config.yml in `Placeholders` section. Unused placeholders do not affect performance in any way.
+
+## Bukkit + Bungee
+| Placeholder       | Description
+|--------------------|------------
+|`%online%`          | online count
+|`%maxplayers%`      | amount of slots on server
+|`%ping%`            | ping of player
+|`%nick%`            | name of player
+|`%time%`            | real time
+|`%date%`            | date
+|`%rank%`            | permission group of player
+|`%staffonline%`     | amount of online players with tab.staff permission
+|`%nonstaffonline%`  | amount of online players without tab.staff permission ( online - staffonline )
+|`%memory-used%`     | used RAM of server in MB
+|`%memory-max%`      | total RAM of server in MB
+|`%memory-used-gb%`  | in GB
+|`%memory-max-gb%`   | in GB
+|`%player-version%`  | version of player, such as "1.14.4"
+
+## Bukkit only
+| Placeholder        | Description
+|--------------------|------------
+|%world%             | name of world where player is
+|%worldonline%       | amount of players in the same world, might be useful with per-world-playerlist enabled
+|%money%             | money of player
+|%deluxetag%         | tag from plugin DeluxeTags
+|%faction%           | if a faction plugin is installed..
+|%health%            | health of player
+|%tps%               | TPS of server
+|%vault-prefix%      | prefix of player detected by Vault
+|%vault-suffix%      | suffix of player detected by Vault
+|%canseeonline%      | amount of online players the player can see in tablist (typically everyone except vanished players)
+|%canseestaffonline% | combination of %canseeonline% and %staffonline%
+|%xPos%              | X position of player
+|%yPos%              | Y position of player
+|%zPos%              | Z position of player
+|%afk%               | afk status of player, detected by Essentials/AutoAfk/xAntiAFK
+|%displayname%       | display name set by permission plugin, typically prefix + name + suffix
+|%deaths%            | deaths of a player
+|%essentialsnick%    | nickname of player set by essentials (if no nickname is set, uses player's name)
+
+## Bungee only
+| Placeholder        | Description
+|--------------------|------------
+|%server%            | name of server where player is
+|%serveronline%      | amount of online players on server where the player is
+|%online_<servername>% | online players on specified server
+
+
+# PlaceholderAPI
+PlaceholderAPI is supported and relational placeholders are supported too.\
+\
+TAB also offers it's own placeholders into PlaceholderAPI. This was added because it was requested ([#19](https://github.com/NEZNAMY/TAB/issues/19))\
+Placeholders are in two main categories.
+* `%tab_<property>%` - Showing value of player's currently displayed property
+* `%tab_<property>_raw%` - Showing raw value of a currently used property of a player (without placeholders being parsed)
+### Full list:
+```%tab_tabprefix%
+%tab_tabsuffix%
+%tab_tagprefix%
+%tab_tagsuffix%
+%tab_customtabname%
+%tab_customtagname%
+%tab_belowname%
+%tab_abovename%
+%tab_tabprefix_raw%
+%tab_tabsuffix_raw%
+%tab_tagprefix_raw%
+%tab_tagsuffix_raw%
+%tab_customtabname_raw%
+%tab_customtagname_raw%
+%tab_belowname_raw%
+%tab_abovename_raw%
+```
