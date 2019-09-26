@@ -3,4 +3,4 @@
 [Commands & Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)  
 
 ## Configuration
-[animations.yml]()  
+[Animations]()  
