@@ -1,7 +1,7 @@
 Installing TAB is as simple as installing any other plugin, it doesn't require anything special.
 
 ## Dependencies
-None
+None. Plugin does not require any other plugins to run. A rarity these days.
 
 
 ## Soft dependencies (installing these unlocks additional features)
