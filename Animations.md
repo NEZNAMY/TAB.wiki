@@ -1,3 +1,4 @@
+## Creating
 File: animations.yml
 
 Here you can configure animations frame by frame.
@@ -32,7 +33,9 @@ Example:
       - "&7&lW_"  
       - "&7&lW_"
 ```
+## Usage
 To use this animation, we will use %animation:Welcome%. It refreshes every 400 milliseconds, which is 2,5 times a second and says "Welcome" in a more stylish way.
 
 ## Tips & Tricks
 * Animations don't need to be fast. You can use them as a changing text in general. Take a look at default "ping-tps" animation. It switches it's content entirely every 5 seconds.
+* Animations can also be used as a short alias to a long text. Just create an animation with one frame.
