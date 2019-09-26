@@ -6,6 +6,6 @@ The TAB wiki aims to explain all of TABS functionality, configuration options as
 
 
 ## Configuration
-* [Edit header / footer contents]()
-* [Sort players by groups]()
-* [Define prefixes, suffixes and belowname](https://github.com/NEZNAMY/TAB/wiki/Animations)
+* [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
+* [Translation](https://github.com/NEZNAMY/TAB/wiki/Translation)
+* [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)
