@@ -9,11 +9,11 @@ Commands available with TAB if the player has the given permission required.
 | /tab cpu                               | tab.cpu                | Shows approximate CPU usage by the plugin.
 | /tab announce bar <name> <length>      | tab.announce.bar       | Temporarily shows bossbar <name> to all players for <length> seconds
 | /tab ntpreview                         | tab.ntpreview          | If unlimited nametag mode is enabled shows/hides your own armor stands so you can see how it looks for others.
-| /tab parse <text>                    | tab.parse              | Replaces all placeholders in a given text. Can be used to detect of a placeholder is working
+| /tab parse <text>                      | tab.parse              | Replaces all placeholders in a given text. Can be used to detect of a placeholder is working
 
 
 ## Additional permissions
-**tab.admin** - Allows user to execute all commands.
+**tab.admin** - Allows user to execute all commands.  
 **tab.bypass** - If per-world-playerlist is enabled as well as this permission, it allows players to see everyone on the server despite per-world-playerlist enabled.  
 **tab.bossbar.<barname>** - Permission to see specific boss bar if permission is required to see it.  
 **tab.staff** - Allows user to be counter in %staffonline (and %canseestaffonline%) placeholders.  
