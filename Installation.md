@@ -11,19 +11,16 @@ None. Plugin does not require any other plugins to run. A rarity these days.
 * Any permission plugin (**LuckPerms / PermissionsEx** / other) - allows you to add players into groups for easier configuration
 
 
-## Using on BungeeCord
-When using bungeecord, you have two main options to choose from. Either install the plugin on bungeecord, or all bukkit servers. But, which is better ? Here are advantages of both options (advantage of one is disadvantage of the other one).  
+## BungeeCord or Bukkit
+When using BungeeCord, you have two options. Either install the plugin on the BungeeCord server, or individually on each Bukkit server. But, which is better?
 
-**BungeeCord only**
+### Only BungeeCord
 * Everything in the same place in one config, no need to copy changes into every server
 
-\
-\
-\
-**Bukkit only**
+### Only Bukkit
 * More features
 * More placeholders, placeholderapi support
 * More permission plugins to choose from  
 
-# Tips & Tricks
+## Tips & Tricks
 * You can load the plugin with plugman using `/plugman load tab` safely. You can also use plugman to update the plugin while server is running.
