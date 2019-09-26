@@ -15,7 +15,7 @@ None
 When using bungeecord, you have two main options to choose from. Either install the plugin on bungeecord, or all bukkit servers. But, which is better ? Here are advantages of both options (advantage of one is disadvantage of the other one).  
 
 **BungeeCord only**
-* Everything in the same place in one config
+* Everything in the same place in one config, no need to copy changes into every server  
 
 
 **Bukkit only**
