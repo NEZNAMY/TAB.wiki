@@ -27,4 +27,4 @@ When using bungeecord, you have two main options to choose from. Either install 
 * More permission plugins to choose from  
 
 # Tips & Tricks
-* You can load the plugin with plugman using /plugman load tab safely. You can also use plugman to update the plugin while server is running.
+* You can load the plugin with plugman using `/plugman load tab` safely. You can also use plugman to update the plugin while server is running.
