@@ -66,6 +66,7 @@ Placeholders are in two main categories.
 %tab_customtagname%
 %tab_belowname%
 %tab_abovename%
+
 %tab_tabprefix_raw%
 %tab_tabsuffix_raw%
 %tab_tagprefix_raw%
