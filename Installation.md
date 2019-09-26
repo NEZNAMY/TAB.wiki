@@ -20,7 +20,6 @@ When using bungeecord, you have two main options to choose from. Either install 
 \
 \
 \
-
 **Bukkit only**
 * More features
 * More placeholders, placeholderapi support
