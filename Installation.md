@@ -23,4 +23,4 @@ When using BungeeCord, you have two options. Either install the plugin on the Bu
 * More permission plugins to choose from  
 
 ## Tips & Tricks
-* You can load the plugin with plugman using `/plugman load tab` safely. You can also use plugman to update the plugin while server is running.
+* You can load the plugin with plugman using `/plugman load tab` safely. You can also use plugman to update the plugin while server is running by replacing the jar and running `/plugman reload tab`.
