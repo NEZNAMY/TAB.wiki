@@ -5,20 +5,20 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 ## Bukkit + Bungee
 | Placeholder       | Description
 |--------------------|------------
-|`%online%`          | online count
-|`%maxplayers%`      | amount of slots on server
-|`%ping%`            | ping of player
-|`%nick%`            | name of player
-|`%time%`            | real time
-|`%date%`            | date
-|`%rank%`            | permission group of player
-|`%staffonline%`     | amount of online players with tab.staff permission
-|`%nonstaffonline%`  | amount of online players without tab.staff permission ( online - staffonline )
-|`%memory-used%`     | used RAM of server in MB
-|`%memory-max%`      | total RAM of server in MB
-|`%memory-used-gb%`  | in GB
-|`%memory-max-gb%`   | in GB
-|`%player-version%`  | version of player, such as "1.14.4"
+|%online%            | online count
+|%maxplayers%        | amount of slots on server
+|%ping%              | ping of player
+|%nick%              | name of player
+|%time%              | real time
+|%date%              | date
+|%rank%              | permission group of player
+|%staffonline%       | amount of online players with tab.staff permission
+|%nonstaffonline%    | amount of online players without tab.staff permission ( online - staffonline )
+|%memory-used%       | used RAM of server in MB
+|%memory-max%        | total RAM of server in MB
+|%memory-used-gb%    | in GB
+|%memory-max-gb%     | in GB
+|%player-version%    | version of player, such as "1.14.4"
 
 ## Bukkit only
 | Placeholder        | Description
