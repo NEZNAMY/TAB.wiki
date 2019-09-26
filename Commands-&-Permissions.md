@@ -9,7 +9,7 @@ Commands available with TAB if the player has the given permission required.
 | /tab cpu                               | tab.cpu                | Shows approximate CPU usage by the plugin.
 | /tab announce bar <name> <length>      | tab.announce.bar       | Temporarily shows bossbar <name> to all players for <length> seconds
 | /tab ntpreview                         | tab.ntpreview          | If unlimited nametag mode is enabled shows/hides your own armor stands so you can see how it looks for others.
-| /tab parse <text>                      | tab.parse              | Replaces all placeholders in a given text. Can be used to detect of a placeholder is working
+| /tab parse <text>                      | tab.parse              | Replaces all placeholders in a given text. Can be used to detect if a placeholder is working
 
 
 ## Additional permissions
