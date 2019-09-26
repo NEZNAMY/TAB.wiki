@@ -2,6 +2,8 @@ The TAB wiki aims to explain all of TABS functionality, configuration options as
 
 ## Getting started
 * [Installation](https://github.com/NEZNAMY/TAB/wiki/Installation)
+* [Commands & Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)
+
 
 ## Configuration
 * [Edit header / footer contents]()
