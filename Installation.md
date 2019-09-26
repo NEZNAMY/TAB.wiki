@@ -7,7 +7,7 @@ None.
 TAB allows you to add more features / extend the possibilities within TAB by installing voluntary plugins. These plugins are not required for TAB to function, but they provide an extended experience, allowing you to do / show more.
 
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - Show more player and or game / server data.
-* Permission plugin ( [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) / `PermissionsEx` / etc ) - Add players into groups for easier configuration
+* Permission plugin ( [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) / [PermissionsEx](https://dev.bukkit.org/projects/permissionsex) / etc ) - Add players into groups for easier configuration
 
 ## BungeeCord or Bukkit
 When using BungeeCord, you have two options. Either install the plugin on the BungeeCord server, or individually on each Bukkit server. But, which is better?
