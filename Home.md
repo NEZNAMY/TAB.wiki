@@ -9,3 +9,6 @@ The TAB wiki aims to explain all of TABS functionality, configuration options as
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
 * [Translation](https://github.com/NEZNAMY/TAB/wiki/Translation)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)
+
+## Other
+* [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)
