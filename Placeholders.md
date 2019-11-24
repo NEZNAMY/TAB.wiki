@@ -58,7 +58,8 @@ Placeholders are in two main categories.
 * `%tab_<property>%` - Showing value of player's currently displayed property
 * `%tab_<property>_raw%` - Showing raw value of a currently used property of a player (without placeholders being parsed)
 ### Full list:
-```%tab_tabprefix%
+```
+%tab_tabprefix%
 %tab_tabsuffix%
 %tab_tagprefix%
 %tab_tagsuffix%
