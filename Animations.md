@@ -11,9 +11,9 @@ For the actual text, put all frames into list called texts. They will appear in 
 
 Example:
 ```animations:  
-  Welcome:  
-    change-interval: 400  
-    texts:  
+  Welcome:  #this is name of the animation
+    change-interval: 400  #this is refresh interval of the animation in milliseconds
+    texts:  #the frames of animation
       - "&7&lW_"  
       - "&7&lW_"  
       - "&7&lWe_"  
