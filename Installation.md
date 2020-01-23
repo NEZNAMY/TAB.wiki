@@ -14,6 +14,7 @@ When using BungeeCord, you have two options. Either install the plugin on the Bu
 
 ### Only BungeeCord
 * Everything in one place, no need to copy changes to every server.
+* Show all players from all servers on every server.
 
 ### Only Bukkit
 * More features.
