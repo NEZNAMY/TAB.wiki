@@ -126,4 +126,26 @@ public static void showNametag(UUID player);
  * @see showNametag
  */
 public static boolean hasHiddenNametag(UUID player);
+
+
+/**
+ * Registers a player placeholder (placeholder with player-specific output)
+ * @param placeholder - Placeholder handler
+ * @since 2.6.5
+ * @see registerServerPlaceholder
+ */
+public static void registerPlayerPlaceholder(PlayerPlaceholder placeholder) {
+	Placeholders.playerPlaceholders.add(placeholder);
+}
+	
+	
+/**
+ * Registers a server placeholder (placeholder with same output for all players)
+ * @param placeholder - Placeholder handler
+ * @since 2.6.5
+ * @see registerPlayerPlaceholder
+ */
+public static void registerServerPlaceholder(ServerPlaceholder placeholder) {
+	Placeholders.serverPlaceholders.add(placeholder);
+}
 ```
