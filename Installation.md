@@ -18,8 +18,7 @@ When using BungeeCord, you have two options. Either install the plugin on the Bu
 
 ### Only Bukkit
 * More features.
-* PlaceholderAPI support.
-* Many more permissions plugin to select from.
+* More permission plugins to select from.
 
 # Tips & Tricks
 * You can load the plugin with Plugman using `/plugman load tab` safely. By using Plugman, then you can update TAB's jar and reload without the need for a restart using the command `/plugman reload tab`.
