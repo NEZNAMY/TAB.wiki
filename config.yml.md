@@ -3,13 +3,13 @@
 The main configuration file to modify the main features of the plugin.
 
 List of options: (note that some options are only available on BungeeCord, and some only on Spigot/Bukkit)
-* [global-playerlist](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#global-playerlist)
-* [change-nametag-prefix-suffix](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml/#change-nametag-prefix-suffix)
-* [change-tablist-prefix-suffix](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#change-tablist-prefix-suffix)
-* [enable-header-footer](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#enable-header-footer)
-* [header](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#header)
-* [footer](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#footer)
-* [tablist-objective](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#tablist-objective)
+* [global-playerlist](https://github.com/NEZNAMY/TAB/wiki/config.yml#global-playerlist)
+* [change-nametag-prefix-suffix](https://github.com/NEZNAMY/TAB/wiki/config.yml/#change-nametag-prefix-suffix)
+* [change-tablist-prefix-suffix](https://github.com/NEZNAMY/TAB/wiki/config.yml#change-tablist-prefix-suffix)
+* [enable-header-footer](https://github.com/NEZNAMY/TAB/wiki/config.yml#enable-header-footer)
+* [header](https://github.com/NEZNAMY/TAB/wiki/config.yml#header)
+* [footer](https://github.com/NEZNAMY/TAB/wiki/config.yml#footer)
+* [tablist-objective](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective)
 * tablist-objective-custom-value or tablist-objective-value
 * group-sorting-priority-list
 * Groups
@@ -68,11 +68,11 @@ List of options: (note that some options are only available on BungeeCord, and s
 **Description:** The yellow number showing next to your tablist name.  
 `NONE`: Disables the feature entirely.
 `HEARTS:` Displays player hearts (with values equal to their health) instead of yellow number.
-`CUSTOM:` Displays any number or numeric placeholder defined in [`tablist-objective-custom-value`](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#tablist-objective-custom-value)
+`CUSTOM:` Displays any number or numeric placeholder defined in [`tablist-objective-custom-value`](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective-custom-value)
 `PING`: Shows ping of players. This is equal to setting it to `CUSTOM` and custom value to %ping%.
-**Note:** This option is bukkit only, for bungeecord check [`tablist-objective-custom-value`](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#tablist-objective-custom-value)
+**Note:** This option is bukkit only, for bungeecord check [`tablist-objective-custom-value`](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective-custom-value)
 
 ## tablist-objective-custom-value
 **Data Type:** String  
-**Description:** If [`tablist-objective`](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#tablist-objective) is set to `CUSTOM`, this is the value that will be used. Supports placeholders.
+**Description:** If [`tablist-objective`](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective) is set to `CUSTOM`, this is the value that will be used. Supports placeholders.
 **Note:** On BungeeCord, this option is called `tablist-objective-value` and setting it to empty value will disable the feature.
