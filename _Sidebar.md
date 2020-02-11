@@ -7,7 +7,7 @@
 [Translation](https://github.com/NEZNAMY/TAB/wiki/Translation)  
 [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 
-##Documentation
+## Documentation
 [advancedconfig.yml] (https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml)
 
 ## Other
