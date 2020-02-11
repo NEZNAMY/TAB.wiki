@@ -5,11 +5,11 @@
 ## Configuration
 [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)  
 [Translation](https://github.com/NEZNAMY/TAB/wiki/Translation)  
-[Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 
 ## Documentation
 [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml)  
 [config.yml [WIP]](https://github.com/NEZNAMY/TAB/wiki/config.yml)
+[Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 
 ## Other
 [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
