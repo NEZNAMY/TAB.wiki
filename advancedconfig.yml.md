@@ -8,7 +8,7 @@
 
 ## ignore-pwp-in-worlds
 **data type: ArrayList**  
-**Description:** Players in these worlds will see all players in tablist despite `per-world-playerlist` enabled.
+**Description:** Players in these worlds will see all players in tablist despite [`per-world-playerlist`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#per-world-playerlist) enabled.
 
 ## sort-players-by-permissions
 **data type: Boolean**  
