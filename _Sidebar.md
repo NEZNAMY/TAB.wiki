@@ -8,7 +8,7 @@
 
 ## Documentation
 [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml)  
-[config.yml [WIP]](https://github.com/NEZNAMY/TAB/wiki/config.yml)
+[config.yml [WIP]](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
 [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 
 ## Other
