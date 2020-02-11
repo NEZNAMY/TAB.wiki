@@ -10,7 +10,7 @@ List of options: (note that some options are only available on BungeeCord, and s
 * [header](https://github.com/NEZNAMY/TAB/wiki/config.yml#header)
 * [footer](https://github.com/NEZNAMY/TAB/wiki/config.yml#footer)
 * [tablist-objective](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective)
-* tablist-objective-custom-value or tablist-objective-value
+* [tablist-objective-custom-value](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective-custom-value)
 * group-sorting-priority-list
 * Groups
 * Users:
