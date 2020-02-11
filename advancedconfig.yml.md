@@ -4,7 +4,7 @@
 
 ## allow-pwp-bypass-permission
 **data type: Boolean**  
-**Description:** Allows players with `tab.bypass` permission to see everyone in the tablist despite `per-world-playerlist` enabled.
+**Description:** Allows players with `tab.bypass` permission to see everyone in the tablist despite [`per-world-playerlist`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#per-world-playerlist) enabled.
 
 ## ignore-pwp-in-worlds
 **data type: ArrayList**  
@@ -21,15 +21,15 @@
 
 ## use-primary-group
 **data type: Boolean**  
-**Description:** If enabled, plugin will ask permission plugin for primary group only and used that one. If disabled, it will ask for all groups and pick one of them as primary based on primary-group-finding-list
+**Description:** If enabled, plugin will ask permission plugin for primary group only and used that one. If disabled, it will ask for all groups and pick one of them as primary based on [`primary-group-finding-list`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#primary-group-finding-list)
 
 ## primary-group-finding-list
 **data type: ArrayList**  
-**Description:** If use-primary-group is enabled, this list is used to find primary group of players based on the order groups are put into it.
+**Description:** If [`use-primary-group`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#use-primary-group) is enabled, this list is used to find primary group of players based on the order groups are put into it.
 
 ## bukkit-bridge-mode
 **data type: ArrayList**  
-**Description:** Turs the entire plugin into a plugin messaging bridge to allow PlaceholderAPI to work on bungeecord.
+**Description:** Turs the entire plugin into a plugin messaging bridge to allow PlaceholderAPI to work on bungeecord.  
 **Note:** This option will be added in TAB v2.7.0
 
 ## assign-groups-by-permissions
