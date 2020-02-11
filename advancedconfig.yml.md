@@ -1,3 +1,15 @@
+# Advanced config  
+List of options:  
+* [per-world-playerlist](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#per-world-playerlist)
+* [allow-pwp-bypass-permission](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#allow-pwp-bypass-permission)
+* [ignore-pwp-in-worlds](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#ignore-pwp-in-worlds)
+* [sort-players-by-permissions](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#sort-players-by-permissions)
+* [fix-pet-names](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#fix-pet-names)
+* [use-primary-group](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#use-primary-group)
+* [primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#primary-group-finding-list)
+* [bukkit-bridge-mode](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#bukkit-bridge-mode)
+* [assign-groups-by-permissions](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#assign-groups-by-permissions)
+
 ## per-world-playerlist
 **data type: Boolean**  
 **Description:** When enabled, makes everyone only see players in the same world in tablist.  
