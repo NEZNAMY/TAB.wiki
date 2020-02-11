@@ -34,6 +34,6 @@
 
 ## assign-groups-by-permissions
 **data type: ArrayList**  
-**Description:** Makes plugin assign players into groups based on `tab.group.<group name>` permission. List of permissions to look for is taken from primary-group-finding-list in the same order.
-**Note 1:** This option completely overrides use-primary-group option
+**Description:** Makes plugin assign players into groups based on `tab.group.<group name>` permission. List of permissions to look for is taken from [`primary-group-finding-list`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#primary-group-finding-list) in the same order.  
+**Note 1:** This option completely overrides [`use-primary-group`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#use-primary-group) option  
 **Note 2:** This option will be added in TAB v2.7.0
