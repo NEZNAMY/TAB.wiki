@@ -4,7 +4,7 @@ The main configuration file to modify the main features of the plugin.
 
 List of options: (note that some options are only available on BungeeCord, and some only on Spigot/Bukkit)
 * [global-playerlist](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#global-playerlist)
-* [change-nametag-prefix-suffix](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml/change-nametag-prefix-suffix)
+* [change-nametag-prefix-suffix](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml/#change-nametag-prefix-suffix)
 * change-tablist-prefix-suffix
 * enable-header-footer
 * header
