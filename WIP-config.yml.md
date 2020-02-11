@@ -25,47 +25,54 @@ List of options: (note that some options are only available on BungeeCord, and s
 * disable-features-in-servers
 ***
 ## global-playerlist
-**data type:** Boolean  
+**Data Type:** Boolean  
 **Description:** When enabled, makes everyone see players from all servers in tablist.  
 **Note:** BungeeCord only
 
 ## change-nametag-prefix-suffix
-**data type:** Boolean  
-**Description:** When enabled, will manage the nametag, prefix and suffix of players above their heads.
+**Data Type:** Boolean  
+**Description:** When enabled, will manage the prefix and suffix of players above their heads (nametag).
+**Note:** Nametags also handle player sorting. Disabling this option disables sorting as well.
 
 ## change-tablist-prefix-suffix
-**data type:** Boolean  
-**Description:** When enabled, will manage the nametag, prefix and suffix of players in tablist.
+**Data Type:** Boolean  
+**Description:** When enabled, will manage the prefix, name and suffix of players in tablist.
 
 ## enable-header-footer
-**data type:** Boolean  
+**Data Type:** Boolean  
 **Description:** When enabled, will manage the header and footer of the tablist.
 
 ## nametag-refresh-interval-milliseconds
-**data type:** Integer  
+**Data Type:** Integer  
 **Description:** Refresh interval of the nametags in milliseconds.  
 
 ## tablist-refresh-interval-milliseconds
-**data type:** Integer  
+**Data Type:** Integer  
 **Description:** Refresh interval of the tablist names in milliseconds.  
 
 ## header-footer-refresh-interval-milliseconds
-**data type:** Integer  
+**Data Type:** Integer  
 **Description:** Refresh interval of the header and the footer in milliseconds.  
 
 ## header
-**data type:** ArrayList  
-**Description:** Format of the default header.
+**Data Type:** ArrayList  
+**Description:** Default header for everyone who doesn't have one specifically set.
 
 ## footer
-**data type:** ArrayList  
-**Description:** Format of the default footer.
+**Data Type:** ArrayList  
+**Description:** Default footer for everyone who doesn't have one specifically set.
 
 ## tablist-objective
-**data type:** Enum Constant  
-**Description:** The yellow number showing next to your tablist nametag.
-**Note:** Bukkit only, for BungeeCord you can still use the option below
+**Data Type:** Enum Constant  
+**Constants:** `PING`, `NONE`, `CUSTOM`, `HEARTS`
+**Description:** The yellow number showing next to your tablist name.  
+`NONE`: Disables the feature entirely.
+`HEARTS:` Displays player hearts (with values equal to their health) instead of yellow number.
+`CUSTOM:` Displays any number or numeric placeholder defined in [`tablist-objective-custom-value`](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#tablist-objective-custom-value)
+`PING`: Shows ping of players. This is equal to setting it to `CUSTOM` and custom value to %ping%.
+**Note:** This option is bukkit only, for bungeecord check [`tablist-objective-custom-value`](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#tablist-objective-custom-value)
 
-## tablist-objective-custom-value or tablist-objective-value
-**data type:** Integer  
-**Description:** If CUSTOM is chose as tablist-objective or if you are on BungeeCord, you can set a custom value here.  
+## tablist-objective-custom-value
+**Data Type:** String  
+**Description:** If [`tablist-objective`](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#tablist-objective) is set to `CUSTOM`, this is the value that will be used. Supports placeholders.
+**Note:** On BungeeCord, this option is called `tablist-objective-value` and setting it to empty value will disable the feature.
