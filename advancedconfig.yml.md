@@ -28,12 +28,12 @@
 **Description:** If [`use-primary-group`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#use-primary-group) is enabled, this list is used to find primary group of players based on the order groups are put into it.
 
 ## bukkit-bridge-mode
-**data type: ArrayList**  
+**data type: Boolean**  
 **Description:** Turs the entire plugin into a plugin messaging bridge to allow PlaceholderAPI to work on bungeecord.  
 **Note:** This option will be added in TAB v2.7.0
 
 ## assign-groups-by-permissions
-**data type: ArrayList**  
+**data type: Boolean**  
 **Description:** Makes plugin assign players into groups based on `tab.group.<group name>` permission. List of permissions to look for is taken from [`primary-group-finding-list`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#primary-group-finding-list) in the same order.  
 **Note 1:** This option completely overrides [`use-primary-group`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#use-primary-group) option  
 **Note 2:** This option will be added in TAB v2.7.0
