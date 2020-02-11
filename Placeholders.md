@@ -5,19 +5,19 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 ## Bukkit + Bungee
 | Placeholder       | Description
 |--------------------|------------
-|`%online%`            | online count
-|`%maxplayers%`        | amount of slots on server
-|`%ping%`              | ping of player
-|`%nick%`              | name of player
-|`%time%`              | real time
-|`%date%`              | date
-|`%rank%`              | permission group of player
+|`%online%`            | amount of online players
+|`%maxplayers%`        | player limit configured in server files
+|`%ping%`              | ping of player (measured by server)
+|`%nick%`              | player's real name
+|`%time%`              | current real time
+|`%date%`              | current date
+|`%rank%`              | permission group of player, can be improved with rank-aliases in config
 |`%staffonline%`       | amount of online players with tab.staff permission
 |`%nonstaffonline%`    | amount of online players without tab.staff permission ( online - staffonline )
 |`%memory-used%`       | used RAM of server in MB
 |`%memory-max%`        | total RAM of server in MB
-|`%memory-used-gb%`    | in GB
-|`%memory-max-gb%`     | in GB
+|`%memory-used-gb%`    | used RAM of server in GB
+|`%memory-max-gb%`     | used RAM of server in GB
 |`%player-version%`    | version of player, such as "1.14.4"
 
 ## Bukkit only
@@ -27,9 +27,9 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 |`%worldonline%`       | amount of players in the same world, might be useful with per-world-playerlist enabled
 |`%money%`             | money of player
 |`%deluxetag%`         | tag from plugin DeluxeTags
-|`%faction%`           | if a faction plugin is installed..
+|`%faction%`           | Faction of player, supports FactionsUUID and FactionsMcore
 |`%health%`            | health of player
-|`%tps%`               | TPS of server
+|`%tps%`               | TPS of server from the last minute (measured by server)
 |`%vault-prefix%`      | prefix of player detected by Vault
 |`%vault-suffix%`      | suffix of player detected by Vault
 |`%canseeonline%`      | amount of online players the player can see in tablist (typically everyone except vanished players)
@@ -39,7 +39,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 |`%zPos%`              | Z position of player
 |`%afk%`               | afk status of player, detected by Essentials / AutoAFK / xAntiAFK / AFKPlus / AntiAFKPlus
 |`%displayname%`       | display name set by permission plugin, typically prefix + name + suffix
-|`%deaths%`            | deaths of a player
+|`%deaths%`            | death count of a player
 |`%essentialsnick%`    | nickname of player set by essentials (if no nickname is set, uses player's name)
 
 ## Bungee only
