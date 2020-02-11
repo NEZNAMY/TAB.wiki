@@ -5,11 +5,11 @@ The main configuration file to modify the main features of the plugin.
 List of options: (note that some options are only available on BungeeCord, and some only on Spigot/Bukkit)
 * [global-playerlist](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#global-playerlist)
 * [change-nametag-prefix-suffix](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml/#change-nametag-prefix-suffix)
-* change-tablist-prefix-suffix
-* enable-header-footer
-* header
-* footer
-* tablist-objective
+* [change-tablist-prefix-suffix](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#change-tablist-prefix-suffix)
+* [enable-header-footer](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#enable-header-footer)
+* [header](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#header)
+* [footer](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#footer)
+* [tablist-objective](https://github.com/NEZNAMY/TAB/wiki/WIP-config.yml#tablist-objective)
 * tablist-objective-custom-value or tablist-objective-value
 * group-sorting-priority-list
 * Groups
@@ -44,17 +44,14 @@ List of options: (note that some options are only available on BungeeCord, and s
 ## nametag-refresh-interval-milliseconds
 **data type:** Integer  
 **Description:** Refresh interval of the nametags in milliseconds.  
-**Note:** PlaceholderAPI is supported only if placeholder returns a value (no commas nor color codes like &r)
 
 ## tablist-refresh-interval-milliseconds
 **data type:** Integer  
 **Description:** Refresh interval of the tablist names in milliseconds.  
-**Note:** PlaceholderAPI is supported only if placeholder returns a value (no commas nor color codes like &r)
 
 ## header-footer-refresh-interval-milliseconds
 **data type:** Integer  
 **Description:** Refresh interval of the header and the footer in milliseconds.  
-**Note:** PlaceholderAPI is supported only if placeholder returns a value (no commas nor color codes like &r)
 
 ## header
 **data type:** ArrayList  
@@ -72,4 +69,3 @@ List of options: (note that some options are only available on BungeeCord, and s
 ## tablist-objective-custom-value or tablist-objective-value
 **data type:** Integer  
 **Description:** If CUSTOM is chose as tablist-objective or if you are on BungeeCord, you can set a custom value here.  
-**Note:** PlaceholderAPI is supported only if placeholder returns a value (no commas nor color codes like &r)
