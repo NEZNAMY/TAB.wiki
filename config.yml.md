@@ -31,7 +31,7 @@ List of options: (note that some options are only available on BungeeCord, and s
 
 ## change-nametag-prefix-suffix
 **Data Type:** Boolean  
-**Description:** When enabled, will manage the prefix and suffix of players above their heads (nametag).
+**Description:** When enabled, will manage the prefix and suffix of players above their heads (nametag).  
 **Note:** Nametags also handle player sorting. Disabling this option disables sorting as well.
 
 ## change-tablist-prefix-suffix
