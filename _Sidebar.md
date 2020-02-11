@@ -9,6 +9,7 @@
 
 ## Documentation
 [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml)
+[config.yml [WIP]](https://github.com/NEZNAMY/TAB/wiki/config.yml)
 
 ## Other
 [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
