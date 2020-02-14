@@ -7,7 +7,6 @@
 
 ## Configuration
 [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)  
-[Translation](https://github.com/NEZNAMY/TAB/wiki/Translation)  
 
 ## Documentation
 [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml)  
