@@ -11,10 +11,10 @@ List of options: (note that some options are only available on BungeeCord, and s
 * [footer](https://github.com/NEZNAMY/TAB/wiki/config.yml#footer)
 * [tablist-objective](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective)
 * [tablist-objective-custom-value](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective-custom-value)
-* group-sorting-priority-list
+* [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list)
 * Groups
 * Users:
-* belowname
+* [belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#belowname)
 * enable-collision
 * do-not-move-spectators
 * unlimited-nametag-prefix-suffix-mode
@@ -76,3 +76,26 @@ List of options: (note that some options are only available on BungeeCord, and s
 **Data Type:** String  
 **Description:** If [`tablist-objective`](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective) is set to `CUSTOM`, this is the value that will be used. Supports placeholders.  
 **Note:** On BungeeCord, this option is called `tablist-objective-value` and setting it to empty value will disable the feature.
+
+## group-sorting-priority-list
+**Data Type:** ArrayList  
+**Description:** The order of players in tablist based on their permission group. First group in the list is highest in tablist, last group lowest. The list is NOT CaSe SeNsItIvE.  
+**Note:** Requires [`change-nametag-prefix-suffix`](https://github.com/NEZNAMY/TAB/wiki/config.yml/#change-nametag-prefix-suffix) enabled.  
+
+## belowname
+**Data Type:** Map  
+**Description:** Scoreboard belowname display function. The format is "white number + space + any text". The numbers offers player placeholders, text doesn't (only animations).  
+**Sub Options:**  
+    **enabled:**  
+        **Data Type:** Boolean  
+        **Description:** Whether should the feature be enabled or not.  
+    **refresh-interval-ticks:**  
+        **Data Type:** Integer  
+        **Description:** How often in ticks should the feature be refreshing placeholders  
+        **Note:** On BungeeCord, this option is called `refresh-interval-milliseconds` and counts milliseconds  
+    **number:**  
+        **Data Type:** String  
+        **Description:** The number displayed. Typically a placeholder returning numeric value (offers per-player placeholders) such as `%health%` or `%ping%`.  
+    **text:**  
+        **Data Type:** String  
+        **Description:** The text displayed. Only offers placeholders returning the same value for all players (such as animations or `%server_<something>%` from PlaceholderAPI).  
