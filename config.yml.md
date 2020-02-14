@@ -13,7 +13,7 @@ List of options: (note that some options are only available on BungeeCord, and s
 * [tablist-objective-custom-value](#tablist-objective-custom-value)
 * [group-sorting-priority-list](#group-sorting-priority-list)
 * Groups
-* Users:
+* Users
 * [belowname](#belowname)
 * [enable-collision](#enable-collision)
 * do-not-move-spectators
