@@ -1,6 +1,6 @@
 You have 3 ways to assign your players into groups:  
 * [Method 1: Primary permission group](https://github.com/NEZNAMY/TAB/wiki/Assigning-players-into-groups#method-1-primary-permission-group)  
-* [Method 2: Choosing from group list](https://github.com/NEZNAMY/TAB/wiki/Assigning-players-into-groups#method-2-choosing-from-group-list)  
+* [Method 2: Choosing from group list](#method-2-choosing-from-group-list)  
 * [Method 3: Permission nodes](https://github.com/NEZNAMY/TAB/wiki/Assigning-players-into-groups#method-3-permission-nodes)
   
 _Note: If you do not have a permission plugin and have no intentions of getting one, please assign meta data to your users directly using `User:` section in [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) or using [commands](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)._
