@@ -1,5 +1,3 @@
-# Assigning players into groups
-
 You have 3 ways to assign your players into groups:  
 * [Method 1: Primary permission group](https://github.com/NEZNAMY/TAB/wiki/Assigning-players-into-groups#method-1-primary-permission-group)  
 * [Method 2: Choosing from group list](https://github.com/NEZNAMY/TAB/wiki/Assigning-players-into-groups#method-2-choosing-from-group-list)  
