@@ -18,11 +18,10 @@ List of options: (note that some options are only available on BungeeCord, and s
 * [enable-collision](https://github.com/NEZNAMY/TAB/wiki/config.yml#enable-collision)
 * do-not-move-spectators
 * unlimited-nametag-prefix-suffix-mode
-* per-server-settings
+* per-world-settings
 * placeholders
-* server-aliases
 * rank-aliases
-* disable-features-in-servers
+* disable-features-in-worlds
 ***
 ## global-playerlist
 **Data Type:** Boolean  
