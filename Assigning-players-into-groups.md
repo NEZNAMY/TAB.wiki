@@ -1,26 +1,18 @@
-# Adding players into TAB groups
+# Assigning players into groups
 
-In this tutorial section we will show you the 3 different ways of adding people to TAB groups.
-You can find all your groups in the `Groups:` section of your [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml).
-You can use which ever one you like the most, but please stick to one.
-
+You have 3 ways to assign your players into groups:  
+* [Method 1: Primary permission group](https://github.com/NEZNAMY/TAB/wiki/Managing-groups#method-1-primary-permission-group)  
+* [Method 2: Choosing from group list](https://github.com/NEZNAMY/TAB/wiki/Managing-groups#method-2-choosing-from-group-list)  
+  
 _Note: If you do not have a permission plugin and have no intentions of getting one, please assign meta data to your users directly using `User:` section in [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) or using [commands](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)._
 
-## Requirements:
-* The latest TAB release: [Spigot-Website](https://www.spigotmc.org/resources/tab-1-5-x-1-15-x-reborn.57806/updates) or [Discord-DevBuilds](https://discord.gg/EaSvdk6) with **clean** configs.
-* An editor for .yml files like [Notepad++](https://notepad-plus-plus.org/downloads/).
-* Permission plugin of your choice (We currently recommend [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)).
-
-## Method 1: Automatic detection
+## Method 1: Primary permission group
 This is the easiest method, because you don't have to do any work. TAB did it for you. Isn't that nice?
 1. Make sure your permission plugin is installed correctly.
 2. Make sure you only have **1** permission plugin installed.
-3. Run `/tab debug` to see, if you permission plugin is picked up correctly. You should see: `Found permission system: <YourPermissionPlugin>` and `Primary permission group: <YourGroup>`.
-4. Go to [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) and add meta data to `Groups:`. Make sure you replace the group names with the ones from your permission plugin, so they are the same.
-Or use [commands](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions) if that's more your style.
-5. Save and reload aaaaaaand thats it, you are done!
+3. Run `/tab debug` to see, if you permission plugin is picked up correctly. You should see: `Found permission system: <YourPermissionPlugin>` and `Primary permission group: <YourGroup>`. If not, configure your permission plugin correctly.
 
-## Method 2: Listing groups
+## Method 2: Choosing from group list
 Okay, so that did not work? /tab debug says, you are still in `default` group but all your weights are configured correctly? _(If you do not know what weights are, check your plugins wiki. They determine, which group is the "most important" if you have multiple.)_
 Don't worry, there is an easy fix:
 1. Go to TABs plugin folder and open up [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml).
