@@ -15,7 +15,7 @@ List of options: (note that some options are only available on BungeeCord, and s
 * Groups
 * Users:
 * [belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#belowname)
-* enable-collision
+* [enable-collision](https://github.com/NEZNAMY/TAB/wiki/config.yml#enable-collision)
 * do-not-move-spectators
 * unlimited-nametag-prefix-suffix-mode
 * per-server-settings
@@ -99,3 +99,7 @@ List of options: (note that some options are only available on BungeeCord, and s
     **text:**  
         **Data Type:** String  
         **Description:** The text displayed. Only offers placeholders returning the same value for all players (such as animations or `%server_<something>%` from PlaceholderAPI).  
+## enable-collision  
+**Data Type:** Boolean  
+**Description:** Whether players should push each other or not. This features is handled by scoreboard teams (nametags), so this plugin would override any others so it's configurable here.  
+**Note:** Only works for 1.9+ clients on 1.9+ servers. 
