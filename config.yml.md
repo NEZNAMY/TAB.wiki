@@ -91,13 +91,16 @@ List of options: (note that some options are only available on BungeeCord, and s
     **enabled:**  
         **Data Type:** Boolean  
         **Description:** Whether should the feature be enabled or not.  
+  
     **refresh-interval-ticks:**  
         **Data Type:** Integer  
         **Description:** How often in ticks should the feature be refreshing placeholders  
         **Note:** On BungeeCord, this option is called `refresh-interval-milliseconds` and counts milliseconds  
+  
     **number:**  
         **Data Type:** String  
         **Description:** The number displayed. Typically a placeholder returning numeric value (offers per-player placeholders) such as `%health%` or `%ping%`.  
+  
     **text:**  
         **Data Type:** String  
         **Description:** The text displayed. Only offers placeholders returning the same value for all players (such as animations or `%server_<something>%` from PlaceholderAPI).  
