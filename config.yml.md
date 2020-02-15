@@ -110,4 +110,4 @@ List of options: (note that some options are only available on BungeeCord, and s
 ## do-not-move-spectators  
 **Data Type:** Boolean  
 **Description:** Prevents **other** players from appearing with spectator effect - moved to the bottom of tablist and having transparent name.  
-**Note:** You will still see yourself as spectator if you go spectator gamemode, but others will not.
+**Note:** You will still see yourself as spectator if you go spectator gamemode, but others will not. If you didn't see yourself, you would be unable to move through walls.  
