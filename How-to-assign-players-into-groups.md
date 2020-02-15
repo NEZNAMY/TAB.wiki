@@ -1,4 +1,4 @@
-You have 3 ways to assign your players into groups:  
+As of TAB 2.7.0, you have 3 ways to assign your players into groups:  
 * [Method 1: Primary permission group](#method-1-primary-permission-group)  
 * [Method 2: Choosing from group list](#method-2-choosing-from-group-list)  
 * [Method 3: Permission nodes](#method-3-permission-nodes)
