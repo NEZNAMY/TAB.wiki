@@ -7,6 +7,9 @@ List of options: (note that some options are only available on BungeeCord, and s
 * [change-nametag-prefix-suffix](#change-nametag-prefix-suffix)
 * [change-tablist-prefix-suffix](#change-tablist-prefix-suffix)
 * [enable-header-footer](#enable-header-footer)
+* nametag-refresh-interval-milliseconds
+* tablist-refresh-interval-milliseconds
+* header-footer-refresh-interval-milliseconds
 * [header](#header)
 * [footer](#footer)
 * [tablist-objective](#tablist-objective)
@@ -16,7 +19,7 @@ List of options: (note that some options are only available on BungeeCord, and s
 * Users
 * [belowname](#belowname)
 * [enable-collision](#enable-collision)
-* do-not-move-spectators
+* [do-not-move-spectators](#do-not-move-spectators)
 * unlimited-nametag-prefix-suffix-mode
 * per-world-settings
 * placeholders
@@ -98,7 +101,13 @@ List of options: (note that some options are only available on BungeeCord, and s
     **text:**  
         **Data Type:** String  
         **Description:** The text displayed. Only offers placeholders returning the same value for all players (such as animations or `%server_<something>%` from PlaceholderAPI).  
+
 ## enable-collision  
 **Data Type:** Boolean  
 **Description:** Whether players should push each other or not. This features is handled by scoreboard teams (nametags), so this plugin would override any others so it's configurable here.  
-**Note:** Only works for 1.9+ clients on 1.9+ servers. 
+**Note:** Only works for 1.9+ clients on 1.9+ servers.  
+
+## do-not-move-spectators  
+**Data Type:** Boolean  
+**Description:** Prevents **other** players from appearing with spectator effect - moved to the bottom of tablist and having transparent name.  
+**Note:** You will still see yourself as spectator if you go spectator gamemode, but others will not.
