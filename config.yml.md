@@ -7,9 +7,9 @@ List of options: (note that some options are only available on BungeeCord, and s
 * [change-nametag-prefix-suffix](#change-nametag-prefix-suffix)
 * [change-tablist-prefix-suffix](#change-tablist-prefix-suffix)
 * [enable-header-footer](#enable-header-footer)
-* nametag-refresh-interval-milliseconds
-* tablist-refresh-interval-milliseconds
-* header-footer-refresh-interval-milliseconds
+* [nametag-refresh-interval-milliseconds](#nametag-refresh-interval-milliseconds)
+* [tablist-refresh-interval-milliseconds](#tablist-refresh-interval-milliseconds)
+* [header-footer-refresh-interval-milliseconds](#header-footer-refresh-interval-milliseconds)
 * [header](#header)
 * [footer](#footer)
 * [tablist-objective](#tablist-objective)
