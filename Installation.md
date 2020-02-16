@@ -1,15 +1,24 @@
-Installing TAB is as simple as installing any other plugin, it doesn't require anything special.
+# Bukkit  
+Installation on bukkit is as simple as it can be. Just drop the plugin into your plugins folder and restart/reload the server. It doesn't require any other plugins to work.  
+You can also run `/plugman load tab` to load the plugin while server is running.
 
-# BungeeCord or Bukkit
-When using BungeeCord, you have two options. Either install the plugin on the BungeeCord server, or individually on each Bukkit server. But, which is better?
+# BungeeCord / Velocity
+### Do i install the plugin on proxy or all servers instead ?
+Simple question, not so simple answer. You have two basic options. We will be talking about advantages of each type.
 
-### Only BungeeCord
-* Everything in one place, no need to copy changes to every server.
-* Show all players from all servers on every server.
+## Installing the plugin on the proxy only
+This is the easier method. You just put the plugin into your plugins folder, restart and you are done with installation.  
+Advantages:  
+* Global config file - easier to manage and change.
+* Global playerlist option
 
-### Only Bukkit
-* More features.
-* More permission plugins to select from.
 
-# Tips & Tricks
-* You can load the plugin with Plugman using `/plugman load tab` safely. By using Plugman, then you can update TAB's jar and reload without the need for a restart using the command `/plugman reload tab`.
+
+## Installing the plugin on all Bukkit servers
+This is the harder method. You'll need to copy changes into every server each time you make some.  
+Advantages:  
+* More features
+* More permission plugins to choose from
+* PlaceholderAPI support*
+
+*PlaceholderAPI can also work on bungeecord when bukkit bridge is set up [tutorial soon].
