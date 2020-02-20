@@ -3,8 +3,8 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab.
 
 Command list:
 * [/tab reload](#tab-reload)
-* [/tab \<player/group\> \<name\> \<property\> [value]](#tab-playergroup-name-property-value)
-* [/tab \<player/group\> \<name\> remove](#tab-playergroup-name-remove)
+* [/tab \<player/group/playeruuid\> \<name\> \<property\> [value]](#tab-playergroupplayeruuid-name-property-value)
+* [/tab \<player/group/playeruuid\> \<name\> remove](#tab-playergroupplayeruuid-name-remove)
 * [/tab debug [player]](#tab-debug-player)
 * [/tab cpu](#tab-cpu)
 * [/tab announce bar \<name\> \<length\>](#tab-announce-bar-name-length)
