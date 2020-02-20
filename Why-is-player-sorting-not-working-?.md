@@ -1,0 +1,9 @@
+This is not a bug in the plugin, you just did something wrong.  
+Check the following steps to find out what the reason is.
+
+* Make sure sorting is actually enabled. This can be done in [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) by keeping [`change-nametag-prefix-suffix`](https://github.com/NEZNAMY/TAB/wiki/config.yml#change-nametag-prefix-suffix) `true`.  
+* Now that sorting is enabled, it needs to be configured. This can be done in [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) by configuring [`group-sorting-priority-list`](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list) in the same order as you want your groups to be in tablist (the list is not case sensitive).  
+* Players needs to be considered in one of the groups for sorting. Sorting has 2 ways of assigning players into groups. By default, it's simply by their primary group's name. This can be turned into simple permission nodes by changing [`sort-player-by-permissions`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#sort-players-by-permissions) in [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) to `true.` If you decide to do it, give players `tab.sort.<some group from sorting list>` permission.  
+* If you kept the default sorting type, make sure players have their primary group set correctly. This can be verified by running `/tab debug <player>`. If debug shows different primary group than you expected, check [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).  
+
+Sorting should now work as expected.  
