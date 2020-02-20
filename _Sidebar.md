@@ -14,5 +14,8 @@
 * [config.yml [in progress]](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 
+## Common problems
+* Player sorting doesn't work
+
 ## Other
 [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
