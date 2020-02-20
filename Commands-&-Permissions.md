@@ -11,6 +11,8 @@ Command list:
 * [/tab ntpreview](#tab-ntpreview)
 * [/tab parse \<text\>](#tab-parse-text)
 
+[Additional permissions](#additional-permissions)
+
 ## /tab reload  
 **Permission:** `tab.reload`  
 **Description:** Unloads the plugin, loads configuration files including changes and loads the plugin.  
