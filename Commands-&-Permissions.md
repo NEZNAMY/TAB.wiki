@@ -1,18 +1,49 @@
 Commands available with TAB if the player has the given permission required.\
-If you have TAB installed on BungeeCord, use /btab instead.
+If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab.
 
-| Command                                | Permission             | Description                     |
-| -------------------------------------- | ---------------------- | ----------------                |
-| /tab reload                            | tab.reload             | Reloads plugin and configuration files. |
-| /tab group \<name\> \<property\> [value]  | tab.change.[property]  | Changes property of a group to given value. Empty value deletes it.
-| /tab player \<name\> \<property\> [value]  | tab.change.[property]  | Changes property of a player to given value. Empty value deletes it.
-| /tab group \<name\> remove             | tab.remove             | Removes all settings from the group.
-| /tab player \<name\> remove            | tab.remove             | Removes all settings from the player.
-| /tab debug [player]                    | tab.debug              | Shows information about player, useful to detect misconfiguration.
-| /tab cpu                               | tab.cpu                | Shows approximate CPU usage by the plugin from the last minute. 
-| /tab announce bar \<name\> \<length\>  | tab.announce.bar       | Temporarily shows bossbar `name` to all players for `length` seconds
-| /tab ntpreview                         | tab.ntpreview          | If unlimited nametag mode is enabled shows/hides your own armor stands so you can see how it looks for others.
-| /tab parse \<text\>                      | tab.parse              | Replaces all placeholders in a given text. Can be used to detect if a placeholder is working
+Command list:
+* [/tab reload](#tab-reload)
+* [/tab \<player/group\> \<name\> \<property\> [value]](#tab-playergroup-name-property-value)
+* [/tab \<player/group\> \<name\> remove](#tab-playergroup-name-remove)
+* [/tab debug [player]](#tab-debug-player)
+* [/tab cpu](#tab-cpu)
+* [/tab announce bar \<name\> \<length\>](#tab-announce-bar-name-length)
+* [/tab ntpreview](#tab-ntpreview)
+* [/tab parse \<text\>](#tab-parse-text)
+
+## /tab reload  
+**Permission:** `tab.reload`  
+**Description:** Unloads the plugin, loads configuration files including changes and loads the plugin.  
+
+## /tab \<player/group/playeruuid\> \<name\> \<property\> [value]  
+**Permission:** `tab.change.<property>`  
+**Description:**  Changes property of a group/player to given value. No value argument will result in that property being deleted.
+
+## /tab \<player/group/playeruuid\> \<name\> remove  
+**Permission:** `tab.remove`  
+**Description:**  Removes all direct data from given player/group.  
+
+## /tab debug [player]  
+**Permission:** `tab.debug`  
+**Description:**  Shows info about given player, such as primary group and properties applied to that player. If something looks different than it should, you misconfigured something. If it says your primary group is different than you expect it to be, check out [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).
+
+## /tab cpu  
+**Permission:** `tab.cpu`  
+**Description:**  Shows approximate CPU usage of the plugin from the last minute. There are parts which are impossible to be measured, so this shows slighty less than the real value is. It also includes usage of placeholders, so if some placeholder is using too much CPU, consider contacting the placeholder's author.  
+
+## /tab announce bar \<name\> \<length\>  
+**Permission:** `tab.announce.bar`  
+**Description:**  Temporarily shows bossbar `name` to all players for `length` seconds. Does not support animations yet and placeholders displayed do not update either.
+
+## /tab ntpreview  
+**Permission:** `tab.ntpreview`  
+**Description:**  Since unlimited nametag mode works differently than vanilla nametags, hacked clients that allow you to see your own nametag won't work for abovename/belowname lines. For this reason, this command was made so you can see your own and test if it looks like you want.  
+**Note 1:** There's a delay in armor stand movement. This is caused by ping and movement animations. Better explanation soon. This delay is not present when looking at other players.  
+**Note 2:** This command is a toggle.
+
+## /tab parse \<text\>  
+**Permission:** `tab.parse`  
+**Description:** Replaces all placeholders (both plugin's and from placeholderapi) in a given text. Can be used to test if a placeholder works.  
 
 
 ## Additional permissions
@@ -20,6 +51,3 @@ If you have TAB installed on BungeeCord, use /btab instead.
 `tab.bypass` - If per-world-playerlist is enabled as well as this permission, it allows players to see everyone on the server despite per-world-playerlist enabled.  
 `tab.bossbar.<barname>` - Permission to see specific boss bar if permission is required to see it.  
 `tab.staff` - Allows user to be counted in `%staffonline%` (and `%canseestaffonline%`) placeholders.  
-
-## Tips & Tricks
-* Use the debug command whenever something doesn't look like you configured it, it might help you find out why.
