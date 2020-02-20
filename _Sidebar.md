@@ -4,6 +4,7 @@
 
 ## How To
 [Assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
+[Set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 
 ## Configuration
 [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)  
