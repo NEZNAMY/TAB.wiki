@@ -4,8 +4,9 @@ Methods:
 * [boolean isUnlimitedNameTagModeEnabled()](#boolean-isunlimitednametagmodeenabled)  
 * [void enableUnlimitedNameTagModePermanently()](#void-enableunlimitednametagmodepermanently)  
 * [void setValueTemporarily(UUID player, EnumProperty type, String value)](#void-setvaluetemporarilyuuid-player-enumproperty-type-string-value)  
-* void setValuePermanently(UUID player, EnumProperty type, String value)  
-* String getTemporaryValue(UUID player, EnumProperty type)  
+* [void setValuePermanently(UUID player, EnumProperty type, String value)](#void-setvaluepermanentlyuuid-player-enumproperty-type-string-value)  
+* [String getTemporaryValue(UUID player, EnumProperty type)](#string-gettemporaryvalueuuid-player-enumproperty-type)  
+* [boolean hasTemporaryValue(UUID player, EnumProperty type)](#boolean-hastemporaryvalueuuid-player-enumproperty-type)  
 
 
 ## boolean isUnlimitedNameTagModeEnabled()  
