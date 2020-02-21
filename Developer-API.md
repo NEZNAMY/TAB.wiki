@@ -4,7 +4,8 @@ Methods:
 * [boolean isUnlimitedNameTagModeEnabled()](#boolean-isunlimitednametagmodeenabled)  
 * [void enableUnlimitedNameTagModePermanently()](#void-enableunlimitednametagmodepermanently)  
 * [void setValueTemporarily(UUID player, EnumProperty type, String value)](#void-setvaluetemporarilyuuid-player-enumproperty-type-string-value)  
-
+* void setValuePermanently(UUID player, EnumProperty type, String value)  
+* String getTemporaryValue(UUID player, EnumProperty type)  
 
 
 ## boolean isUnlimitedNameTagModeEnabled()  
@@ -23,41 +24,27 @@ Methods:
 **Param** `type`: type of property to change  
 **Param** `value`: the value to be used  
 
+## void setValuePermanently(UUID player, EnumProperty type, String value)
+**Since:** 2.5.3  
+**Description:** Changes player's property permanently to requested value (also saved into config)  
+**Param** `player`: UUID of player to modify  
+**Param** `type`: type of property to change  
+**Param** `value`: the value to be used  
+
+## String getTemporaryValue(UUID player, EnumProperty type)
+**Since:** 2.5.3  
+**Description:** Returns temporary value of player's property or null if no temporary (API) value is set  
+**Param** `player`: UUID of player  
+**Param** `type`: type of property  
+
+## boolean hasTemporaryValue(UUID player, EnumProperty type)
+**Since:** 2.5.3  
+**Description:** Returns whether player has temporary value of requested type or not  
+**Param** `player`: UUID of player  
+**Param** `type`: type of property  
 
 # TO-DO
 ```
-	/**
-	 * Changes the requested property of a player permanently (saved into config too)
-	 * @param player UUID of player
-	 * @param type Type of property
-	 * @param value The value to be used
-	 * @since 2.5.3
-	 */
-	public static void setValuePermanently(UUID player, EnumProperty type, String value);
-	
-	
-	/**
-	 * Returns temporary value of player's property or null if not set
-	 * @param player UUID of player
-	 * @param type Type of property
-	 * @return Temporary value of player's property or null if not set
-	 * @see hasTemporaryValue
-	 * @see setValueTemporarily
-	 * @since 2.5.3
-	 */
-	public static String getTemporaryValue(UUID player, EnumProperty type);
-	
-	
-	/**
-	 * Returns Whether player has temporary value or not
-	 * @param player UUID of player
-	 * @param type Type of property
-	 * @return Whether player has temporary value or not
-	 * @since 2.5.3
-	 */
-	public static boolean hasTemporaryValue(UUID player, EnumProperty type);
-	
-	
 	/**
 	 * Removes temporary value from player if set
 	 * @param player UUID of player
@@ -75,24 +62,6 @@ Methods:
 	 * @since 2.5.3
 	 */
 	public static String getOriginalValue(UUID player, EnumProperty type);
-	
-	
-	/**
-	 * Sends requested header and footer to player
-	 * @param player UUID of player
-	 * @param header Header
-	 * @param footer Footer
-	 * @since 2.4.12
-	 */
-	public static void sendHeaderFooter(UUID player, String header, String footer);
-	
-	
-	/**
-	 * Sends empty header/footer to a player
-	 * @param player UUID of player
-	 * @since 2.4.12
-	 */
-	public static void clearHeaderFooter(UUID player);
 	
 	
 	/**
