@@ -1,9 +1,9 @@
 Due to several requests, API was added into the plugin. To use it, import `me.neznamy.tab.api.TABAPI` class. This will unlock you several static methods.
 
 Methods:
-* boolean isUnlimitedNameTagModeEnabled()  
-* void enableUnlimitedNameTagModePermanently()  
-* void setValueTemporarily(UUID player, EnumProperty type, String value)  
+* [boolean isUnlimitedNameTagModeEnabled()](#boolean-isunlimitednametagmodeenabled)  
+* [void enableUnlimitedNameTagModePermanently()](#void-enableunlimitednametagmodepermanently)  
+* [void setValueTemporarily(UUID player, EnumProperty type, String value)](#void-setvaluetemporarilyuuid-player-enumproperty-type-string-value)  
 
 
 
