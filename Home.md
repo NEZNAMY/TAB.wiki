@@ -1,4 +1,4 @@
-**This Wiki explains functionality of the latest build of the plugin** (v2.7.0-pre13 currently) to details.
+**This Wiki explains functionality of the latest build of the plugin** (v2.7.0-pre14 currently) to details.
 Please check it before asking on discord as it's very likely you will find the answers here.  
 
 If your config looks different or is missing some features, you are either using an old version of the plugin or the changes are not released yet. Dev builds are available for download on our discord.
