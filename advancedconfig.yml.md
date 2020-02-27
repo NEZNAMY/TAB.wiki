@@ -44,7 +44,7 @@ List of options:
 
 ## bukkit-bridge-mode
 **data type: Boolean**  
-**Description:** Turs the entire plugin into a plugin messaging bridge to allow PlaceholderAPI to work on bungeecord. No longer manages anything, tablist, prefixes etc. Only listens for PlaceholderAPI requests from bungeecord to allow support.
+**Description:** Turs the entire plugin into a plugin messaging bridge to allow PlaceholderAPI to work on bungeecord. No longer manages anything, tablist, prefixes etc. Only listens for PlaceholderAPI requests from bungeecord to allow support.  
 **Note:** This option will be added in TAB v2.7.0
 
 ## assign-groups-by-permissions
