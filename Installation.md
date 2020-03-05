@@ -21,4 +21,4 @@ Advantages:
 * More permission plugins to choose from
 * PlaceholderAPI support*
 
-*PlaceholderAPI can also work on bungeecord when bukkit bridge is set up [tutorial soon].
+*PlaceholderAPI can also work on bungeecord when [bukkit bridge](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) is set up.
