@@ -2,7 +2,7 @@
 Installation on bukkit is as simple as it can be. Just drop the plugin into your plugins folder and restart/reload the server. It doesn't require any other plugins to work.  
 You can also run `/plugman load tab` to load the plugin while server is running.
 
-# BungeeCord / Velocity
+# BungeeCord
 ### Do i install the plugin on proxy or all servers instead ?
 Simple question, not so simple answer. You have two basic options. We will be talking about advantages of each type.
 
