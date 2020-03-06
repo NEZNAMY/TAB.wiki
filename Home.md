@@ -1,3 +1,3 @@
-**This Wiki explains functionality of the latest build of the plugin** (v2.7.0-pre17 currently) to details. If your config looks different or is missing some features, you are either using an old version of the plugin or the changes are not released yet. Dev builds are available for download on our discord.
+**This Wiki explains functionality of the latest build of the plugin** (v2.7.0-pre20 currently) to details. If your config looks different or is missing some features, you are either using an old version of the plugin or the changes are not released yet. Dev builds are available for download on our discord.
 
 **The wiki is still in progress, if you think there's something that should be explained here and is not, let us know**
