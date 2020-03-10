@@ -14,7 +14,7 @@ Advantages:
 
 
 
-## Installing the plugin on all Bukkit servers
+## Installing the plugin on all Bukkit servers only
 This is the harder method. You'll need to copy changes into every server each time you make some.  
 Advantages:  
 * More features
