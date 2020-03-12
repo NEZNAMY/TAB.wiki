@@ -18,6 +18,8 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %memory-used-gb% - used RAM of server in GB
 %memory-max-gb%  - used RAM of server in GB
 %player-version% - version of player, such as "1.14.4"
+%luckperms-prefix% - prefix from LuckPerms
+%luckperms-suffix% - suffix from LuckPerms
 ```
 
 ## Bukkit only
@@ -44,9 +46,11 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 
 ## Bungee only
 ```
-%server%              - name of server where player is
-%serveronline%        - amount of online players on server where the player is
-%online_<servername>% - online players on specified server
+%server%                    - name of server where player is
+%serveronline%              - amount of online players on server where the player is
+%online_<servername>%       - online players on specified server
+%canseeonline%              - amount of non-vanished (using PremiumVanish) online players
+%canseeonline_<servername>% - amount of non-vanished (using PremiumVanish) online players on a specified server
 ```
 
 # PlaceholderAPI
