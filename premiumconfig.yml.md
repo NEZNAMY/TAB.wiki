@@ -33,9 +33,9 @@ List of options:
 
 ## unlimited-nametag-mode-dynamic-lines  
 **Data Type:** ArrayList  
-**Description:** List of configurable nametag lines in the order they will appear in game. Height is automatically calculated based on which lines are present.  
+**Description:** List of configurable nametag lines in the order they will appear in game. After defining them here you can use them in config just like abovename/belowname. Height is automatically calculated based on which lines are present.  
 **Note:** `nametag` keyword is the classic line, combination of tagprefix + customtagname + tagsuffix.  
 
 ## unlimited-nametag-mode-static-lines  
 **Data Type:** Map  
-**Description:** List of configurable nametag lines with defined height offset in blocks. Dynamic system is starting at 0, incrementing by 0.22 per line. Using negative values will result in lines being inside the player.  
+**Description:** List of configurable nametag lines with defined height offset in blocks. After defining them here you can use them in config just like abovename/belowname. Dynamic system is starting at 0, incrementing by 0.22 per line. Using negative values will result in lines being inside the player.  
