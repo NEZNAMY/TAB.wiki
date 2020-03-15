@@ -8,6 +8,12 @@ This will unlock you several static methods:
 * [boolean **hasTemporaryValue**(UUID player, EnumProperty type)](#boolean-hastemporaryvalueuuid-player-enumproperty-type)  
 * [boolean **void removeTemporaryValue**(UUID player, EnumProperty type)](#boolean-void-removetemporaryvalueuuid-player-enumproperty-type)
 * [String **getOriginalValue**(UUID player, EnumProperty type)](#string-getoriginalvalueuuid-player-enumproperty-type)
+* void hideNametag(UUID player)
+* void showNametag(UUID player)
+* void hasHiddenNametag(UUID player)
+* void registerPlayerPlaceholder(PlayerPlaceholder placeholder)
+* void registerServerPlaceholder(ServerPlaceholder placeholder)
+* registerServerConstant(ServerConstant constant)
 
 
 ## boolean isUnlimitedNameTagModeEnabled()  
@@ -57,65 +63,32 @@ This will unlock you several static methods:
 **Param** `player`: UUID of player  
 **Param** `type`: type of property  
 
-# TO-DO
-```
-	/**
-	 * Makes player's nametag invisible until server restart/reload or /plugman reload tab
-	 * @param player UUID of player
-	 * @see showNametag 
-	 * @see hasHiddenNametag
-	 * @since 2.4.12
-	 */
-	public static void hideNametag(UUID player);
-	
-	
-	/**
-	 * Makes player's nametag visible again
-	 * @param player UUID of player
-	 * @see hideNametag
-	 * @see hasHiddenNametag
-	 * @since 2.4.12
-	 */
-	public static void showNametag(UUID player);
-	
-	
-	/**
-	 * Return whether player has hidden nametag or not
-	 * @param player UUID of player
-	 * @return Whether player has hidden nametag or not
-	 * @since 2.4.12
-	 * @see hideNametag
-	 * @see showNametag
-	 */
-	public static boolean hasHiddenNametag(UUID player);
-	
-	
-	/**
-	 * Registers a player placeholder (placeholder with player-specific output)
-	 * @param placeholder - Placeholder handler
-	 * @since 2.6.5
-	 * @see registerServerPlaceholder
-	 * @see registerServerConstant
-	 */
-	public static void registerPlayerPlaceholder(PlayerPlaceholder placeholder);
-	
-	
-	/**
-	 * Registers a server placeholder (placeholder with same output for all players)
-	 * @param placeholder - Placeholder handler
-	 * @since 2.6.5
-	 * @see registerPlayerPlaceholder
-	 * @see registerServerConstant
-	 */
-	public static void registerServerPlaceholder(ServerPlaceholder placeholder);
-	
-	
-	/**
-	 * Registers a server constant (constant with same output for all players)
-	 * @param constant - Constant handler
-	 * @since 2.7.0
-	 * @see registerPlayerPlaceholder
-	 * @see registerServerPlaceholder
-	 */
-	public static void registerServerConstant(ServerConstant constant);
-```
+## void hideNametag(UUID player)
+**Since:** 2.4.12  
+**Description:** Makes player's nametag invisible to all players  
+**Param** `player`: UUID of player  
+
+## void showNametag(UUID player)
+**Since:** 2.4.12  
+**Description:** Makes player's nametag visible again  
+**Param** `player`: UUID of player  
+
+## void hasHiddenNametag(UUID player)
+**Since:** 2.4.12  
+**Description:** Return whether player has hidden nametag using the API or not  
+**Param** `player`: UUID of player  
+
+## void registerPlayerPlaceholder(PlayerPlaceholder placeholder)
+**Since:** 2.6.5  
+**Description:** Registers a player placeholder (placeholder with player-specific output)  
+**Param** `placeholder`: Placeholder handler  
+
+## void registerServerPlaceholder(ServerPlaceholder placeholder)
+**Since:** 2.6.5  
+**Description:** Registers a server placeholder (placeholder with same output for all players)  
+**Param** `placeholder`: Placeholder handler  
+
+## void registerServerConstant(ServerConstant constant)
+**Since:** 2.7.0  
+**Description:** Registers a server constant (constant with same output for all players)  
+**Param** `constant`: Constant handler  
