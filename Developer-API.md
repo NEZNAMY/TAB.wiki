@@ -6,7 +6,8 @@ This will unlock you several static methods:
 * [void **setValuePermanently**(UUID player, EnumProperty type, String value)](#void-setvaluepermanentlyuuid-player-enumproperty-type-string-value)  
 * [String **getTemporaryValue**(UUID player, EnumProperty type)](#string-gettemporaryvalueuuid-player-enumproperty-type)  
 * [boolean **hasTemporaryValue**(UUID player, EnumProperty type)](#boolean-hastemporaryvalueuuid-player-enumproperty-type)  
-* boolean **void removeTemporaryValue**(UUID player, EnumProperty type)
+* [boolean **void removeTemporaryValue**(UUID player, EnumProperty type)](#boolean-void-removetemporaryvalueuuid-player-enumproperty-type)
+* [String **getOriginalValue**(UUID player, EnumProperty type)](#string-getoriginalvalueuuid-player-enumproperty-type)
 
 
 ## boolean isUnlimitedNameTagModeEnabled()  
