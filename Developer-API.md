@@ -1,11 +1,12 @@
 Due to several requests, API was added into the plugin. To use it, import `me.neznamy.tab.api.TABAPI` class.  
 This will unlock you several static methods:
-* [boolean isUnlimitedNameTagModeEnabled()](#boolean-isunlimitednametagmodeenabled)  
-* [void enableUnlimitedNameTagModePermanently()](#void-enableunlimitednametagmodepermanently)  
-* [void setValueTemporarily(UUID player, EnumProperty type, String value)](#void-setvaluetemporarilyuuid-player-enumproperty-type-string-value)  
-* [void setValuePermanently(UUID player, EnumProperty type, String value)](#void-setvaluepermanentlyuuid-player-enumproperty-type-string-value)  
-* [String getTemporaryValue(UUID player, EnumProperty type)](#string-gettemporaryvalueuuid-player-enumproperty-type)  
-* [boolean hasTemporaryValue(UUID player, EnumProperty type)](#boolean-hastemporaryvalueuuid-player-enumproperty-type)  
+* [boolean **isUnlimitedNameTagModeEnabled**()](#boolean-isunlimitednametagmodeenabled)  
+* [void **enableUnlimitedNameTagModePermanently**()](#void-enableunlimitednametagmodepermanently)  
+* [void **setValueTemporarily**(UUID player, EnumProperty type, String value)](#void-setvaluetemporarilyuuid-player-enumproperty-type-string-value)  
+* [void **setValuePermanently**(UUID player, EnumProperty type, String value)](#void-setvaluepermanentlyuuid-player-enumproperty-type-string-value)  
+* [String **getTemporaryValue**(UUID player, EnumProperty type)](#string-gettemporaryvalueuuid-player-enumproperty-type)  
+* [boolean **hasTemporaryValue**(UUID player, EnumProperty type)](#boolean-hastemporaryvalueuuid-player-enumproperty-type)  
+* boolean **void removeTemporaryValue**(UUID player, EnumProperty type)
 
 
 ## boolean isUnlimitedNameTagModeEnabled()  
@@ -43,27 +44,20 @@ This will unlock you several static methods:
 **Param** `player`: UUID of player  
 **Param** `type`: type of property  
 
+## boolean void removeTemporaryValue(UUID player, EnumProperty type)
+**Since:** 2.5.3  
+**Description:** Removes temporary value from player if set  
+**Param** `player`: UUID of player  
+**Param** `type`: type of property to remove  
+
+## String getOriginalValue(UUID player, EnumProperty type)
+**Since:** 2.5.3  
+**Description:** Returns original value of property of player (set by the plugin, not API)  
+**Param** `player`: UUID of player  
+**Param** `type`: type of property  
+
 # TO-DO
 ```
-	/**
-	 * Removes temporary value from player if set
-	 * @param player UUID of player
-	 * @param type Type of property
-	 * @since 2.5.3
-	 */
-	public static void removeTemporaryValue(UUID player, EnumProperty type);
-	
-	
-	/**
-	 * Returns original value of property of player
-	 * @param player UUID of player
-	 * @param type Type of property
-	 * @return Original value of property of player
-	 * @since 2.5.3
-	 */
-	public static String getOriginalValue(UUID player, EnumProperty type);
-	
-	
 	/**
 	 * Makes player's nametag invisible until server restart/reload or /plugman reload tab
 	 * @param player UUID of player
