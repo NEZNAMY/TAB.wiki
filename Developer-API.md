@@ -8,12 +8,12 @@ This will unlock you several static methods:
 * [boolean **hasTemporaryValue**(UUID player, EnumProperty type)](#boolean-hastemporaryvalueuuid-player-enumproperty-type)  
 * [boolean **void removeTemporaryValue**(UUID player, EnumProperty type)](#boolean-void-removetemporaryvalueuuid-player-enumproperty-type)
 * [String **getOriginalValue**(UUID player, EnumProperty type)](#string-getoriginalvalueuuid-player-enumproperty-type)
-* void hideNametag(UUID player)
-* void showNametag(UUID player)
-* void hasHiddenNametag(UUID player)
-* void registerPlayerPlaceholder(PlayerPlaceholder placeholder)
-* void registerServerPlaceholder(ServerPlaceholder placeholder)
-* registerServerConstant(ServerConstant constant)
+* [void **hideNametag**(UUID player)](#void-hidenametaguuid-player)
+* [void **showNametag**(UUID player)](#void-shownametaguuid-player)
+* [void **hasHiddenNametag**(UUID player)](#void-hashiddennametaguuid-player)
+* [void **registerPlayerPlaceholder**(PlayerPlaceholder placeholder)](#void-registerplayerplaceholderplayerplaceholder-placeholder)
+* [void **registerServerPlaceholder**(ServerPlaceholder placeholder)](#void-registerserverplaceholderserverplaceholder-placeholder)
+* [void **registerServerConstant**(ServerConstant constant)](#void-registerserverconstantserverconstant-constant)
 
 
 ## boolean isUnlimitedNameTagModeEnabled()  
