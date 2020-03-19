@@ -1,4 +1,4 @@
-# Advanced config  
+# Advanced Configuration
 
 Advanced options for advanced users, they are separated to prevent newbies from accidentally enabling them not knowing what they are doing and then complaining plugin doesn't work (it happens anyway, but much less).  
   
