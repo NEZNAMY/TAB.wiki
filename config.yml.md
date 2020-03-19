@@ -1,4 +1,4 @@
-# Configuration
+# Configuration [IN PROGRESS]
 ***
 The main configuration file to modify the main features of the plugin.
 
