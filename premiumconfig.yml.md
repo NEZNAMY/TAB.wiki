@@ -1,4 +1,4 @@
-# Premium config [IN PROGRESS]  
+# Premium Configuration [IN PROGRESS]  
 
 Additional configuration file you get when using [premium version of the plugin](https://www.mc-market.org/resources/14009/). 
   
