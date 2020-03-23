@@ -12,11 +12,11 @@ This is the easiest, most common and default method. Plugin will simply ask your
 
 ## Method 2: Choosing from group list
 If you don't know how to configure your permission plugin to show primary group correctly in case players are in more than one or just can't do it because something else would break, you have another option:
-1. Go to [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) and disable [use-primary-group](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#use-primary-group) by setting it to `use-primary-group: false`
+1. Go to [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) set [`use-primary-group: false`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#use-primary-group)
 2. Add the groups from your permission plugin to the [primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#primary-group-finding-list) in order you want them to be picked. Out of player's groups the highest one in this list will be chosen as primary.  
 3. Save the file and reload the plugin. Check with `/tab debug` if everything's correct.  
 
-_Note: This does nothing for sorting, just puts you in the right group._
+_Note: The list does nothing for sorting, just puts you in the right group._
 
 ## Method 3: Permission nodes
 None of the above worked or do you simply prefer permission nodes ? No problem !
