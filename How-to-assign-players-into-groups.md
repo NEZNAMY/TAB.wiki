@@ -8,8 +8,7 @@ _Note: If you do not have a permission plugin and have no intentions of getting 
 ## Method 1: Primary permission group
 This is the easiest, most common and default method. Plugin will simply ask your permission plugin for primary group.
 1. Make sure your permission plugin is configured correctly.
-2. Make sure you only have **1** permission plugin installed.
-3. Run `/tab debug` to see if your permission plugin is picked up correctly. You should see: `Found permission system: <YourPermissionPlugin>` and `Primary permission group: <YourGroup>`. If not, configure your permission plugin correctly or try one of the next methods.
+2. Run `/tab debug` to see if your permission plugin is picked up correctly. You should see: `Found permission system: <YourPermissionPlugin>` and `Primary permission group: <YourGroup>`. If not, configure your permission plugin correctly or try one of the next methods.
 
 ## Method 2: Choosing from group list
 If you don't know how to configure your permission plugin to show primary group correctly in case players are in more than one or just can't do it because something else would break, you have another option:
