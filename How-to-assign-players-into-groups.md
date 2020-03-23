@@ -1,9 +1,8 @@
-As of TAB 2.7.0, you have 3 ways to assign your players into groups:  
+You have 3 ways to assign your players into groups:  
 * [Method 1: Primary permission group](#method-1-primary-permission-group)  
 * [Method 2: Choosing from group list](#method-2-choosing-from-group-list)  
 * [Method 3: Permission nodes](#method-3-permission-nodes)
-  
-_Note: If you do not have a permission plugin and have no intentions of getting one, please assign meta data to your users directly using `User:` section in [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) or using [commands](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)._
+
 
 ## Method 1: Primary permission group
 This is the easiest, most common and default method. Plugin will simply ask your permission plugin for primary group.
