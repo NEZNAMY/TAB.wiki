@@ -1,4 +1,4 @@
-**Installed the plugin on bungeecord but realized that PlaceholderAPI doesn't have a jar for bungeecord ? No problem !**  
+**Installed the plugin on bungeecord but realized that PlaceholderAPI doesn't have a jar for bungeecord ? We offer a solution.**  
 
 To set up the support, follow these simple steps:  
 
