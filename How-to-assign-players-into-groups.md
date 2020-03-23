@@ -19,8 +19,8 @@ _Note: The list does nothing for sorting, just puts you in the right group._
 
 ## Method 3: Permission nodes
 None of the above worked or do you simply prefer permission nodes ? No problem !
-1. Open up [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) and set [`assign-groups-by-permissions:`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#assign-groups-by-permissions) to `true`.
-2. Give permission `tab.group.<group name>` with your permission plugin to the user.
+1. Open up [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) and set [`assign-groups-by-permissions: true`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#assign-groups-by-permissions).
+2. Give `tab.group.<group name>` permission with your permission plugin to the user/permission group.
 3. Put all possible groups into [primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#primary-group-finding-list). This is needed because:  
 #1 - there's no way to get list of permissions of a player, only checking for a permission. The list will be used for list of permissions to check for.  
 #2 - if a player has permission for more than one group, the list will be used to pick the correct one (the one higher in the list).
