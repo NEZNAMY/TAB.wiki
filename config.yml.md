@@ -24,13 +24,13 @@ List of options:
 * [enable-collision](#enable-collision)
 * [do-not-move-spectators](#do-not-move-spectators)
 * [per-world-settings](#per-world-settings)
-* [placeholders](#placeholders)
-      [afk-yes](#placeholdersafk-yes)
-      [afk-no](#placeholdersafk-no)
-      [date-format](#placeholdersdate-format)
-      [time-format](#placeholderstime-format)
-      [time-offset](#placeholderstime-offset)
-      [remove-strings](#placeholdersremove-strings)
+* [placeholders](#placeholders)  
+      [afk-yes](#placeholdersafk-yes)  
+      [afk-no](#placeholdersafk-no)  
+      [date-format](#placeholdersdate-format)  
+      [time-format](#placeholderstime-format)  
+      [time-offset](#placeholderstime-offset)  
+      [remove-strings](#placeholdersremove-strings)  
 * rank-aliases
 * disable-features-in-worlds
 
