@@ -2,8 +2,7 @@
 ***
 The main configuration file to modify the main features of the plugin.
 
-List of options: (note that some options are only available on BungeeCord, and some only on Spigot/Bukkit)
-* [global-playerlist](#global-playerlist)
+List of options:
 * [change-nametag-prefix-suffix](#change-nametag-prefix-suffix)
 * [change-tablist-prefix-suffix](#change-tablist-prefix-suffix)
 * [enable-header-footer](#enable-header-footer)
@@ -24,13 +23,24 @@ List of options: (note that some options are only available on BungeeCord, and s
       [text](#belownametext)  
 * [enable-collision](#enable-collision)
 * [do-not-move-spectators](#do-not-move-spectators)
+* [per-world-settings](#per-world-settings)
+* [placeholders](#placeholders)
+      [afk-yes](#placeholdersafk-yes)
+      [afk-no](#placeholdersafk-no)
+      [date-format](#placeholdersdate-format)
+      [time-format](#placeholderstime-format)
+      [time-offset](#placeholderstime-offset)
+      [remove-strings](#placeholdersremove-strings)
+* rank-aliases
+* disable-features-in-worlds
+
+Bukkit only:
 * [unlimited-nametag-prefix-suffix-mode](#unlimited-nametag-prefix-suffix-mode)  
       [enabled](#unlimited-nametag-prefix-suffix-modeenabled)  
       [modify-npc-names](#unlimited-nametag-prefix-suffix-modemodify-npc-names)  
-* per-world-settings
-* placeholders
-* rank-aliases
-* disable-features-in-worlds
+
+BungeeCord only:
+* [global-playerlist](#global-playerlist)
 ***
 ## global-playerlist
 **Data Type:** Boolean  
@@ -134,3 +144,35 @@ List of options: (note that some options are only available on BungeeCord, and s
 **Description:** Since the feature makes nametags invisible and puts armor stands there instead, this could conflict with NPC plugins when creating NPCs with names of online players. Because nametag properties are bound to player names and not entity id/uuid, the invisibility flag also affects those NPCs. As a result, NPCs with names of online players will have no name. This option performs invisible name change to NPCs to make the names different and not be affected by the feature. However, this also prevents the NPC plugin from modifying NPC's prefix/suffix/visibility rule of all NPCs.  
 `true`: NPCs of online players showing name, but NPCs cannot have any prefix/suffix/nametag visibility set by the NPC plugin.  
 `false`: NPCs of online players having invisible name.
+
+## per-world-settings  
+**Data Type:** Map  
+**Description:** Settings in specific worlds. Supports multiple worlds to be configured at the same time using `-` such as `world1-world2`. Both of these worlds will share these settings.
+
+## placeholders  
+**Data Type:** Map  
+**Description:** Configuring output of some of plugin's internal placeholders.  
+
+## placeholders.afk-yes  
+**Data Type:** String  
+**Description:** Output if one of the supported AFK plugins says the player is AFK.  
+
+## placeholders.afk-no  
+**Data Type:** String  
+**Description:** Output if player is not AFK.
+
+## placeholders.date-format  
+**Data Type:** String  
+**Description:** Format of %date% placeholder. All options can be found at https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html.  
+
+## placeholders.time-format  
+**Data Type:** String  
+**Description:** Format of %time% placeholder. All options can be found at https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html.  
+
+## placeholders.time-offset  
+**Data Type:** Double  
+**Description:** Offset used for %time% placeholder in case it is not accurate for any reason (such as server being located elsewhere, your machine is not given correct time etc). The number is amount of hours to be changed. `-1` will result in time showing 1 hour less than without offset, `1` will result in 1 hour more than with no offset. Accepts decimal numbers too.  
+
+## placeholders.remove-strings  
+**Data Type:** ArrayList  
+**Description:** List of strings to be removed from everywhere. This can typically be empty brackets in case you are using a placeholder which returned empty value (such as a clan, faction ..) to not have empty brackets. Don't forget this must also contain color codes from your configuration, such as when using `&8[&e%your_placeholder%&8]`, your remove-string should be `&8[&e&8]`.
