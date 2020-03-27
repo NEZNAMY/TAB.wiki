@@ -17,10 +17,16 @@ List of options: (note that some options are only available on BungeeCord, and s
 * [group-sorting-priority-list](#group-sorting-priority-list)
 * Groups
 * Users
-* [belowname](#belowname)
+* [belowname](#belowname)  
+      [enabled](#belowname.enabled)  
+      [refresh-interval-milliseconds](#belowname.refresh-interval-milliseconds)  
+      [number](#belowname.number)  
+      [text](#belowname.text)  
 * [enable-collision](#enable-collision)
 * [do-not-move-spectators](#do-not-move-spectators)
-* unlimited-nametag-prefix-suffix-mode
+* [unlimited-nametag-prefix-suffix-mode](#unlimited-nametag-prefix-suffix-mode)  
+      [enabled](#unlimited-nametag-prefix-suffix-mode.enabled)  
+      [modify-npc-names](#unlimited-nametag-prefix-suffix-mode.modify-npc-names)  
 * per-world-settings
 * placeholders
 * rank-aliases
@@ -87,23 +93,22 @@ List of options: (note that some options are only available on BungeeCord, and s
 ## belowname
 **Data Type:** Map  
 **Description:** Scoreboard belowname display function. The format is "white number + space + any text". The numbers offers player placeholders, text doesn't (only animations).  
-**Sub Options:**  
-    **enabled:**  
-        **Data Type:** Boolean  
-        **Description:** Whether should the feature be enabled or not.  
+
+## belowname.enabled  
+**Data Type:** Boolean  
+**Description:** Whether should the feature be enabled or not.  
   
-    **refresh-interval-ticks:**  
-        **Data Type:** Integer  
-        **Description:** How often in ticks should the feature be refreshing placeholders  
-        **Note:** On BungeeCord, this option is called `refresh-interval-milliseconds` and counts milliseconds  
+## belowname.refresh-interval-milliseconds  
+**Data Type:** Integer  
+**Description:** How often in milliseconds should the feature be refreshing placeholders.  
   
-    **number:**  
-        **Data Type:** String  
-        **Description:** The number displayed. Typically a placeholder returning numeric value (offers per-player placeholders) such as `%health%` or `%ping%`.  
+## belowname.number 
+**Data Type:** String  
+**Description:** The number displayed. Typically a placeholder returning numeric value (offers per-player placeholders) such as `%health%` or `%ping%`.  
   
-    **text:**  
-        **Data Type:** String  
-        **Description:** The text displayed. Only offers placeholders returning the same value for all players (such as animations or `%server_<something>%` from PlaceholderAPI).  
+## belowname.text  
+**Data Type:** String  
+**Description:** The text displayed. Only offers placeholders returning the same value for all players (such as animations or `%server_<something>%` from PlaceholderAPI).  
 
 ## enable-collision  
 **Data Type:** Boolean  
@@ -114,3 +119,18 @@ List of options: (note that some options are only available on BungeeCord, and s
 **Data Type:** Boolean  
 **Description:** Prevents **other** players from appearing with spectator effect - moved to the bottom of tablist and having transparent name.  
 **Note:** You will still see yourself as spectator if you go spectator gamemode, but others will not. If you didn't see yourself, you would be unable to move through walls.  
+
+## unlimited-nametag-prefix-suffix-mode  
+**Data Type:** Map  
+**Description:** Hides player's nametag and puts an invisible armor stand there instead. This allows to bypass all limits as well as add more lines of text. These armor stands are completely client sided and have no impact on TPS as server doesn't tick them.  
+**Note:** You will not see your own armor stands unless you use `/tab ntpreview`.  
+
+## unlimited-nametag-prefix-suffix-mode.enabled  
+**Data Type:** Boolean  
+**Description:** Whether the feature should be enabled or not.  
+
+## unlimited-nametag-prefix-suffix-mode.modify-npc-names  
+**Data Type:** Boolean  
+**Description:** Since the feature makes nametags invisible and puts armor stands there instead, this could conflict with NPC plugins when creating NPCs with names of online players. Because nametag properties are bound to player names and not entity id/uuid, the invisibility flag also affects those NPCs. As a result, NPCs with names of online players will have no name. This option performs invisible name change to NPCs to make the names different and not be affected by the feature. However, this also prevents the NPC plugin from modifying NPC's prefix/suffix/visibility rule of all NPCs.  
+`true`: NPCs of online players showing name, but NPCs cannot have any prefix/suffix/nametag visibility set by the NPC plugin.  
+`false`: NPCs of online players having invisible name.
