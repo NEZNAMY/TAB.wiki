@@ -134,6 +134,7 @@ The main configuration file to modify the main features of the plugin.
 **Data Type:** Map  
 **Description:** Hides player's nametag and puts an invisible armor stand there instead. This allows to bypass all limits as well as add more lines of text. These armor stands are completely client sided and have no impact on TPS as server doesn't tick them.  
 **Note:** You will not see your own armor stands unless you use `/tab ntpreview`.  
+**Note 2:** Bukkit only.  
 
 ## unlimited-nametag-prefix-suffix-mode.enabled  
 **Data Type:** Boolean  
