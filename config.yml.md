@@ -31,8 +31,8 @@ The main configuration file to modify the main features of the plugin.
       [time-format](#placeholderstime-format)  
       [time-offset](#placeholderstime-offset)  
       [remove-strings](#placeholdersremove-strings)  
-* rank-aliases
-* disable-features-in-worlds
+* [rank-aliases](#rank-aliases)
+* [disable-features-in-worlds](#disable-features-in-worlds)
 
 **Bukkit only:**
 * [unlimited-nametag-prefix-suffix-mode](#unlimited-nametag-prefix-suffix-mode)  
@@ -176,3 +176,11 @@ The main configuration file to modify the main features of the plugin.
 ## placeholders.remove-strings  
 **Data Type:** ArrayList  
 **Description:** List of strings to be removed from everywhere. This can typically be empty brackets in case you are using a placeholder which returned empty value (such as a clan, faction ..) to not have empty brackets. Don't forget this must also contain color codes from your configuration, such as when using `&8[&e%your_placeholder%&8]`, your remove-string should be `&8[&e&8]`.
+
+## rank-aliases  
+**Data Type:** Map  
+**Description:** Better output of `%rank%` depending on user's permission group. If user's group is not in the list, `_OTHER_` is used.  
+
+## disable-features-in-worlds  
+**Data Type:** Map  
+**Description:** Contains 6 sections for 6 main features which can be disabled entirely in specific worlds. Adding a keyworld `WHITELIST` into some of the lists will turn that list into a whitelist of worlds where the feature will be enabled instead of blacklist of disabled worlds.  
