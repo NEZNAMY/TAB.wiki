@@ -97,7 +97,7 @@ The main configuration file to modify the main features of the plugin.
 
 ## group-sorting-priority-list
 **Data Type:** ArrayList  
-**Description:** The order of players in tablist based on their permission group. First group in the list is highest in tablist, last group lowest. The list is NOT CaSe SeNsItIvE.  
+**Description:** The order of players in tablist based on their permission group. First group in the list is highest in tablist, last group lowest. The list is NOT case sensitive.  
 **Note:** Requires [`change-nametag-prefix-suffix`](#change-nametag-prefix-suffix) enabled.  
 
 ## belowname
@@ -179,8 +179,8 @@ The main configuration file to modify the main features of the plugin.
 
 ## rank-aliases  
 **Data Type:** Map  
-**Description:** Better output of `%rank%` depending on user's permission group. If user's group is not in the list, `_OTHER_` is used.  
+**Description:** Better output of `%rank%` depending on user's permission group. If user's group is not in the list, `_OTHER_` is used. Group names are NOT case sensitive.  
 
 ## disable-features-in-worlds  
 **Data Type:** Map  
-**Description:** Contains 6 sections for 6 main features which can be disabled entirely in specific worlds. Adding a keyworld `WHITELIST` into some of the lists will turn that list into a whitelist of worlds where the feature will be enabled instead of blacklist of disabled worlds.  
+**Description:** Contains 6 sections for 6 main features which can be disabled entirely in specific worlds. The lists are NOT case sensitive. Adding a keyworld `WHITELIST` into some of the lists will turn that list into a whitelist of worlds where the feature will be enabled instead of blacklist of disabled worlds.  
