@@ -2,7 +2,7 @@
 ***
 The main configuration file to modify the main features of the plugin.
 
-List of options:
+**List of options:**
 * [change-nametag-prefix-suffix](#change-nametag-prefix-suffix)
 * [change-tablist-prefix-suffix](#change-tablist-prefix-suffix)
 * [enable-header-footer](#enable-header-footer)
@@ -34,12 +34,12 @@ List of options:
 * rank-aliases
 * disable-features-in-worlds
 
-Bukkit only:
+**Bukkit only:**
 * [unlimited-nametag-prefix-suffix-mode](#unlimited-nametag-prefix-suffix-mode)  
       [enabled](#unlimited-nametag-prefix-suffix-modeenabled)  
       [modify-npc-names](#unlimited-nametag-prefix-suffix-modemodify-npc-names)  
 
-BungeeCord only:
+**BungeeCord only:**
 * [global-playerlist](#global-playerlist)
 ***
 ## global-playerlist
