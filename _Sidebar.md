@@ -11,7 +11,7 @@
 
 ## Documentation
 * [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml)  
-* [config.yml [in progress]](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
+* [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
 * [premiumconfig.yml [in progress]](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml)  
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 * [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
