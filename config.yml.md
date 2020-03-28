@@ -42,10 +42,6 @@ The main configuration file to modify the main features of the plugin.
 **BungeeCord only:**
 * [global-playerlist](#global-playerlist)
 ***
-## global-playerlist
-**Data Type:** Boolean  
-**Description:** When enabled, makes everyone see players from all servers in tablist.  
-**Note:** BungeeCord only
 
 ## change-nametag-prefix-suffix
 **Data Type:** Boolean  
@@ -130,22 +126,6 @@ The main configuration file to modify the main features of the plugin.
 **Description:** Prevents **other** players from appearing with spectator effect - moved to the bottom of tablist and having transparent name.  
 **Note:** You will still see yourself as spectator if you go spectator gamemode, but others will not. If you didn't see yourself, you would be unable to move through walls.  
 
-## unlimited-nametag-prefix-suffix-mode  
-**Data Type:** Map  
-**Description:** Hides player's nametag and puts an invisible armor stand there instead. This allows to bypass all limits as well as add more lines of text. These armor stands are completely client sided and have no impact on TPS as server doesn't tick them.  
-**Note:** You will not see your own armor stands unless you use `/tab ntpreview`.  
-**Note 2:** Bukkit only.  
-
-## unlimited-nametag-prefix-suffix-mode.enabled  
-**Data Type:** Boolean  
-**Description:** Whether the feature should be enabled or not.  
-
-## unlimited-nametag-prefix-suffix-mode.modify-npc-names  
-**Data Type:** Boolean  
-**Description:** Since the feature makes nametags invisible and puts armor stands there instead, this could conflict with NPC plugins when creating NPCs with names of online players. Because nametag properties are bound to player names and not entity id/uuid, the invisibility flag also affects those NPCs. As a result, NPCs with names of online players will have no name. This option performs invisible name change to NPCs to make the names different and not be affected by the feature. However, this also prevents the NPC plugin from modifying NPC's prefix/suffix/visibility rule of all NPCs.  
-`true`: NPCs of online players showing name, but NPCs cannot have any prefix/suffix/nametag visibility set by the NPC plugin.  
-`false`: NPCs of online players having invisible name.
-
 ## per-world-settings  
 **Data Type:** Map  
 **Description:** Settings in specific worlds. Supports multiple worlds to be configured at the same time using `-` such as `world1-world2`. Both of these worlds will share these settings.
@@ -185,3 +165,28 @@ The main configuration file to modify the main features of the plugin.
 ## disable-features-in-worlds  
 **Data Type:** Map  
 **Description:** Contains 6 sections for 6 main features which can be disabled entirely in specific worlds. The lists are NOT case sensitive. Adding a keyworld `WHITELIST` into some of the lists will turn that list into a whitelist of worlds where the feature will be enabled instead of blacklist of disabled worlds.  
+
+# Bukkit only options
+
+## unlimited-nametag-prefix-suffix-mode  
+**Data Type:** Map  
+**Description:** Hides player's nametag and puts an invisible armor stand there instead. This allows to bypass all limits as well as add more lines of text. These armor stands are completely client sided and have no impact on TPS as server doesn't tick them.  
+**Note:** You will not see your own armor stands unless you use `/tab ntpreview`.  
+**Note 2:** Bukkit only.  
+
+## unlimited-nametag-prefix-suffix-mode.enabled  
+**Data Type:** Boolean  
+**Description:** Whether the feature should be enabled or not.  
+
+## unlimited-nametag-prefix-suffix-mode.modify-npc-names  
+**Data Type:** Boolean  
+**Description:** Since the feature makes nametags invisible and puts armor stands there instead, this could conflict with NPC plugins when creating NPCs with names of online players. Because nametag properties are bound to player names and not entity id/uuid, the invisibility flag also affects those NPCs. As a result, NPCs with names of online players will have no name. This option performs invisible name change to NPCs to make the names different and not be affected by the feature. However, this also prevents the NPC plugin from modifying NPC's prefix/suffix/visibility rule of all NPCs.  
+`true`: NPCs of online players showing name, but NPCs cannot have any prefix/suffix/nametag visibility set by the NPC plugin.  
+`false`: NPCs of online players having invisible name.
+
+# BungeeCord only options
+
+## global-playerlist
+**Data Type:** Boolean  
+**Description:** When enabled, makes everyone see players from all servers in tablist.  
+**Note:** BungeeCord only
