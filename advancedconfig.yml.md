@@ -4,7 +4,7 @@ Advanced options for advanced users, they are separated to prevent newbies from 
   
 List of options:  
 * [per-world-playerlist](#per-world-playerlist)  
-      [enabled](#per-world-playerlistenabled)  
+      [enabled](#per-world-playerlistenabled)  
       [allow-bypass-permission](#per-world-playerlistallow-bypass-permission)  
       [ignore-effect-in-worlds](#per-world-playerlistignore-effect-in-worlds)  
       [shared-playerlist-world-groups](#per-world-playerlistshared-playerlist-world-groups)  
