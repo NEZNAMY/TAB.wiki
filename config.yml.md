@@ -113,7 +113,7 @@ List:
 
 ## belowname
 **Data Type:** Map  
-**Description:** Scoreboard belowname display function. The format is "white number + space + any text". The numbers offers player placeholders, text doesn't (only animations).  
+**Description:** Scoreboard belowname display function. The format is "white number + space + any text". The number offers player placeholders, text doesn't (only animations).  
 
 ## belowname.enabled  
 **Data Type:** Boolean  
