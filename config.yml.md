@@ -42,7 +42,7 @@ The main configuration file to modify the main features of the plugin.
 **BungeeCord only:**
 * [global-playerlist](#global-playerlist)
 
-**Secret config options**  
+**Hidden config options**  
 These are not in config by default to not confuse people, they are only used by the person who requested them at the moment anyway. They need to be added manually into config.
 
 List:
@@ -206,7 +206,7 @@ List:
 **Description:** When enabled, makes everyone see players from all servers in tablist.  
 **Note:** BungeeCord only
 
-# Secret config options
+# Hidden config options
 
 ## relational-placeholders-refresh  
 **Data Type:** Integer  
