@@ -8,8 +8,6 @@ List of options:
       [allow-bypass-permission](#per-world-playerlistallow-bypass-permission)  
       [ignore-effect-in-worlds](#per-world-playerlistignore-effect-in-worlds)  
       [shared-playerlist-world-groups](#per-world-playerlistshared-playerlist-world-groups)  
-* [allow-pwp-bypass-permission](#allow-pwp-bypass-permission)
-* [ignore-pwp-in-worlds](#ignore-pwp-in-worlds)
 * [sort-players-by-permissions](#sort-players-by-permissions)
 * [fix-pet-names](#fix-pet-names)
 * [use-primary-group](#use-primary-group)
