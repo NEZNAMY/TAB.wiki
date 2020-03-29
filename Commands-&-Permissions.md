@@ -29,7 +29,7 @@ Command list:
 
 ## /tab debug [player]  
 **Permission:** `tab.debug`  
-**Description:**  Shows info about given player, such as primary group and properties applied to that player. If something looks different than it should, you misconfigured something. If it says your primary group is different than you expect it to be, check out [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).
+**Description:**  Shows info about given player, such as primary group and properties applied to that player. If something looks different than it should, you misconfigured something. If it says your primary group is different than you expect it to be, check out [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups). If player argument is not entered, the player executing the command is debugged. If the command is ran without player argument from console, only plugin info is displayed.  
 
 ## /tab cpu  
 **Permission:** `tab.cpu`  
