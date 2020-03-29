@@ -67,7 +67,7 @@ List:
 ## change-tablist-prefix-suffix
 **Data Type:** Boolean  
 **Description:** When enabled, will manage the prefix, name and suffix of players in tablist.  
-*Note:* When disabling this feature, nametag prefix/suffix is used in tablist instead. This is a minecraft mechanic. If you don't want any prefixes in tablist, keep the feature enabled but don't set any prefixes. Disabling this option is only useful to allow other plugins to use the feature.
+**Note:** When disabling this feature, nametag prefix/suffix is used in tablist instead. This is a minecraft mechanic. If you don't want any prefixes in tablist, keep the feature enabled but don't set any prefixes. Disabling this option is only useful to allow other plugins to use the feature.
 
 ## enable-header-footer
 **Data Type:** Boolean  
