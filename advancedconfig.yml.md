@@ -3,11 +3,11 @@
 Advanced options for advanced users, they are separated to prevent newbies from accidentally enabling them not knowing what they are doing and then complaining plugin doesn't work (it happens anyway, but much less).  
   
 List of options:  
-* [per-world-playerlist](#per-world-playerlist)
-      [enabled](#per-world-playerlistenabled)
-      [allow-bypass-permission](#per-world-playerlistallow-bypass-permission)
-      [ignore-effect-in-worlds](#per-world-playerlistignore-effect-in-worlds)
-      [shared-playerlist-world-groups](#per-world-playerlistshared-playerlist-world-groups)
+* [per-world-playerlist](#per-world-playerlist)  
+      [enabled](#per-world-playerlistenabled)  
+      [allow-bypass-permission](#per-world-playerlistallow-bypass-permission)  
+      [ignore-effect-in-worlds](#per-world-playerlistignore-effect-in-worlds)  
+      [shared-playerlist-world-groups](#per-world-playerlistshared-playerlist-world-groups)  
 * [allow-pwp-bypass-permission](#allow-pwp-bypass-permission)
 * [ignore-pwp-in-worlds](#ignore-pwp-in-worlds)
 * [sort-players-by-permissions](#sort-players-by-permissions)
