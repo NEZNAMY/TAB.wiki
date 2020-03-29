@@ -22,6 +22,7 @@ The main configuration file to modify the main features of the plugin.
       [number](#belownamenumber)  
       [text](#belownametext)  
 * [enable-collision](#enable-collision)
+* [revert-collision-rule-in-worlds](#revert-collision-rule-in-worlds)
 * [do-not-move-spectators](#do-not-move-spectators)
 * [per-world-settings](#per-world-settings)
 * [placeholders](#placeholders)  
@@ -135,6 +136,10 @@ List:
 **Data Type:** Boolean  
 **Description:** Whether players should push each other or not. This features is handled by scoreboard teams (nametags), so this plugin would override any others so it's configurable here.  
 **Note:** Only works for 1.9+ clients on 1.9+ servers.  
+
+## revert-collision-rule-in-worlds  
+**Data Type:** ArrayList  
+**Description:** List of worlds where the collision rule will be opposite than set in [enable-collision](#enable-collision).  
 
 ## do-not-move-spectators  
 **Data Type:** Boolean  
