@@ -52,6 +52,7 @@ List of options:
 ## scoreboard  
 **Data Type:** Map  
 **Description:** The sidebar scoreboard feature (display slot = 1, in Bukkit API DisplaySlot.SIDEBAR).  
+**Limitations:** 32 characters title and 30 characters line limit on <1.13. Maximum 15 lines (client won't display more).  
 
 ## scoreboard.enabled  
 **Data Type:** Boolean  
