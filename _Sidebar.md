@@ -16,5 +16,5 @@
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 * [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
 
-## Common problems
+## Troubleshooting
 * [Player sorting doesn't work](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)
