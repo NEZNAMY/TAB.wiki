@@ -3,15 +3,15 @@
 * [Can I use a space in command to set prefix/suffix ? Or do I need to edit it manually in the config ?](#can-i-use-a-space-in-command-to-set-prefixsuffix--or-do-i-need-to-edit-it-manually-in-the-config-)  
 * [How to make animations work in prefix/suffix ?](#how-to-make-animations-work-in-prefixsuffix-)  
 * [Can you add scoreboard function ?](#can-you-add-scoreboard-function-)  
-* [How do i make %online% not count vanished players ?]()  
-* [Is PlaceholderAPI supported ? / PlaceholderAPI placeholders don't work ?!]()  
-* [Can i show some text in the variable next to the connection bar in tablist ? / Can i change the number's color ?]()  
-* [How to make player heads visible in tablist ?]()  
-* [So, i enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why ?]()  
-* [How to make the plugin compatible with glow plugins ?]()  
-* [How do i disable the ping in tablist ?]()  
-* [Where can i find current default config ?]()  
-* [How to add players to %staffonline% placeholder ?]()  
+* [How do i make %online% not count vanished players ?](#how-do-i-make-online-not-count-vanished-players-)  
+* [Is PlaceholderAPI supported ? / PlaceholderAPI placeholders don't work ?!](#is-placeholderapi-supported---placeholderapi-placeholders-dont-work-)  
+* [Can i show some text in the variable next to the connection bar in tablist ? / Can i change the number's color ?](#can-i-show-some-text-in-the-variable-next-to-the-connection-bar-in-tablist---can-i-change-the-numbers-color-)  
+* [How to make player heads visible in tablist ?](#how-to-make-player-heads-visible-in-tablist-)  
+* [So, i enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why ?](#so-i-enabled-unlimited-nametag-mode-understanding-its-experimental-but-it-doesnt-seem-to-work-why-)  
+* [How to make the plugin compatible with glow plugins ?](#how-to-make-the-plugin-compatible-with-glow-plugins-)  
+* [How do i disable the ping in tablist ?](#how-do-i-disable-ping-in-tablist-)  
+* [Where can i find current default config ?](https://github.com/NEZNAMY/TAB/tree/master/src/resources)  
+* [How to add players to %staffonline% placeholder ?](#how-to-add-players-to-staffonline-placeholder-)  
 * [Why is player sorting not working ?](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)  
 * [Why does %rank% say "No Rank" ?]()  
 
@@ -49,8 +49,8 @@ If you're looking for a working glow plugin, check out [eGlow](https://www.spigo
 ## How do i disable ping in tablist ?
 tablist-objective: NONE  
 
-## Where can i find current default config ?
-https://github.com/NEZNAMY/TAB/tree/master/src/resources  
-
 ## How to add players to %staffonline% placeholder ?
 As mentioned on placeholders page and in default config too, give them tab.staff permission.  
+
+## Why does %rank% say "No Rank" ?
+Your permission group is not defined in [rank-aliases](https://github.com/NEZNAMY/TAB/wiki/config.yml#rank-aliases).
