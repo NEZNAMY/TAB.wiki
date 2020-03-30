@@ -1,6 +1,7 @@
 ## Getting started
 * [Installation](https://github.com/NEZNAMY/TAB/wiki/Installation)  
 * [Commands & Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)  
+* [Frequently Asked Questions](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions)
 
 ## How to
 * [Assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
