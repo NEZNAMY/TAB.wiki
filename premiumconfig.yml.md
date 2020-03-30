@@ -8,6 +8,15 @@ List of options:
 * [case-sentitive-sorting](#case-sentitive-sorting)
 * [unlimited-nametag-mode-dynamic-lines](#unlimited-nametag-mode-dynamic-lines)
 * [unlimited-nametag-mode-static-lines](#unlimited-nametag-mode-static-lines)
+* [scoreboard](#scoreboard)  
+      [enabled](#scoreboardenabled)  
+      [toggle-command](#scoreboardtoggle-command)  
+      [remember-toggle-choice](#scoreboardremember-toggle-choice)  
+      [use-numbers](#scoreboarduse-numbers)  
+      [disable-in-worlds](#scoreboarddisable-in-worlds)  
+      [default-scoreboard](#scoreboarddefault-scoreboard)  
+      [refresh-interval-milliseconds](#scoreboardrefresh-interval-milliseconds)  
+      [per-world](#scoreboardper-world)  
 
 ## sorting-type
 **Data Type: Enum Constant**  
@@ -39,3 +48,39 @@ List of options:
 ## unlimited-nametag-mode-static-lines  
 **Data Type:** Map  
 **Description:** List of configurable nametag lines with defined height offset in blocks. After defining them here you can use them in config just like abovename/belowname. Dynamic system is starting at 0, incrementing by 0.22 per line. Using negative values will result in lines being inside the player.  
+
+## scoreboard  
+**Data Type:** Map  
+**Description:** The sidebar scoreboard feature (display slot = 1, in Bukkit API DisplaySlot.SIDEBAR).  
+
+## scoreboard.enabled  
+**Data Type:** Boolean  
+**Description:** Whether the scoreboard feature should be enabled or not.  
+
+## scoreboard.toggle-command  
+**Data Type:** String  
+**Description:** Command to toggle scoreboard on/off for the user executing the command.  
+
+## scoreboard.remember-toggle-choice  
+**Data Type:** Boolean  
+**Description:** If enabled, toggle choice will be saved into a file and scoreboard not displaying after joining anymore when scoreboard is disabled until user runs [Toggle Command](#scoreboardtoggle-command) again.  
+
+## scoreboard.use-numbers  
+**Data Type:** Boolean  
+**Description:** If enabled, scoreboard will have numbers on the right (1-x, up to 15) instead of 0s everywhere.  
+
+## scoreboard.disable-in-worlds  
+**Data Type:** ArrayList  
+**Description:** List of worlds where scoreboard feature will be disabled entirely.  
+
+## scoreboard.default-scoreboard  
+**Data Type:** String  
+**Description:** Default scoreboard in all worlds. Set to `NONE` to have no default scoreboard (only [per-world ones](#scoreboardper-world)).  
+
+## scoreboard.refresh-interval-milliseconds  
+**Data Type:** Integer  
+**Description:** How often in milliseconds should placeholders on the scoreboard be checked for refresh.  
+
+## scoreboard.per-world  
+**Data Type:** Map  
+**Description:** Map<World name, Scoreboard in that world>. Default scoreboards for specified worlds. If a world is not specified, [default scoreboard](#scoreboarddefault-scoreboard) is used.  
