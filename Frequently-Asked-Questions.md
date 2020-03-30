@@ -13,7 +13,7 @@
 * [Where can i find current default config ?](https://github.com/NEZNAMY/TAB/tree/master/src/resources)  
 * [How to add players to %staffonline% placeholder ?](#how-to-add-players-to-staffonline-placeholder-)  
 * [Why is player sorting not working ?](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)  
-* [Why does %rank% say "No Rank" ?]()  
+* [Why does %rank% say "No Rank" ?](#why-does-rank-say-no-rank-)  
 
 ## Can I use a space in command to set prefix/suffix ? Or do I need to edit it manually in the config ?
 Yes, you can use spaces in command, but the space can't be the first or last character (for example prefix "**&4Admin &f**" instead of "&4Admin&f " and "**&f &6Suffix**" as a suffix instead of " &6Suffix").  
