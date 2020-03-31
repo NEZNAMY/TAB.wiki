@@ -17,6 +17,13 @@ List of options:
       [default-scoreboard](#scoreboarddefault-scoreboard)  
       [refresh-interval-milliseconds](#scoreboardrefresh-interval-milliseconds)  
       [per-world](#scoreboardper-world)  
+* scoreboards
+      <scoreboard name>
+            display-condition
+            if-condition-not-met
+            
+            
+
 
 ## sorting-type
 **Data Type: Enum Constant**  
