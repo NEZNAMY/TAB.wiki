@@ -1,0 +1,29 @@
+### The part we don't like, but must accept. Knowing these in advance can help prevent headaches.  
+
+# Name Tags  
+* Prefix/suffix length is limited to 16 characters including color codes. This limit was removed in 1.13.  
+* Name cannot be changed.  
+* Since 1.13 the name can only have one color code. That is either color or magic code (such as &4 or &l), but not both.  
+
+**Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode)  
+
+
+# Belowname  
+* The format is a white number + space + text.  
+* The text is same on all players, therefore cannot be personalized (such as player's faction). Only the number can be per-player.  
+* Color of the number doesn't seem to be configurable.  
+* It also appears on citizens NPCs.  
+
+**Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and use belowname property instead.  
+
+
+# Boss bar on <1.9
+* Doesn't offer color and style features.  
+* Has a visual bug if you set the progress to 50% or less (client sided bug).  
+* Only one line can be displayed at a time.  
+* You can see the fog if you don't disable particles in options.  
+
+
+# Tablist objective  
+Only supports two types: a yellow number and hearts. Nothing else. Color cannot be changed, only the value.  
+**Bypass**: Get [premium version](https://www.mc-market.org/resources/14009/) and enable [allign-tabsuffix-on-the-right]. Tabsuffix will now display on the right simulating the effect.  
