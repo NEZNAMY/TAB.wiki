@@ -17,13 +17,17 @@ List of options:
       [default-scoreboard](#scoreboarddefault-scoreboard)  
       [refresh-interval-milliseconds](#scoreboardrefresh-interval-milliseconds)  
       [per-world](#scoreboardper-world)  
-* scoreboards
-      <scoreboard name>
-            display-condition
-            if-condition-not-met
-            
-            
-
+* [scoreboards](#scoreboards)  
+      `<scoreboard name>`  
+            display-condition  
+            if-condition-not-met  
+            title  
+            lines  
+* scoreboard-on  
+* scoreboard-off  
+* placeholder-output-replacements  
+      `<placeholder in quotes>`  
+* allign-tabsuffix-on-the-right  
 
 ## sorting-type
 **Data Type: Enum Constant**  
@@ -92,3 +96,38 @@ List of options:
 ## scoreboard.per-world  
 **Data Type:** Map  
 **Description:** Map<World name, Scoreboard in that world>. Default scoreboards for specified worlds. If a world is not specified, [default scoreboard](#scoreboarddefault-scoreboard) is used.  
+
+## scoreboards  
+**Data Type:** Map  
+**Description:** List of your defined scoreboards.  
+
+## scoreboards.`<scoreboard name>`  
+**Data Type:** Map  
+**Description:** Definition of a scoreboard with any name (names cannot duplicate).  
+
+## scoreboards.`<scoreboard name>`.display-condition  
+**Data Type:** String  
+**Description:** If present, it's a condition or several conditions that all need to be met to display this scoreboard. If at least one condition is not met, scoreboard defined in [if condition not met](#scoreboardsscoreboard-nameif-condition-not-met) will be attempted to be displayed instead. That one is also checked for conditions, allowing unlimited chaining of scoreboards using conditions. Separate multiple conditions using `;`.  
+Currently supported conditions:
+* Permission:  
+* * Format: `permission:<some.permission>`  
+* * Example: `permission:tab.admin`  
+* Exact value of a placeholder:  
+* * Format: `%placeholder%=<value>`  
+* * Example: `%vault-prefix%=&4&lADMIN`  
+* Placeholder value math operations `<` and `>`  
+* * Format: `%placeholder%<operator><numeric value>`  
+* * Example: `%health%>10`  
+
+## scoreboards.`<scoreboard name>`.if-condition-not-met  
+**Data Type:** String  
+**Description:** If [display-condition](#scoreboardsscoreboard-namedisplay-condition) is used and player doesn't meet at least one of the conditions, scoreboard with this name will be attempted to be displayed by checking conditions for it.  
+
+## scoreboards.`<scoreboard name>`.title  
+**Data Type:** String  
+**Description:** Title of the scoreboard.  
+
+## scoreboards.`<scoreboard name>`.lines  
+**Data Type:** ArrayList  
+**Description:** Up to 15 lines of text to be displayed on the scoreboard (client won't display more).  
+**Note:** Using "" as text results in that line not be displayed. This is intentional to allow dynamic scoreboard size based on placeholder output.  
