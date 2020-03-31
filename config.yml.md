@@ -1,4 +1,4 @@
-# config.yml
+# config.yml [in progress]
 ***
 The main configuration file to modify the main features of the plugin.
 
