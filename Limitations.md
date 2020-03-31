@@ -27,3 +27,9 @@
 # Tablist objective  
 Only supports two types: a yellow number and hearts. Nothing else. Color cannot be changed, only the value.  
 **Bypass**: Get [premium version](https://www.mc-market.org/resources/14009/) and enable [allign-tabsuffix-on-the-right]. Tabsuffix will now display on the right simulating the effect.  
+
+# Scoreboard  
+* Title is limited to 32 characters on <1.13.  
+* Line length is limited to 30 characters on <1.13.  
+* Only displays up to 15 lines.  
+* No, the red numbers on the right really cannot be removed.  
