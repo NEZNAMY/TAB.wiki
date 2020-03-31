@@ -18,11 +18,11 @@ List of options:
       [refresh-interval-milliseconds](#scoreboardrefresh-interval-milliseconds)  
       [per-world](#scoreboardper-world)  
 * [scoreboards](#scoreboards)  
-      `<scoreboard name>`  
-            display-condition  
-            if-condition-not-met  
-            title  
-            lines  
+      [`<scoreboard name>`](#scoreboardsscoreboard-name)  
+            [display-condition](#scoreboardsscoreboard-namedisplay-condition)  
+            [if-condition-not-met](#scoreboardsscoreboard-nameif-condition-not-met)  
+            [title](#scoreboardsscoreboard-nametitle)  
+            [lines](#scoreboardsscoreboard-namelines)  
 * scoreboard-on  
 * scoreboard-off  
 * placeholder-output-replacements  
@@ -131,3 +131,11 @@ Currently supported conditions:
 **Data Type:** ArrayList  
 **Description:** Up to 15 lines of text to be displayed on the scoreboard (client won't display more).  
 **Note:** Using "" as text results in that line not be displayed. This is intentional to allow dynamic scoreboard size based on placeholder output.  
+
+## scoreboard-on  
+**Data Type:** String  
+**Description:** Message to be sent to player when showing the scoreboard using [scoreboard toggle command](#scoreboardtoggle-command).  
+
+## scoreboard-off  
+**Data Type:** String  
+**Description:** Message to be sent to player when hiding the scoreboard using [scoreboard toggle command](#scoreboardtoggle-command).  
