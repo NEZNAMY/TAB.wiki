@@ -23,11 +23,11 @@ List of options:
             [if-condition-not-met](#scoreboardsscoreboard-nameif-condition-not-met)  
             [title](#scoreboardsscoreboard-nametitle)  
             [lines](#scoreboardsscoreboard-namelines)  
-* scoreboard-on  
-* scoreboard-off  
-* placeholder-output-replacements  
-      `<placeholder in quotes>`  
-* allign-tabsuffix-on-the-right  
+* [scoreboard-on](#scoreboard-on)  
+* [scoreboard-off](#scoreboard-off)  
+* [placeholder-output-replacements](#placeholder-output-replacements)  
+      [`<placeholder in quotes>`](#placeholder-output-replacementsplaceholder-in-quotes)  
+* [allign-tabsuffix-on-the-right](#allign-tabsuffix-on-the-right)  
 
 ## sorting-type
 **Data Type: Enum Constant**  
@@ -139,3 +139,15 @@ Currently supported conditions:
 ## scoreboard-off  
 **Data Type:** String  
 **Description:** Message to be sent to player when hiding the scoreboard using [scoreboard toggle command](#scoreboardtoggle-command).  
+
+## placeholder-output-replacements  
+**Data Type:** Map  
+**Description:** Changing placeholder output if it's equal to something set. Useful for PlaceholderAPI placeholders that only return "Yes" or "No".  
+
+## placeholder-output-replacements.`<placeholder in quotes>`  
+**Data Type:** Map  
+**Description:** The placeholder with %% as well, must be quotes due to yaml syntax rules. Left side is exact value, right side is what should it be replaced by. If an output is not defined in the list, it remain unchanged.  
+
+## allign-tabsuffix-on-the-right  
+**Data Type:** Boolean  
+**Description:** If enabled, makes tabsuffix aligned on the right by adding pixel-perfect spaces to make it look like [tablist-objective](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective) supports any text. You better disable that feature now or it may look strange. If you still want some suffix but not aligned, put it into `customtabname` (don't forget to keep some %nick% placeholder so you don't delete player names).  
