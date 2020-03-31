@@ -1,7 +1,7 @@
 ### The part we don't like, but must accept. Knowing these in advance can help prevent headaches.  
 
 # Name Tags  
-* Prefix/suffix length is limited to 16 characters including color codes. This limit was removed in 1.13.  
+* Prefix/suffix length is limited to 16 characters including color codes on <1.13.  
 * Name cannot be changed.  
 * Since 1.13 the name can only have one color code. That is either color or magic code (such as &4 or &l), but not both.  
 
