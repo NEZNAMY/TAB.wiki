@@ -146,7 +146,7 @@ Currently supported conditions:
 
 ## placeholder-output-replacements.`<placeholder in quotes>`  
 **Data Type:** Map  
-**Description:** The placeholder with %% as well, must be quotes due to yaml syntax rules. Left side is exact value, right side is what should it be replaced by. If an output is not defined in the list, it remain unchanged.  
+**Description:** The placeholder with %% as well, must be quotes due to yaml syntax rules. Left side is exact value, right side is what should it be replaced by. If an output is not defined in the list, it will stay unchanged.  
 
 ## allign-tabsuffix-on-the-right  
 **Data Type:** Boolean  
