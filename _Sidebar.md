@@ -4,9 +4,10 @@
 * [Frequently Asked Questions](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions)  
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 
-## How to
-* [Assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
-* [Set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
+## Guides
+* [How toa ssign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
+* [Setting up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
+* [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
 
 ## Configuration
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)  
