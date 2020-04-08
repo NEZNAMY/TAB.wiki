@@ -7,7 +7,8 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * Soon - Placeholder refresh cooldowns
 
 ## #1 - Refresh intervals  
-**Impact level: Very high**
+**Impact level: Very high**  
+
 Resource usage is based on two things: What the code does and how often. This is the "how often" part.  
 Lower refresh rates will result in refresh checks running more often, therefore using more CPU. If you are using animations, refresh rate of a feature shouldn't be lower than refresh of fastest animation as it's a waste. For example, if you are using an animation with refresh 500ms, there's no need to make refresh of a feature 50 or 100ms, just make it 500. If you are not using any animations, refresh rates can go up to several seconds and even more.  
 
@@ -32,6 +33,7 @@ None of this is needed when static text is used as prefix, such as `tabprefix: "
 
 ## #3 - Using internal placeholders instead of PlaceholderAPI's  
 **Impact level: Medium**  
+
 PlaceholderAPI is made to be easy to use by both plugins hooking into it and creating placeholders for it. This is good for users, but performance-wise it can be better. It doesn't have a way to remember which text has which placeholders, therefore each time the API method is used, it has to detect all used placeholders, call expansions which go through their placeholders, which is a lot of extra code.  
 
 Text such as header has set placeholders, which don't change randomly. Because of that, we can detect which placeholders exactly are used there, save them and directly call in the refresh loop. This is exactly what plugin's internal placeholders do. This allows level of optimization PlaceholderAPI cannot reach without entirely recoding it's system.  
