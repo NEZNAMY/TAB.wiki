@@ -63,6 +63,7 @@ List:
 **Data Type:** Boolean  
 **Description:** When enabled, will manage the prefix and suffix of players above their heads (nametag).  
 **Note:** Nametags also handle player sorting. Disabling this option disables sorting as well.
+**Note 2:** If [change-tablist-prefix-suffix](#change-tablist-prefix-suffix) is disabled, this feature will display prefixes in tablist as well (mojang coded the feature this way).
 
 ## change-tablist-prefix-suffix
 **Data Type:** Boolean  
