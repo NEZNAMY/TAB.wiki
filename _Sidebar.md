@@ -5,7 +5,7 @@
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 
 ## Guides
-* [How toa ssign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
+* [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
 * [Setting up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
 
