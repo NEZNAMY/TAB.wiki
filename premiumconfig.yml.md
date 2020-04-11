@@ -130,7 +130,7 @@ Currently supported conditions:
 ## scoreboards.`<scoreboard name>`.lines  
 **Data Type:** ArrayList  
 **Description:** Up to 15 lines of text to be displayed on the scoreboard (client won't display more).  
-**Note:** Using "" as text results in that line not being displayed at all. This is intentional to allow dynamic scoreboard size based on placeholder output.  
+**Note:** Using "" as text results in that line not being displayed at all. This is intentional to allow dynamic scoreboard size based on placeholder output. For empty lines use " " for example.  
 
 ## scoreboard-on  
 **Data Type:** String  
