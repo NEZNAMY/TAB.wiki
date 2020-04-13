@@ -30,4 +30,4 @@ Groups:
 - ... more ?
 
 ## Additional info
-- Glow plugin's don't work on version lower than 1.9.4 as it wasn't implemented on earlier versions.
+- Glow plugins don't work on version lower than 1.9.4 as it wasn't implemented on earlier versions.
