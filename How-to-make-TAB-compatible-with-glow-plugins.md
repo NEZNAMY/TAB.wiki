@@ -27,7 +27,7 @@ Groups:
 ## Examples of compatible plugins
 - [eGlow](https://www.spigotmc.org/resources/63295/) (%eglow_glowcolor%) (Free)
 - [CMI](https://www.spigotmc.org/resources/3742/) (%cmi_user_glow_code%) (Paid)
-- ...
+- ... more ?
 
 ## Additional info
 - Glow plugin's don't work on version lower than 1.9.4 as it wasn't implemented on earlier versions.
