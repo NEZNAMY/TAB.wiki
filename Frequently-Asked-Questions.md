@@ -1,7 +1,6 @@
 # Frequently Asked Questions
 
 * [Can I use a space in command to set prefix/suffix ? Or do I need to edit it manually in the config ?](#can-i-use-a-space-in-command-to-set-prefixsuffix--or-do-i-need-to-edit-it-manually-in-the-config-)  
-* [How to make animations work in prefix/suffix ?](#how-to-make-animations-work-in-prefixsuffix-)  
 * [Can you add scoreboard function ?](#can-you-add-scoreboard-function-)  
 * [How do i make %online% not count vanished players ?](#how-do-i-make-online-not-count-vanished-players-)  
 * [Is PlaceholderAPI supported ? / PlaceholderAPI placeholders don't work ?!](#is-placeholderapi-supported---placeholderapi-placeholders-dont-work-)  
@@ -16,9 +15,6 @@
 
 ## Can I use a space in command to set prefix/suffix ? Or do I need to edit it manually in the config ?
 Yes, you can use spaces in command, but the space can't be the first or last character (for example prefix "**&4Admin &f**" instead of "&4Admin&f " and "**&f &6Suffix**" as a suffix instead of " &6Suffix").  
-
-## How to make animations work in prefix/suffix ?
-First, you need to create an animation in animations.yml file. There is a lot of examples so you should not have a problem making your own. After you create one, you need to set nametag-refresh-interval-milliseconds or tablist-refresh-interval-milliseconds (depending on where are you trying to use the animation) to lower value. If your newly created animation has refresh interval 200 milliseconds, set the value to 200 (not less to save cpu).  
 
 ## Can you add scoreboard function ?
 Check out the premium version with scoreboard feature and more https://www.mc-market.org/resources/14009/  
