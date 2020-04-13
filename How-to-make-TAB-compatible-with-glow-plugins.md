@@ -1,21 +1,20 @@
 
 This guide will explain how to solve the incompatibility with glow plugins.
 
-* [- Explanation](--Explanation)
-* [- Solution](--Solution)
-* [- Compatible plugins](--Compatible-plugins)
-* [- Additional info](--Additional-info)
+* [Reason for compatibility issue](#reason-for-compatibility-issue)
+* [Solution](#Solution)
+* [Examples of compatible plugins](#examples-of-compatible-plugins)
+* [Additional info](#Additional-info)
 
-## Explanation
-Glow plugins use the player's prefix in order to control the glow color.  
-The reason why it's not working by default is that TAB prevents any changes to the player's scoreboard.  
-This means that when the glow plugin edits the player's prefix it doesn't get applied.  
-Which causes the glow color to be incorrect and use the last available color found in the player's prefix.
+## Reason for compatibility issue
+Glow plugins use the player's name tag prefix in order to control the glow color.  
+The reason why it's not working by default is that TAB prevents any changes to the player's nametag from other plugins to make sure it works correctly.  
+This means that when the glow plugin edits the player's prefix it doesn't get applied, which causes the glow color to be last color of player's prefix configured in TAB and not color set by the glow plugin.  
 
 ## Solution
 The solution to get around this issue is to use the glow plugin's placeholder (if it has any).  
 This placeholder has to be at the end of the player's `tagprefix` as it has to be the last color in the prefix.  
-**NOTE: For Minecraft version 1.9.4-1.12.2 the placeholder has to be the 13th or 14th character**
+**NOTE: For Minecraft version 1.9 - 1.12 the prefix can't be longer than 14 characters due to 16 character limit total (glow placeholder adds 2 characters - `&` and the color code)**
 
 **Example:**
 This example uses the placeholder of the [eGlow](https://www.spigotmc.org/resources/63295/) plugin
@@ -25,7 +24,7 @@ Groups:
     tagprefix: '%vault-prefix%%eglow_glowcolor%'
 ```
 
-## Compatible plugins
+## Examples of compatible plugins
 - [eGlow](https://www.spigotmc.org/resources/63295/) (%eglow_glowcolor%) (Free)
 - [CMI](https://www.spigotmc.org/resources/3742/) (%cmi_user_glow_code%) (Paid)
 - ...
