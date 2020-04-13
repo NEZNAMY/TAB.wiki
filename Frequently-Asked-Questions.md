@@ -8,7 +8,6 @@
 * [Can i show some text in the variable next to the connection bar in tablist ? / Can i change the number's color ?](#can-i-show-some-text-in-the-variable-next-to-the-connection-bar-in-tablist---can-i-change-the-numbers-color-)  
 * [How to make player heads visible in tablist ?](#how-to-make-player-heads-visible-in-tablist-)  
 * [So, i enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why ?](#so-i-enabled-unlimited-nametag-mode-understanding-its-experimental-but-it-doesnt-seem-to-work-why-)  
-* [How to make the plugin compatible with glow plugins ?](#how-to-make-the-plugin-compatible-with-glow-plugins-)  
 * [How do i disable the ping in tablist ?](#how-do-i-disable-ping-in-tablist-)  
 * [Where can i find current default config ?](https://github.com/NEZNAMY/TAB/tree/master/src/resources)  
 * [How to add players to %staffonline% placeholder ?](#how-to-add-players-to-staffonline-placeholder-)  
@@ -40,11 +39,6 @@ online-mode=true in server.properties or get a plugin like [FastLogin](https://w
 
 ## So, i enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why ?
 This thing shows nametags completely differently than vanilla. As a result, hacked clients that allow you to see your own nametag will not work for this. To see the result, you need another person to look at you. You can also use /tab ntpreview to temporarily display the text for yourself (the command is a toggle).  
-
-## How to make the plugin compatible with glow plugins ?
-The plugin prevents any other attempts to modify player's name tag to avoid players being sorted randomly and losing prefix whenever other plugins feel like. This is mainly targeted against CMI and ViaVersion, as well as glow plugins.
-Because of that, the only way to make it compatible is to add the glow plugin's placeholder (placeholderapi needed) at the end of tagprefix so the name will have that color, such as tagprefix: "&4Admin %eglow_glowcolor%"
-If you're looking for a working glow plugin, check out [eGlow](https://www.spigotmc.org/resources/63295/).  
 
 ## How do i disable ping in tablist ?
 tablist-objective: NONE  
