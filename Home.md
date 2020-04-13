@@ -1,3 +1,29 @@
 **This Wiki explains functionality of the latest build of the plugin** to details. If your config looks different or is missing some features, you are either using an old version of the plugin or the changes are not released yet.
 
-**The wiki is still in progress, if you think there's something that should be explained here and is not, let us know**
+**The wiki is still in progress, if you think there's something that should be explained here and is not, let us know**  
+
+## Getting started
+* [Installation](https://github.com/NEZNAMY/TAB/wiki/Installation)  
+* [Commands & Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)  
+* [Frequently Asked Questions](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions)  
+* [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
+
+## Guides
+* [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
+* [Setting up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
+* [How to setup compatibility with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins)
+* [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
+* More soon, don't worry
+
+## Configuration
+* [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)  
+
+## Documentation
+* [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml)  
+* [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
+* [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml)  
+* [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
+* [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
+
+## Troubleshooting
+* [Player sorting doesn't work](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)
