@@ -4,7 +4,6 @@ This guide will explain how to solve the incompatibility with nick plugins.
 * [Reason for compatibility issue](#reason-for-compatibility-issue)
 * [Solution](#Solution)
 * [Examples of compatible plugins](#examples-of-compatible-plugins)
-* [Additional info](#Additional-info)
 
 ## Reason for compatibility issue
 Nick plugins try to display modified name on 2 places:  
