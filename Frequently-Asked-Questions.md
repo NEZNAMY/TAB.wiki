@@ -33,7 +33,7 @@ Relational placeholders were tested and confirmed to be working by a few people 
 
 ## Can i show some text in the variable next to the connection bar in tablist ? / Can i change the number's color ?
 No, there are only 2 options: yellow number and hearts. Nothing else, color cannot be changed.
-Beg mojang to allow it like you did with the 16 char prefix limit in nametag, so they removed the limit in 1.13 which makes my unlimited nametag mode pretty useless there.  
+However, [premium version](https://www.mc-market.org/resources/14009/) offers automatic suffix aligning for the same effect but with no limits.  
 
 ## How to make player heads visible in tablist ?
 online-mode=true in server.properties or get a plugin like [FastLogin](https://www.spigotmc.org/resources/14153/) that changes connections of premium players to online connections. There's no way a cracked player can see heads.  
