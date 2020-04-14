@@ -4,7 +4,7 @@ You can also run `/plugman load tab` to load the plugin while server is running.
 
 # BungeeCord
 ### Do i install the plugin on proxy or all servers instead ?
-Simple question, not so simple answer. You have two basic options. We will be talking about advantages of each type.
+Simple question, not so simple answer. You have two basic options. We will be talking about advantages of each type. Installing the plugin on both bukkit servers and bungeecord while letting bukkit version handle features as well is a terrible idea as both will try to handle the features but only one will work correctly.
 
 ## Installing the plugin on the proxy only
 This is the easier method. You just put the plugin into your plugins folder, restart and you are done with installation.  
