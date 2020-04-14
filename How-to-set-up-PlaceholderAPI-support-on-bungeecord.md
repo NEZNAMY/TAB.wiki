@@ -7,4 +7,4 @@ To set up the support, follow these simple steps:
 3. For every bukkit server:  
 Go to [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) and set [`bukkit-bridge-mode`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#bukkit-bridge-mode) to `true`. Reload the plugin using /tab reload.  
 
-You're done! It's really that easy.
+You're done! It's really that easy. Note that now bukkit version will **only** secure PlaceholderAPI support on bungeecord. It will no longer handle anything, so the entire configuration is ignored.
