@@ -4,7 +4,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#1 - Refresh intervals](#1---refresh-intervals)  
 * [#2 - Static text instead of placeholders](#2---static-text-instead-of-placeholders)  
 * [#3 - Using internal placeholders instead of PlaceholderAPI's](#3---using-internal-placeholders-instead-of-placeholderapis)
-* Soon - Placeholder refresh cooldowns
+* [#4 - Placeholder refresh cooldowns](#4---placeholder-refresh-cooldowns)
 
 ## #1 - Refresh intervals  
 **Impact level: Very high**  
@@ -39,3 +39,27 @@ PlaceholderAPI is made to be easy to use by both plugins hooking into it and cre
 Text such as header has set placeholders, which don't change randomly. Because of that, we can detect which placeholders exactly are used there, save them and directly call in the refresh loop. This is exactly what plugin's internal placeholders do. This allows level of optimization PlaceholderAPI cannot reach without entirely recoding it's system.  
 
 TAB has a lot of important placeholders already included. Make sure to use plugin's internal ones if possible for maximum performance. For example if you are using `%vault_prefix%`, replace it with plugin's `%vault-prefix%`. All plugin's placeholders can be found at [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page.
+
+## #4 - Placeholder refresh cooldowns
+Some placeholders are simply coded poorly and result in high cpu usage. However, this can be optimized by adding a refresh cooldown to placeholders. If a placeholder is about to be refreshed more often than cooldown says, last known value is displayed.  
+
+To begin, add this section to your config.yml:
+```
+papi-placeholder-cooldowns:
+  player:
+    "%player_health%": 200
+    "%player_ping%": 1000
+  server:
+    "%server_uptime%": 1000
+    "%server_tps%": 1000
+```
+This is an example of setting refresh **cooldown** (not interval!) of placeholders. The number is cooldown in **milliseconds**.  
+Placeholders are separated into two categories for maximum performance:
+**Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, majority of expansions have both server and player placeholders.  
+**Player placeholders**: Placeholder that return different output for players, for example %vault_prefix% - every player can have a different prefix.  
+When using a placeholder you should know whether it's server or player placeholder.  
+**If marked incorrectly:**  
+**Putting a server placeholder into player placeholders** will result in the optimization not being as efficient as it can be. For example, with a server placeholder with cooldown 1000ms and 50 players online, marking it as server will result in all players sharing the cooldown and placeholder only being called once per 1000ms. Marking the placeholder as player one will result in every player having own cooldown, which would result in up to 50 refreshes per second.  
+**Putting a player placeholder into server placeholders** will result in 2 main possibilites: 
+- The placeholder not working at all and showing empty value
+- The placeholder throwing an error
