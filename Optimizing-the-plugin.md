@@ -41,7 +41,8 @@ Text such as header has set placeholders, which don't change randomly. Because o
 TAB has a lot of important placeholders already included. Make sure to use plugin's internal ones if possible for maximum performance. For example if you are using `%vault_prefix%`, replace it with plugin's `%vault-prefix%`. All plugin's placeholders can be found at [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page.
 
 ## #4 - Placeholder refresh cooldowns
-Some placeholders are simply coded poorly and result in high cpu usage. However, this can be optimized by adding a refresh cooldown to placeholders. If a placeholder is about to be refreshed more often than cooldown says, last known value is displayed.  
+**Impact level: High**
+Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by adding a refresh cooldown to placeholders. If a placeholder is about to be refreshed more often than cooldown says, last known value is displayed.  
 
 To begin, add this section to your config.yml:
 ```
