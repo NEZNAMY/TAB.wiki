@@ -219,45 +219,47 @@ List:
 
 ## relational-placeholders-refresh  
 **Data Type:** Integer  
-**Default value:** 30  
+**Default value:** `relational-placeholders-refresh: 30`  
 **Description:** The maximum time in seconds between a refresh of property where relational placeholder is present. Detection whether the update packet is needed or not would be much harder to do and likely to have bugs than this simple solution. Lowering the value will result in more frequent force refreshes and higher CPU usage.  
 
 ## ntx-space  
 **Data Type:** Double  
-**Default value:** 0.22  
+**Default value:** `ntx-space: 0.22`  
 **Description:** Distance in blocks between lines of unlimited nametag mode.  
 
 ## invisible-nametags  
 **Data Type:** Boolean  
-**Default value:** false  
+**Default value:** `invisible-nametags: false`  
 **Description:** When enabled, everyone will have invisible nametag all the time.  
 
 ## safe-team-register  
 **Data Type:** Boolean  
-**Default value:** true  
+**Default value:** `safe-team-register: true`  
 **Description:** Send unregister team packet before sending register packet to avoid the critical bungeecord bug kicking all players. Despite performing this action the kick sometimes happens anyway, which proves it must be a bug. This action causes errors in client (visible when enabling client console) as it's trying to unregister non-existing teams. Disabling it will result in no more client errors, but massive kicking from bungeecord if plugin is installed on bukkit.  
 
 ## remove-ghost-players  
 **Data Type:** Boolean  
-**Default value:** false  
-**Description:** When enabled, plugin will send an additional packet to remove players who leave the server from tablist for other players. People experiencing this issue confirmed it's not TAB's fault, but here's a solution.  
+**Default value:** `remove-ghost-players: false`  
+**Description:** When enabled, plugin will send an additional packet to remove players who leave the server from tablist for other players. People experiencing this issue confirmed it's not TAB's fault, but here's a solution anyway.  
 
 ## unlimited-nametag-prefix-suffix-mode.always-visible  
 **Data Type:** Boolean  
-**Default value:** false  
+**Default value:**  
+`unlimited-nametag-prefix-suffix-mode:`  
+`  always-visible: false`  
 **Description:** When enabled, all armor stands of all players will always be visible despite using invisibility potion, going into vanish and similar.  
 
 ## debug  
 **Data Type:** Boolean  
-**Default value:** false  
+**Default value:** `debug: false`  
 **Description:** Unlocks a few bonus console messages. They change a lot, so no promises.   
 
 ## multi-world-separator  
 **Data Type:** String  
-**Default value:** `-`  
+**Default value:** `multi-world-separator: "-"`  
 **Description:** The character to separate multiple worlds in per-world-settings.   
 
 ## essentials-nickname-prefix  
 **Data Type:** String  
-**Default value:** <Empty>  
+**Default value:** <Empty> (`essentials-nickname-prefix: ""`)  
 **Description:** Prefix to add to player's name into %essentialsnick% when player is nicked using essentials. Can be set to `~` for example as essentials' default.  
