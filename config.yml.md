@@ -261,5 +261,5 @@ List:
 
 ## essentials-nickname-prefix  
 **Data Type:** String  
-**Default value:** <Empty> (`essentials-nickname-prefix: ""`)  
+**Default value:** Empty (`essentials-nickname-prefix: ""`)  
 **Description:** Prefix to add to player's name into %essentialsnick% when player is nicked using essentials. Can be set to `~` for example as essentials' default.  
