@@ -56,10 +56,8 @@ List of options:
 ## bukkit-bridge-mode
 **Data Type:** Boolean  
 **Description:** Turns the entire plugin into a plugin messaging bridge to allow PlaceholderAPI to work on bungeecord. No longer manages anything, tablist, prefixes etc. Only listens for PlaceholderAPI requests from bungeecord to allow support.  
-**Note:** This option will be added in TAB v2.7.0
 
 ## assign-groups-by-permissions
 **Data Type:** Boolean  
 **Description:** Makes plugin assign players into groups based on `tab.group.<group name>` permission. List of permissions to look for is taken from [`primary-group-finding-list`](#primary-group-finding-list) in the same order.  
 **Note 1:** This option completely overrides [`use-primary-group`](#use-primary-group) option  
-**Note 2:** This option will be added in TAB v2.7.0
