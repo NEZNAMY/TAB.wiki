@@ -28,7 +28,6 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %worldonline%       - amount of players in the same world, might be useful with per-world-playerlist enabled
 %money%             - money of player
 %deluxetag%         - tag from plugin DeluxeTags
-%faction%           - Faction of player, supports FactionsUUID and FactionsMcore
 %health%            - health of player
 %tps%               - TPS of server from the last minute (measured by server)
 %vault-prefix%      - prefix of player detected by Vault
