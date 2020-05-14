@@ -62,7 +62,7 @@ List:
 ## change-nametag-prefix-suffix
 **Data Type:** Boolean  
 **Description:** When enabled, will manage the prefix and suffix of players above their heads (nametag).  
-**Note:** Nametags also handle player sorting. Disabling this option disables sorting as well. If you want sorting but no prefixes in nametag, keep the feature enabled but don't configure any tagprefix/tagsuffix. If you want to let another plugin apply nametag prefix/suffix, sorting needs to be configured in that plugin instead.  
+**Note 1:** Nametags also handle player sorting. Disabling this option disables sorting as well. If you want sorting but no prefixes in nametag, keep the feature enabled but don't configure any tagprefix/tagsuffix. If you want to let another plugin apply nametag prefix/suffix, sorting needs to be configured in that plugin instead.  
 **Note 2:** If [change-tablist-prefix-suffix](#change-tablist-prefix-suffix) is disabled, this feature will display prefixes in tablist as well (mojang coded the feature this way). This fact is used on <1.8 as tablist names there are limited to 16 characters total including name, but using this feature will allow up to 48.
 
 ## change-tablist-prefix-suffix
