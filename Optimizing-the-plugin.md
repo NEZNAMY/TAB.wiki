@@ -55,10 +55,11 @@ papi-placeholder-cooldowns:
     "%server_tps%": 1000
 ```
 This is an example of setting refresh **cooldown** (not interval!) of placeholders. The number is cooldown in **milliseconds**.  
-Placeholders are separated into two categories for maximum performance:  
-**Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, majority of expansions have both server and player placeholders.  
+**Placeholders are separated into two categories for maximum performance:**  
 
-**Player placeholders**: Placeholder that return different output for players, for example %vault_prefix% - every player can have a different prefix.  
+**#1 - Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, majority of expansions have both server and player placeholders.  
+
+**#2 - Player placeholders**: Placeholder that return different output for players, for example %vault_prefix% - every player can have a different prefix.  
 When using a placeholder you should know whether it's server or player placeholder.  
 
 **If marked incorrectly:**  
