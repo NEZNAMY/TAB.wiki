@@ -51,7 +51,7 @@ List of options:
 
 ## primary-group-finding-list
 **Data Type:** ArrayList  
-**Description:** If [`use-primary-group`](#use-primary-group) is enabled, this list is used to find primary group of players based on the order groups are put into it.
+**Description:** If [`use-primary-group`](#use-primary-group) is disabled, this list is used to find primary group of players based on the order groups are put into it.
 
 ## bukkit-bridge-mode
 **Data Type:** Boolean  
