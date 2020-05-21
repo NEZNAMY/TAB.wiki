@@ -82,13 +82,39 @@ This will unlock you several static methods:
 **Since:** 2.6.5  
 **Description:** Registers a player placeholder (placeholder with player-specific output)  
 **Param** `placeholder`: Placeholder handler  
+**Example**:
+```
+//the 1000 is refresh cooldown in milliseconds
+TABAPI.registerPlayerPlaceholder(new PlayerPlaceholder("%myPlaceholder%", 1000) {
+	public String get(ITabPlayer p) {
+		return "Hello " + p.getName();
+	}
+});
+```
 
 ## void registerServerPlaceholder(ServerPlaceholder placeholder)
 **Since:** 2.6.5  
 **Description:** Registers a server placeholder (placeholder with same output for all players)  
 **Param** `placeholder`: Placeholder handler  
+**Example**:
+```
+//the 1000 is refresh cooldown in milliseconds
+TABAPI.registerServerPlaceholder(new ServerPlaceholder("%myPlaceholder%", 1000) {
+	public String get() {
+		return "Hello";
+	}
+});
+```
 
 ## void registerServerConstant(ServerConstant constant)
 **Since:** 2.7.0  
 **Description:** Registers a server constant (constant with same output for all players)  
 **Param** `constant`: Constant handler  
+**Example**:
+```
+TABAPI.registerServerConstant(new ServerConstant("%myConstant%") {
+	public String get() {
+		return "Hello";
+	}
+});
+```
