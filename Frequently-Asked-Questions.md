@@ -37,7 +37,7 @@ online-mode=true in server.properties or get a plugin like [FastLogin](https://w
 This thing shows nametags completely differently than vanilla. As a result, hacked clients that allow you to see your own nametag will not work for this. To see the result, you need another person to look at you. You can also use /tab ntpreview to temporarily display the text for yourself (the command is a toggle).  
 
 ## How do i disable ping in tablist ?
-tablist-objective: NONE  
+yellow-number-in-tablist: ''  
 
 ## How to add players to %staffonline% placeholder ?
 As mentioned on placeholders page and in default config too, give them tab.staff permission.  
