@@ -95,7 +95,7 @@ List:
 
 ## yellow-number-in-tablist
 **Data Type:** String  
-**Description:** The yellow number showing next to your tablist name. Using %health% will make it turn into hearts instead of number. Set to "" to disable the feature.  
+**Description:** The yellow number showing next to your tablist name. Using %health% will make it turn into hearts instead of number (Bukkit only). Set to "" to disable the feature.  
 
 ## group-sorting-priority-list
 **Data Type:** ArrayList  
