@@ -11,16 +11,15 @@ The main configuration file to modify the main features of the plugin.
 * [header-footer-refresh-interval-milliseconds](#header-footer-refresh-interval-milliseconds)
 * [header](#header)
 * [footer](#footer)
-* [tablist-objective](#tablist-objective)
-* [tablist-objective-custom-value](#tablist-objective-custom-value)
+* [yellow-number-in-tablist](#yellow-number-in-tablist)
 * [group-sorting-priority-list](#group-sorting-priority-list)
 * Groups
 * Users
-* [belowname](#belowname)  
-      [enabled](#belownameenabled)  
-      [refresh-interval-milliseconds](#belownamerefresh-interval-milliseconds)  
-      [number](#belownamenumber)  
-      [text](#belownametext)  
+* [classic-vanilla-belowname](#classic-vanilla-belowname)  
+      [enabled](#classic-vanilla-belownameenabled)  
+      [refresh-interval-milliseconds](#classic-vanilla-belownamerefresh-interval-milliseconds)  
+      [number](#classic-vanilla-belownamenumber)  
+      [text](#classic-vanilla-belownametext)  
 * [enable-collision](#enable-collision)
 * [revert-collision-rule-in-worlds](#revert-collision-rule-in-worlds)
 * [do-not-move-spectators](#do-not-move-spectators)
@@ -94,44 +93,33 @@ List:
 **Data Type:** ArrayList  
 **Description:** Default footer for everyone who doesn't have one specifically set.
 
-## tablist-objective
-**Data Type:** Enum Constant  
-**Constants:** `PING`, `NONE`, `CUSTOM`, `HEARTS`  
-**Description:** The yellow number showing next to your tablist name.  
-`NONE`: Disables the feature entirely.  
-`HEARTS:` Displays player hearts (with values equal to their health) instead of yellow number.  
-`CUSTOM:` Displays any number or numeric placeholder defined in [`tablist-objective-custom-value`](#tablist-objective-custom-value)  
-`PING`: Shows ping of players. This is equal to setting it to `CUSTOM` and custom value to %ping%.  
-**Note:** This option is bukkit only, for bungeecord check [`tablist-objective-custom-value`](#tablist-objective-custom-value)
-
-## tablist-objective-custom-value
+## yellow-number-in-tablist
 **Data Type:** String  
-**Description:** If [`tablist-objective`](#tablist-objective) is set to `CUSTOM`, this is the value that will be used. Supports placeholders.  
-**Note:** On BungeeCord, this option is called `tablist-objective-value` and setting it to empty value will disable the feature.
+**Description:** The yellow number showing next to your tablist name. Using %health% will make it turn into hearts instead of number. Set to "" to disable the feature.  
 
 ## group-sorting-priority-list
 **Data Type:** ArrayList  
 **Description:** The order of players in tablist based on their permission group. First group in the list is highest in tablist, last group lowest. The list is NOT case sensitive.  
 **Note:** Requires [`change-nametag-prefix-suffix`](#change-nametag-prefix-suffix) enabled.  
 
-## belowname
+## classic-vanilla-belowname
 **Data Type:** Map  
 **Description:** Scoreboard belowname display function. The format is "white number + space + any text". The number offers player placeholders, text doesn't (only animations).  
 **Note:** When [Unlimited nametag mode](#unlimited-nametag-prefix-suffix-mode) is enabled, this feature is not visible as it is also affected by nametag visibility rule.  
 
-## belowname.enabled  
+## classic-vanilla-belowname.enabled  
 **Data Type:** Boolean  
 **Description:** Whether should the feature be enabled or not.  
   
-## belowname.refresh-interval-milliseconds  
+## classic-vanilla-belowname.refresh-interval-milliseconds  
 **Data Type:** Integer  
 **Description:** How often in milliseconds should the feature be refreshing placeholders.  
   
-## belowname.number 
+## classic-vanilla-belowname.number 
 **Data Type:** String  
 **Description:** The number displayed. Typically a placeholder returning numeric value (offers per-player placeholders) such as `%health%` or `%ping%`.  
   
-## belowname.text  
+## classic-vanilla-belowname.text  
 **Data Type:** String  
 **Description:** The text displayed. Only offers placeholders returning the same value for all players (such as animations or `%server_<something>%` from PlaceholderAPI).  
 
