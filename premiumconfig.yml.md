@@ -157,7 +157,14 @@ placeholder-output-replacements:
   "%your_placeholder%":
     "": "None"
 ```
-
+**Hint 2:** You can use `"else"` to make for all unspecified outputs. For example:
+```
+placeholder-output-replacements:
+  "%your_placeholder%":
+    "hello": "Hello !"
+    "": "None"
+    "else": "I'm not empty and not equal to hello =)"
+```
 ## allign-tabsuffix-on-the-right  
 **Data Type:** Boolean  
 **Description:** If enabled, makes tabsuffix aligned on the right by adding pixel-perfect spaces to make it look like [tablist-objective](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective) supports any text. You better disable that feature now or it may look strange. If you still want some suffix but not aligned, put it into `customtabname` (don't forget to keep some %nick% placeholder so you don't delete player names).  
