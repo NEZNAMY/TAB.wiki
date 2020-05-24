@@ -49,6 +49,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %serveronline%              - amount of online players on server where the player is
 %online_<servername>%       - online players on specified server
 %canseeonline%              - amount of non-vanished (using PremiumVanish) online players
+%canseestaffonline%              - combination of %canseeonline% and %staffonline%
 %canseeonline_<servername>% - amount of non-vanished (using PremiumVanish) online players on a specified server
 ```
 
