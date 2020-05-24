@@ -8,7 +8,7 @@
 **Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode)  
 
 
-# Belowname  
+# Classic-Vanilla-Belowname  
 * The format is a white number + space + text.  
 * The text is same on all players, therefore cannot be personalized (such as player's faction). Only the number can be per-player.  
 * Color of the number doesn't seem to be configurable.  
@@ -24,7 +24,7 @@
 * You can see the fog if you don't disable particles in options.  
 
 
-# Tablist objective  
+# Yellow-Number-In-Tablist  
 Only supports two types: a yellow number and hearts. Nothing else. Color cannot be changed, only the value.  
 **Bypass**: Get [premium version](https://www.mc-market.org/resources/14009/) and enable [allign-tabsuffix-on-the-right](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml#allign-tabsuffix-on-the-right). Tabsuffix will now display on the right simulating the effect.  
 
