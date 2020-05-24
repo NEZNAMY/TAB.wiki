@@ -42,6 +42,9 @@ List of options:
 `GROUPS_THEN_PLACEHOLDER_LOW_TO_HIGH`: Primary sorting by groups, players with the same group will be sorted by a numeric placeholder from lowest to highest.  
 `GROUPS_THEN_PLACEHOLDER_HIGH_TO_LOW`: Primary sorting by groups, players with the same group will be sorted by a numeric placeholder from highest to lowest.  
 `GROUPS_THEN_PLACEHOLDER_A_TO_Z`: Primary sorting by groups, players with the same group will be sorted by a placeholder from A to Z.  
+`GROUP_PERMISSIONS_THEN_PLACEHOLDER_LOW_TO_HIGH`: combination of `GROUP_PERMISSIONS` and `PLACEHOLDER_LOW_TO_HIGH`  
+`GROUP_PERMISSIONS_THEN_PLACEHOLDER_HIGH_TO_LOW`: combination of `GROUP_PERMISSIONS` and `PLACEHOLDER_HIGH_TO_LOW`  
+`GROUP_PERMISSIONS_THEN_PLACEHOLDER_A_TO_Z`: combination of `GROUP_PERMISSIONS` and `PLACEHOLDER_A_TO_Z`  
 
 ## sorting-placeholder  
 **Data Type:** String  
