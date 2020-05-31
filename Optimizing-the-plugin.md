@@ -1,6 +1,7 @@
 This guide will explain all ways you can reduce plugin's CPU usage while not affecting output.  
 The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-cpu) command. If the numbers appear to be higher than they should be, check this guide for various ways to optimize the plugin.  
 
+# Content
 * [#1 - Refresh intervals](#1---refresh-intervals)  
 * [#2 - Static text instead of placeholders](#2---static-text-instead-of-placeholders)  
 * [#3 - Using internal placeholders instead of PlaceholderAPI's](#3---using-internal-placeholders-instead-of-placeholderapis)
