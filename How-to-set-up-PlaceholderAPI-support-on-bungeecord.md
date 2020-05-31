@@ -1,8 +1,8 @@
 **Installed the plugin on bungeecord but realized that PlaceholderAPI doesn't have a jar for bungeecord ? We offer a solution.**  
 
 # Content
-* Setting up support(#setting-up-support)
-* Verifying that you configured it correctly(#verifying-that-you-configured-it-correctly)
+* [Setting up support](#setting-up-support)
+* [Verifying that you configured it correctly](#verifying-that-you-configured-it-correctly)
 
 # Setting up support
 1. Install TAB on bungeecord and **all of your bukkit servers**.
