@@ -1,6 +1,7 @@
 
 This guide will explain how to solve the incompatibility with glow plugins.
 
+# Content
 * [Reason for compatibility issue](#reason-for-compatibility-issue)
 * [Solution](#Solution)
 * [Examples of compatible plugins](#examples-of-compatible-plugins)
