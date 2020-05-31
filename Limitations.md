@@ -1,4 +1,11 @@
-### The part we don't like, but must accept. Knowing these in advance can help prevent headaches.  
+The part we don't like, but must accept. Knowing these in advance can help prevent headaches.  
+
+# Content
+* [Name Tags](#name-tags)
+* [Belowname](#belowname)
+* [Bossbar on <1.9](#boss-bar-on-19)
+* [Yellow number in tablist](#yellow-number-in-tablist)
+* [Scoreboard](#scoreboard)
 
 # Name Tags  
 * Prefix/suffix length is limited to 16 characters including color codes on <1.13.  
@@ -8,7 +15,7 @@
 **Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode)  
 
 
-# Classic-Vanilla-Belowname  
+# Belowname  
 * The format is a white number + space + text.  
 * The text is same on all players, therefore cannot be personalized (such as player's faction). Only the number can be per-player.  
 * Color of the number doesn't seem to be configurable.  
