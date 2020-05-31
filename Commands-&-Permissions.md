@@ -1,7 +1,7 @@
 Commands available with TAB if the player has the given permission required.\
 If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab.
 
-Command list:
+# Content
 * [/tab reload](#tab-reload)
 * [/tab \<player/group/playeruuid\> \<name\> \<property\> [value]](#tab-playergroupplayeruuid-name-property-value)
 * [/tab \<player/group/playeruuid\> \<name\> remove](#tab-playergroupplayeruuid-name-remove)
