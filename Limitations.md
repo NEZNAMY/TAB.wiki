@@ -9,19 +9,19 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 
 # Name Tags  
 * Prefix/suffix length is limited to 16 characters including color codes on <1.13.  
-* Name cannot be changed.  
+* Name cannot be effectively be changed and plugin doesn't offer it.  
 * Since 1.13 the name can only have one color code. That is either color or magic code (such as &4 or &l), but not both.  
 
 **Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode)  
 
 
 # Belowname  
-* The format is a white number + space + text.  
+* The format is a **white number + space + text**.  
 * The text is same on all players, therefore cannot be personalized (such as player's faction). Only the number can be per-player.  
 * Color of the number doesn't seem to be configurable.  
 * It also appears on citizens NPCs.  
 
-**Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and use belowname property instead.  
+**Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and use belowname property instead (run `/tab group _OTHER_ belowname <text>` to apply for all groups).  
 
 
 # Boss bar on <1.9
