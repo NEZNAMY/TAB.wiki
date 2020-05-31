@@ -3,10 +3,10 @@
 * [BungeeCord (Bungee side)](#bungeecord-bungee-side)
 * [BungeeCord (Bukkit side)](#bungeecord-bukkit-side)
 
-# Bukkit  
+## Bukkit  
 Put the plugin into your plugins folder and restart/reload the server. You can also run `/plugman load tab` to load the plugin while server is running.  
 
-# BungeeCord (Bungee side)  
+## BungeeCord (Bungee side)  
 Put the plugin into your plugins folder and restart the server.  
 Advantages compared to installing on bukkit side:  
 * Global configuration files - easier to manage and change.  
@@ -14,7 +14,7 @@ Advantages compared to installing on bukkit side:
 
 **Optional**: For PlaceholderAPI support on proxy check [How to set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 
-# BungeeCord (Bukkit side)  
+## BungeeCord (Bukkit side)  
 Install the plugin on all bukkit servers.  
 Advantages compared to installing on bungee side:  
 * More features
