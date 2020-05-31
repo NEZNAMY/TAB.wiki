@@ -1,8 +1,6 @@
-# Premium Configuration  
-
 Additional configuration file you get when using [premium version of the plugin](https://www.mc-market.org/resources/14009/). 
   
-List of options:  
+# Content  
 * [sorting-type](#sorting-type)
 * [sorting-placeholder](#sorting-placeholder)
 * [case-sentitive-sorting](#case-sentitive-sorting)
