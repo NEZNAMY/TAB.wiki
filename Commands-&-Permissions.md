@@ -19,12 +19,12 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab.
 ## /tab \<player/group/playeruuid\> \<name\> \<property\> [value]  
 **Permission:** `tab.change.<property>`  
 **Description:**  Changes property of a group/player to given value. No value argument will result in that property being deleted.  
-**Note:**  `playeruuid` argument requires name of an online player to apply given value.
+**Note:**  `playeruuid` argument requires name of an **online player** to apply given value.
 
 ## /tab \<player/group/playeruuid\> \<name\> remove  
 **Permission:** `tab.remove`  
 **Description:**  Removes all direct data from given player/group.  
-**Note:**  `playeruuid` argument requires name of an online player to remove data from.
+**Note:**  `playeruuid` argument requires name of an **online player** to remove data from.
 
 ## /tab debug [player]  
 **Permission:** `tab.debug`  
