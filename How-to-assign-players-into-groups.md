@@ -7,7 +7,7 @@
 ## Method 1: Primary group from permission plugin
 This is the default method. TAB will ask your permission plugin for player's primary group.  
 1. Add/set your players into permission groups in your permission plugin.  
-2. Configure weights correctly in your permission plugin to make it return correct group in case player is in more than one (for luckperms /lp group <group> setweight <number>).
+2. Configure weights correctly in your permission plugin to make it return correct group in case player is in more than one (for luckperms /lp group \<group\> setweight \<number\>).
 
 ## Method 2: Choosing from group list
 TAB will ask your permission plugin for full list of groups a player is in and picks one based on your settings.  
