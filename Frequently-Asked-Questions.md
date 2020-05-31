@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+# Content
 
 * [Can I use a space in command to set prefix/suffix? Or do I need to edit it manually in the config?](#can-i-use-a-space-in-command-to-set-prefixsuffix--or-do-i-need-to-edit-it-manually-in-the-config-)  
 * [How do i make %online% not count vanished players?](#how-do-i-make-online-not-count-vanished-players-)  
