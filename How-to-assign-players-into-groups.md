@@ -11,12 +11,12 @@ This is the default method. TAB will ask your permission plugin for player's pri
 
 ## Method 2: Choosing from group list
 TAB will ask your permission plugin for full list of groups a player is in and picks one based on your settings.  
-1. Go to [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) set [use-primary-group: false](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#use-primary-group)
+1. Go to [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) and set [use-primary-group: false](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#use-primary-group)
 2. Add all groups from your permission plugin to [primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#primary-group-finding-list) in order you want them to be picked. Out of player's groups the highest one in this list will be chosen as primary.  
 
 ## Method 3: Permission nodes
 None of the above worked or do you simply prefer permission nodes?
-1. Set [`assign-groups-by-permissions: true`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#assign-groups-by-permissions) in [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml).
+1. Go to [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) and set [`assign-groups-by-permissions: true`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#assign-groups-by-permissions).  
 2. Give `tab.group.<group name>` permission to the user/permission group.
 3. Put all possible groups into [primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#primary-group-finding-list). This is needed because:  
 #1 - there's no way to get list of permissions of a player, only checking for a permission. The list will be used for list of permissions to check for.  
