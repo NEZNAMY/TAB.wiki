@@ -12,7 +12,7 @@ Advantages compared to installing on bukkit side:
 * Global configuration files - easier to manage and change.  
 * Global playerlist option  
 
-Optional: For PlaceholderAPI support on proxy check [How to set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
+**Optional**: For PlaceholderAPI support on proxy check [How to set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 
 # BungeeCord (Bukkit side)  
 Install the plugin on all bukkit servers.  
