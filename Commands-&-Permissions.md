@@ -10,8 +10,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab.
 * [/tab announce bar \<name\> \<length\>](#tab-announce-bar-name-length)
 * [/tab ntpreview](#tab-ntpreview)
 * [/tab parse \<text\>](#tab-parse-text)
-
-[Additional permissions](#additional-permissions)
+* [Additional permissions](#additional-permissions)
 
 ## /tab reload  
 **Permission:** `tab.reload`  
