@@ -1,8 +1,6 @@
-# config.yml [in progress]
-***
 The main configuration file to modify the main features of the plugin.
 
-**List of options:**
+3 Content  
 * [change-nametag-prefix-suffix](#change-nametag-prefix-suffix)
 * [change-tablist-prefix-suffix](#change-tablist-prefix-suffix)
 * [enable-header-footer](#enable-header-footer)
