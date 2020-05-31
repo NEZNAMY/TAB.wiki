@@ -1,4 +1,4 @@
-# Installation
+# Content
 * [Bukkit](#bukkit)
 * [BungeeCord (Bungee side)](#bungeecord-bungee-side)
 * [BungeeCord (Bukkit side)](#bungeecord-bukkit-side)
