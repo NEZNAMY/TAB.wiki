@@ -7,7 +7,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * [Yellow number in tablist](#yellow-number-in-tablist)
 * [Scoreboard](#scoreboard)
 
-# Name Tags  
+## Name Tags  
 * Prefix/suffix length is limited to 16 characters including color codes on <1.13.  
 * Name cannot be effectively be changed and plugin doesn't offer it.  
 * Since 1.13 the name can only have one color code. That is either color or magic code (such as &4 or &l), but not both.  
@@ -15,7 +15,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 **Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode)  
 
 
-# Belowname  
+## Belowname  
 * The format is a **white number + space + text**.  
 * The text is same on all players, therefore cannot be personalized (such as player's faction). Only the number can be per-player.  
 * Color of the number doesn't seem to be configurable.  
@@ -25,7 +25,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 **Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and use belowname property instead (run `/tab group _OTHER_ belowname <text>` to apply for all groups).  
 
 
-# Boss bar on <1.9
+## Boss bar on <1.9
 * Doesn't offer color and style features.  
 * Has a visual bug if you set the progress to 50% or less (client sided bug).  
 * Only one line can be displayed at a time.  
@@ -33,11 +33,11 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * Text length is limited to 64 characters on <1.7
 
 
-# Yellow-Number-In-Tablist  
+## Yellow-Number-In-Tablist  
 Only supports two types: a yellow number and hearts. Nothing else. Color cannot be changed, only the value.  
 **Bypass**: Get [premium version](https://www.mc-market.org/resources/14009/) and enable [allign-tabsuffix-on-the-right](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml#allign-tabsuffix-on-the-right). Tabsuffix will now display on the right simulating the effect.  
 
-# Scoreboard  
+## Scoreboard  
 * Title is limited to 32 characters on <1.13.  
 * Line length is limited to 30 characters on <1.13.  
 * Only displays up to 15 lines.  
