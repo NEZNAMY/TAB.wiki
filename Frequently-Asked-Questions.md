@@ -37,7 +37,7 @@ As mentioned on placeholders page and in default config too, give them tab.staff
 ## Why does %rank% say "No Rank" ?
 Your permission group is not defined in [rank-aliases](https://github.com/NEZNAMY/TAB/wiki/config.yml#rank-aliases).
 
-## How Can I add more columns in tablist ?
+## How can I add more columns in tablist ?
 Players are put into columns by the client, it is not managed by the server. The only way is to get more players.  
 There could be a way in a future to do that aswell as add fake players slots in the tablist but isn't a priority yet.  
 You can check the progress about this feature [here](https://github.com/NEZNAMY/TAB/issues/31).
