@@ -40,7 +40,7 @@ The main configuration file to modify the main features of the plugin.
 **BungeeCord only:**
 * [global-playerlist](#global-playerlist)  
 * [global-playerlist.enabled](#global-playerlist.enabled)  
-* [global-playerlist.show-others-as-spectators](#global-playerlist.show-others-as-spectators)  
+* [global-playerlist.display-others-as-spectators](#global-playerlist.display-others-as-spectators)  
 * [global-playerlist.spy-servers](#global-playerlist.spy-servers)  
 * [global-playerlist.server-groups](#global-playerlist.server-groups) 
 
