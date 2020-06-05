@@ -53,7 +53,7 @@ Advanced options for advanced users, they are separated to prevent newbies from 
 
 ## bukkit-bridge-mode
 **Data Type:** Boolean  
-**Description:** Turns the entire plugin into a plugin messaging bridge to allow PlaceholderAPI to work on bungeecord. No longer manages anything, tablist, prefixes etc. Only listens for PlaceholderAPI requests from bungeecord to allow support.  
+**Description:** Disables all features and turns the entire plugin into a plugin messaging bridge to extend features when the plugin is installed on bungeecord. Currently only has 1 feature: PlaceholderAPI support on bungee.   
 
 ## assign-groups-by-permissions
 **Data Type:** Boolean  
