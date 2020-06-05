@@ -38,7 +38,10 @@ The main configuration file to modify the main features of the plugin.
       [modify-npc-names](#unlimited-nametag-prefix-suffix-modemodify-npc-names)  
 
 **BungeeCord only:**
-* [global-playerlist](#global-playerlist)
+* [global-playerlist](#global-playerlist)  
+* [global-playerlist.enabled](#global-playerlist.enabled)  
+* [global-playerlist.spy-servers](#global-playerlist.spy-servers)  
+* [global-playerlist.server-groups](#global-playerlist.server-groups) 
 
 **Hidden config options**  
 These are not in config by default to not confuse people, they are only used by the person who requested them at the moment anyway. They need to be added manually into config.
@@ -212,6 +215,10 @@ List:
 ## global-playerlist.spy-servers
 **Data Type:** ArrayList  
 **Description:** List of servers where players will see players from every servers. 
+
+## global-playerlist.server-groups
+**Data Type:** Map  
+**Description:** This is where you can create groups of server which will share the same players in the tablist. (Please do not create one group for only 1 server that's just useless... just don't put that server in any groups x) )
 
 # Hidden config options
 
