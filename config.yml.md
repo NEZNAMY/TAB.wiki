@@ -197,9 +197,21 @@ List:
 # BungeeCord only options
 
 ## global-playerlist
-**Data Type:** Boolean  
-**Description:** When enabled, makes everyone see players from all servers in tablist.  
+**Data Type:** Map  
+**Description:** When enabled, makes every players in all servers from the same group see each others in tablist.  
 **Note:** BungeeCord only
+
+## global-playerlist.enabled
+**Data Type:** Boolean  
+**Description:** Whether the feature should be enabled or not. 
+
+## global-playerlist.display-others-as-spectators
+**Data Type:** True  
+**Description:** When enabled, players from other servers will be shown as spectators. 
+
+## global-playerlist.spy-servers
+**Data Type:** ArrayList  
+**Description:** List of servers where players will see players from every servers. 
 
 # Hidden config options
 
