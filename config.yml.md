@@ -39,10 +39,10 @@ The main configuration file to modify the main features of the plugin.
 
 **BungeeCord only:**
 * [global-playerlist](#global-playerlist)  
-* [global-playerlist.enabled](#global-playerlist.enabled)  
-* [global-playerlist.display-others-as-spectators](#global-playerlist.display-others-as-spectators)  
-* [global-playerlist.spy-servers](#global-playerlist.spy-servers)  
-* [global-playerlist.server-groups](#global-playerlist.server-groups) 
+      [enabled](#global-playerlistenabled)  
+       [display-others-as-spectators](#global-playerlistdisplay-others-as-spectators)  
+      [spy-servers](#global-playerlistspy-servers)  
+      [server-groups](#global-playerlistserver-groups) 
 
 **Hidden config options**  
 These are not in config by default to not confuse people, they are only used by the person who requested them at the moment anyway. They need to be added manually into config.
