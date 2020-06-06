@@ -150,8 +150,8 @@ Currently supported conditions:
 **Description:** The placeholder with %% as well, must be quotes due to yaml syntax rules. Left side is exact value, right side is what should it be replaced by. If an output is not defined in the list, it will stay unchanged.  
 **PlaceholderAPI and inbuilt placeholders are supported in the output**  
 **Hint 1:** If you want to replace empty output, use "".  
-**Hint 2:** You can use `"else"` to make for all unspecified outputs.  
-**Hint 3:** Another possibility is to use numbers intervals with `-.`
+**Hint 3:** You can use numbers intervals with `-.`
+**Hint 2:** Another possibility is using `"else"` to make a replacement for all unspecified outputs.  
 **Hint 4:** You can also use %value% wherever you want to display the checked value (especially useful when you use the functionnalities from the 2 hints above).  
 **Example:**
 ```yml
@@ -159,8 +159,8 @@ placeholder-output-replacements:
   "%your_placeholder%":
     "hello": "Hello ! You have %player_level% levels !"
     "": "Hey %nick%, I'm empty!"
-    "else": "I'm not empty and not equal to hello =) I am: %value%"
     "0-10": "I'm a number between 0 and 10 (included) I'm: %value%"
+    "else": "I'm not empty and not equal to hello =) I am: %value%"
 ```
 ## allign-tabsuffix-on-the-right  
 **Data Type:** Boolean  
