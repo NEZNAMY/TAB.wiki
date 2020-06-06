@@ -148,20 +148,22 @@ Currently supported conditions:
 ## placeholder-output-replacements.`<placeholder in quotes>`  
 **Data Type:** Map  
 **Description:** The placeholder with %% as well, must be quotes due to yaml syntax rules. Left side is exact value, right side is what should it be replaced by. If an output is not defined in the list, it will stay unchanged.  
+**PlaceholderAPI and inbuilt placeholders are supported**  
 **Note:** Some placeholder outputs may contain already parsed color codes. If this is the case, you need to use `§` as color instead of `&`. To find out, use [/tab parse <placeholder>](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-parse-text) command. If "original output" is colored, it means you need `§`. Check "decolorized output" to see all the color codes used in the placeholder (as it may contain color codes which you can't notice, such as ending with &r for example).  
 **Hint:** If you want to replace empty output, use "". For example:  
-```
+```yml
 placeholder-output-replacements:
   "%your_placeholder%":
     "": "None"
 ```
-**Hint 2:** You can use `"else"` to make for all unspecified outputs. For example:
-```
+**Hint 2:** You can use `"else"` to make for all unspecified outputs.
+**Hint 3:** You can also use %value% wherever you want to display the checked value (especially useful when you use the `"else"` output). For example:
+```yml
 placeholder-output-replacements:
   "%your_placeholder%":
     "hello": "Hello !"
-    "": "None"
-    "else": "I'm not empty and not equal to hello =)"
+    "": "Hey %nick% I'm empty!"
+    "else": "I'm not empty and not equal to hello =) I am: %value%"
 ```
 ## allign-tabsuffix-on-the-right  
 **Data Type:** Boolean  
