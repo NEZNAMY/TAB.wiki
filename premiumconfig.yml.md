@@ -151,7 +151,8 @@ Currently supported conditions:
 **PlaceholderAPI and inbuilt placeholders are supported in the output**  
 **Hint 1:** If you want to replace empty output, use "".  
 **Hint 2:** You can use `"else"` to make for all unspecified outputs.  
-**Hint 3:** You can also use %value% wherever you want to display the checked value (especially useful when you use the `"else"` output).  
+**Hint 3:** Another possibility is to use numbers intervals with `-.`
+**Hint 4:** You can also use %value% wherever you want to display the checked value (especially useful when you use the functionnalities from the 2 hints above).  
 **Example:**
 ```yml
 placeholder-output-replacements:
@@ -159,6 +160,7 @@ placeholder-output-replacements:
     "hello": "Hello ! You have %player_level% levels !"
     "": "Hey %nick%, I'm empty!"
     "else": "I'm not empty and not equal to hello =) I am: %value%"
+    "0-10": "I'm a number between 0 and 10 (included) I'm: %value%"
 ```
 ## allign-tabsuffix-on-the-right  
 **Data Type:** Boolean  
