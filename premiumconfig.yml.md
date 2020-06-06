@@ -152,7 +152,7 @@ Currently supported conditions:
 **Hint 1:** If you want to replace empty output, use "".  
 **Hint 2:** You can use `"else"` to make for all unspecified outputs.  
 **Hint 3:** You can also use %value% wherever you want to display the checked value (especially useful when you use the `"else"` output).  
-Example:
+**Example:**
 ```yml
 placeholder-output-replacements:
   "%your_placeholder%":
