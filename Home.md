@@ -14,6 +14,8 @@
 * [How to setup compatibility with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins)
 * [How to setup compatibility with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins)
 * [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
+* [How to have more prefixes/suffixes ?](https://github.com/NEZNAMY/TAB/wiki/Multiple-Prefixes)
+* [How to use RGB color codes](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
 * More soon, don't worry
 
 ## Configuration
