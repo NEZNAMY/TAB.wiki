@@ -2,6 +2,7 @@
 * [Introduction](#introduction)
 * [Usage](#usage)
 * [Example](#example)
+* [Invalid code handling](#invalid-code-handling)
 * [Compatibility with old clients](#compatibility-with-old-clients)
 
 ## Introduction
@@ -14,6 +15,9 @@ You can use a tool like [this one](https://htmlcolorcodes.com/) to find the hex 
 ## Example
 For example `#FFAA00`:  
 This color code has 256 red, 170 green and 0 blue. It is equal to the legacy color `6` (gold/orange).
+
+## Invalid code handling
+In case you accidentally use invalid hex color code, the plugin will simply ignore it and keep it in raw format.
 
 ## Compatibility with old clients
 Since <1.16 clients do not understand these color codes, something else must be displayed for those clients. The plugin will find the closest legacy color to the desired RGB combination and will use that color instead.
