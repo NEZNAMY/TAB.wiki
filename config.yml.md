@@ -98,7 +98,7 @@ List:
 ## yellow-number-in-tablist
 **Data Type:** String  
 **Description:** The yellow number showing next to your tablist name. Using `%health%` or `%player_health%` will make it turn into hearts instead of number. Set to "" to disable the feature.  
-**Note:** If you want to show the health in numbers instead of hearts, put a 0 before `%health%`/`%player_health%` without any spaces and it won't show hearts  
+**Note:** If you want to show the health in numbers instead of hearts, put a 0 before `%health%`/`%player_health%` without any spaces like this: `yellow-number-in-tablist: '0%health%'` and it won't show hearts but numbers
 
 ## group-sorting-priority-list
 **Data Type:** ArrayList  
