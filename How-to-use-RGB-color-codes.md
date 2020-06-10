@@ -1,0 +1,18 @@
+# Content
+* [Introduction](#introduction)
+* [Usage](#usage)
+* [Example](#example)
+* [Compatibility with old clients](#compatibility-with-old-clients)
+
+## Introduction
+As of 1.16 mojang introduced RGB color support. This allows us to use 256^3 different colors instead of the original 16 ones.  
+  
+## Usage
+Instead of using `&` followed by the color code, now you can use `#` followed by 6 hexadecimal numbers (0-F). The first two characters represent red color (00-FF), next two green and last two red.  
+
+## Example
+For example `#FFAA00`:  
+This color code has 256 red, 170 green and 0 blue. It is equal to the legacy color `6` (gold/orange).
+
+## Compatibility with old clients
+Since <1.16 clients do not understand these color codes, something else must be displayed for those clients. The plugin will find the closest legacy color to the desired RGB combination and will use that color instead.
