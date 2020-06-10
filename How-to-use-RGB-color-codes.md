@@ -20,4 +20,4 @@ This color code has 256 red, 170 green and 0 blue. It is equal to the legacy col
 In case you accidentally use invalid hex color code, the plugin will simply ignore it and keep it in raw format.
 
 ## Compatibility with old clients
-Since <1.16 clients do not understand these color codes, something else must be displayed for those clients. The plugin will find the closest legacy color to the desired RGB combination and will use that color instead.
+Since <1.16 clients do not understand these color codes, something else must be displayed for those clients. The plugin will find the closest legacy color to the desired RGB combination using a 3D distance check and will use that color instead.
