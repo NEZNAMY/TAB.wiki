@@ -238,6 +238,7 @@ List:
 **Data Type:** Boolean  
 **Default value:** `invisible-nametags: false`  
 **Description:** When enabled, everyone will have invisible nametag all the time.  
+**Note:** Doesn't work if the Unlimited Nametag Mode is enabled, disable it if you want to use this option. It wouldn't change anything ingame anyways  
 
 ## safe-team-register  
 **Data Type:** Boolean  
