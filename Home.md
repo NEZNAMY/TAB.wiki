@@ -13,13 +13,15 @@
 * [Setting up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [How to setup compatibility with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins)
 * [How to setup compatibility with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins)
-* [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
 * [How to have multiple prefixes/suffixes](https://github.com/NEZNAMY/TAB/wiki/Multiple-Prefixes)
 * [How to use RGB color codes](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
 * More soon, don't worry
 
 ## Configuration
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)  
+
+## Troubleshooting
+* [Player sorting doesn't work](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)
 
 ## Documentation
 * [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml)  
@@ -28,5 +30,5 @@
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 * [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
 
-## Troubleshooting
-* [Player sorting doesn't work](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)
+## Advanced
+* [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
