@@ -24,7 +24,7 @@
 * [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
 * [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml)  
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
-* [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
 
 ## Advanced
 * [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
+* [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
