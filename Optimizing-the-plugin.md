@@ -6,6 +6,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#2 - Static text instead of placeholders](#2---static-text-instead-of-placeholders)  
 * [#3 - Using internal placeholders instead of PlaceholderAPI's](#3---using-internal-placeholders-instead-of-placeholderapis)
 * [#4 - Placeholder refresh cooldowns](#4---placeholder-refresh-cooldowns)
+* [#5 - Remove strings](#5---remove-strings)
 
 ## #1 - Refresh intervals  
 **Impact level: Very high**  
@@ -68,3 +69,8 @@ When using a placeholder you should know whether it's server or player placehold
 **Putting a player placeholder into server placeholders** will result in 2 main possibilites: 
 - The placeholder not working at all and showing empty value
 - The placeholder throwing an error
+
+## #5 - Remove strings
+**Impact level: Low**  
+The config.yml option [remove-strings](https://github.com/NEZNAMY/TAB/wiki/config.yml#placeholdersremove-strings). Every value is an additional check.  
+Remove those which you do not use. For empty list use `[]`.  
