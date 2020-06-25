@@ -9,7 +9,7 @@
 As of 1.16 mojang introduced RGB color support. This allows us to use 256^3 different colors instead of the original 16 ones.  
   
 ## Usage
-Instead of using `&` followed by the color code, now you can use `#` followed by 6 hexadecimal numbers (0-F). The first two characters represent red color (00-FF), next two green and last two red.  
+Instead of using `&` followed by the color code, now you can use `#` followed by 6 hexadecimal numbers (0-F). The first two characters represent red color (00-FF), next two green and last two blue.  
 You can use a tool like [this one](https://htmlcolorcodes.com/) to find the hex color code that you want. 
 
 ## Example
