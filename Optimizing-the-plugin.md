@@ -24,7 +24,6 @@ Using placeholders on places where static text would work results in more unnece
 * removing character sequences as defined in [remove-strings](https://github.com/NEZNAMY/TAB/wiki/config.yml#placeholdersremove-strings)
 
 None of this is needed when static text is used as prefix, such as `tabprefix: "&2&lOwner &r`.  
-[Soon - example of usage difference]  
 
 ## #2 - Using internal placeholders instead of PlaceholderAPI's  
 **Impact level: Medium**  
@@ -49,10 +48,10 @@ papi-placeholder-cooldowns:
     "%server_uptime%": 1000
     "%server_tps%": 1000
 ```
-This is an example of setting refresh **cooldown** (not interval!) of placeholders. The number is cooldown in **milliseconds**.  
+This is an example of setting refresh intervals of placeholders. The number is interval in **milliseconds**.  
 **Placeholders are separated into two categories for maximum performance:**  
 
-**#1 - Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, majority of expansions have both server and player placeholders.  
+**#1 - Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, many expansions offer both server and player placeholders.  
 
 **#2 - Player placeholders**: Placeholder that return different output for players, for example %vault_prefix% - every player can have a different prefix.  
 When using a placeholder you should know whether it's server or player placeholder.  
