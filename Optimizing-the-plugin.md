@@ -8,7 +8,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#4 - Remove strings](#5---remove-strings)
 
 ## #1 - Static text instead of placeholders
-**Impact level: Low**
+**Impact level: Medium**
 ```
 Groups:
   _OTHER_:
