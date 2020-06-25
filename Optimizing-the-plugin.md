@@ -2,10 +2,10 @@ This guide will explain all ways you can reduce plugin's CPU usage while not aff
 The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-cpu) command. If the numbers appear to be higher than they should be, check this guide for various ways to optimize the plugin.  
 
 # Content
-* [#1 - Static text instead of placeholders](#2---static-text-instead-of-placeholders)  
-* [#2 - Using internal placeholders instead of PlaceholderAPI's](#3---using-internal-placeholders-instead-of-placeholderapis)
-* [#3 - Placeholder refresh cooldowns](#4---placeholder-refresh-cooldowns)
-* [#4 - Remove strings](#5---remove-strings)
+* [#1 - Static text instead of placeholders](#1---static-text-instead-of-placeholders)  
+* [#2 - Using internal placeholders instead of PlaceholderAPI's](#2---using-internal-placeholders-instead-of-placeholderapis)
+* [#3 - Placeholder refresh cooldowns](#3---placeholder-refresh-cooldowns)
+* [#4 - Remove strings](#4---remove-strings)
 
 ## #1 - Static text instead of placeholders
 **Impact level: Medium**
