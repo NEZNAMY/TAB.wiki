@@ -27,7 +27,7 @@ Using placeholders on places where static text would work results in more unnece
 None of this is needed when static text is used as prefix, such as `tabprefix: "&2&lOwner &r`.  
 
 ## #2 - Using internal placeholders instead of PlaceholderAPI's  
-**Impact level: Medium**  
+**Impact level: High**  
 
 PlaceholderAPI is made to be easy to use by both plugins hooking into it and creating placeholders for it. This is good for users, but performance-wise it can be better. It doesn't have a way to remember which text has which placeholders, therefore each time the API method is used, it has to detect all used placeholders, call expansions which go through their placeholders, which is a lot of extra code.  
 
