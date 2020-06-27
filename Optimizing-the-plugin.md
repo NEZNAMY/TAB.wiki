@@ -6,6 +6,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#2 - Using internal placeholders instead of PlaceholderAPI's](#2---using-internal-placeholders-instead-of-placeholderapis)
 * [#3 - Placeholder refresh cooldowns](#3---placeholder-refresh-cooldowns)
 * [#4 - Remove strings](#4---remove-strings)
+* [#5 - Don't use RGB]()
 
 ## #1 - Static text instead of placeholders
 **Impact level: Medium**
@@ -36,7 +37,7 @@ TAB has a lot of important placeholders already included. Make sure to use plugi
 
 ## #3 - Placeholder refresh cooldowns
 **Impact level: Very High**  
-Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by adding a refresh cooldown to placeholders. If a placeholder is about to be refreshed more often than cooldown says, last known value is displayed.  
+Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by adding a refresh cooldown to placeholders.  
 
 To begin, add this section to your config.yml:
 ```
@@ -57,12 +58,17 @@ This is an example of setting refresh intervals of placeholders. The number is i
 When using a placeholder you should know whether it's server or player placeholder.  
 
 **If marked incorrectly:**  
-**Putting a server placeholder into player placeholders** will result in the optimization not being as efficient as it can be. For example, with a server placeholder with cooldown 1000ms and 50 players online, marking it as server will result in all players sharing the cooldown and placeholder only being called once per 1000ms. Marking the placeholder as player one will result in every player having own cooldown, which would result in up to 50 refreshes per second.  
+**Putting a server placeholder into player placeholders** will result in the optimization not being as efficient as it can be (placeholder will be refreshed for every online player instead of only once). 
 **Putting a player placeholder into server placeholders** will result in 2 main possibilites: 
-- The placeholder not working at all and showing empty value
+- The placeholder not working at all and showing empty value / raw placeholder
 - The placeholder throwing an error
 
 ## #4 - Remove strings
 **Impact level: Low**  
 The config.yml option [remove-strings](https://github.com/NEZNAMY/TAB/wiki/config.yml#placeholdersremove-strings). Every value is an additional check.  
 Remove those which you do not use. For empty list use `[]`.  
+
+## #5 - Don't use RGB
+**Impact level: High**
+Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This process takes some time.  
+**Comparison example:** When testing this the header/footer, RGB presence caused the feature to use **5x** more CPU than without RGB colors.  
