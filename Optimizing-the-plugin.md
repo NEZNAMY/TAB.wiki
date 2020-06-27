@@ -70,5 +70,5 @@ Remove those which you do not use. For empty list use `[]`.
 
 ## #5 - Don't use RGB
 **Impact level: High**  
-Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time.
+Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time.  
 **Comparison example:** When testing this the header/footer, RGB presence caused the feature to use **5x** more CPU than without RGB colors.  
