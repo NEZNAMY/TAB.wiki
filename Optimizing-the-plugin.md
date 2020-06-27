@@ -36,7 +36,7 @@ Text such as header has set placeholders, which don't change randomly. Because o
 TAB has a lot of important placeholders already included. Make sure to use plugin's internal ones if possible for maximum performance. For example if you are using `%vault_prefix%`, replace it with plugin's `%vault-prefix%`. All plugin's placeholders can be found at [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page.
 
 ## #3 - Placeholder refresh cooldowns
-**Impact level: Very High**  
+**Impact level: High**  
 Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by adding a refresh cooldown to placeholders.  
 
 To begin, add this section to your config.yml:
@@ -69,6 +69,6 @@ The config.yml option [remove-strings](https://github.com/NEZNAMY/TAB/wiki/confi
 Remove those which you do not use. For empty list use `[]`.  
 
 ## #5 - Don't use RGB
-**Impact level: High**  
+**Impact level: Very High**  
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time.  
 **Comparison example:** When testing this in header/footer, RGB presence caused the feature to use **5x** more CPU than without RGB colors (0.7% vs 3.5% with 10 online players and many super fast animations).  
