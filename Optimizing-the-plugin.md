@@ -6,7 +6,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#2 - Using internal placeholders instead of PlaceholderAPI's](#2---using-internal-placeholders-instead-of-placeholderapis)
 * [#3 - Placeholder refresh cooldowns](#3---placeholder-refresh-cooldowns)
 * [#4 - Remove strings](#4---remove-strings)
-* [#5 - Don't use RGB]()
+* [#5 - Don't use RGB](#5---dont-use-rgb)
 
 ## #1 - Static text instead of placeholders
 **Impact level: Medium**
@@ -69,6 +69,6 @@ The config.yml option [remove-strings](https://github.com/NEZNAMY/TAB/wiki/confi
 Remove those which you do not use. For empty list use `[]`.  
 
 ## #5 - Don't use RGB
-**Impact level: High**
+**Impact level: High**  
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This process takes some time.  
 **Comparison example:** When testing this the header/footer, RGB presence caused the feature to use **5x** more CPU than without RGB colors.  
