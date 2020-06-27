@@ -1,4 +1,4 @@
-This guide will explain all ways you can reduce plugin's CPU usage while not affecting output.  
+This guide will explain all the ways you can reduce plugin's CPU usage.  
 The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-cpu) command. If the numbers appear to be higher than they should be, check this guide for various ways to optimize the plugin.  
 
 # Content
