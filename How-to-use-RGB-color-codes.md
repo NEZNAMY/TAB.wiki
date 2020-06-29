@@ -1,7 +1,6 @@
 # Content
 * [Introduction](#introduction)
 * [Usage](#usage)
-* [Example](#example)
 * [Invalid code handling](#invalid-code-handling)
 * [Compatibility with old clients](#compatibility-with-old-clients)
 
@@ -9,12 +8,10 @@
 As of 1.16 mojang introduced RGB color support. This allows us to use 256^3 different colors instead of the original 16 ones.  
   
 ## Usage
-Instead of using `&` followed by the color code, now you can use `#` followed by 6 hexadecimal numbers (0-F). The first two characters represent red color (00-FF), next two green and last two blue.  
-You can use a tool like [this one](https://htmlcolorcodes.com/) to find the hex color code that you want. 
-
-## Example
+As of 2.8.1 TAB only supports `#RRGGBB` as RGB color code prefix.  Since 2.8.2, `&#RRGGB` and `{#RRGGBB}` will be added in case you need it because you're using a placeholder which several plugins use, but they accept different format.  
 For example `#FFAA00`:  
 This color code has 256 red, 170 green and 0 blue. It is equal to the legacy color `6` (gold/orange).
+You can use a tool like [this one](https://htmlcolorcodes.com/) to find the hex color code that you want. 
 
 ## Invalid code handling
 In case you accidentally use invalid hex color code, the plugin will simply ignore it and keep it in raw format.
