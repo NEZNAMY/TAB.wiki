@@ -8,7 +8,10 @@
 As of 1.16 mojang introduced RGB color support. This allows us to use 256^3 different colors instead of the original 16 ones.  
   
 ## Usage
-Supported RGB formats: `#RRGGBB`, `&#RRGGBB` and `{#RRGGBB}`
+Supported RGB formats:  
+`#RRGGBB`  
+`&#RRGGBB`  
+`{#RRGGBB}`  
 For example `#FFAA00`:  
 This color code has 256 red, 170 green and 0 blue. It is equal to the legacy color `6` (gold/orange).
 You can use a tool like [this one](https://htmlcolorcodes.com/) to find the hex color code that you want. 
