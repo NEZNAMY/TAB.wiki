@@ -13,7 +13,6 @@ Additional configuration file you get when using [premium version of the plugin]
       [use-numbers](#scoreboarduse-numbers)  
       [disable-in-worlds](#scoreboarddisable-in-worlds)  
       [default-scoreboard](#scoreboarddefault-scoreboard)  
-      [refresh-interval-milliseconds](#scoreboardrefresh-interval-milliseconds)  
       [per-world](#scoreboardper-world)  
 * [scoreboards](#scoreboards)  
       [`<scoreboard name>`](#scoreboardsscoreboard-name)  
@@ -89,10 +88,6 @@ Additional configuration file you get when using [premium version of the plugin]
 ## scoreboard.default-scoreboard  
 **Data Type:** String  
 **Description:** Default scoreboard in all worlds. Set to `NONE` to have no default scoreboard (only [per-world ones](#scoreboardper-world)).  
-
-## scoreboard.refresh-interval-milliseconds  
-**Data Type:** Integer  
-**Description:** How often in milliseconds should placeholders on the scoreboard be checked for refresh.  
 
 ## scoreboard.per-world  
 **Data Type:** Map  
