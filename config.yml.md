@@ -4,9 +4,6 @@ The main configuration file to modify the main features of the plugin.
 * [change-nametag-prefix-suffix](#change-nametag-prefix-suffix)
 * [change-tablist-prefix-suffix](#change-tablist-prefix-suffix)
 * [enable-header-footer](#enable-header-footer)
-* [nametag-refresh-interval-milliseconds](#nametag-refresh-interval-milliseconds)
-* [tablist-refresh-interval-milliseconds](#tablist-refresh-interval-milliseconds)
-* [header-footer-refresh-interval-milliseconds](#header-footer-refresh-interval-milliseconds)
 * [header](#header)
 * [footer](#footer)
 * [yellow-number-in-tablist](#yellow-number-in-tablist)
@@ -15,7 +12,6 @@ The main configuration file to modify the main features of the plugin.
 * Users
 * [classic-vanilla-belowname](#classic-vanilla-belowname)  
       [enabled](#classic-vanilla-belownameenabled)  
-      [refresh-interval-milliseconds](#classic-vanilla-belownamerefresh-interval-milliseconds)  
       [number](#classic-vanilla-belownamenumber)  
       [text](#classic-vanilla-belownametext)  
 * [enable-collision](#enable-collision)
@@ -75,18 +71,6 @@ List:
 **Data Type:** Boolean  
 **Description:** When enabled, will manage the header and footer of the tablist.
 
-## nametag-refresh-interval-milliseconds
-**Data Type:** Integer  
-**Description:** Refresh interval of the nametags in milliseconds.  
-
-## tablist-refresh-interval-milliseconds
-**Data Type:** Integer  
-**Description:** Refresh interval of the tablist names in milliseconds.  
-
-## header-footer-refresh-interval-milliseconds
-**Data Type:** Integer  
-**Description:** Refresh interval of the header and the footer in milliseconds.  
-
 ## header
 **Data Type:** ArrayList  
 **Description:** Default header for everyone who doesn't have one specifically set.
@@ -113,10 +97,6 @@ List:
 ## classic-vanilla-belowname.enabled  
 **Data Type:** Boolean  
 **Description:** Whether should the feature be enabled or not.  
-  
-## classic-vanilla-belowname.refresh-interval-milliseconds  
-**Data Type:** Integer  
-**Description:** How often in milliseconds should the feature be refreshing placeholders.  
   
 ## classic-vanilla-belowname.number 
 **Data Type:** String  
