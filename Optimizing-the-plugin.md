@@ -58,10 +58,12 @@ This is an example of setting refresh intervals of placeholders. The number is i
 When using a placeholder you should know whether it's server or player placeholder.  
 
 **If marked incorrectly:**  
-**Putting a server placeholder into player placeholders** will result in the optimization not being as efficient as it can be (placeholder will be refreshed for every online player instead of only once). 
+**Putting a server placeholder into player placeholders** will result in the optimization not being as efficient as it can be (placeholder will be refreshed for every online player instead of only once).  
 **Putting a player placeholder into server placeholders** will result in 2 main possibilites: 
 - The placeholder not working at all and showing empty value / raw placeholder
-- The placeholder throwing an error
+- The placeholder throwing an error  
+
+**Warning!** Some placeholders return the same for all values and could be put into `server` category, however they contain a pointless null check which will prevent them from working. In that case you will need to put them into `player` category. Contacting expansion's author about this is recommended.
 
 ## #4 - Remove strings
 **Impact level: Low**  
