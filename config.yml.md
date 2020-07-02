@@ -204,11 +204,6 @@ List:
 
 # Hidden config options
 
-## relational-placeholders-refresh  
-**Data Type:** Integer  
-**Default value:** `relational-placeholders-refresh: 30`  
-**Description:** The maximum time in seconds between a refresh of property where relational placeholder is present. Detection whether the update packet is needed or not would be much harder to do and likely to have bugs than this simple solution. Lowering the value will result in more frequent force refreshes and higher CPU usage.  
-
 ## ntx-space  
 **Data Type:** Double  
 **Default value:** `ntx-space: 0.22`  
