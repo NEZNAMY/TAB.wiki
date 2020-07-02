@@ -52,7 +52,7 @@ papi-placeholder-cooldowns:
 This is an example of setting refresh intervals of placeholders. The number is interval in **milliseconds**.  
 **Placeholders are separated into two categories for maximum performance:**  
 
-**#1 - Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, many expansions offer both server and player placeholders.  
+**#1 - Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, many expansions offer both server and player placeholders. Placeholder put into this category will use `<online count>` times lexx CPU than if put into `player` category.  
 
 **#2 - Player placeholders**: Placeholder that return different output for players, for example %vault_prefix% - every player can have a different prefix.  
 When using a placeholder you should know whether it's server or player placeholder.  
