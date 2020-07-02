@@ -63,7 +63,7 @@ When using a placeholder you should know whether it's server or player placehold
 - The placeholder not working at all and showing empty value / raw placeholder
 - The placeholder throwing an error  
 
-**Warning!** Some placeholders return the same for all values and could be put into `server` category, however they contain a pointless null check which will prevent them from working. In that case you will need to put them into `player` category. Contacting expansion's author about this is recommended.
+**Warning!** Some placeholders return the same for all values and could be put into `server` category, however they contain a pointless null check for player argument which will prevent them from working. In that case you will need to put them into `player` category. Contacting expansion's author about this is recommended.
 
 ## #4 - Remove strings
 **Impact level: Low**  
