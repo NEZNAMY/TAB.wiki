@@ -44,7 +44,6 @@ The main configuration file to modify the main features of the plugin.
 These are not in config by default to not confuse people, they are only used by the person who requested them at the moment anyway. They need to be added manually into config.
 
 List:
-* [relational-placeholders-refresh](#relational-placeholders-refresh)
 * [ntx-space](#ntx-space)
 * [invisible-nametags](#invisible-nametags)
 * [safe-team-register](#safe-team-register)
