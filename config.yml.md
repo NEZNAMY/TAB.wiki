@@ -195,7 +195,7 @@ List:
 
 ## global-playerlist.spy-servers
 **Data Type:** ArrayList  
-**Description:** List of servers where players will see players from every servers. 
+**Description:** List of servers where players will see all players from all servers, but no one (unless they are on the same server) can see them.
 
 ## global-playerlist.server-groups
 **Data Type:** Map  
