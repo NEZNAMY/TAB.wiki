@@ -199,7 +199,7 @@ List:
 
 ## global-playerlist.server-groups
 **Data Type:** Map  
-**Description:** This is where you can create groups of server which will share the same players in the tablist. (Please do not create one group for only 1 server that's just useless... just don't put that server in any groups x) )
+**Description:** Groups of servers which will share the same playerlist. Creating a group with only 1 server will result in that server not sharing playerlist with any other server. All unlisted servers are automatically put into a hidden default group.
 
 # Hidden config options
 
