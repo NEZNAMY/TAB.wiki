@@ -23,7 +23,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab.
 For tablist: `tabprefix` `customtabname` `tabsuffix`  
 For nametag: `tagprefix` `customtagname`(requires unlimited nametag mode enabled) `tagsuffix`  
 Additional lines when unlimited nametag mode is enabled: `abovename` `belowname`  
-**Note:**  `playeruuid` argument requires name of an **online player** to apply given value.
+**Note:**  `playeruuid` argument requires name of an **online player** to apply given value.  
 **Note 2:** If no value is set, that property will be removed instead.
 
 ## /tab \<player/group/playeruuid\> \<name\> remove  
