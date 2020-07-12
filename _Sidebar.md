@@ -9,7 +9,6 @@
 * [Setting up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [How to setup compatibility with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins)
 * [How to setup compatibility with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins)
-* [How to have multiple prefixes/suffixes](https://github.com/NEZNAMY/TAB/wiki/Multiple-Prefixes)
 * [How to use RGB color codes](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
 * More soon, don't worry
 
