@@ -39,6 +39,6 @@ Only supports two types: a yellow number and hearts. Nothing else. Color cannot 
 
 ## Scoreboard  
 * Title is limited to 32 characters on <1.13.  
-* Line length is limited to 30 characters on <1.13.  
+* Line length is limited to 30 characters on <1.13 (64 on lines with static text).  
 * Only displays up to 15 lines.  
 * No, the red numbers on the right really cannot be removed.  
