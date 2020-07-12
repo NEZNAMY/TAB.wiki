@@ -18,7 +18,7 @@ Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#class
 Your primary permission group is not defined in [rank-aliases](https://github.com/NEZNAMY/TAB/wiki/config.yml#rank-aliases).
 
 ## How to add players to %staffonline% placeholder ?
-As mentioned on placeholders page and in default config too, give them tab.staff permission.  
+Give them `tab.staff` permission.  
 
 ## How do i make %online% not count vanished players ?
 Use %canseeonline% instead (vanished admins will still see the real count because they can see themselves obviously, but (other) players won't). Same with %staffonline% -> %canseestaffonline%.  
