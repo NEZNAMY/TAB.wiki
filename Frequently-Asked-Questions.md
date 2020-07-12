@@ -1,5 +1,5 @@
 # Content
-* [How can i made belowname not affect NPCs?]
+* [How can i made belowname not affect NPCs?](#how-can-i-made-belowname-not-affect-npcs)
 * [Why does %rank% say "No Rank"?](#why-does-rank-say-no-rank-)  
 * [Why is player sorting not working?](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)  
 * [How to add players to %staffonline% placeholder?](#how-to-add-players-to-staffonline-placeholder-)  
