@@ -12,7 +12,7 @@
 * [Can i show some text in the variable next to the connection bar in tablist? / Can i change the number's color?](#can-i-show-some-text-in-the-variable-next-to-the-connection-bar-in-tablist---can-i-change-the-numbers-color-)  
 
 ## How can i make belowname not affect NPCs?
-Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname) and configure belowname property for groups using `/tab group <group> belowname <text>`. For everyone use `/tab group _OTHER_ belowname <text>`.  
+Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname) and configure belowname property for groups using `/tab group <group> belowname <text>`. To affect all groups use `/tab group _OTHER_ belowname <text>`.  
 
 ## Why does %rank% say "No Rank" ?
 Your primary permission group is not defined in [rank-aliases](https://github.com/NEZNAMY/TAB/wiki/config.yml#rank-aliases).
