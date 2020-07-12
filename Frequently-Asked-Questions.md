@@ -1,5 +1,5 @@
 # Content
-* [How can i make belowname not affect NPCs?](#how-can-i-make-belowname-not-affect-npcs)
+* [How can i make belowname not affect NPCs but keep it for players?](#how-can-i-make-belowname-not-affect-npcs)
 * [Why does %rank% say "No Rank"?](#why-does-rank-say-no-rank-)  
 * [Why is player sorting not working?](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)  
 * [How to add players to %staffonline% placeholder?](#how-to-add-players-to-staffonline-placeholder-)  
@@ -11,7 +11,7 @@
 * [How can I add more columns?](#how-can-i-add-more-columns-in-tablist-)  
 * [Can i show some text in the variable next to the connection bar in tablist? / Can i change the number's color?](#can-i-show-some-text-in-the-variable-next-to-the-connection-bar-in-tablist---can-i-change-the-numbers-color-)  
 
-## How can i make belowname not affect NPCs?
+## How can i make belowname not affect NPCs but keep it for players?
 Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname) and configure belowname property for groups using `/tab group <group> belowname <text>`. To affect all groups use `/tab group _OTHER_ belowname <text>`.  
 
 ## Why does %rank% say "No Rank" ?
