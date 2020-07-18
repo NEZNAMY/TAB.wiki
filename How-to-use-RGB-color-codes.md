@@ -12,7 +12,7 @@ Supported RGB formats:
 `#RRGGBB`  
 `&#RRGGBB`  
 `{#RRGGBB}`  
-Since 2.8.3 TAB will support `&x&r&r&g&g&b&b` as well.  
+Since 2.8.3 TAB will support `&x&r&r&g&g&b&b` (the one used by nick plugins) as well.  
 
 TAB uses the first by default, but is able to accept the other types as well without leaving any characters (such as `{}`) behind.  
 
