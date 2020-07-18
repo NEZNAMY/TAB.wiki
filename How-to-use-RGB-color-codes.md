@@ -19,7 +19,7 @@ TAB uses the first by default, but is able to accept the other types as well wit
 Don't forget to replace `RRGGBB` with actual hexadecimal numbers, for example `#FFAA00`:  
 This color code has 256 red, 170 green and 0 blue. It is equal to the legacy color `6` (gold/orange).  
 
-You can use a tool like [this one](https://htmlcolorcodes.com/) to find the hex color code that you want. 
+You can use a tool like [this one](https://htmlcolorcodes.com/) to easily find suitable colors. 
 
 ## Invalid code handling
 In case you accidentally use invalid hex color code, the plugin will simply ignore it and keep it in raw format.
