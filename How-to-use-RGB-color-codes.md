@@ -13,9 +13,12 @@ Supported RGB formats:
 `&#RRGGBB`  
 `{#RRGGBB}`  
 Since 2.8.3 TAB will support `&x&r&r&g&g&b&b` as well.  
+
 TAB uses the first by default, but is able to accept the other types as well without leaving any characters (such as `{}`) behind.  
+
 Don't forget to replace `RRGGBB` with actual hexadecimal numbers, for example `#FFAA00`:  
 This color code has 256 red, 170 green and 0 blue. It is equal to the legacy color `6` (gold/orange).  
+
 You can use a tool like [this one](https://htmlcolorcodes.com/) to find the hex color code that you want. 
 
 ## Invalid code handling
