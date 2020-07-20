@@ -11,5 +11,5 @@
 Go to [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) and set [`bukkit-bridge-mode`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#bukkit-bridge-mode) to `true`. Reload the plugin using /tab reload.  
 
 ## Verifying it works
-1. Run `/tab`. You should see a message saying "Bukkit bridge mode activated".
-2. Put some PlaceholderAPI placeholder into header or footer (don't forget to install expansions) and check if it works.
+#1 Run `/tab`. You should see a message saying "Bukkit bridge mode activated".
+#2 Put some PlaceholderAPI placeholder into header or footer (don't forget to install expansions) and check if it works.
