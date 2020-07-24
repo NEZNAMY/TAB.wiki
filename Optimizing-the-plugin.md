@@ -48,6 +48,8 @@ papi-placeholder-cooldowns:
   server:
     "%server_uptime%": 1000
     "%server_tps%": 1000
+  relational:
+    "%rel_factionsuuid_relation_color%": 500
 ```
 This is an example of setting refresh intervals of placeholders. The number is interval in **milliseconds**.  
 **Placeholders are separated into two categories for maximum performance:**  
