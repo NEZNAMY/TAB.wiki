@@ -21,8 +21,8 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab.
 **Description:**  Changes property of a group/player to given value. No value argument will result in that property being deleted.  
 **List of properties:**  
 For tablist: `tabprefix` `customtabname` `tabsuffix`  
-For nametag: `tagprefix` `customtagname`(requires unlimited nametag mode enabled) `tagsuffix`  
-Additional lines when unlimited nametag mode is enabled: `abovename` `belowname`  
+For nametag: `tagprefix` `tagsuffix`  
+Additional lines when unlimited nametag mode is enabled: `abovename` `belowname` `customtagname`  
 **Note:**  `playeruuid` argument requires name of an **online player** to apply given value.  
 **Note 2:** If no value is set, that property will be removed instead.
 
