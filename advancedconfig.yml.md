@@ -41,7 +41,7 @@ Advanced options for advanced users, they are separated to prevent newbies from 
 ## fix-pet-names
 **Data Type:** Boolean  
 **Description:** If enabled, makes tamed animals (cats, dogs..) no longer copy nametag options from their owner. This typically includes getting owner's name tag prefix or name being completely invisible when unlimited nametag mode is enabled.  
-**Note:** Players will need to reconnect to see the change as making it update live would be extremely complicated and not worth doing.
+**Note:** Players will need to reconnect after /tab reload to see the change as making it update live would be extremely complicated and just not worth doing.
 
 ## use-primary-group
 **Data Type:** Boolean  
