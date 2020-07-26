@@ -8,7 +8,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * [Scoreboard](#scoreboard)
 
 ## Name Tags  
-* Prefix/suffix length is limited to 16 characters including color codes on <1.13.  
+* Prefix/suffix length is limited to 16 characters (including color codes) on <1.13.  
 * Name cannot be effectively be changed and plugin doesn't offer it.  
 * Since 1.13 the name can only have one color code. That is either color or magic code (such as &4 or &l), but not both.  
 * Name does not support RGB codes
@@ -39,7 +39,7 @@ Only supports two types: a yellow number and hearts. Nothing else. Color cannot 
 **Bypass**: Get [premium version](https://www.mc-market.org/resources/14009/) and enable [allign-tabsuffix-on-the-right](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml#allign-tabsuffix-on-the-right). Tabsuffix will now display on the right simulating the effect.  
 
 ## Scoreboard  
-* Title is limited to 32 characters on <1.13.  
-* Line length is limited to 26 characters on <1.13 (64 on lines with static text).  
+* Title is limited to 32 characters (including color codes) on <1.13.  
+* Line length is limited to 26 characters (including color codes) on <1.13 (64 on lines with static text).  
 * Only displays up to 15 lines.  
 * No, the red numbers on the right really cannot be removed.  
