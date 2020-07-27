@@ -79,4 +79,7 @@ Placeholders are in two main categories.
 %tab_customtagname_raw%
 %tab_belowname_raw%
 %tab_abovename_raw%
+
+%tab_scoreboard_visible% - "Enabled" if visible, "Disabled" if not
+%tab_bossbar_visible% - "Enabled" if visible, "Disabled" if not
 ```
