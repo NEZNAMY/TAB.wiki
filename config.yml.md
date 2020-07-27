@@ -17,6 +17,7 @@ The main configuration file to modify the main features of the plugin.
 * [enable-collision](#enable-collision)
 * [revert-collision-rule-in-worlds](#revert-collision-rule-in-worlds)
 * [do-not-move-spectators](#do-not-move-spectators)
+* [allow-spectator-bypass-permission](#allow-spectator-bypass-permission)
 * [per-world-settings](#per-world-settings)
 * [placeholders](#placeholders)  
       [afk-yes](#placeholdersafk-yes)  
@@ -52,6 +53,8 @@ List:
 * [debug](#debug)
 * [multi-world-separator](#multi-world-separator)
 * [essentials-nickname-prefix](#essentials-nickname-prefix)
+* [rgb-support](#rgb-support)
+* [auto-command-complete](#auto-command-complete)
 ***
 
 
@@ -119,6 +122,10 @@ List:
 **Data Type:** Boolean  
 **Description:** Prevents **other** players from appearing with spectator effect - moved to the bottom of tablist and having transparent name.  
 **Note:** You will still see yourself as spectator if you go spectator gamemode, but others will not. If you didn't see yourself, you would be unable to move through walls.  
+
+## allow-spectator-bypass-permission
+**Data Type:** Boolean
+**Description:** If enabled, players with `tab.spectatorbypass` permission will see spectators as spectators despite [do-not-move-spectators](#do-not-move-spectators) enabled.  
 
 ## per-world-settings  
 **Data Type:** Map  
@@ -246,3 +253,13 @@ List:
 **Data Type:** String  
 **Default value:** Empty (`essentials-nickname-prefix: ""`)  
 **Description:** Prefix to add to player's name into %essentialsnick% when player is nicked using essentials. Can be set to `~` for example as essentials' default.  
+
+## rgb-support  
+**Data Type:** Boolean  
+**Default value:** `true`  
+**Description:** If disabled, TAB will no longer support RGB color codes and keeps them in raw format.  
+
+## auto-command-complete  
+**Data Type:** Boolean  
+**Default value:** `true`  
+**Description:** If disabled, command complete for `/tab` subcommands will be disabled.  
