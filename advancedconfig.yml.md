@@ -42,7 +42,7 @@ Advanced options for advanced users, they are separated to prevent newbies from 
 **Data Type:** Boolean  
 **Description:** If enabled, makes tamed animals (cats, dogs..) no longer copy nametag options from their owner. This typically includes getting owner's name tag prefix or name being completely invisible when unlimited nametag mode is enabled.  
 **Note:** Players will need to reconnect after /tab reload to see the change as making it update live would be extremely complicated and just not worth doing.  
-**Note 2:** The feature is disabled on 1.16 servers due to a bug [#178](https://github.com/NEZNAMY/TAB/issues/178).  
+**Note 2:** The feature is disabled on 1.16 servers due to a bug [(#178)](https://github.com/NEZNAMY/TAB/issues/178).  
 
 ## use-primary-group
 **Data Type:** Boolean  
