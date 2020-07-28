@@ -16,7 +16,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %memory-used%    - used RAM of server in MB
 %memory-max%     - total RAM of server in MB
 %memory-used-gb% - used RAM of server in GB
-%memory-max-gb%  - used RAM of server in GB
+%memory-max-gb%  - total RAM of server in GB
 %player-version% - version of player, such as "1.14.4"
 %luckperms-prefix% - prefix from LuckPerms
 %luckperms-suffix% - suffix from LuckPerms
