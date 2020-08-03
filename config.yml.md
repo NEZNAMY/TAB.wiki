@@ -256,10 +256,10 @@ List:
 
 ## rgb-support  
 **Data Type:** Boolean  
-**Default value:** `true`  
+**Default value:** `rgb-support: true`  
 **Description:** If disabled, TAB will no longer support RGB color codes and keeps them in raw format.  
 
 ## auto-command-complete  
 **Data Type:** Boolean  
-**Default value:** `true`  
+**Default value:** `auto-command-complete: true`  
 **Description:** If disabled, command complete for `/tab` subcommands will be disabled.  
