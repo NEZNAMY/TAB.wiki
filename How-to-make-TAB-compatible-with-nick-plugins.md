@@ -26,7 +26,7 @@ Groups:
     customtabname: '%essentialsnick%'
     customtagname: '%essentialsnick%'
 ```
-*Note:* `%essentialsnick%` is plugin's internal placeholder that hooks into essentials. For other nick plugins you need their PlaceholderAPI placeholder.  
+**Note:** `%essentialsnick%` is plugin's internal placeholder that hooks into essentials. For other nick plugins you need their PlaceholderAPI placeholder.  
 ## Examples of compatible plugins
 * [Essentials](https://www.spigotmc.org/resources/9089/) (%essentialsnick%) (Free)
 * [EazyNick](https://www.spigotmc.org/resources/51398/) (%eazynick_display_name%) (Free)
