@@ -20,7 +20,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * The format is a **white number + space + text**.  
 * The text is same on all players, therefore cannot be personalized (such as player's faction). Only the number can be per-player.  
 * Color of the number doesn't seem to be configurable.  
-* It also appears on citizens NPCs.  
+* It appears on all entites of player type. **This includes player NPCs.**  
 * Text length is limited to 32 characters on <1.13
 
 **Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and use belowname property instead (run `/tab group _OTHER_ belowname <text>` to apply for all groups).  
