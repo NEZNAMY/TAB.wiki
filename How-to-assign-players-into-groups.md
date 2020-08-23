@@ -21,4 +21,4 @@ None of the above worked or do you simply prefer permission nodes?
 #1 - there's no way to get list of permissions of a player, only checking for a permission. The list will be used for list of permissions to check for.  
 #2 - if a player has permission for more than one group, the list will be used to pick the correct one (the one higher in the list).  
 
-**Don't forget that OP = all permissions!** That's the whole point of OP function. To grant all permissions. In that case, you need to negate permissions in your permission plugin for other groups which are higher than player's wanted group (depending on your permission plugin it can be achieved using `-tab.group.groupname` or setting the permission valu to false).
+**Don't forget that OP = all permissions!** That's the whole point of OP function. To grant all permissions. In that case, you need to negate permissions in your permission plugin for other groups which are higher than player's wanted group (depending on your permission plugin it can be achieved using `-tab.group.groupname` or setting the permission value to false).
