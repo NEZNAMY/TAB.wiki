@@ -12,6 +12,7 @@ Supported RGB formats:
 `#RRGGBB`  
 `&#RRGGBB`  
 `{#RRGGBB}`  
+`#<RRGGBB>`
 `&x&r&r&g&g&b&b`
 
 TAB uses the first by default, but is able to accept the other types as well without leaving any characters (such as `{}`) behind.  
