@@ -37,9 +37,8 @@ TAB has a lot of important placeholders already included. Make sure to use plugi
 
 ## #3 - Placeholder refresh intervals
 **Impact level: High**  
-Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders.  
+Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders. You can find this section on bottom of your config. Interval is in milliseconds.  
 
-This is an example of setting refresh intervals of placeholders. The number is interval in **milliseconds**.  
 **Placeholders are separated into two categories for maximum performance:**  
 
 **#1 - Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, many expansions offer both server and player placeholders.  
