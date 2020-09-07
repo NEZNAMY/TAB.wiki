@@ -27,3 +27,6 @@
 ## Advanced
 * [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
 * [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
+
+## Behind the scenes
+* [1.8 vs 1.9 bossbar](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-1.8-vs-1.9-bossbar)
