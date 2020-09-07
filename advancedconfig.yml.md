@@ -10,7 +10,6 @@ Advanced options for advanced users, they are separated to prevent newbies from 
 * [fix-pet-names](#fix-pet-names)
 * [use-primary-group](#use-primary-group)
 * [primary-group-finding-list](#primary-group-finding-list)
-* [bukkit-bridge-mode](#bukkit-bridge-mode)
 * [assign-groups-by-permissions](#assign-groups-by-permissions)
 
 ## per-world-playerlist  
@@ -51,10 +50,6 @@ Advanced options for advanced users, they are separated to prevent newbies from 
 ## primary-group-finding-list
 **Data Type:** ArrayList  
 **Description:** If [`use-primary-group`](#use-primary-group) is disabled, this list is used to find primary group of players based on the order groups are put into it.
-
-## bukkit-bridge-mode
-**Data Type:** Boolean  
-**Description:** Disables all features and turns the entire plugin into a plugin messaging bridge to extend features when the plugin is installed on bungeecord. Currently only has 1 feature: PlaceholderAPI support on bungee.   
 
 ## assign-groups-by-permissions
 **Data Type:** Boolean  
