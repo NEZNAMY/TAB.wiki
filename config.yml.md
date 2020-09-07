@@ -47,7 +47,7 @@ These are not in config by default to not confuse people, they are only used by 
 List:
 * [ntx-space](#ntx-space)
 * [invisible-nametags](#invisible-nametags)
-* [safe-team-register](#safe-team-register)
+* [unregister-before-register](#unregister-before-register)
 * [remove-ghost-players](#remove-ghost-players)
 * [unlimited-nametag-prefix-suffix-mode.always-visible](#unlimited-nametag-prefix-suffix-modealways-visible)
 * [debug](#debug)
@@ -222,10 +222,10 @@ List:
 **Description:** When enabled, everyone will have invisible nametag all the time.  
 **Note:** Doesn't work if the Unlimited Nametag Mode is enabled, disable it if you want to use this option. It wouldn't change anything ingame anyways  
 
-## safe-team-register  
+## unregister-before-register  
 **Data Type:** Boolean  
-**Default value:** `safe-team-register: true`  
-**Description:** Send unregister team packet before sending register packet to avoid the critical bungeecord bug kicking all players. Despite performing this action the kick sometimes happens anyway, which proves it must be a bug. This action causes errors in client (visible when enabling client console) as it's trying to unregister non-existing teams. Disabling it will result in no more client errors, but massive kicking from bungeecord if plugin is installed on bukkit.  
+**Default value:** `unregister-before-register: true`  
+**Description:** Send unregister team packet before sending register packet to avoid the critical bungeecord bug kicking all players. Despite performing this action the kick sometimes happens anyway, which proves it must be a bug. This action causes errors in client (visible when enabling client console) as it's trying to unregister non-existing teams. Disabling it will result in no more client errors, but a high chance for massive kicking from bungeecord if plugin is installed on bukkit.  
 
 ## remove-ghost-players  
 **Data Type:** Boolean  
