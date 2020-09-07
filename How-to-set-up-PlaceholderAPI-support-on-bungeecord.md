@@ -1,17 +1,6 @@
-# Content
-* [Introduction](#introduction)
-* [Setting up support](#setting-up-support)
-* [Verifying it works](#verifying-it-works)
-
-## Introduction
-Installed the plugin on bungeecord but realized PlaceholderAPI doesn't support bungeecord ? We offer a solution.
+**Installed the plugin on bungeecord but realized PlaceholderAPI doesn't support bungeecord ? We offer a solution.**
 
 ## Setting up support
-1. Install TAB on bungeecord and **all of your bukkit servers**.
+1. Install TAB on bungeecord.
 2. Install PlaceholderAPI on all bukkit servers.
-3. For every bukkit server:  
-Go to [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml) and set [`bukkit-bridge-mode`](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml#bukkit-bridge-mode) to `true`. Reload the plugin using /tab reload.  
-
-## Verifying it works
-#1 Run `/tab`. You should see a message saying "Bukkit bridge mode activated".  
-#2 Put some PlaceholderAPI placeholder into header or footer (don't forget to install expansions) and check if it works.
+3. Install TAB-BukkitBridge (provided in download) on all bukkit servers.
