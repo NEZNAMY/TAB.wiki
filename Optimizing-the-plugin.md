@@ -4,7 +4,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 # Content
 * [#1 - Static text instead of placeholders](#1---static-text-instead-of-placeholders)  
 * [#2 - Using internal placeholders instead of PlaceholderAPI's](#2---using-internal-placeholders-instead-of-placeholderapis)
-* [#3 - Placeholder refresh cooldowns](#3---placeholder-refresh-cooldowns)
+* [#3 - Placeholder refresh intervals](#3---placeholderapi-refresh-intervals)
 * [#4 - Remove strings](#4---remove-strings)
 * [#5 - Don't use RGB](#5---dont-use-rgb)
 
@@ -35,22 +35,10 @@ Text such as header has set placeholders, which don't change randomly. Because o
 
 TAB has a lot of important placeholders already included. Make sure to use plugin's internal ones if possible for maximum performance. For example if you are using `%vault_prefix%`, replace it with plugin's `%vault-prefix%`. All plugin's placeholders can be found at [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page.
 
-## #3 - Placeholder refresh cooldowns
+## #3 - Placeholder refresh intervals
 **Impact level: High**  
-Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by adding a refresh cooldown to placeholders.  
+Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders.  
 
-To begin, add this section to your config.yml:
-```
-papi-placeholder-cooldowns:
-  player:
-    "%player_health%": 200
-    "%player_ping%": 1000
-  server:
-    "%server_uptime%": 1000
-    "%server_tps%": 1000
-  relational:
-    "%rel_factionsuuid_relation_color%": 500
-```
 This is an example of setting refresh intervals of placeholders. The number is interval in **milliseconds**.  
 **Placeholders are separated into two categories for maximum performance:**  
 
@@ -58,13 +46,7 @@ This is an example of setting refresh intervals of placeholders. The number is i
 Placeholders put into this category will use `<amount of online players>` times less CPU than if put into `player` category.  
 
 **#2 - Player placeholders**: Placeholder that return different output for players, for example %vault_prefix% - every player can have a different prefix.  
-When using a placeholder you should know whether it's server or player placeholder.  
-
-**If marked incorrectly:**  
-**Putting a server placeholder into player placeholders** will result in the optimization not being as efficient as it can be (placeholder will be refreshed for every online player instead of only once).  
-**Putting a player placeholder into server placeholders** will result in 2 main possibilites: 
-- The placeholder not working at all and showing empty value / raw placeholder
-- The placeholder throwing an error  
+When using a placeholder you should know whether it's server or player placeholder. If you don't, put it to `player` category.  
 
 **Warning!** Some placeholders return the same for all values and could be put into `server` category, however they contain a pointless null check for player argument which will prevent them from working. In that case you will need to put them into `player` category. Contacting expansion's author about this is recommended.
 
