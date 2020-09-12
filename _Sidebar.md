@@ -30,3 +30,4 @@
 
 ## Behind the scenes
 * [1.8 vs 1.9 bossbar](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-1.8-vs-1.9-bossbar)
+* [Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)
