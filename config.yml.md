@@ -61,7 +61,7 @@ List:
 ## change-nametag-prefix-suffix
 **Data Type:** Boolean  
 **Description:** When enabled, will manage the prefix and suffix of players above their heads (nametag).  
-**Note 1:** Nametags also handle player sorting. Disabling this option disables sorting as well. If you want sorting but no prefixes in nametag, keep the feature enabled but don't configure any tagprefix/tagsuffix. If you want to let another plugin apply nametag prefix/suffix, sorting needs to be configured in that plugin instead.  
+**Note 1:** Nametags also handle player sorting. Disabling this option disables sorting as well. More info at [Behind the scenes: Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color).  
 **Note 2:** If [change-tablist-prefix-suffix](#change-tablist-prefix-suffix) is disabled, this feature will display prefixes in tablist as well (mojang coded the feature this way). This fact is used on <1.8 as tablist names there are limited to 16 characters total including name, but using this feature will allow up to 48.
 
 ## change-tablist-prefix-suffix
@@ -90,7 +90,7 @@ List:
 ## group-sorting-priority-list
 **Data Type:** ArrayList  
 **Description:** The order of players in tablist based on their permission group. First group in the list is highest in tablist, last group lowest. The list is NOT case sensitive.  
-**Note:** Requires [`change-nametag-prefix-suffix`](#change-nametag-prefix-suffix) enabled.  
+**Note:** Requires [`change-nametag-prefix-suffix`](#change-nametag-prefix-suffix) enabled. Explained at [Behind the scenes: Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)  
 
 ## classic-vanilla-belowname
 **Data Type:** Map  
