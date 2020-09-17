@@ -3,4 +3,4 @@
 ## Setting up support
 1. Install TAB on bungeecord.
 2. Install PlaceholderAPI on all bukkit servers.
-3. Install TAB-BukkitBridge (provided in download) on all bukkit servers.
+3. Install [TAB-BukkitBridge](https://www.spigotmc.org/resources/83966/) on all bukkit servers.
