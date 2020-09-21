@@ -33,7 +33,7 @@ The main configuration file to modify the main features of the plugin.
 * [unlimited-nametag-prefix-suffix-mode](#unlimited-nametag-prefix-suffix-mode)  
       [enabled](#unlimited-nametag-prefix-suffix-modeenabled)  
       [modify-npc-names](#unlimited-nametag-prefix-suffix-modemodify-npc-names)  
-      [use-marker-tag-for-1-8-x-clients](#unlimited-nametag-prefix-suffix-modeuse-marker-tag-for-1-8-x-clients)
+      [use-marker-tag-for-1-8-x-clients](#unlimited-nametag-prefix-suffix-modeuse-marker-tag-for-1-8-x-clients)
 
 **BungeeCord only:**
 * [global-playerlist](#global-playerlist)  
