@@ -33,6 +33,7 @@ The main configuration file to modify the main features of the plugin.
 * [unlimited-nametag-prefix-suffix-mode](#unlimited-nametag-prefix-suffix-mode)  
       [enabled](#unlimited-nametag-prefix-suffix-modeenabled)  
       [modify-npc-names](#unlimited-nametag-prefix-suffix-modemodify-npc-names)  
+      [use-marker-tag-for-1-8-x-clients](#unlimited-nametag-prefix-suffix-modeuse-marker-tag-for-1-8-x-clients)
 
 **BungeeCord only:**
 * [global-playerlist](#global-playerlist)  
@@ -184,7 +185,11 @@ List:
 **Data Type:** Boolean  
 **Description:** Since the feature makes nametags invisible and puts armor stands there instead, this could conflict with NPC plugins when creating NPCs with names of online players. Because nametag properties are bound to player names and not entity id/uuid, the invisibility flag also affects those NPCs. As a result, NPCs with names of online players will have no name. This option performs invisible name change to NPCs to make the names different and not be affected by the feature. However, this also prevents the NPC plugin from modifying NPC's prefix/suffix/visibility rule of all NPCs.  
 `true`: NPCs of online players showing name, but NPCs cannot have any prefix/suffix/nametag visibility set by the NPC plugin.  
-`false`: NPCs of online players having invisible name.
+`false`: NPCs of online players having invisible name.  
+
+## unlimited-nametag-prefix-suffix-mode.use-marker-tag-for-1-8-x-clients  
+**Data Type:** Boolean  
+**Description:** Using a feature introduced in 1.8.1 making armor stand hitbox zero so no hit redirection is required. This will obviously not work on 1.8.0 clients who will see lines 2 blocks higher than they should be. This is automatically enabled for 1.9+ clients.
 
 # BungeeCord only options
 
