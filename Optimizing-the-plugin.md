@@ -4,7 +4,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 # Content
 * [#1 - Static text instead of placeholders](#1---static-text-instead-of-placeholders)  
 * [#2 - Using internal placeholders instead of PlaceholderAPI's](#2---using-internal-placeholders-instead-of-placeholderapis)
-* [#3 - Placeholder refresh intervals](#3---placeholderapi-refresh-intervals)
+* [#3 - Placeholder refresh intervals](#3---placeholder-refresh-intervals)
 * [#4 - Remove strings](#4---remove-strings)
 * [#5 - Don't use RGB](#5---dont-use-rgb)
 
