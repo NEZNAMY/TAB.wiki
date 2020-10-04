@@ -3,7 +3,7 @@
 * [Usage](#usage)
 * [Invalid code handling](#invalid-code-handling)
 * [Compatibility with old clients](#compatibility-with-old-clients)
-* [Disabling support]()
+* [Disabling support](#disabling-support)
 
 ## Introduction
 As of 1.16 mojang introduced RGB color support. This allows us to use 256^3 different colors instead of the original 16 ones.  
