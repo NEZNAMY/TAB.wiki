@@ -57,4 +57,4 @@ Remove those which you do not use. For empty list use `  remove-strings: []`.
 ## #5 - Don't use RGB
 **Impact level: Very High**  
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time.  
-**Comparison example:** When testing this in header/footer, RGB presence caused the feature to use **5x** more CPU than without RGB colors (0.7% vs 3.5% with 10 online players and many super fast animations).  
+**Comparison example:** When testing this in header/footer, RGB presence caused the feature to use **5x** more CPU than without RGB colors (0.7% vs 3.5% with 10 online players and many fast animations).  
