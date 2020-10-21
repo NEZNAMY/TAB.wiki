@@ -52,7 +52,7 @@ When using a placeholder you should know whether it's server or player placehold
 ## #4 - Remove strings
 **Impact level: Low**  
 The config.yml option [remove-strings](https://github.com/NEZNAMY/TAB/wiki/config.yml#placeholdersremove-strings). Every value is an additional check.  
-Remove those which you do not use. For empty list use `[]`.  
+Remove those which you do not use. For empty list use `  remove-strings: []`.  
 
 ## #5 - Don't use RGB
 **Impact level: Very High**  
