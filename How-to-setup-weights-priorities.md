@@ -13,5 +13,5 @@ If you're using PEX as permissions plugin, you have to use the command `/pex gro
 In this case, compared to LuckPerms, the more important the group is, the lower the number must be.
 ## Other plugins
 If you aren't using LuckPerms or PermissionsEx, you'll have to dig in the plugin's wiki to find how to change them.
-And if your permissions plugin doesn't support it, don't worry, you can still change the way the group will be taken within TAB ! Check this [other guide](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups#method-2-choosing-from-group-list). 
+And if your permissions plugin doesn't support it, don't worry, you can still change the way the group will be taken within TAB ! Check this [other guide](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups#method-2-choosing-from-group-list).  
 **Note:** It will only work in TAB, not in any other plugin.
