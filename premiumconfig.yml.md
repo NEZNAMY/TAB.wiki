@@ -24,7 +24,7 @@ Additional configuration file you get when using [premium version of the plugin]
 * [scoreboard-off](#scoreboard-off)  
 * [placeholder-output-replacements](#placeholder-output-replacements)  
       [`<placeholder in quotes>`](#placeholder-output-replacementsplaceholder-in-quotes)  
-* [allign-tabsuffix-on-the-right](#allign-tabsuffix-on-the-right)  
+* [align-tabsuffix-on-the-right](#align-tabsuffix-on-the-right)  
 
 ## sorting-type
 **Data Type: Enum Constant**  
@@ -157,6 +157,6 @@ placeholder-output-replacements:
     "0-10": "I'm a number between 0 and 10 (included) I'm: %value%"
     "else": "I'm not empty and not equal to hello =) I am: %value%"
 ```
-## allign-tabsuffix-on-the-right  
+## align-tabsuffix-on-the-right  
 **Data Type:** Boolean  
-**Description:** If enabled, makes tabsuffix aligned on the right by adding pixel-perfect spaces to make it look like [tablist-objective](https://github.com/NEZNAMY/TAB/wiki/config.yml#tablist-objective) supports any text. You better disable that feature now or it may look strange. If you still want some suffix but not aligned, put it into `customtabname` (don't forget to keep some %nick% placeholder so you don't delete player names).  
+**Description:** If enabled, makes tabsuffix aligned on the right by adding pixel-perfect spaces to make it look like [yellow-number-in-tablist](https://github.com/NEZNAMY/TAB/wiki/config.yml#yellow-number-in-tablist), but supports any text. You can now disable the original feature. If you still want some suffix but not aligned, put it into `customtabname` (don't forget to keep some %nick% placeholder so you don't delete player names).  
