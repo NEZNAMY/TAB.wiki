@@ -1,20 +1,6 @@
-# Content
-* [Bukkit](#bukkit)
-* [BungeeCord (Bungee side)](#bungeecord-bungee-side)
-* [BungeeCord (Bukkit side)](#bungeecord-bukkit-side)
-
 ## Bukkit  
-Put the plugin into your plugins folder and restart/reload the server. You can also run `/plugman load tab` to load the plugin while server is running.  
+Installation on bukkit is as simple as it can be. Just put the plugin into plugins folder and restart the server. You can also run `/plugman load tab` to load the plugin while server is running.  
 
-## BungeeCord (Bungee side)  
-Put the plugin into your plugins folder and restart the server.  
-Advantages compared to installing on bukkit side:  
-* Global configuration files - easier to manage and change.  
-* Global playerlist option  
-
-**Optional**: For PlaceholderAPI support on proxy check [How to set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
-
-## BungeeCord (Bukkit side)  
-Install the plugin on all bukkit servers.  
-Advantages compared to installing on bungee side:  
-* More features
+## BungeeCord / Velocity
+Put the plugin into plugins folder of the proxy server and restart it.  
+**Recommended**: Install [TAB-BukkitBridge](https://www.spigotmc.org/resources/83966/) into all of your backend servers for PlaceholderAPI support and more.  
