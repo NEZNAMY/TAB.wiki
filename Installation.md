@@ -7,8 +7,8 @@ Put the plugin into plugins folder of the proxy server and restart it.
 
 Advanatages compared to installing on all bukkit servers instead:  
 * Global playerlist option  
- 
- 
+  
+  
 Disadvanatages compared to installing on all bukkit servers instead:  
 * No per world playerlist  
 * No unlimited nametag mode  
