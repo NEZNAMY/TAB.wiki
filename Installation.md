@@ -3,4 +3,4 @@ Installation on bukkit is as simple as it can be. Just put the plugin into plugi
 
 # BungeeCord / Velocity
 Put the plugin into plugins folder of the proxy server and restart it.  
-**Recommended**: Install [TAB-BukkitBridge](https://www.spigotmc.org/resources/83966/) into all of your backend servers for PlaceholderAPI support and more.  
+**Recommended**: Install [TAB-BukkitBridge](https://www.spigotmc.org/resources/83966/) on your bukkit servers for PlaceholderAPI support and more.  
