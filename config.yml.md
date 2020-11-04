@@ -200,7 +200,7 @@ List:
 
 ## sort-players-by-permissions
 **Data Type:** Boolean  
-**Description:** If enabled, players will be sorted by permissions. Order is taken from config.yml option [`group-sorting-priority-list`](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list) and permission node is `tab.sort.<group>`  
+**Description:** If enabled, players will be sorted by permissions. Order is taken from [`group-sorting-priority-list`](#group-sorting-priority-list) and permission node is `tab.sort.<group>`  
 **Note:** OP = all permissions, make sure you negate permissions to OP users.
 
 ## fix-pet-names
