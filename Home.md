@@ -23,7 +23,6 @@
 * [Player sorting doesn't work](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)
 
 ## Documentation
-* [advancedconfig.yml](https://github.com/NEZNAMY/TAB/wiki/advancedconfig.yml)  
 * [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
 * [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml)  
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
