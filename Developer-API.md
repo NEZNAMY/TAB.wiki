@@ -1,122 +1,40 @@
-Due to several requests, API was added into the plugin. To use it, import `me.neznamy.tab.api.TABAPI` class.  
-This will unlock you several static methods.
+TODO
 
-# Content
-* [boolean **isUnlimitedNameTagModeEnabled**()](#boolean-isunlimitednametagmodeenabled)  
-* [void **enableUnlimitedNameTagModePermanently**()](#void-enableunlimitednametagmodepermanently)  
-* [void **setValueTemporarily**(UUID player, EnumProperty type, String value)](#void-setvaluetemporarilyuuid-player-enumproperty-type-string-value)  
-* [void **setValuePermanently**(UUID player, EnumProperty type, String value)](#void-setvaluepermanentlyuuid-player-enumproperty-type-string-value)  
-* [String **getTemporaryValue**(UUID player, EnumProperty type)](#string-gettemporaryvalueuuid-player-enumproperty-type)  
-* [boolean **hasTemporaryValue**(UUID player, EnumProperty type)](#boolean-hastemporaryvalueuuid-player-enumproperty-type)  
-* [boolean **void removeTemporaryValue**(UUID player, EnumProperty type)](#boolean-void-removetemporaryvalueuuid-player-enumproperty-type)
-* [String **getOriginalValue**(UUID player, EnumProperty type)](#string-getoriginalvalueuuid-player-enumproperty-type)
-* [void **hideNametag**(UUID player)](#void-hidenametaguuid-player)
-* [void **showNametag**(UUID player)](#void-shownametaguuid-player)
-* [void **hasHiddenNametag**(UUID player)](#void-hashiddennametaguuid-player)
-* [void **registerPlayerPlaceholder**(PlayerPlaceholder placeholder)](#void-registerplayerplaceholderplayerplaceholder-placeholder)
-* [void **registerServerPlaceholder**(ServerPlaceholder placeholder)](#void-registerserverplaceholderserverplaceholder-placeholder)
-* [void **registerServerConstant**(ServerConstant constant)](#void-registerserverconstantserverconstant-constant)
+# Maven repository
 
-
-## boolean isUnlimitedNameTagModeEnabled()  
-**Since:** 2.4.12  
-**Description:** Returns true if unlimited nametag mode is enabled, false if disabled.  
-
-## void enableUnlimitedNameTagModePermanently()  
-**Since:** 2.4.12  
-**Description:** Enables unlimited nametag mode permanently (also saves into config) and reloads the plugin.  
-**Throws:** **IllegalStateException** if called on BungeeCord/Velocity  
-
-## void setValueTemporarily(UUID player, EnumProperty type, String value)  
-**Since:** 2.5.3  
-**Description:** Changes player's property temporarily to requested value (until server restart, reload or /tab reload)  
-**Param** `player`: UUID of player to modify  
-**Param** `type`: type of property to change  
-**Param** `value`: the value to be used  
-
-## void setValuePermanently(UUID player, EnumProperty type, String value)
-**Since:** 2.5.3  
-**Description:** Changes player's property permanently to requested value (also saved into config)  
-**Param** `player`: UUID of player to modify  
-**Param** `type`: type of property to change  
-**Param** `value`: the value to be used  
-
-## String getTemporaryValue(UUID player, EnumProperty type)
-**Since:** 2.5.3  
-**Description:** Returns temporary value of player's property or null if no temporary (API) value is set  
-**Param** `player`: UUID of player  
-**Param** `type`: type of property  
-
-## boolean hasTemporaryValue(UUID player, EnumProperty type)
-**Since:** 2.5.3  
-**Description:** Returns whether player has temporary value of requested type or not  
-**Param** `player`: UUID of player  
-**Param** `type`: type of property  
-
-## boolean void removeTemporaryValue(UUID player, EnumProperty type)
-**Since:** 2.5.3  
-**Description:** Removes temporary value from player if set  
-**Param** `player`: UUID of player  
-**Param** `type`: type of property to remove  
-
-## String getOriginalValue(UUID player, EnumProperty type)
-**Since:** 2.5.3  
-**Description:** Returns original value of property of player (set by the plugin, not API)  
-**Param** `player`: UUID of player  
-**Param** `type`: type of property  
-
-## void hideNametag(UUID player)
-**Since:** 2.4.12  
-**Description:** Makes player's nametag invisible to all players  
-**Param** `player`: UUID of player  
-
-## void showNametag(UUID player)
-**Since:** 2.4.12  
-**Description:** Makes player's nametag visible again  
-**Param** `player`: UUID of player  
-
-## void hasHiddenNametag(UUID player)
-**Since:** 2.4.12  
-**Description:** Return whether player has hidden nametag using the API or not  
-**Param** `player`: UUID of player  
-
-## void registerPlayerPlaceholder(PlayerPlaceholder placeholder)
-**Since:** 2.6.5  
-**Description:** Registers a player placeholder (placeholder with player-specific output)  
-**Param** `placeholder`: Placeholder handler  
-**Example**:
 ```
-//the 1000 is refresh cooldown in milliseconds
-TABAPI.registerPlayerPlaceholder(new PlayerPlaceholder("%myPlaceholder%", 1000) {
-	public String get(ITabPlayer p) {
-		return "Hello " + p.getName();
-	}
-});
-```
+<repositories>
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+</repositories>
 
-## void registerServerPlaceholder(ServerPlaceholder placeholder)
-**Since:** 2.6.5  
-**Description:** Registers a server placeholder (placeholder with same output for all players)  
-**Param** `placeholder`: Placeholder handler  
-**Example**:
-```
-//the 1000 is refresh cooldown in milliseconds
-TABAPI.registerServerPlaceholder(new ServerPlaceholder("%myPlaceholder%", 1000) {
-	public String get() {
-		return "Hello";
-	}
-});
-```
+<dependencies>
+  <!-- TAB -->
+  <dependency>
+    <groupId>com.github.NEZNAMY</groupId>
+    <artifactId>TAB-API</artifactId>
+    <version>2.8.8</version>
+  </dependency>
+</dependencies>
+ ```
 
-## void registerServerConstant(ServerConstant constant)
-**Since:** 2.7.0  
-**Description:** Registers a server constant (constant with same output for all players)  
-**Param** `constant`: Constant handler  
-**Example**:
-```
-TABAPI.registerServerConstant(new ServerConstant("%myConstant%") {
-	public String get() {
-		return "Hello";
-	}
-});
-```
+# TABAPI
+To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several basic methods:  
+`getPlayer(UUID id)` - returns player based on uuid  
+`getPlayer(String name)` - returns players based on exact name  
+
+# Manipulating scoreboard
+Forcing a scoreboard to player will automatically disable automatic scoreboard assignment so it doesn't overwrite your scoreboard until you unregister it.  
+
+**Sending a scoreboard defined in premiumconfig.yml**  
+Get an instance of TabPlayer from TABAPI class and use `TabPlayer#showScoreboard(String name)` where `name` is name of the scoreboard defined in premiumconfig.yml  
+
+**Sending a custom scoreboard**  
+First, create a scoreboard using `TABAPI.createScoreboard(String name, String title, List<String> lines)`.  
+`name` is name of scoreboard (can be anything you want), this will allow you to use that scoreboard in premiumconfig.yml despite it not being defined directly. If you don't want to do it, just put any name.  
+`title` and `lines` support placeholders that update automatically by the plugin, so you don't need to do anything to refresh it.
+
+**Removing custom scoreboard**  
+Call `TabPlayer#removeCustomScoreboard()`  
