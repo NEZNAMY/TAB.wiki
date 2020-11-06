@@ -45,7 +45,7 @@ To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several 
 `void sendCustomPacket(UniversalPacketPlayOut packet)` - sends the player a packet defined in `me.neznamy.tab.shared.packets`  
 `void sendPacket(Object packet)` - sends the player a platform-specific packet  
 `void sendMessage(String message, boolean translateColors)` - sends a message to the player  
-`String getGroup()` - returns primary permission group chosen based on [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
+`String getGroup()` - returns primary permission group chosen based on [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
 `Property getProperty(String name)` - returns an instance of `me.neznamy.tab.shared.Property` with specified name or null if not defined  
 
 
