@@ -2,6 +2,7 @@
 * All API classes can be found in [api package](https://github.com/NEZNAMY/TAB/tree/master/src/main/java/me/neznamy/tab/api)  
 * [Maven repository](#maven-repository)  
 * [TABAPI](#TABAPI)  
+* [Events](#Events)
 
 # Maven repository
 
@@ -79,3 +80,10 @@ First, create a scoreboard using `TABAPI.createScoreboard(String name, String ti
 
 **Removing custom scoreboard**  
 Call `TabPlayer#removeCustomScoreboard()`  
+
+# Events
+Plugin only has 1 event, which is different for every platform:
+`BukkitTABLoadEvent`  
+`BungeeTABLoadEvent`  
+`VelocityTABLoadEvent`  
+It is called once the plugin fully loads. This includes server startup, reload, plugman reload and /tab reload.
