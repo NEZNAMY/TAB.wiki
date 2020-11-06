@@ -24,7 +24,7 @@
  ```
 
 # TABAPI
-To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several static methods:  
+**To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several static methods:**  
 `getPlayer(UUID id)` - returns player based on uuid  
 `getPlayer(String name)` - returns players based on exact name  
 `boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
