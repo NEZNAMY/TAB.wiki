@@ -25,6 +25,7 @@
 
 # TABAPI
 **To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several static methods:**  
+
 `TabPlayer getPlayer(UUID id)` - returns player based on uuid  
 `TabPlayer getPlayer(String name)` - returns players based on exact name  
 `boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
