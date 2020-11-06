@@ -1,3 +1,8 @@
+# Content
+* All API classes can be found in [api package](https://github.com/NEZNAMY/TAB/tree/master/src/main/java/me/neznamy/tab/api)  
+* [Maven repository](#maven-repository)  
+* [TABAPI](#TABAPI)  
+
 # Maven repository
 
 ```
@@ -19,9 +24,20 @@
  ```
 
 # TABAPI
-To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several basic methods:  
+To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several static methods:  
 `getPlayer(UUID id)` - returns player based on uuid  
 `getPlayer(String name)` - returns players based on exact name  
+`boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
+`void enableUnlimitedNameTagModePermanently()` - enabled the feature if it's disabled (bukkit only)  
+`void registerServerPlaceholder(ServerPlaceholder placeholder)` - registers a custom server placeholder (output same for all players)  
+`void registerPlayerPlaceholder(PlayerPlaceholder placeholder)` - registers a custom player placeholder (output may be different for each player)  
+`void registerRelationalPlaceholder(RelationalPlaceholder placeholder)` - registers a custom relational placeholder  
+`Scoreboard createScoreboard(String name, String title, List<String> lines)` - created a custom scoreboard with specified parameters  
+`void registerAFKProvider(AFKProvider afk)` - registers a custom provider for %afk% placeholder  
+`void registerPermissionPlugin(PermissionPlugin permission)` - registers a custom permission plugin interface  
+`BossBar createBossBar(String name, String title, float progress, BarColor color, BarStyle style)` - creates a bossbar with specified parameters  
+`BossBar createBossBar(String name, String title, String progress, String color, String style)` - creates a bossbar with specified parameters that can contain placeholders  
+
 
 # Useful TabPlayer methods  
 `void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
