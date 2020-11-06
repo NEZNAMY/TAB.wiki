@@ -1,5 +1,3 @@
-TODO
-
 # Maven repository
 
 ```
@@ -24,6 +22,32 @@ TODO
 To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several basic methods:  
 `getPlayer(UUID id)` - returns player based on uuid  
 `getPlayer(String name)` - returns players based on exact name  
+
+# Useful TabPlayer methods  
+`void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
+`void setValuePermanently(EnumProperty type, String value)` - permanently (saves into config) changes property value of player  
+`String getTemporaryValue(EnumProperty type)` - returns temporary value set using API or null if none is set  
+`boolean hasTemporaryValue(EnumProperty type)` - returns true if temporary value is assigned, false if not  
+`void removeTemporaryValue(EnumProperty type)` - removes temporary value if any is set  
+`String getOriginalValue(EnumProperty type)` - returns original value configured in config.yml, useful if you want to add something to it but keep original value  
+`void hideNametag()` - makes player's nametag invisible to everyone  
+`void showNametag()` - reverts the API call from above  
+`void hideNametag(UUID viewer)` - makes player's nametag invisible for that specific viewer  
+`void showNametag(UUID viewer)` - reverts the API call from above  
+`boolean hasHiddenNametag()` - returns true if nametag was hidden using API, false if not  
+
+**Other notable methods**  
+`String getName()` - returns player's name  
+`UUID getUniqueId()` - returns player's UUID  
+`ProtocolVersion getVersion()` - returns player's protocol version  
+`Object getPlayer()` - returns platform-specific player object, casting is required  
+`boolean hasPermission(String permission)` - calls platform-specific API method and returns the result  
+`void sendCustomPacket(UniversalPacketPlayOut packet)` - sends the player a packet defined in `me.neznamy.tab.shared.packets`  
+`void sendPacket(Object packet)` - sends the player a platform-specific packet  
+`void sendMessage(String message, boolean translateColors)` - sends a message to the player  
+`String getGroup()` - returns primary permission group chosen based on [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
+`Property getProperty(String name)` - returns an instance of `me.neznamy.tab.shared.Property` with specified name or null if not defined  
+
 
 # Manipulating scoreboard
 Forcing a scoreboard to player will automatically disable automatic scoreboard assignment so it doesn't overwrite your scoreboard until you unregister it.  
