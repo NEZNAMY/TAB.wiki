@@ -82,7 +82,7 @@ First, create a scoreboard using `TABAPI.createScoreboard(String name, String ti
 Call `TabPlayer#removeCustomScoreboard()`  
 
 # Events
-Plugin only has 1 event, which is different for every platform:
+Plugin only has 1 event, which is different for every platform:  
 `BukkitTABLoadEvent`  
 `BungeeTABLoadEvent`  
 `VelocityTABLoadEvent`  
