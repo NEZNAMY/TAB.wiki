@@ -24,7 +24,7 @@ Give them `tab.staff` permission.
 Use %canseeonline% instead (vanished admins will still see the real count because they can see themselves obviously, but (other) players won't). Same with %staffonline% -> %canseestaffonline%.  
 
 ## How do i disable ping in tablist ?
-yellow-number-in-tablist: ''  
+`yellow-number-in-tablist: ''`  
 
 ## So, i enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why ?
 This thing shows nametags completely differently than vanilla. As a result, hacked clients that allow you to see your own nametag will not work for this. To see the result, you need another person to look at you. You can also use /tab ntpreview to temporarily display the text for yourself (the command is a toggle).  
