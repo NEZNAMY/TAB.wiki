@@ -5,11 +5,11 @@ Installation on bukkit is as simple as it can be. Just put the plugin into plugi
 Put the plugin into plugins folder of the proxy server and restart it.  
 **Recommended**: Install [TAB-BukkitBridge](https://www.spigotmc.org/resources/83966/) on your bukkit servers for PlaceholderAPI support and more.  
 
-Advanatages compared to installing on all bukkit servers instead:  
+Advantages compared to installing on all bukkit servers instead:  
 * Global playerlist option  
 * Ability to use RGB codes for 1.16 clients even if backend servers are <1.16  
   
     
-Disadvanatages compared to installing on all bukkit servers instead:  
+Disadvantages compared to installing on all bukkit servers instead:  
 * No per world playerlist  
 * No unlimited nametag mode  
