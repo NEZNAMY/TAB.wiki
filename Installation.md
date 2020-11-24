@@ -7,6 +7,7 @@ Put the plugin into plugins folder of the proxy server and restart it.
 
 Advanatages compared to installing on all bukkit servers instead:  
 * Global playerlist option  
+* Ability to use RGB codes for 1.16 clients even if backend servers are <1.16  
   
     
 Disadvanatages compared to installing on all bukkit servers instead:  
