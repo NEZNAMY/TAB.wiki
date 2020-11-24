@@ -8,6 +8,7 @@ Put the plugin into plugins folder of the proxy server and restart it.
 Advantages compared to installing on all bukkit servers instead:  
 * Global playerlist option  
 * Ability to use RGB codes for 1.16 clients even if backend servers are <1.16  
+* Avoid bungeecord bug kicking all players with message "Team already exists in this scoreboard"  
   
     
 Disadvantages compared to installing on all bukkit servers instead:  
