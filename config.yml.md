@@ -106,7 +106,7 @@ List:
 ## classic-vanilla-belowname
 **Data Type:** Map  
 **Description:** Scoreboard belowname display function. The format is "white number + space + any text". The number offers player placeholders, text doesn't (only animations).  
-**Note:** When [Unlimited nametag mode](#unlimited-nametag-prefix-suffix-mode) is enabled, this feature is not visible as it is also affected by nametag visibility rule.  
+**Note:** When [Unlimited nametag mode](#unlimited-nametag-prefix-suffix-mode) is enabled, this feature is not visible as it is also affected by nametag visibility rule. To make it visible again run `/tab group _OTHER_ belowname %health% Health`.  
 
 ## classic-vanilla-belowname.enabled  
 **Data Type:** Boolean  
