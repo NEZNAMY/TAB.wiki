@@ -18,7 +18,7 @@
 * Per world playerlist
 * [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
 * Scoreboard (**premium only**)
-* Spectator fix
+* [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix)
 * Tablist layout (in development) (**premium only**)
 * Tablist name formatting
 * Yellow Number
