@@ -8,6 +8,9 @@
 * [Frequently Asked Questions](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions)  
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 
+## Core feature guides
+* [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
+
 ## Guides
 * [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
 * [Setting up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
