@@ -16,7 +16,8 @@ Name can be anything you wish to use. In the example above it's `health`.
 
 ### conditions
 List of sub-conditions to check for. Supported types are:  
-`>=` `>` `<=` `<` `=` `!=` `permission:<name>` 
+`>=` `>` `<=` `<` `=` `!=` `permission:<name>`  
+Placeholder that is checked should be on the left side of condition, checked value on the right side, for example `%health%<20`.
 
 ### type
 In case you are using more than 1 subcondition, you can define if all of them should be met (`AND`) or at least one of them (`OR`).  
