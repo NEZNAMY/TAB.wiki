@@ -9,7 +9,7 @@
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 
 ## Core feature guides
-* Aligned tabsuffix (**premium only**)
+* [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) (**premium only**)
 * [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
 * [Bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
 * Global playerlist
