@@ -6,7 +6,7 @@ bars:
   MyBossbar:
     style: "PROGRESS"
     color: "%animation:barcolors%"
-    progress: "100" # in %
+    progress: "100"
     text: "&fWebsite: &bwww.domain.com"
 ```
 Every bossbar line has 4 properties:  
