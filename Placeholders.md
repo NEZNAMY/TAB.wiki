@@ -31,10 +31,12 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %tps%               - TPS of server from the last minute (measured by server)
 %vault-prefix%      - prefix of player detected by Vault
 %vault-suffix%      - suffix of player detected by Vault
-%canseeonline%      - amount of online players the player can see in tablist (typically everyone except vanished players)
-    This counts how many players the viewer sees in tablist. It should work with all vanish plugins that remove vanished players from tablist.  
-    If your vanish plugin doesn't hide vanished players from tablist, then this placeholder won't work. In that case, check if they offer
-    a placeholder for PlaceholderAPI that you can use instead.
+%canseeonline%
+    amount of online players the player can see in tablist (typically everyone except vanished players)  
+    Note: This counts how many players the viewer sees in tablist. It should work with all vanish plugins  
+    that remove vanished players from tablist. If your vanish plugin doesn't hide vanished players from tablist,
+    then this placeholder won't work. In that case, check if they offer a placeholder for PlaceholderAPI 
+    that you can use instead.
 %canseestaffonline% - combination of %canseeonline% and %staffonline%
 %xPos%              - X position of player
 %yPos%              - Y position of player
