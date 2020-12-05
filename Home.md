@@ -21,7 +21,7 @@
 * [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix)
 * Tablist layout (in development) (**premium only**)
 * Tablist name formatting
-* Yellow Number
+* [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
 
 ## Side feature guides
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
