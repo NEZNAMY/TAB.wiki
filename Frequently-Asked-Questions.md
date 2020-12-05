@@ -21,7 +21,8 @@ Your primary permission group is not defined in [rank-aliases](https://github.co
 Give them `tab.staff` permission.  
 
 ## How do i make %online% not count vanished players ?
-Use %canseeonline% instead (vanished admins will still see the real count because they can see themselves obviously, but (other) players won't). Same with %staffonline% -> %canseestaffonline%.  
+Use %canseeonline% instead. This placeholder will display the amount of players viewer can see in tablist. That means vanished admins will still see the real count because they can see themselves obviously, but (other) players won't.  
+Same with %staffonline% -> %canseestaffonline%.  
 
 ## How do i disable ping in tablist ?
 `yellow-number-in-tablist: ''`  
