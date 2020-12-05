@@ -16,7 +16,7 @@
 * Header/Footer
 * Nametags
 * Per world playerlist
-* Pet name fix
+* [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
 * Scoreboard (**premium only**)
 * Spectator fix
 * Tablist layout (in development) (**premium only**)
