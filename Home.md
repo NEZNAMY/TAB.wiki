@@ -25,7 +25,7 @@
 
 ## Side feature guides
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
-* Conditional placeholders (**premium only**)
+* [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (**premium only**)
 * CPU usage measuring
 * Error logging
 * Placeholder output replacements (**premium only**)
