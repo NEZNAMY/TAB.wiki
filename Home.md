@@ -27,7 +27,7 @@
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
 * [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (**premium only**)
 * CPU usage measuring
-* Error logging
+* [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)
 * Placeholder output replacements (**premium only**)
 * [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
