@@ -10,4 +10,4 @@ Enabling this enables the feature.
 `allow-spectator-bypass-permission: false`  
 When enabled, players with `tab.spectatorbypass` permission will see spectators the usual way despite this feature being enabled.  
   
-**Note:** When enabling this feature, it will not immediately take effect. Those who were in spectator gamemode will still appear that way until they change gamemode to something else and then back to spectator. Similar with disabling the feature.
+**Note:** When enabling this feature, it will not immediately take effect. Those who were in spectator gamemode will still appear that way until they change gamemode to something else and then back to spectator. Same with disabling the feature.
