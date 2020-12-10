@@ -37,5 +37,6 @@ If you want to show health of players and display a heart symbol as text, you ca
 * The text is same on all players, therefore cannot be personalized (such as player's faction). Only the number can be per-player.  
 * Color of the number doesn't seem to be configurable.  
 * It appears on all entites of player type. **This includes player NPCs.**  
-* Text length is limited to 32 characters on <1.13
-As you can see, options are very limited. All of these limits can be bypassed by enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and configuring belowname property for your groups (for example by running `/tab group _OTHER_ belowname <text>`).  
+* Text length is limited to 32 characters on <1.13  
+
+All of these limits can be bypassed by enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and configuring belowname property for your groups (for example by running `/tab group _OTHER_ belowname <text>`).  
