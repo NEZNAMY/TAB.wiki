@@ -13,7 +13,7 @@
 * [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
 * [Bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
 * Global playerlist
-* Header/Footer
+* [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer)
 * Nametags
 * Per world playerlist
 * [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
