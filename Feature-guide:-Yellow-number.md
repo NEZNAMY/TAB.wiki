@@ -12,4 +12,7 @@ You can set this to any placeholder that outputs a number. Setting value to [`%h
 ![](https://images-ext-2.discordapp.net/external/RxWu_5hBSLUWqS7vCvSPY9PnNxkYfAMQQXwkbi6GEyU/https/image.prntscr.com/image/edpM4XpOT1q3SsQ5vYNjzQ.png)  
 If you want to display health but as a number not hearts, set value to `0%health%` for example.  
   
-**To disable this feature, set `yellow-number-in-tablist: ''`**.
+**To disable this feature, set `yellow-number-in-tablist: ''`**.  
+
+## Additional notes
+**Note 1:** The feature will not be visible on players with spectator gamemode. To resolve this, check out [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) guide.
