@@ -32,7 +32,7 @@ Groups:
       - "This is a footer for example group"
 ```
 
-## Priority system
+### Priority system
 Since you may not want the same header and footer for everyone on your server, you can configure some per group, player or world.  
 List of all possible ways you can use as well as their priority order can be seen on the following example:  
 ```
