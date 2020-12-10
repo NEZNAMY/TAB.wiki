@@ -38,6 +38,8 @@ List of all possible ways you can use as well as their priority order can be see
 ```
 header:
   - "Header with priority 6"
+footer:
+  - "Global footer for everyone"
 Groups:
   Admin:
     header:
@@ -64,3 +66,4 @@ per-world-settings:
 ```
 Where priority 1 is highest and 6 lowest.  
 Note that these properties (header and footer) are taken independently from each other. That means you can use per-world header for example, but keep the same footer everywhere without needing to copypaste footer everywhere with the same content as default footer has. This is intentional to avoid unnecessary duplicated lines of config.  
+In the example above everyone will have the same footer, but header will depend on world, group or username.  
