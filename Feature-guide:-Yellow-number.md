@@ -1,9 +1,9 @@
 ![](https://images-ext-1.discordapp.net/external/ioDTFWFe9qUGg8ZgNFCPIoXN6B-EnbqHb0WXE9200a8/https/image.prntscr.com/image/w8sjR4y9QhuaEcnU5tGTmw.png)  
 
-## About
+# About
 The scoreboard objective with PLAYER_LIST display slot. It supports 2 display types: number and hearts. Since over 99,9% of those with the feature enabled use the number display type, feature name was based on it to try to make it idiot-proof.  
 
-## Configuration
+# Configuration
 Open **config.yml** and find this option:  
 
 `yellow-number-in-tablist: '%ping%'`  
@@ -14,5 +14,5 @@ If you want to display health but as a number not hearts, set value to `0%health
   
 **To disable this feature, set `yellow-number-in-tablist: ''`**.  
 
-## Additional notes
+# Additional notes
 **Note 1:** The feature will not be visible on players with spectator gamemode. To resolve this, check out [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) guide.
