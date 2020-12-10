@@ -80,4 +80,5 @@ If enabled, disabling bossbar using `bossbar-toggle-command` is remembered betwe
 * You can see the fog if you don't disable particles in options.  
 * Text length is limited to 64 characters on <1.7  
 * May not be visible when looking at blocks  
+  
 Take a look at [Behind the scenes: 1.8 vs 1.9 bossbar](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-1.8-vs-1.9-bossbar)
