@@ -5,7 +5,7 @@
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 
 ## Core feature guides
-* [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) (**premium only**)
+* [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix-(premium-only)) (**premium only**)
 * [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
 * [Bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
 * Global playerlist
@@ -21,11 +21,11 @@
 
 ## Side feature guides
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
-* [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (**premium only**)
+* [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders-(premium-only)) (**premium only**)
 * CPU usage measuring  
 * [Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-certain-features-in-worlds---servers)
 * [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)
-* [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) (**premium only**)
+* [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only)) (**premium only**)
 * [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
 * [Sorting players in tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)
