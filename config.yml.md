@@ -30,12 +30,12 @@ The main configuration file to modify the main features of the plugin.
       [ignore-effect-in-worlds](#per-world-playerlistignore-effect-in-worlds)  
       [shared-playerlist-world-groups](#per-world-playerlistshared-playerlist-world-groups)  
 * [sort-players-by-permissions](#sort-players-by-permissions)
-* [fix-pet-names](#fix-pet-names)
 * [use-primary-group](#use-primary-group)
 * [primary-group-finding-list](#primary-group-finding-list)
 * [assign-groups-by-permissions](#assign-groups-by-permissions)
 
 **Bukkit only:**
+* [fix-pet-names](#fix-pet-names)
 * [unlimited-nametag-prefix-suffix-mode](#unlimited-nametag-prefix-suffix-mode)  
       [enabled](#unlimited-nametag-prefix-suffix-modeenabled)  
       [modify-npc-names](#unlimited-nametag-prefix-suffix-modemodify-npc-names)  
@@ -166,11 +166,6 @@ Explained at [Disabling certain features in worlds / servers](https://github.com
 **Description:** If enabled, players will be sorted by permissions. Order is taken from [`group-sorting-priority-list`](#group-sorting-priority-list) and permission node is `tab.sort.<group>`  
 **Note:** OP = all permissions, make sure you negate permissions to OP users.
 
-### fix-pet-names
-**Data Type:** Boolean  
-**Description:** If enabled, makes tamed animals (cats, dogs..) no longer copy nametag options from their owner. This typically includes getting owner's name tag prefix or name being completely invisible when unlimited nametag mode is enabled.  
-**Note:** Players will need to reconnect after /tab reload to see the change as making it update live would be extremely complicated and just not worth doing.  
-
 ### use-primary-group
 **Data Type:** Boolean  
 **Description:** If enabled, plugin will ask permission plugin for primary group only and used that one. If disabled, it will ask for all groups and pick one of them as primary based on [`primary-group-finding-list`](#primary-group-finding-list)
@@ -186,6 +181,9 @@ Explained at [Disabling certain features in worlds / servers](https://github.com
 
 # Bukkit only options
 
+### fix-pet-names
+Explained at [Feature guide: Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
+  
 ### unlimited-nametag-prefix-suffix-mode  
 **Data Type:** Map  
 **Description:** Hides player's nametag and puts an invisible armor stand there instead. This allows to bypass all limits as well as add more lines of text. These armor stands are completely client sided and have no impact on TPS as server doesn't tick them.  
