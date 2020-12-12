@@ -80,23 +80,11 @@ List:
 **Description:** When enabled, will manage the prefix, name and suffix of players in tablist.  
 **Note:** When disabling this feature, nametag prefix/suffix is used in tablist instead. This is a minecraft mechanic. If you don't want any prefixes in tablist, keep the feature enabled but don't set any prefixes. Disabling this option is only useful to allow other plugins to use the feature.
 
-## enable-header-footer
-**Data Type:** Boolean  
-**Description:** When enabled, will manage the header and footer of the tablist.
-
-## header
-**Data Type:** ArrayList  
-**Description:** Default header for everyone who doesn't have one specifically set.
-
-## footer
-**Data Type:** ArrayList  
-**Description:** Default footer for everyone who doesn't have one specifically set.
+### enable-header-footer; header; footer
+Explained at [Feature guide: Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer)
 
 ## yellow-number-in-tablist
-**Data Type:** String  
-**Description:** The yellow number showing next to your tablist name. Using `%health%` or `%player_health%` will make it turn into hearts instead of number. Set to "" to disable the feature.  
-**Note:** If you want to show the health in numbers instead of hearts, put a 0 before `%health%`/`%player_health%` without any spaces like this: `yellow-number-in-tablist: '0%health%'` and it won't show hearts but numbers  
-**Note 2:** Does not show on players in spectator gamemode.
+Explained at [Feature guide: Yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
 
 ## group-sorting-priority-list
 **Data Type:** ArrayList  
@@ -129,15 +117,9 @@ List:
 **Data Type:** ArrayList  
 **Description:** List of worlds where the collision rule will be opposite than set in [enable-collision](#enable-collision).  
 
-## do-not-move-spectators  
-**Data Type:** Boolean  
-**Description:** Prevents **other** players from appearing with spectator effect - moved to the bottom of tablist and having transparent name.  
-**Note:** You will still see yourself as spectator if you go spectator gamemode, but others will not. If you didn't see yourself, you would be unable to move through blocks.  
-
-## allow-spectator-bypass-permission
-**Data Type:** Boolean
-**Description:** If enabled, players with `tab.spectatorbypass` permission will see spectators as spectators despite [do-not-move-spectators](#do-not-move-spectators) enabled.  
-
+### do-not-move-spectators; allow-spectator-bypass-permission  
+Explained at [Feature guide: Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix)  
+  
 ## per-world-settings  
 **Data Type:** Map  
 **Description:** Settings in specific worlds. Supports multiple worlds to be configured at the same time using `-` such as `world1-world2`. Both of these worlds will share these settings.
@@ -175,8 +157,7 @@ List:
 **Description:** Better output of `%rank%` depending on user's permission group. If user's group is not in the list, `_OTHER_` is used. Group names are NOT case sensitive.  
 
 ## disable-features-in-worlds  
-**Data Type:** Map  
-**Description:** Contains 6 sections for 6 main features which can be disabled entirely in specific worlds. The lists are NOT case sensitive. Adding a keyworld `WHITELIST` into some of the lists will turn that list into a whitelist of worlds where the feature will be enabled instead of blacklist of disabled worlds.  
+Explained at [Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-certain-features-in-worlds---servers)
 
 ## per-world-playerlist  
 **Data Type:** Map  
