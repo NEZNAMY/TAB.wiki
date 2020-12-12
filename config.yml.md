@@ -12,8 +12,8 @@ The main configuration file to modify the main features of the plugin.
 * Users
 * [classic-vanilla-belowname](#classic-vanilla-belowname)
 * [revert-collision-rule-in-worlds](#revert-collision-rule-in-worlds)
-* [do-not-move-spectators](#do-not-move-spectators)
-* [allow-spectator-bypass-permission](#allow-spectator-bypass-permission)
+* [do-not-move-spectators](#do-not-move-spectators-allow-spectator-bypass-permission)
+* [allow-spectator-bypass-permission](#do-not-move-spectators-allow-spectator-bypass-permission)
 * [per-world-settings](#per-world-settings)
 * [placeholders](#placeholders)  
       [afk-yes](#placeholdersafk-yes)  
