@@ -1,7 +1,5 @@
 **This Wiki explains functionality of the latest build of the plugin**. If your config looks different or is missing some features, you are either using an old version of the plugin or the changes are not released yet (available on discord for buyers).
 
-**The wiki is still in progress, if you think there's something that should be explained here and is not, let us know**  
-
 ## Getting started
 * [Installation](https://github.com/NEZNAMY/TAB/wiki/Installation)  
 * [Commands & Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)  
