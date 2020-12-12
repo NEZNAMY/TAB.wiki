@@ -48,4 +48,14 @@ disable-features-in-servers:
 `bossbar` - List of server where [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) will be disabled.  
 `belowname` - List of server where [belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) will be disabled.  
   
-When entering a disabled server, disabled features will be unloaded except `tablist-names` due to an issue i'm working on.
+When entering a disabled server, disabled features will be unloaded except `tablist-names` due to an issue i'm working on.  
+  
+# Enabling instead of disabling  
+If you want a feature disabled in all worlds/servers except listed ones, this can be done by adding a `WHITELIST` keyword to specified list, for example  
+```
+disable-features-in-worlds:
+  header-footer:
+    - WHITELIST
+    - enabledworld
+```
+Now header/footer will only be enabled in `enabledworld` and disabled everywhere else.
