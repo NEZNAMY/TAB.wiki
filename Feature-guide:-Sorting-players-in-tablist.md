@@ -6,7 +6,7 @@ Why this is required is explained at [Behind the scenes: Why nametags affect sor
 # Sorting by primary group
 This is the default and recommended method.  
   
-To make it work correctly, you must correctly set primary permission groups for your players. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups). When you're done, verify player group using /tab debug <player>.  
+To make it work correctly, you must correctly set primary permission groups for your players. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups). When you're done, verify player group using `/tab debug <player>`.  
   
 To make sure you're using this method, make sure you have `sort-players-by-permissions: false` in config.yml.  
 You can verify sorting type using /tab debug (/btab debug on bungeecord). You should see a message saying `Sorting system: Groups`.  
