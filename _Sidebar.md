@@ -35,9 +35,6 @@
 * [How to setup compatibility with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins)
 * [How to setup compatibility with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins)
 
-## Troubleshooting
-* [Player sorting doesn't work](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)
-
 ## Documentation
 * [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
 * [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml)  
