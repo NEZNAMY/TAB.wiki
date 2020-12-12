@@ -1,0 +1,59 @@
+# About  
+Most placeholders don't have fully configurable output, making you unable to customize it as you'd like.  
+Now you're able to configure output of any placeholder in (almost) any way.
+
+# Configuration  
+Open **premiumconfig.yml** and find this section:  
+```
+placeholder-output-replacements:
+  <placeholder>:
+    <original output>: <new output>
+```
+
+## Supported replacement patterns
+
+### Pattern 1: Exact text
+If placeholder's output is exact to the text on left side, it will return text on the right side.  
+Example:  
+```
+placeholder-output-replacements:
+  "%tps%":
+    "20": "Running at perfect 20 TPS!"
+```
+
+### Pattern 2: Number intervals
+Output will be replaced if it's numeric and belongs in configured interval.  
+Example:  
+```
+placeholder-output-replacements:
+  "%tps%":
+    "15-20": "Solid"
+    "5-15": "Bad"
+    "0-5": "Terrible"
+```
+
+### Pattern 3: else  
+If none of the configured outputs are used and "else" is set, that value will be used instead.  
+Example:  
+```
+placeholder-output-replacements:
+  "%tps%":
+    "20": "Running at perfect 20 TPS!"
+    "15-20": "Solid"
+    "5-15": "Bad"
+    "else": "Terrible" #0-5 in this case
+```
+
+## Supported content in values  
+You can use other placeholders inside outputs, however you can't use the same one as you'd cause an infinite loop.  
+To avoid this, you can use `%value%` to display original output of the placeholder.  
+Example:  
+```
+placeholder-output-replacements:
+  "%tps%":
+    "20": "Running at perfect 20 TPS!"
+    "15-20": "%value% (Solid)"
+    "5-15": "%value% (Bad)"
+    "else": "%value% (Terrible)"
+```
+With this example, if TPS reaches for example 17.5, the output would be `17.5 (Solid)`.
