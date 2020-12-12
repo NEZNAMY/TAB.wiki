@@ -91,22 +91,8 @@ Explained at [Feature guide: Yellow number](https://github.com/NEZNAMY/TAB/wiki/
 **Description:** The order of players in tablist based on their permission group. First group in the list is highest in tablist, last group lowest. The list is NOT case sensitive.  
 **Note:** Requires [`change-nametag-prefix-suffix`](#change-nametag-prefix-suffix) enabled. Explained at [Behind the scenes: Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)  
 
-## classic-vanilla-belowname
-**Data Type:** Map  
-**Description:** Scoreboard belowname display function. The format is "white number + space + any text". The number offers player placeholders, text doesn't (only animations).  
-**Note:** When [Unlimited nametag mode](#unlimited-nametag-prefix-suffix-mode) is enabled, this feature is not visible as it is also affected by nametag visibility rule. To make it visible again run `/tab group _OTHER_ belowname %health% Health`.  
-
-## classic-vanilla-belowname.enabled  
-**Data Type:** Boolean  
-**Description:** Whether should the feature be enabled or not.  
-  
-## classic-vanilla-belowname.number 
-**Data Type:** String  
-**Description:** The number displayed. Typically a placeholder returning numeric value (offers per-player placeholders) such as `%health%` or `%ping%`.  
-  
-## classic-vanilla-belowname.text  
-**Data Type:** String  
-**Description:** The text displayed. Only offers placeholders returning the same value for all players (such as animations or `%server_<something>%` from PlaceholderAPI).  
+## classic-vanilla-belowname  
+Explained at [Feature guide: belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)  
 
 ## enable-collision  
 **Data Type:** Boolean  
