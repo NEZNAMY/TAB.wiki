@@ -56,4 +56,8 @@ placeholder-output-replacements:
     "5-15": "%value% (Bad)"
     "else": "%value% (Terrible)"
 ```
-With this example, if TPS reaches for example 17.5, the output would be `17.5 (Solid)`.
+With this example, if TPS reaches for example 17.5, the output would be `17.5 (Solid)`.  
+  
+# Using in other plugins
+These replacements are only supported inside TAB. They won't work in other plugins.  
+If you want to use these in other plugins, you'll need to use tab's expansion (which is installed automatically) and use `%tab_replace_<placeholder>%`. If you for example configure output for %player_health%, use `%tab_replace_player_health%`. This only works for PlaceholderAPI placeholders, not TAB's internal ones.
