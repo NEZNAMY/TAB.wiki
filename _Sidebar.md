@@ -4,16 +4,36 @@
 * [Frequently Asked Questions](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions)  
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 
-## Guides
+## Core feature guides
+* [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) (**premium only**)
+* [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
+* [Bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
+* Global playerlist
+* [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer)
+* Nametags
+* Per world playerlist
+* [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
+* Scoreboard (**premium only**)
+* [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix)
+* Tablist layout (in development) (**premium only**)
+* Tablist name formatting
+* [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
+
+## Side feature guides
+* [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
+* [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (**premium only**)
+* CPU usage measuring  
+* [Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-certain-features-in-worlds---servers)
+* [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)
+* [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) (**premium only**)
+* [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
+* [RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
+* Sorting players in tablist
+
+## Other guides
 * [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
-* [Setting up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [How to setup compatibility with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins)
 * [How to setup compatibility with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins)
-* [How to use RGB color codes](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
-* More soon, don't worry
-
-## Configuration
-* [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)  
 
 ## Troubleshooting
 * [Player sorting doesn't work](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)
