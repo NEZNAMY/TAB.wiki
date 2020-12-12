@@ -88,7 +88,7 @@ Explained at [Feature guide: Yellow number](https://github.com/NEZNAMY/TAB/wiki/
 **Note:** Requires [`change-nametag-prefix-suffix`](#change-nametag-prefix-suffix) enabled. Explained at [Behind the scenes: Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)  
 
 ### classic-vanilla-belowname  
-Explained at [Feature guide: belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)  
+Explained at [Feature guide: Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)  
 
 ### enable-collision  
 **Data Type:** Boolean  
