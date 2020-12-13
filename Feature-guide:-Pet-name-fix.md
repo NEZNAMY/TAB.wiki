@@ -10,5 +10,5 @@ Enabling this feature will make tamed animals no longer copy nametag properties 
 # Enabling
 **Bukkit only - this feature is not available on bungeecord**  
 To enable this feature, open **config.yml** and set  
-`fix-pet-names: false`  
+`fix-pet-names: true`  
 After running /tab reload, players must reconnect to see the change on entities in their range. Making it update immediately on reload would be nearly impossible and not worth the trouble.
