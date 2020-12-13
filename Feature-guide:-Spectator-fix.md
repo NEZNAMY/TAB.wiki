@@ -5,11 +5,8 @@
 With the introduction of spectator gamemode in 1.8, players having it automatically appear on the bottom of tablist with transparent name and missing [Yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number).
 
 # Enabling
-
-Open **config.yml** and find this option:  
-  
-`do-not-move-spectators: false`  
-Setting to `true` enables the feature.   
+To enable this feature, open **config.yml** and set  
+`do-not-move-spectators: true`.  
   
 
 # Configuration
