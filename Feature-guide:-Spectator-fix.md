@@ -9,7 +9,7 @@ With the introduction of spectator gamemode in 1.8, players having it automatica
 Open **config.yml** and find this option:  
   
 `do-not-move-spectators: false`  
-Enabling this enables the feature.  
+Setting to `true` enables the feature.   
   
 
 # Configuration
