@@ -20,7 +20,7 @@ placeholder-output-replacements:
   "%tps%":
     "20": "Running at perfect 20 TPS!"
 ```
-**Note:** If your placeholder returns `yes` or `no`, you will need to put that into quotes, otherwise snakeyaml will turn it into booleans (true/false) which would not work correctly. For example:  
+**Note:** If your placeholder returns `yes` or `no`, you will need to put that into quotes, otherwise snakeyaml will turn it into booleans (true/false), which would not work correctly. For example:  
 ```
 placeholder-output-replacements:
   "%essentials_afk%:
