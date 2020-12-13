@@ -1,5 +1,9 @@
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)
 
+# Enabling  
+To enable this feature, open **bossbar.yml** and set  
+`bossbar-enabled: true`.  
+  
 # Step 1 - Defining bossbars
 ```
 bars:
