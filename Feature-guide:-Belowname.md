@@ -9,14 +9,11 @@ This line automatically appears on all player entities when enabled. **Therefore
 The line is formatted as **white number + space + text**, where the text must be same on all players. Therefore, text doesn't support placeholders with player-specific output such as a faction. Only the number can be per-player.  
 
 # Enabling
-Open **config.yml** and find this section:
+To enable this feature, open **config.yml** and set  
 ```
 classic-vanilla-belowname:
   enabled: true
-  number: "%health%"
-  text: "Health"
 ```
-Enabling this option enables the feature.
 
 # Configuration
 `number: "%health%"`  
