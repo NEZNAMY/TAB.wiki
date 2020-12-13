@@ -4,9 +4,8 @@
 Minecraft feature **introduced in 1.8** showing text above and below playerlist. It cannot be displayed on 1.7 clients in any way.  
 
 # Enabling
-The feature can be enabled in **config.yml**:  
-`enable-header-footer: true`  
-Enabling this option enables the feature.  
+To enable this feature, open **config.yml** and set  
+`enable-header-footer: true`.  
 
 # Configuring  
 The example above is using this configuration:  
