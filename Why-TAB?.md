@@ -7,7 +7,7 @@ The plugin doesn't spam your console with errors, doesn't have compatibility iss
 ## Quality support
 You're able to [join discord](https://discord.gg/EaSvdk6) and get help very quickly, up to instantly depending on your timezone. Support is provided to everyone (except those who got the jar from illegal websites). **You don't need to buy the plugin to receive support for the free version** (saying this just in case you were told this on helpchat discord).
 
-## Actively developed
+## Active development
 The plugin is not abandoned. It is constantly getting updated to fix reported bugs, add requested features and get new optimizations.
 
 ## High performance
