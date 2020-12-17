@@ -1,4 +1,5 @@
 ## Getting started
+* [Why TAB?](https://github.com/NEZNAMY/TAB/wiki/Why-TAB%3F)
 * [Installation](https://github.com/NEZNAMY/TAB/wiki/Installation)  
 * [Commands & Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)  
 * [Frequently Asked Questions](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions)  
