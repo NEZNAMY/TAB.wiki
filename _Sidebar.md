@@ -29,7 +29,7 @@
 * [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
 * [Sorting players in tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)  
-* Unlimited line count in nametag
+* Unlimited line count in nametag (**premium only**)
 
 ## Other guides
 * [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
