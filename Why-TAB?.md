@@ -1,14 +1,14 @@
-# Easy to install  
+## Easy to install  
 Support for all possible minecraft versions containing features the plugin is able to take advantage of, support for multiple platforms (bukkit / bungeecord / velocity), everything in a single jar which you can download directly from spigot. No need to browse version history, ask what plugin version do you need for your server version, visiting random websites looking for the download button or anything similar. Same jar for all versions & platforms, latest plugin version will always work for you.  
 
-# It works  
+## It works  
 The plugin doesn't spam your console with errors, doesn't have compatibility issues with half of the plugins and doesn't break randomly. It just works. Bug reports are fixed with highest priority and preferred over adding new features. I'm not a fan of having with tons of features with even more bugs (http://prntscr.com/w4xeew). As you can see in the [issues](https://github.com/NEZNAMY/TAB/issues) section it's really small and only contains feature requests.
 
-# Quality support
+## Quality support
 You're able to [join discord](https://discord.gg/EaSvdk6) and get help very quickly, up to instantly depending on your timezone. Support is provided to everyone (except those who got the jar from illegal websites). **You don't need to buy the plugin to receive support for the free version** (saying this just in case you were told this on helpchat discord).
 
-# Actively developed
+## Actively developed
 The plugin is not abandoned. It is constantly getting updated to fix reported bugs, add requested features and get new optimizations.
 
-# High performance
+## High performance
 Unlike with other plugins where this often means your CPU usage will be high instead, TAB does perform very well. There a [command](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-cpu) available that shows the entire plugin's CPU usage. Here you can see which part is using how much and you have [many ways to optimize it](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin), including higher refresh placeholders for individual placeholders if they're inefficient.
