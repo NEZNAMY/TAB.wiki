@@ -38,6 +38,7 @@ A number from 0 to 100. Accepts decimals. Using values higher than 100 will resu
 Text of the bossbar.  
 
 **All 4 properties support placeholders. This includes animations, which can be used to create changing text using a slow animation for example.**  
+You can also use some level progress placeholder in bossbar progress to make it look even better.   
 
 # Step 2 - Using bossbars
 There are 3 ways to display a bossbar  
