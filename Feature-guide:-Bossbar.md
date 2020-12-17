@@ -59,6 +59,7 @@ per-world:
     - "testbar2"
 ```
 Where `testworld` is a name of world where the bossbars should be visible and `testbar1` with `testbar2` are bossbars visible only in that world.  
+**Note:** per-world works as per server on bungeecord. Simply put names of servers into per-world category. This is due to universal file so I don't need to create another one just for bungeecord with a single word changed.  
 
 ## Announce command
 `/tab announce bar <name> <time>`  
