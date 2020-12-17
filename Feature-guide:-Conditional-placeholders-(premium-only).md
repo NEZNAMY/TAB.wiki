@@ -34,6 +34,6 @@ One way is to use `%condition:<name>`, which will output text defined in `yes` o
 Another way is to use condition's name in places where a condition is accepted. As of 2.8.9 there's only one place, and that is in display condition of scoreboard, such as  
 ```
 scoreboards:
- MyScoreboard:
+  MyScoreboard:
     display-condition: MyCondition
 ```
