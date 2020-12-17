@@ -37,7 +37,7 @@ Additional lines when unlimited nametag mode is enabled: `abovename` `belowname`
 
 ## /tab cpu  
 **Permission:** `tab.cpu`  
-**Description:**  Shows approximate CPU usage of the plugin from the last minute. There are parts which are impossible to be measured, so this shows slighty less than the real value is. It also includes usage of placeholders, so if some placeholder is using too much CPU, consider contacting the placeholder's author.  
+**Description:**  Shows approximate CPU usage of the plugin from the 10 seconds. There are parts which are impossible to be measured, so this shows slighty less than the real value is. It also includes usage of placeholders, so if some placeholder is using too much CPU, consider contacting the placeholder's author.  
 
 ## /tab announce bar \<name\> \<length\>  
 **Permission:** `tab.announce.bar`  
