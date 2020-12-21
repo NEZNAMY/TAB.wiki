@@ -23,8 +23,11 @@ placeholder-output-replacements:
 **Note:** If your placeholder returns `yes` or `no`, you will need to put that into quotes, otherwise snakeyaml will turn it into booleans (true/false), which would not work correctly. For example:  
 ```
 placeholder-output-replacements:
-  "%essentials_afk%:
+  "%essentials_afk%":
     "yes": " &7*&7&oAFK&7*&r"
+    "no": ""
+  "%essentials_vanished%":
+    "yes": " &7[V]"
     "no": ""
 ```
 
