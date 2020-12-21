@@ -41,6 +41,7 @@ placeholder-output-replacements:
     "5-15": "Bad"
     "0-5": "Terrible"
 ```
+**Note:** If a number is included in more than 1 interval (just like 5 and 15 from the example above), the one higher is used. In this case, 15 would give `Solid` and 5 would give `Bad`.  
 
 ### Pattern 3: else  
 If none of the configured outputs are used and "else" is set, that value will be used instead.  
