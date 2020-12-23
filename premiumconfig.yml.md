@@ -137,26 +137,8 @@ Currently supported conditions:
 **Description:** Message to be sent to player when hiding the scoreboard using [scoreboard toggle command](#scoreboardtoggle-command).  
 
 ## placeholder-output-replacements  
-**Data Type:** Map  
-**Description:** Changing placeholder output if it's equal to something set. Useful for PlaceholderAPI placeholders that only return "Yes" or "No".  
+Explained at [Feature guide: Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
 
-## placeholder-output-replacements.`<placeholder in quotes>`  
-**Data Type:** Map  
-**Description:** The placeholder with %% as well, must be quotes due to yaml syntax rules. Left side is exact value, right side is what should it be replaced by. If an output is not defined in the list, it will stay unchanged.  
-**PlaceholderAPI and inbuilt placeholders are supported in the output**  
-**Hint 1:** If you want to replace empty output, use "".  
-**Hint 3:** You can use numbers intervals with `-.`
-**Hint 2:** Another possibility is using `"else"` to make a replacement for all unspecified outputs.  
-**Hint 4:** You can also use %value% wherever you want to display the checked value (especially useful when you use the functionnalities from the 2 hints above).  
-**Example:**
-```yml
-placeholder-output-replacements:
-  "%your_placeholder%":
-    "hello": "Hello ! You have %player_level% levels !"
-    "": "Hey %nick%, I'm empty!"
-    "0-10": "I'm a number between 0 and 10 (included) I'm: %value%"
-    "else": "I'm not empty and not equal to hello =) I am: %value%"
-```
 ## align-tabsuffix-on-the-right  
 **Data Type:** Boolean  
 **Description:** If enabled, makes tabsuffix aligned on the right by adding pixel-perfect spaces to make it look like [yellow-number-in-tablist](https://github.com/NEZNAMY/TAB/wiki/config.yml#yellow-number-in-tablist), but supports any text. You can now disable the original feature. If you still want some suffix but not aligned, put it into `customtabname` (don't forget to keep some %nick% placeholder so you don't delete player names).  
