@@ -49,7 +49,7 @@ Additional configuration file you get when using [premium version of the plugin]
 
 ## case-sentitive-sorting  
 **Data Type:** Boolean  
-**Description:** If enabled, sorting will be case sensitive A-Z a-z, when disabled, Aa-Zz.  
+**Description:** If enabled, sorting will be case sensitive A-Z a-z, when disabled, Aa-Zz. This option is automatically enabled in free version.  
 
 ## unlimited-nametag-mode-dynamic-lines  
 **Data Type:** ArrayList  
