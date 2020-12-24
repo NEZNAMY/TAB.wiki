@@ -29,7 +29,7 @@ Values to be returned if the condition passes (`yes`) or when it doesn't pass (`
 # Usage
 You have 2 basic ways to use conditions.  
   
-One way is to use `%condition:<name>`, which will output text defined in `yes` or `no` depending on if condition passes or not.  
+One way is to use `%condition:<name>%`, which will output text defined in `yes` or `no` depending on if condition passes or not.  
   
 Another way is to use condition's name in places where a condition is accepted. As of 2.8.9 there's only one place, and that is in display condition of scoreboard, such as  
 ```
