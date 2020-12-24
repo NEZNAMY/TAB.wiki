@@ -11,6 +11,6 @@ Every team has the following properties:
 
 Players are sorted alphabetically by their team name. Players within the same team are sorted alphabetically by their username. Players with no team are sorted alphabetically by their username above all players with a team.  
 
-By enabling nametag feature in config you enable the whole scoreboard team handling. It is not possible to use any of the above features without assigning players to teams. Therefore, if you enable it, TAB will handle sorting, nametags, glow color etc. Compatibility with other plugins can easily be configured using placeholders.  
+By enabling nametag feature in config you enable the whole scoreboard team handling. It is not possible to use any of the above features without assigning players to teams. Therefore, if you enable it, TAB will handle sorting, nametags, glow color, collision etc. Compatibility with other plugins can easily be configured using placeholders.  
 
 If you want sorting but not nametags, just don't configure any prefix/suffix. If you want another plugin to handle nametags, configure sorting in that plugin.
