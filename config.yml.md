@@ -226,7 +226,7 @@ Explained at [Feature guide: Pet name fix](https://github.com/NEZNAMY/TAB/wiki/F
 
 ### global-playerlist.server-groups
 **Data Type:** Map  
-**Description:** Groups of servers which will share the same playerlist. Creating a group with only 1 server will result in that server not sharing playerlist with any other server. All unlisted servers automatically share playerlist between each other.
+**Description:** Groups of servers which will share the same playerlist. Creating a group with only 1 server will result in that server not sharing playerlist with any other server. All unlisted servers automatically share playerlist with each other.
 
 # Hidden config options
 
