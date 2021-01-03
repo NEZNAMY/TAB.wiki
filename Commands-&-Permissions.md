@@ -1,5 +1,5 @@
 Commands available with TAB if the player has the given permission required.\
-If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab.
+If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Permissions are same on bungeecord.
 
 # Content
 * [/tab reload](#tab-reload)
