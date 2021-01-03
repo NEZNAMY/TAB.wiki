@@ -140,4 +140,4 @@ Currently supported conditions:
 Explained at [Feature guide: Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
 
 ## align-tabsuffix-on-the-right  
-Explained at [Feature guide: Aligned tabsuffix (premium only)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix-(premium-only))
+Explained at [Feature guide: Aligned tabsuffix (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix-(premium-only))
