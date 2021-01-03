@@ -140,5 +140,4 @@ Currently supported conditions:
 Explained at [Feature guide: Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
 
 ## align-tabsuffix-on-the-right  
-**Data Type:** Boolean  
-**Description:** If enabled, makes tabsuffix aligned on the right by adding pixel-perfect spaces to make it look like [yellow-number-in-tablist](https://github.com/NEZNAMY/TAB/wiki/config.yml#yellow-number-in-tablist), but supports any text. You can now disable the original feature. If you still want some suffix but not aligned, put it into `customtabname` (don't forget to keep some %nick% placeholder so you don't delete player names).  
+Explained at [Feature guide: Aligned tabsuffix (premium only)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix-(premium-only))
