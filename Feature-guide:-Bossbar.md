@@ -37,7 +37,30 @@ A number from 0 to 100. Accepts decimals. Using values higher than 100 will resu
 ## text
 Text of the bossbar.  
 
-**All 4 properties support placeholders. This includes animations, which can be used to create changing text using a slow animation for example.**  
+**All 4 properties support placeholders. This includes animations, which can be used to create changing text using a slow animation for example.**
+
+In the next example, the bossbar text will switch between the four texts we added in our animation:
+**animations.yml**
+``` 
+animations:
+  bossbarText:
+    change-interval: 10000
+    texts:
+      - "&avote.domain.com"
+      - "&a&nvote.domain.com"
+      - "&5vote.domain.com"
+      - "&5&nvote.domain.com"
+``` 
+**bossbar.yml**
+```
+bars:
+  MyBossbar:
+    style: "PROGRESS"
+    color: "%animation:barcolors%"
+    progress: "100"
+    text: "%animation:bossbarText%"
+``` 
+
 You can also use some level progress placeholder in bossbar progress to make it look even better.   
 
 # Step 2 - Using bossbars
