@@ -31,7 +31,9 @@ placeholder-output-replacements:
     "no": ""
 ```
   
-**Note 2:** The text must match exactly, including color codes. To check color codes a placeholder returns use [`/tab parse <placeholder>`](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-parse-text) and check "Without colors" part.  
+**Note 2:** If you want to replace empty output, use `""` or `''` on the left side.  
+
+**Note 3:** The text must match exactly, including color codes. To check color codes a placeholder returns use [`/tab parse <placeholder>`](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-parse-text) and check "Without colors" part.  
 
 ### Pattern 2: Number intervals
 Output will be replaced if it's numeric and belongs in configured interval.  
@@ -56,9 +58,6 @@ placeholder-output-replacements:
     "5-15": "Bad"
     "else": "Terrible" #0-5 in this case
 ```
-  
-**Note:** If you want to replace empty output, use `""` or `''` on the left side.
-
 ## Supported content in values  
 You can use other placeholders inside outputs, however you can't use the same one as you'd cause an infinite loop.  
 To avoid this, you can use `%value%` to display original output of the placeholder.  
