@@ -43,4 +43,4 @@ Only supports two types: a yellow number and hearts. Nothing else. Color cannot 
 * Title is limited to 32 characters (including color codes) on <1.13.  
 * Line length is limited to 26 characters (including color codes) on <1.13 (64 on lines with static text).  
 * Only displays up to 15 lines.  
-* No, the red numbers on the right really cannot be removed.  
+* No, the red numbers on the right really cannot be removed from the plugin side (a client modification is needed).  
