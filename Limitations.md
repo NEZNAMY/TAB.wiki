@@ -32,7 +32,6 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * Has a visual bug if you set the progress to 50% or less (client sided bug).  
 * Only one line can be displayed at a time.  
 * You can see the fog if you don't disable particles in options.  
-* Text length is limited to 64 characters on <1.7  
 * May not be visible when looking at blocks
 
 
