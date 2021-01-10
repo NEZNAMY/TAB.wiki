@@ -13,7 +13,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * Since 1.13 the name can only have one code. That is either color or magic code (such as &4 or &l), but not both.  
 * Name does not support RGB codes
 
-**Bypass (BUKKIT ONLY)**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode)  
+**Bypass (not available on bungeecord)**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode)  
 
 
 ## Belowname  
@@ -23,7 +23,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * It appears on all entites of player type. **This includes player NPCs.**  
 * Text length is limited to 32 characters on <1.13
 
-**Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and use belowname property instead (run `/tab group _OTHER_ belowname <text>` to apply for all groups).  
+**Bypass (not available on bungeecord)**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and use belowname property instead (run `/tab group _OTHER_ belowname <text>` to apply for all groups).  
 
 
 ## Boss bar on <1.9
