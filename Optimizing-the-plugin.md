@@ -53,6 +53,7 @@ placeholderapi-refresh-intervals:
   relational:
     "%rel_factionsuuid_relation_color%": 500
 ```
+Refresh interval is in milliseconds.  
 
 **Placeholders are separated into 3 categories:**  
 
@@ -62,6 +63,8 @@ Placeholders put into this category will use `<amount of online players>` times 
 **#2 - Player placeholders**: Placeholders that (may) return different output each player, for example %vault_prefix% - every player can have a different prefix.  
 
 **#3 - Relational placeholders**: Placeholder that (may) return different value for each player duo. Typically all placeholders that start with `%rel_`.  
+  
+`default-refresh-interval` is refresh interval for all unlisted PlaceholderAPI placeholders. They are automatically treated as `player` placeholders.  
   
 When using a placeholder you should know whether it's server or player placeholder. If you don't, put it to `player` category.  
 
