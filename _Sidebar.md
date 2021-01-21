@@ -41,6 +41,9 @@
 * [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
 * [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml)  
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
+  
+## Troubleshooting
+* [TAB causes "You are sending too many packets" kick](https://github.com/NEZNAMY/TAB/wiki/Troubleshooting:-TAB-causes-%22You-are-sending-too-many-packets%22-kick)
 
 ## Advanced
 * [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
