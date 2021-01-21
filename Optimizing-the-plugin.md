@@ -37,6 +37,7 @@ TAB has a lot of important placeholders already included. Make sure to use plugi
 
 ## #3 - Placeholder refresh intervals
 **Impact level: Very High**  
+  
 Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders.  
   
 This only works for PlaceholderAPI placeholders, internal ones have an interval hardcoded already with the value I found the most optimal.  
