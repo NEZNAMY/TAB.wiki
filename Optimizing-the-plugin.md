@@ -16,7 +16,7 @@ Groups:
     tabprefix: "%vault_prefix%"
     tagprefix: "%vault_prefix%"
 ```
-Genius idea, isn't it ? Not that much.  
+Genius idea, isn't it ? It's not that simple.  
 Using placeholders on places where static text would work results in more unnecessary usage. This includes, but is not limited to:  
 * Keeping list of placeholders and parsing them  
 * hooking into placeholderapi which detects placeholders again, calls appropriate expansion which goes through it's placeholders list and then eventually hooks into another plugin  
@@ -36,15 +36,33 @@ Text such as header has set placeholders, which don't change randomly. Because o
 TAB has a lot of important placeholders already included. Make sure to use plugin's internal ones if possible for maximum performance. For example if you are using `%vault_prefix%`, replace it with plugin's `%vault-prefix%`. All plugin's placeholders can be found at [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page.
 
 ## #3 - Placeholder refresh intervals
-**Impact level: High**  
-Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders. You can find this section on bottom of your config. Interval is in milliseconds.  
+**Impact level: Very High**  
+Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders.  
 
-**Placeholders are separated into two categories for maximum performance:**  
+To begin, find this part in your config  
+```
+placeholderapi-refresh-intervals:
+  default-refresh-interval: 100
+  server:
+    "%server_uptime%": 1000
+    "%server_tps_1_colored%": 1000
+  player:
+    "%player_health%": 200
+    "%player_ping%": 1000
+    "%vault_prefix%": 1000
+  relational:
+    "%rel_factionsuuid_relation_color%": 500
+```
+
+**Placeholders are separated into 3 categories:**  
 
 **#1 - Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, many expansions offer both server and player placeholders.  
 Placeholders put into this category will use `<amount of online players>` times less CPU than if put into `player` category.  
 
-**#2 - Player placeholders**: Placeholder that return different output for players, for example %vault_prefix% - every player can have a different prefix.  
+**#2 - Player placeholders**: Placeholders that (may) return different output each player, for example %vault_prefix% - every player can have a different prefix.  
+
+**#3 - Relational placeholders**: Placeholder that (may) return different value for each player duo. Typically all placeholders that start with `%rel_`.  
+  
 When using a placeholder you should know whether it's server or player placeholder. If you don't, put it to `player` category.  
 
 **Warning!** Some placeholders return the same for all values and could be put into `server` category, however they contain a pointless null check for player argument which will prevent them from working. In that case you will need to put them into `player` category. Contacting expansion's author about this is recommended.
