@@ -9,15 +9,15 @@
 * [Aligned tabsuffix (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix-(premium-only))
 * [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
 * [Bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
-* Global playerlist
+* ~~Global playerlist~~
 * [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer)
-* Nametags
-* Per world playerlist
+* ~~Nametags~~
+* ~~Per world playerlist~~
 * [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
-* Scoreboard (**premium only**)
+* ~~Scoreboard (**premium only**)~~
 * [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix)
-* Tablist layout (in development) (**premium only**)
-* Tablist name formatting
+* ~~Tablist layout (in development) (**premium only**)~~
+* ~~Tablist name formatting~~
 * [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
 
 ## Side feature guides
@@ -30,7 +30,7 @@
 * [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
 * [Sorting players in tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)  
-* Unlimited line count in nametag (**premium only**)
+* ~~Unlimited line count in nametag (**premium only**)~~
 
 ## Other guides
 * [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
