@@ -7,7 +7,7 @@
 ## About
 TAB uses groups to assign properties and sort players in tablist (if sorting by groups). You have 3 ways of configuring primary groups of players in TAB.  
   
-Methods 1 and 2 hook into your permission plugin and take groups from it. Therefore, your permission plugin must be supported. If your plugin is not supported, you can still use [Method 3](#method-3-permission-nodes)
+Methods 1 and 2 hook into your permission plugin and take groups from it. Therefore, your permission plugin must be supported. If your plugin is not supported, you can still use [Method 3](#method-3-permission-nodes).
 
 **Supported permission plugins on bukkit**:  **LuckPerms** and **UltraPermissions** directly, other plugins through **Vault** (if you're using PowerRanks, you must enable `vault_permissions` option in PowerRanks config).  
 
