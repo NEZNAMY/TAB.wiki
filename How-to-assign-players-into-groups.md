@@ -13,7 +13,8 @@ Methods 1 and 2 hook into your permission plugin and take groups from it. Theref
 
 **Supported permission plugins on bungeecord**: **Luckperms**, **UltraPermissions** and **BungeePerms**.  
   
-If your plugin is not supported, you can still use [Method 3](#method-3-permission-nodes).
+If your permission plugin is not supported, you can still use [Method 3](#method-3-permission-nodes).  
+  
 ## Method 1: Primary group from permission plugin
 This is the default method. TAB will ask your permission plugin for player's primary group.  
 1. Put players into groups in your permission plugin (don't forget to configure weights - for luckperms /lp group \<group\> setweight \<number\>).
