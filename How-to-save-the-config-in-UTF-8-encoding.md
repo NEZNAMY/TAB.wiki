@@ -1,6 +1,6 @@
 ## Programs
-* [Notepad](https://github.com/NEZNAMY/TAB/wiki/_new#notepad)
-* [Notepad++](https://github.com/NEZNAMY/TAB/wiki/_new#notepad-1)
+* [Notepad](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF-8-encoding#notepad)
+* [Notepad++](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF-8-encoding#notepad-1)
 
 ***
 
