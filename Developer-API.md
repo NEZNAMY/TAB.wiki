@@ -19,7 +19,7 @@
   <dependency>
     <groupId>com.github.NEZNAMY</groupId>
     <artifactId>TAB-API</artifactId>
-    <version>2.8.8</version>
+    <version>2.8.10</version>
   </dependency>
 </dependencies>
  ```
