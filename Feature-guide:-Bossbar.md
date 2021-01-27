@@ -32,6 +32,7 @@ These were defined by mojang, no other options are available.
 ## progress
 A number from 0 to 100. Accepts decimals. Using values higher than 100 will result in visual glitch.  
 ![](https://images-ext-2.discordapp.net/external/CI5DARupj7NJwudPkm385idBe-phaZ3DMKwgYCvd78s/https/image.prntscr.com/image/2qWvKABwSAWWEWSsFm8oYw.png)  
+If you want to show the progress of a placeholder's value based on a maximum value, you can use the [Math Expansion](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) for PlaceholderAPI and use a placeholder like this one: `%math_{placeholder_current_value}/{placeholder_max_value}*100[precision:0]%` or simply `%math_{placeholder_current_value}/<max_value>*100[precision:0]%` if you have a fixed max value. (Note: replace the placeholders within the {} by what they should be and keep the {} instead of the %%, for the <max_value> you have to remove the <> and replace it by the max amount that you want)
   
   
 ## text
