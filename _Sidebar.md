@@ -3,6 +3,7 @@
 * [Installation](https://github.com/NEZNAMY/TAB/wiki/Installation)  
 * [Commands & Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)  
 * [Frequently Asked Questions](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions)  
+* [Compatibility](https://github.com/NEZNAMY/TAB/wiki/Compatibility)
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 
 ## Core feature guides
