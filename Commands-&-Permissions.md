@@ -7,6 +7,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * [/tab \<player/group/playeruuid\> \<name\> remove](#tab-playergroupplayeruuid-name-remove)
 * [/tab debug [player]](#tab-debug-player)
 * [/tab cpu](#tab-cpu)
+* [/tab cputest](#tab-cputest)
 * [/tab announce bar \<name\> \<length\>](#tab-announce-bar-name-length)
 * [/tab ntpreview](#tab-ntpreview)
 * [/tab parse \<text\>](#tab-parse-text)
@@ -38,6 +39,20 @@ Additional lines when unlimited nametag mode is enabled: `abovename` `belowname`
 ## /tab cpu  
 **Permission:** `tab.cpu`  
 **Description:**  Shows approximate CPU usage of the plugin from the 10 seconds. There are parts which are impossible to be measured, so this shows slighty less than the real value is. It also includes usage of placeholders, so if some placeholder is using too much CPU, consider contacting the placeholder's author.  
+
+## /tab cputest
+**Permission:** `tab.cputest`  
+**Description:**  Performs a heavy useless task and measures how long it took to process. The less time, the stronger your server's CPU is. Best to measure with little, ideally no online players for best accuracy so your CPU can fully focus on this task and perform it as quickly as possible, otherwise this might be inaccurate and show more than the real value is.  
+General ranges (don't take too seriously):
+* <500 - Excellent
+* 500-800 - Very good
+* 800-1000 - Good
+* 1000-1500 - Bad
+* 1500+ - Inappropriate to host a minecraft server on
+  
+Here's a few samples we were able to gather:  
+* Intel Core i9-9900KF: 800ms
+* Intel Xeon E-2288G: 500ms
 
 ## /tab announce bar \<name\> \<length\>  
 **Permission:** `tab.announce.bar`  
