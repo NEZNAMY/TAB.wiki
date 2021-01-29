@@ -51,8 +51,8 @@ General ranges (don't take too seriously):
 * 1500+ - Inappropriate to host a minecraft server on
   
 Here's a few samples we were able to gather:  
-* Intel Core i9-9900KF: 800ms
-* Intel Xeon E-2288G: 500ms
+* Intel Core i9-9900KF: **800ms**
+* Intel Xeon E-2288G: **500ms**
 
 ## /tab announce bar \<name\> \<length\>  
 **Permission:** `tab.announce.bar`  
