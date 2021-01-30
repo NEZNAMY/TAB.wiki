@@ -53,6 +53,8 @@ General ranges (don't take too seriously):
 Here's a few samples we were able to gather:  
 * Intel Core i9-9900KF: **800ms**
 * Intel Xeon E-2288G: **500ms**
+  
+Got something we don't? Let us know!
 
 ## /tab announce bar \<name\> \<length\>  
 **Permission:** `tab.announce.bar`  
