@@ -47,10 +47,11 @@ General ranges (don't take too seriously):
 * <500 - Excellent
 * 500-800 - Very good
 * 800-1000 - Good
-* 1000-1500 - Bad
+* 1000-1500 - Poor
 * 1500+ - Inappropriate to host a minecraft server on
   
 Here's a few samples we were able to gather:  
+* Intel Core i7-10875H: **1700ms**
 * Intel Core i7-4790K: **1100ms**
 * Intel Core i9-9900KF: **800ms**
 * AMD Ryzen 5 3600: **760ms**
