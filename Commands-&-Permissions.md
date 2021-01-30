@@ -52,7 +52,9 @@ General ranges (don't take too seriously):
   
 Here's a few samples we were able to gather:  
 * Intel Core i9-9900KF: **800ms**
+* Intel Core i9-9900K: **750ms**
 * Intel Xeon E-2288G: **500ms**
+* AMD Ryzen 7 3800X: **500ms**
   
 Got something we don't? Let us know!
 
