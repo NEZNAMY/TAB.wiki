@@ -79,6 +79,6 @@ Got something we don't? Let us know!
 `tab.bossbar.<barname>` - Permission to see specific boss bar if permission is required to see it.  
 `tab.staff` - Allows user to be counted in `%staffonline%` (and `%canseestaffonline%`) placeholders.  
 `tab.sort.<group>` - If sorting by permission nodes is enabled, this is permission to be sorted as such group defined in sorting list.  
-`tab.spectatorbypass` - If [allow-spectator-bypass-permission](https://github.com/NEZNAMY/TAB/wiki/config.yml#allow-spectator-bypass-permission) is enabled, this is the permission.  
+`tab.spectatorbypass` - If [allow-spectator-bypass-permission](https://github.com/NEZNAMY/TAB/wiki/config.yml#do-not-move-spectators-allow-spectator-bypass-permission) is enabled, this is the permission.  
 `tab.togglescoreboard` - If an option is enabled to require permission to toggle scoreboard, this is it.  
 `tab.togglebar` -  If an option is enabled to require permission to toggle bossbar, this is it.  
