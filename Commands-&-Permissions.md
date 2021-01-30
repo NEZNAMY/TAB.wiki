@@ -42,7 +42,7 @@ Additional lines when unlimited nametag mode is enabled: `abovename` `belowname`
 
 ## /tab cputest
 **Permission:** `tab.cputest`  
-**Description:**  Performs a heavy useless task and measures how long it took to process. The less time, the stronger your server's CPU is. Best to measure with little, ideally no online players for best accuracy so your CPU can fully focus on this task and perform it as quickly as possible, otherwise this might be inaccurate and show more than the real value is. You can also run this several times in a row to prevent statistical errors.  
+**Description:**  Performs a heavy useless task and measures how long it took to process. The less time, the stronger your server's CPU is. Best to measure with few, ideally no online players for best accuracy so your CPU can fully focus on this task and perform it as quickly as possible, otherwise this might be inaccurate and show more than the real value is. You can also run this several times in a row to prevent statistical errors.  
 General ranges (don't take too seriously):
 * <500 - Excellent
 * 500-800 - Very good
