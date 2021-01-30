@@ -57,6 +57,7 @@ Here's a few samples we were able to gather:
 * AMD Ryzen 5 3600: **760ms**
 * Intel Core i9-9900K: **750ms**
 * AMD Ryzen 9 5900X: **600ms**
+* Intel Core i7-10750H: **550ms**
 * AMD Ryzen 7 3800X: **500ms**
 * Intel Xeon E-2288G: **450ms**
   
