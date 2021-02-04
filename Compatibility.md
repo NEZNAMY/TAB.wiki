@@ -27,8 +27,8 @@ TAB supports all possible ways of reloading it. This includes:
 * /reload ✔ (not recommended due to other plugins not supporting it)
 
 # Compatibility issues with other plugins
-* **Glow plugins** will fail to apply glow color correctly. Check How to make plugin compatible with glow plugins for more info.
-* **Nickname plugins** will fail to modify player's name in nametag and tablist. Check How to make plugin compatible with nick plugins for more info.
+* **Glow plugins** will fail to apply glow color correctly. Check [How to make plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more info.
+* **Nickname plugins** will fail to modify player's name in nametag and tablist. Check [How to make plugin compatible with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins) for more info.
 * **[Nameplates](https://www.spigotmc.org/resources/nameplates-»-completely-unique-customization-mechanic.84797/)** prevents TAB from applying tablist prefix/suffix to players.  
 * **per-world-playerlist** might conflict with other plugins hiding players, looking forward to fix this in the future
 * **ViaVersion on bungee** - This results in losing all advantages coming from TAB knowing client's real version. When TAB is on bukkit there's no VV to hook into and when on bungee, viaversion changes version field to match the specific server's. These new issues include, but are not limited to:
