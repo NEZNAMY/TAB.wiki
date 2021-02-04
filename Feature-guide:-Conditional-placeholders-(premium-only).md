@@ -22,6 +22,7 @@ List of sub-conditions to check for. Supported types are:
 `<`: less than (numeric values only)  
 `=`: equal to (must match exactly, works for both numbers and text)  
 `!=`: not equal to  
+`<-`: contains (left side for full text, right side text to contain)  
 `permission:<name>`: permission requirement  
 
 ### type
