@@ -23,7 +23,7 @@ List of sub-conditions to check for. Supported types are:
 `=`: equal to (must match exactly, works for both numbers and text)  
 `!=`: not equal to  
 `<-`: contains (left side for full text, right side text to contain)  
-`permission:<name>`: permission requirement  
+`permission:<value>`: permission requirement  
 
 ### type
 In case you are using more than 1 subcondition, you can define if all of them should be met (`AND`) or at least one of them (`OR`).  
