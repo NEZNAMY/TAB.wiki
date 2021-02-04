@@ -43,3 +43,4 @@ scoreboards:
   MyScoreboard:
     display-condition: MyCondition
 ```
+In these cases yes/no texts are unused, therefore, they do not need to be defined.
