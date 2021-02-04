@@ -4,7 +4,7 @@ It **will** require an update for 1.17 support once it's out.
 
 # Supported platforms
 ### Normal servers
-* [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔  (forks may or may not work, try yourself to see if your fork is supported)
+* [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔  (forks may or may not be supported, try yourself to see if your fork is supported)
 * [Sponge](https://www.spongepowered.org/) ✖  
 
 ### Modded servers
