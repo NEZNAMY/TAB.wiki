@@ -16,8 +16,13 @@ Name can be anything you wish to use. In the example above it's `health`.
 
 ### conditions
 List of sub-conditions to check for. Supported types are:  
-`>=` `>` `<=` `<` `=` `!=` `permission:<name>`  
-Placeholder that is checked should be on the left side of condition, checked value on the right side, for example `%health%<20`.
+`>=`: greater than or equal to (numeric values only)  
+`>`: greater than (numeric values only)  
+`<=`: less than or equal to (numeric values only)  
+`<`: less than (numeric values only)  
+`=`: equal to (must match exactly, works for both numbers and text)  
+`!=`: not equal to  
+`permission:<name>`: permission requirement  
 
 ### type
 In case you are using more than 1 subcondition, you can define if all of them should be met (`AND`) or at least one of them (`OR`).  
@@ -31,7 +36,7 @@ You have 2 basic ways to use conditions.
   
 One way is to use `%condition:<name>%`, which will output text defined in `yes` or `no` depending on if condition passes or not.  
   
-Another way is to use condition's name in places where a condition is accepted. As of 2.8.9 there's only one place, and that is in display condition of scoreboard, such as  
+Another way is to use condition's name in places where a condition is accepted. This includes display conditions for bossbar, scoreboard and layout, for example:  
 ```
 scoreboards:
   MyScoreboard:
