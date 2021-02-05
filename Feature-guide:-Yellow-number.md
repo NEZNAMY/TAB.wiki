@@ -15,7 +15,7 @@ If you want to display health but as a number not hearts, set value to `0%health
 **To disable this feature, set `yellow-number-in-tablist: ''`**.  
 
 # Additional notes
-**Note 1:** The feature will not be visible on players with spectator gamemode. To resolve this, check out [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) guide.  
+**Note 1:** The feature will not be visible on players with spectator gamemode. To resolve this, check out [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) feature.  
   
 # Limitations
 Only 2 display types are supported - number and hearts. As the name implies, number's color is yellow and cannot be changed.  
