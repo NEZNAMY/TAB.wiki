@@ -57,7 +57,7 @@ animations:
 bars:
   MyBossbar:
     style: "PROGRESS"
-    color: "%animation:barcolors%"
+    color: "BLUE"
     progress: "100"
     text: "%animation:bossbarText%"
 ``` 
