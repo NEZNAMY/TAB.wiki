@@ -11,7 +11,14 @@ To make it work correctly, you must correctly set primary permission groups for 
 To make sure you're using this method, make sure you have `sort-players-by-permissions: false` in config.yml.  
 You can verify sorting type using /tab debug (/btab debug on bungeecord). You should see a message saying `Sorting system: Groups`.  
 
-Final step is to configure [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list). Put all your groups into the list in the order you want them in tablist.  
+Final step is to configure [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list). Put all your groups into the list in the order you want them in tablist, for example:  
+```
+group-sorting-priority-list:
+  - owner
+  - admin
+  - default
+```
+In this example `owner` will be highest, `admin` below owner and `default` lowest. Group names are not case sensitive. There is no limit of groups to be used in the list.  
   
 # Sorting by permission nodes
 This is not recommended as many low quality servers give OP to every staff and don't know how to negate permissions, making this option not working correctly. If you think you can pull it off and sorting by primary group is not an option, you can try this.  
