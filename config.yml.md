@@ -83,9 +83,7 @@ Explained at [Feature guide: Header/Footer](https://github.com/NEZNAMY/TAB/wiki/
 Explained at [Feature guide: Yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
 
 ### group-sorting-priority-list
-**Data Type:** ArrayList  
-**Description:** The order of players in tablist based on their permission group. First group in the list is highest in tablist, last group lowest. The list is NOT case sensitive.  
-**Note:** Requires [`change-nametag-prefix-suffix`](#change-nametag-prefix-suffix) enabled. Explained at [Behind the scenes: Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)  
+Explained at [Feature guide: Sorting players in tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)
 
 ### classic-vanilla-belowname  
 Explained at [Feature guide: Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)  
