@@ -110,11 +110,11 @@ Explained at [Feature guide: Spectator fix](https://github.com/NEZNAMY/TAB/wiki/
 
 ### placeholders.afk-yes  
 **Data Type:** String  
-**Description:** Output if one of the supported AFK plugins says the player is AFK.  
+**Description:** Output of %afk% if one of the supported AFK plugins says the player is AFK.  
 
 ### placeholders.afk-no  
 **Data Type:** String  
-**Description:** Output if player is not AFK.
+**Description:** Output of %afk% if player is not AFK.
 
 ### placeholders.date-format  
 **Data Type:** String  
