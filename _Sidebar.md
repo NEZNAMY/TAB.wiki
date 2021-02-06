@@ -24,7 +24,7 @@
 ## Side feature guides
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
 * [Conditional placeholders (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders-(premium-only))
-* CPU usage measuring  
+* ~~CPU usage measuring~~  
 * [Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-certain-features-in-worlds---servers)
 * [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)
 * [Placeholder output replacements (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
