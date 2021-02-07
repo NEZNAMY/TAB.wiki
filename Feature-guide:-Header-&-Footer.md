@@ -44,9 +44,7 @@ Groups:
     header:
       - "Header with priority 5"
 Users:
-  _NEZNAMY_:
-    tagprefix: '&6&lTAB&f &a'
-  Test:
+  TestUser:
     header:
       - "Header with priority 2"
 
