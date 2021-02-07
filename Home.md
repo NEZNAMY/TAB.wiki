@@ -1,1 +1,1 @@
-**This Wiki explains functionality of the latest build of the plugin**. If your config looks different or is missing some features, you are either using an old version of the plugin or the changes are not released yet (available on discord for buyers).
+**This Wiki explains functionality of the latest build of the plugin**. If your config looks different or is missing some features, you are either using an old version of the plugin..
