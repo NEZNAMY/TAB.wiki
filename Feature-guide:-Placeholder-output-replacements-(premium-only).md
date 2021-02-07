@@ -1,5 +1,5 @@
 # About  
-Most placeholders don't have fully configurable output, making you unable to customize it as you'd like.  
+Most placeholders don't have fully configurable output, making you unable to customize it as you'd like. This is especially a problem with placeholders that return "yes" or "no" instead of somne fancy text.  
 Now you're able to configure output of any placeholder in (almost) any way.
 
 # Configuration  
