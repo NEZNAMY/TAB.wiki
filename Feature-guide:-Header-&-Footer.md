@@ -6,6 +6,7 @@ Minecraft feature **introduced in 1.8** showing text above and below playerlist.
 # Enabling
 To enable this feature, open **config.yml** and set  
 `enable-header-footer: true`.  
+Setting it to `false` will disable the feature.  
 
 # Configuring  
 The example above is using this configuration:  
