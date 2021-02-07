@@ -1,0 +1,67 @@
+# Enabling
+To enable this feature, you need [TAB installed on bungeecord](https://github.com/NEZNAMY/TAB/wiki/Installation#bungeecord). This options is not available on bukkit and will not be added.  
+  
+Open **config.yml** and find this section:
+```
+global-playerlist:
+  enabled: false
+  display-others-as-spectators: false
+  spy-servers:
+    - spyserver1
+    - spyserver2
+  server-groups:
+    lobbies:
+      - lobby1
+      - lobby2
+    group2:
+      - server1
+      - server2
+```
+To enable the feature, set
+```
+global-playerlist:
+  enabled: true
+```
+
+# Configuration
+
+### Grouping players only from certain servers
+In case you want multiple servers to share playerlist, but not with every server, simply create a server group and put servers there. The default example
+```
+global-playerlist:
+  server-groups:
+    lobbies:
+      - lobby1
+      - lobby2
+    group2:
+      - server1
+      - server2
+```
+contains 2 groups, each of them consisting of 2 servers. Server group name can be anything (in our case they're called "lobbies" and "group2"). Under group name, list the actual server names defined in config.yml of bungeecord.  
+
+With this setup, "lobby1" and "lobby2" will share playerlist, as well as "server1" with "server2". All unlisted servers are automatically put into a hidden default group and share playerlist. This means that all other servers except these 4 will share playerlist.
+
+### Configuring isolated servers
+If you want servers which are isolated (no one will see these players and they will not see anyone on other servers), simply create a new group and only put that 1 server there. For example:  
+```
+global-playerlist:
+  server-groups:
+    test1:
+      - isolatedServer1
+    test2:
+      - isolatedServer2
+```
+
+### Seeing all players on the network from some server
+If despite configuring server groups you want players to see everyone on the network if they're connected to specific server(s), you can simply list those servers at
+```
+global-playerlist:
+  spy-servers:
+    - spyserver1
+    - spyserver2
+```
+Now, players connected to "spyserver1" or "spyserver2" will see everyone on the network in tablist, but no one else (unless on another spy server / in the same server group) will see them.  
+
+### Additional settings
+`  display-others-as-spectators: false`  
+If enabled, players on different servers will appear as having spectator gamemode in tablist.
