@@ -86,4 +86,8 @@ Placeholders are in two main categories.
 
 %tab_scoreboard_visible% - "Enabled" if visible, "Disabled" if not
 %tab_bossbar_visible% - "Enabled" if visible, "Disabled" if not
+%tab_ntpreview% - "Enabled" if previewing armor stands using /tab ntpreview, "Disabled" if not  
+%tab_replace_<placeholder>% - applies placeholder output replacements to a PAPI placeholder (for example %tab_replace_essentials_vanished%)
+%tab_placeholder_<placeholder>% - returns value of tab's internal placeholder (such as %tab_placeholder_rank% for %rank%)
+
 ```
