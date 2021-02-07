@@ -66,5 +66,5 @@ Now, players connected to "spyserver1" or "spyserver2" will see everyone on the 
 `  display-others-as-spectators: false`  
 If enabled, players on different servers will appear as having spectator gamemode in tablist.
 
-# Compatibility with vanish plugin
+# Compatibility with vanish plugins
 Since this feature takes over the tablist, it will result in compatibility issue with vanish plugins. Currently, the only way is to install PremiumVanish on bungeecord, which TAB will hook into to retrieve vanish status. Support for more vanish plugins will be added in the future (will require bukkit bridge installed to take data from bukkit plugins).
