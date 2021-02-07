@@ -5,7 +5,7 @@ To enable this feature, open **premiumconfig.yml** and set
 `align-tabsuffix-on-the-right: true`.  
 
 # Configuration
-Now, tabsuffix of players should be perfectly aligned, just like with [Yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number), but with no limits. It is recommended to disable that one (unless you want both which doesn't make sense since you can put it all into tabsuffix).  
+Now, tabsuffix of players should be perfectly aligned, just like with [Yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number), but with no limits. It is recommended to disable it (`yellow-number-in-tablist: ""`) (unless you want both which doesn't make sense since you can put it all into tabsuffix).  
 The only thing left is to configure some tabsuffix. If you want to have some suffix but not have it aligned, configure it as a part of `customtabname` (don't forget a name placeholder such as %player% so you don't lose player names).  
   
 # Additional info
