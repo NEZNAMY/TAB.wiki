@@ -24,7 +24,7 @@ Shared text that is displayed on all players, doesn't support placeholders with 
 
 
 # Additional Info
-The feature is affected by nametag visibility rule. This means that when nametag is set to invisible, belowname will be invisible as well. This is important to know, especially when enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which makes nametags invisible so it can display armor stands instead. To make it visible again, configure belowname property for your groups again (for example by running `/tab group _OTHER_ belowname <text>`).  
+The feature is affected by nametag visibility rule. This means that when nametag is set to invisible, belowname will be invisible as well. This is important to know, especially when enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which makes nametags invisible so it can display armor stands instead. To make it visible again, configure belowname property for your groups again (for example by running `/tab group _OTHER_ belowname &c%health% &fHealth`).  
 
 # Tips & Tricks
 If you want to show health of players and display a heart symbol as text, you can use this one: `❤`. Make sure you save config in UTF-8 encoding so it's loaded correctly.  
