@@ -66,6 +66,7 @@ Placeholders are in two main categories.
 * `%tab_<property>_raw%` - Showing raw value of a currently used property of a player (without placeholders being parsed)
 ### Full list:
 ```
+Current values with replaced placeholders:
 %tab_tabprefix%
 %tab_tabsuffix%
 %tab_tagprefix%
@@ -75,6 +76,7 @@ Placeholders are in two main categories.
 %tab_belowname%
 %tab_abovename%
 
+Raw values without placeholders being replaced:
 %tab_tabprefix_raw%
 %tab_tabsuffix_raw%
 %tab_tagprefix_raw%
@@ -84,6 +86,7 @@ Placeholders are in two main categories.
 %tab_belowname_raw%
 %tab_abovename_raw%
 
+Other:
 %tab_scoreboard_visible% - "Enabled" if visible, "Disabled" if not
 %tab_bossbar_visible% - "Enabled" if visible, "Disabled" if not
 %tab_ntpreview% - "Enabled" if previewing armor stands using /tab ntpreview, "Disabled" if not  
