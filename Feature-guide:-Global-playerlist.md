@@ -1,6 +1,6 @@
+# About
+To use this feature, you need [TAB installed on bungeecord](https://github.com/NEZNAMY/TAB/wiki/Installation#bungeecord). This options is not available on bukkit and will not be added. To apply config changes, simply run **/btab reload**. 
 # Enabling
-To enable this feature, you need [TAB installed on bungeecord](https://github.com/NEZNAMY/TAB/wiki/Installation#bungeecord). This options is not available on bukkit and will not be added. To apply config changes, simply run **/btab reload**.  
-  
 Open **config.yml** and find this section:
 ```
 global-playerlist:
