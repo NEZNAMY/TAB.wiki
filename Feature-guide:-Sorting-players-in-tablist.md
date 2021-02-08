@@ -8,7 +8,7 @@ This is the default and recommended method.
   
 To make it work correctly, you must correctly set primary permission groups for your players. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups). When you're done, verify player group using `/tab debug <player>`.  
   
-To make sure you're using this method, make sure you have `sort-players-by-permissions: false` in config.yml.  
+To make sure you're using this method, keep `sort-players-by-permissions: false` in config.yml. This is false by default, just saying in case you randomly enabled it not knowing what it does or went for sorting by permissions and then changed your mind.  
 You can verify sorting type using /tab debug (/btab debug on bungeecord). You should see a message saying `Sorting system: Groups`.  
 
 Final step is to configure [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list). Put all your groups into the list in the order you want them in tablist. To have multiple groups with the same priority separate them with a space in the same line.  
