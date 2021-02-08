@@ -14,6 +14,7 @@ To enable this feature, open **config.yml** and set
 classic-vanilla-belowname:
   enabled: true
 ```
+To disable this feature, set it to `false`.  
 
 # Configuration
 `number: "%health%"`  
