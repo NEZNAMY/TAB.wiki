@@ -1,5 +1,5 @@
 # About
-TAB logs various events in files to keep the console clean. All of these notifications are negative, so they should be looked at.  
+TAB logs various events in up to 3 files to keep the console clean. All of these notifications are negative, so they should be looked at.  
   
 Files are only created when something is about to get logged. This means if you have none of these files in your folder, everything is good. Also, it is safe to delete the logs any time while server is running without needing to reload the plugin or anything.  
   
