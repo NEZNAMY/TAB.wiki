@@ -67,7 +67,7 @@ Now, players connected to "spyserver1" or "spyserver2" will see everyone on the 
 `  display-others-as-spectators: false`  
 If enabled, players on different servers will appear as having spectator gamemode in tablist.  
 
-`  display-vanished-players-as-spectators: true`
+`  display-vanished-players-as-spectators: true`  
 If enabled, vanished players will show as in spectator gamemode for those, who have permission to see vanished players (only pv.see for premiumvanish currently).
 
 # Compatibility with vanish plugins
