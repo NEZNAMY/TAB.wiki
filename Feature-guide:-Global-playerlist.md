@@ -6,6 +6,7 @@ Open **config.yml** and find this section:
 global-playerlist:
   enabled: false
   display-others-as-spectators: false
+  display-vanished-players-as-spectators: true
   spy-servers:
     - spyserver1
     - spyserver2
