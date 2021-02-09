@@ -1,1 +1,1 @@
-**This Wiki explains functionality of the latest build of the plugin**. If your config looks different or is missing some features, you are using an old version of the plugin.
+**This Wiki explains functionality of the latest build of the plugin**. If your config looks different or is missing some features, you are using an old version of the plugin or the changes are not in a public release yet. To get the latest build, check https://github.com/NEZNAMY/TAB/releases/tag/2.8.11-pre3.
