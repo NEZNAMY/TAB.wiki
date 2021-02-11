@@ -22,16 +22,16 @@
 * [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
 
 ## Side feature guides
-[Action logging](https://github.com/NEZNAMY/TAB/wiki/Action-logging)
-[Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
-[Conditional placeholders (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders-(premium-only))
-~~CPU usage measuring~~  
-[Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-certain-features-in-worlds---servers)
-[Placeholder output replacements (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
-[PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
-[RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
-[Sorting players in tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)  
-[Unlimited line count in nametag (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-line-count-in-nametag-(premium-only))
+* [Action logging](https://github.com/NEZNAMY/TAB/wiki/Action-logging)
+* [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
+* [Conditional placeholders (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders-(premium-only))
+* ~~CPU usage measuring~~  
+* [Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-certain-features-in-worlds---servers)
+* [Placeholder output replacements (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
+* [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
+* [RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
+* [Sorting players in tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)  
+* [Unlimited line count in nametag (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-line-count-in-nametag-(premium-only))
 
 ## Other guides
 * [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
