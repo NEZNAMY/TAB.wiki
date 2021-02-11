@@ -39,10 +39,6 @@ The main configuration file to modify the main features of the plugin.
 
 **BungeeCord only:**
 * [global-playerlist](#global-playerlist)  
-      [enabled](#global-playerlistenabled)  
-      [display-others-as-spectators](#global-playerlistdisplay-others-as-spectators)  
-      [spy-servers](#global-playerlistspy-servers)  
-      [server-groups](#global-playerlistserver-groups) 
 
 **Hidden config options**  
 These are not in config by default to not confuse people, they are only used by the person who requested them at the moment anyway. They need to be added manually into config.
@@ -186,25 +182,7 @@ Explained at [Feature guide: Pet name fix](https://github.com/NEZNAMY/TAB/wiki/F
 # BungeeCord only options
 
 ### global-playerlist
-**Data Type:** Map  
-**Description:** When enabled, makes every players in all servers from the same group see each others in tablist.  
-**Note:** BungeeCord only
-
-### global-playerlist.enabled
-**Data Type:** Boolean  
-**Description:** Whether the feature should be enabled or not. 
-
-### global-playerlist.display-others-as-spectators
-**Data Type:** True  
-**Description:** When enabled, players from other servers will be shown as spectators. 
-
-### global-playerlist.spy-servers
-**Data Type:** ArrayList  
-**Description:** List of servers where players will see all players from all servers, but no one (unless they are on the same server) can see them.
-
-### global-playerlist.server-groups
-**Data Type:** Map  
-**Description:** Groups of servers which will share the same playerlist. Creating a group with only 1 server will result in that server not sharing playerlist with any other server. All unlisted servers automatically share playerlist with each other.
+Explained at [Feature guide: Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist)
 
 # Hidden config options
 
