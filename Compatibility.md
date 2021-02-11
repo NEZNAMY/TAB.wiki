@@ -3,8 +3,8 @@ The plugin supports all versions from _**1.7.x to 1.16.x**_.
 It **will** require an update for 1.17 support once it's out.  
 
 # Supported platforms
-### Normal servers
-* [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔  (forks may or may not be supported, try yourself to see if your fork is supported)
+### Classic servers
+* [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔  
 * [Sponge](https://www.spongepowered.org/) ✖  
 
 ### Modded servers
