@@ -12,6 +12,6 @@ Advantages compared to installing on all bukkit servers instead:
   
     
 Disadvantages compared to installing on all bukkit servers instead:  
-* No per world playerlist  
+* No [per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)  
 * No per world settings  
-* No unlimited nametag mode  
+* No unlimited nametag mode ([#143](https://github.com/NEZNAMY/TAB/issues))  
