@@ -24,17 +24,13 @@ The main configuration file to modify the main features of the plugin.
       [remove-strings](#placeholdersremove-strings)  
 * [rank-aliases](#rank-aliases)
 * [disable-features-in-worlds](#disable-features-in-worlds)  
-* [per-world-playerlist](#per-world-playerlist)  
-      [enabled](#per-world-playerlistenabled)  
-      [allow-bypass-permission](#per-world-playerlistallow-bypass-permission)  
-      [ignore-effect-in-worlds](#per-world-playerlistignore-effect-in-worlds)  
-      [shared-playerlist-world-groups](#per-world-playerlistshared-playerlist-world-groups)  
 * [sort-players-by-permissions](#sort-players-by-permissions)
 * [use-primary-group](#use-primary-group)
 * [primary-group-finding-list](#primary-group-finding-list)
 * [assign-groups-by-permissions](#assign-groups-by-permissions)
 
 **Bukkit only:**
+* [per-world-playerlist](#per-world-playerlist)  
 * [fix-pet-names](#fix-pet-names)
 * [unlimited-nametag-prefix-suffix-mode](#unlimited-nametag-prefix-suffix-mode)  
       [enabled](#unlimited-nametag-prefix-suffix-modeenabled)  
@@ -140,24 +136,7 @@ Explained at [Feature guide: Spectator fix](https://github.com/NEZNAMY/TAB/wiki/
 Explained at [Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-certain-features-in-worlds---servers)
 
 ### per-world-playerlist  
-**Data Type:** Map  
-**Description:** When enabled, makes everyone only see players in the same world in tablist.  
-
-### per-world-playerlist.enabled  
-**Data Type:** Boolean  
-**Description:** Whether the feature should be enabled or not.   
-
-### per-world-playerlist.allow-bypass-permission  
-**Data Type:** Boolean  
-**Description:** Allows players with `tab.bypass` permission to see everyone in the tablist despite [`per-world-playerlist`](#per-world-playerlist) enabled.
-
-### per-world-playerlist.ignore-effect-in-worlds  
-**Data Type:** ArrayList  
-**Description:** Players in these worlds will see all players in tablist despite [`per-world-playerlist`](#per-world-playerlist) enabled.
-
-### per-world-playerlist.shared-playerlist-world-groups  
-**Data Type:** Map  
-**Description:** Map<Name of group, List of worlds to share playerlist>. Worlds in the same group will share playerlist. Worlds not used in any group will not share playerlist with any world. Group names can be any (but cannot be same).  
+Explained at [Feature guide: Per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)  
 
 ### sort-players-by-permissions
 **Data Type:** Boolean  
