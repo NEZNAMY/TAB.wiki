@@ -135,9 +135,6 @@ Explained at [Feature guide: Spectator fix](https://github.com/NEZNAMY/TAB/wiki/
 ### disable-features-in-worlds  
 Explained at [Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-certain-features-in-worlds---servers)
 
-### per-world-playerlist  
-Explained at [Feature guide: Per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)  
-
 ### sort-players-by-permissions
 **Data Type:** Boolean  
 **Description:** If enabled, players will be sorted by permissions. Order is taken from [`group-sorting-priority-list`](#group-sorting-priority-list) and permission node is `tab.sort.<group>`  
@@ -157,6 +154,10 @@ Explained at [Feature guide: Per world playerlist](https://github.com/NEZNAMY/TA
 **Note 1:** This option completely overrides [`use-primary-group`](#use-primary-group) option  
 
 # Bukkit only options
+
+
+### per-world-playerlist  
+Explained at [Feature guide: Per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)  
 
 ### fix-pet-names
 Explained at [Feature guide: Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
