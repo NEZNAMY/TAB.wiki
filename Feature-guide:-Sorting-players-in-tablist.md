@@ -2,6 +2,7 @@
 To enable sorting, you must set  
 `change-nametag-prefix-suffix: true`.  
 Why this is required is explained at [Behind the scenes: Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)  
+In free version you have 2 ways how to configure sorting.  
   
 # Sorting by primary group
 This is the default and recommended method.  
