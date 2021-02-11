@@ -43,4 +43,33 @@ scoreboards:
   MyScoreboard:
     display-condition: MyCondition
 ```
-In these cases yes/no texts are unused, therefore, they do not need to be defined.
+In these cases yes/no texts are unused, therefore, they do not need to be defined.  
+  
+# Short format
+If trying to use a condition on place where it's available (bossbar display condition, scoreboard display condition) where you don't need the yes/no values, you can use a short format instead.  
+
+This can be use by simply creating all subconditions and separating them with `;` for `AND` condition type. `OR` is currently not supported.  
+
+### Example
+Before:  
+```
+scoreboards:
+  myScoreboard:
+    display-condition: myCondition
+.
+.
+.
+conditions:
+  myCondition:
+    conditions:
+      - "%my_placeholder%=something"
+      - "%money%>1000"
+    type: AND
+```
+  
+After:  
+```
+scoreboards:
+  myScoreboard:
+    display-condition: %my_placeholder%=something;%money%>1000"
+```
