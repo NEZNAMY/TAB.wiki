@@ -58,7 +58,7 @@ scoreboard:
     - disabledworld
 ```
 Here you can list all disabled worlds. [Enabling instead of disabling](#enabling-instead-of-disabling) works here too.  
-**Note:** On bungeecord, this separates servers instead of worlds, but the option is called the same to keep same configuration on both bukkit and bungeecord for those who love to copypaste configs from bukkit to bungee thinking the configs are equal and then complain things don't work. This one will work.  
+**Note:** On bungeecord, this separates servers instead of worlds, but the option is called the same to keep same configuration on both bukkit and bungeecord for those who love to copypaste configs from bukkit to bungee thinking the configs are identical and then complain things don't work. This one will work.  
 # Enabling instead of disabling  
 If you want a feature disabled in all worlds/servers except listed ones, this can be done by adding a `WHITELIST` keyword to specified list, for example  
 ```
