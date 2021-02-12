@@ -51,7 +51,6 @@ General ranges (don't take too seriously):
 * 1500+ - Inappropriate to host a minecraft server on
   
 Here's a few samples we were able to gather:  
-* Intel Core i7-10875H: **1700ms**
 * Intel Core i7-4790K: **1100ms**
 * Intel Core i9-9900KF: **800ms**
 * AMD Ryzen 5 3600: **760ms**
@@ -59,6 +58,7 @@ Here's a few samples we were able to gather:
 * Intel Core i7-10750H: **650ms**
 * AMD Ryzen 9 5900X: **600ms**
 * AMD Ryzen 7 3800X: **500ms**
+* Intel Xeon E-2286G: **500ms**
 * Intel Xeon E-2288G: **450ms**
   
 Got something we don't? Let us know!
