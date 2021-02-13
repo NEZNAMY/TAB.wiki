@@ -85,5 +85,4 @@ Call `TabPlayer#removeCustomScoreboard()`
 Plugin only has 1 event, which is different for every platform:  
 `BukkitTABLoadEvent`  
 `BungeeTABLoadEvent`  
-`VelocityTABLoadEvent`  
 It is called once the plugin fully loads. This includes server startup, reload, plugman reload and /tab reload.
