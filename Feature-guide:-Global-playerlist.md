@@ -7,6 +7,7 @@ global-playerlist:
   enabled: false
   display-others-as-spectators: false
   display-vanished-players-as-spectators: true
+  isolate-unlisted-servers: false
   spy-servers:
     - spyserver1
     - spyserver2
@@ -68,7 +69,10 @@ Now, players connected to "spyserver1" or "spyserver2" will see everyone on the 
 If enabled, players on different servers will appear as having spectator gamemode in tablist.  
 
 `  display-vanished-players-as-spectators: true`  
-If enabled, vanished players will show as in spectator gamemode for those, who have permission to see vanished players (only pv.see for premiumvanish currently).
+If enabled, vanished players will show as in spectator gamemode for those, who have permission to see vanished players (only pv.see for premiumvanish currently).  
+  
+`  isolate-unlisted-servers: false`  
+When enabled, servers not listed in any group will not share playerlist with any other server, instead of sharing it with other unlisted servers.
 
 # Compatibility with vanish plugins
 Since this feature takes over the tablist, it will result in compatibility issue with vanish plugins. Currently, the only way is to install PremiumVanish on bungeecord, which TAB will hook into to retrieve vanish status. Support for more vanish plugins will be added in the future (will require bukkit bridge installed to take data from bukkit plugins).
