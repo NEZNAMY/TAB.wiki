@@ -1,5 +1,5 @@
 # About  
-Most placeholders don't have fully configurable output, making you unable to customize it as you'd like. This is especially a problem with placeholders that return "yes" or "no" instead of some fancy text.  
+Most placeholders don't have fully configurable output, making you unable to customize it as you'd like. This is especially a problem with placeholders such as vanish or afk ones that return "yes" or "no" instead of some fancy text.  
 Now you're able to configure output of any placeholder in (almost) any way.
 
 # Configuration  
