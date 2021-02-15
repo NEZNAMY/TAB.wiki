@@ -20,7 +20,7 @@
 * ~~Tablist layout (in development) (**premium only**)~~
 * ~~Tablist name formatting~~
 * [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
-* ~~Unlimited nametag mode~~
+* [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)
 
 ## Side feature guides
 * [Action logging](https://github.com/NEZNAMY/TAB/wiki/Action-logging)
