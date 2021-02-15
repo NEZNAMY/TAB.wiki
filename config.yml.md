@@ -33,9 +33,6 @@ The main configuration file to modify the main features of the plugin.
 * [per-world-playerlist](#per-world-playerlist)  
 * [fix-pet-names](#fix-pet-names)
 * [unlimited-nametag-prefix-suffix-mode](#unlimited-nametag-prefix-suffix-mode)  
-      [enabled](#unlimited-nametag-prefix-suffix-modeenabled)  
-      [modify-npc-names](#unlimited-nametag-prefix-suffix-modemodify-npc-names)  
-      [use-marker-tag-for-1-8-x-clients](#unlimited-nametag-prefix-suffix-modeuse-marker-tag-for-1-8-x-clients)
 
 **BungeeCord only:**
 * [global-playerlist](#global-playerlist)  
@@ -159,25 +156,7 @@ Explained at [Feature guide: Per world playerlist](https://github.com/NEZNAMY/TA
 Explained at [Feature guide: Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
   
 ### unlimited-nametag-prefix-suffix-mode  
-**Data Type:** Map  
-**Description:** Hides player's nametag and puts an invisible armor stand there instead. This allows to bypass all limits as well as add more lines of text. These armor stands are completely client sided and have no impact on TPS as server doesn't tick them.  
-**Note:** You will not see your own armor stands unless you use `/tab ntpreview`.  
-**Note 2:** When this feature is enabled, [belowname](#belowname) will not be visible as that feature is affected by nametag visibility rule which is set to invisible for this feature to work correctly.  
-**Note 3:** Bukkit only.  
-
-### unlimited-nametag-prefix-suffix-mode.enabled  
-**Data Type:** Boolean  
-**Description:** Whether the feature should be enabled or not.  
-
-### unlimited-nametag-prefix-suffix-mode.modify-npc-names  
-**Data Type:** Boolean  
-**Description:** Since the feature makes nametags invisible and puts armor stands there instead, this could conflict with NPC plugins when creating NPCs with names of online players. Because nametag properties are bound to player names and not entity id/uuid, the invisibility flag also affects those NPCs. As a result, NPCs with names of online players will have no name. This option performs invisible name change to NPCs to make the names different and not be affected by the feature. However, this also prevents the NPC plugin from modifying NPC's prefix/suffix/visibility rule of all NPCs.  
-`true`: NPCs of online players showing name, but NPCs cannot have any prefix/suffix/nametag visibility set by the NPC plugin.  
-`false`: NPCs of online players having invisible name.  
-
-### unlimited-nametag-prefix-suffix-mode.use-marker-tag-for-1-8-x-clients  
-**Data Type:** Boolean  
-**Description:** Using a feature introduced in 1.8.1 making armor stand hitbox zero so no hit redirection is required. This will obviously not work on 1.8.0 clients who will see lines 2 blocks higher than they should be. This is automatically enabled for 1.9+ clients.
+Explained at [Feature guide: Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)
 
 # BungeeCord only options
 
