@@ -2,6 +2,7 @@
 Sum up all knowledge you gathered reading the wiki to get interesting results, some of them listed here.  
 * [Displaying player health in %](#displaying-player-health-in-)
 * [Displaying player health as 0-10 instead of 0-20](#displaying-player-health-as-0-10-instead-of-0-20)
+* [Displaying death counter in tablist](#displaying-death-counter-in-tablist)
 
 ## Displaying player health in %
 If you're using [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) set
@@ -24,3 +25,5 @@ For all of this to work, you need to install [PlaceholderAPI](https://www.spigot
 ## Displaying player health as 0-10 instead of 0-20
 Follow [Displaying player health in %](#displaying-player-health-in-), but change placeholder to `%math_{player_health}/2[precision:0]%`.
 
+## Displaying death counter in tablist
+`yellow-number-in-tablist: "%deaths%"`
