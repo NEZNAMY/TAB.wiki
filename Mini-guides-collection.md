@@ -39,5 +39,8 @@ Delete all groups and only keep this:
 Groups:
   _OTHER_:
     tabprefix: "%vault-prefix%"
-    tabprefix: "%vault-prefix%"
+    tagprefix: "%vault-prefix%"    
+    tabsuffix: "%vault-suffix%"    
+    tagsuffix: "%vault-suffix%"
 ```
+If TAB is on bungeecord, use `%vault_prefix%` and `%vault_suffix%` with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
