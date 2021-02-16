@@ -4,7 +4,7 @@ Sum up all knowledge you gathered reading the wiki to get interesting results, s
 * [Displaying player health as 0-10 instead of 0-20](#displaying-player-health-as-0-10-instead-of-0-20)
 * [Displaying death counter in tablist](#displaying-death-counter-in-tablist)
 * [Making nametags completely invisible](#making-nametags-completely-invisible)
-* [Taking prefixes/suffixes from permission plugin]
+* [Taking prefixes/suffixes from permission plugin](#taking-prefixessuffixes-from-permission-plugin)
 
 ## Displaying player health in %
 If you're using [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) set
