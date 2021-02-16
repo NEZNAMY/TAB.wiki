@@ -113,3 +113,9 @@ disable-in-worlds:
   - disabledworld
 ```
 List of worlds (servers on bungeecord) to disable scoreboard feature entirely in.  
+
+`scoreboard-on`  
+Message to be sent when showing scoreboard using toggle command.  
+
+`scoreboard-off`  
+Message to be sent when hiding scoreboard using toggle command.
