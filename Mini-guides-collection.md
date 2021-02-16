@@ -28,7 +28,8 @@ For all of this to work, you need to install [PlaceholderAPI](https://www.spigot
 Follow [Displaying player health in %](#displaying-player-health-in-), but change placeholder to `%math_{player_health}/2[precision:0]%`.
 
 ## Displaying death counter in tablist
-`yellow-number-in-tablist: "%deaths%"`
+`yellow-number-in-tablist: "%deaths%"`  
+**Note:** This is taken from server stats. You can modify / reset this for each player in `<world>/stats/<player uuid>.json` file.  
 
 ## Making nametags completely invisible
 Add `invisible-nametags: true` into your config.yml.
