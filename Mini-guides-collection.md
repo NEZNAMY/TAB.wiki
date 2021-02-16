@@ -1,5 +1,5 @@
 # Content
-Sum up all knowledge you gathered reading the wiki to get interesting results, some of them listed here.  
+Sum up all knowledge you gathered reading the wiki to get interesting results, most frequently asked ones listed here.  
 * [Displaying player health in %](#displaying-player-health-in-)
 * [Displaying player health as 0-10 instead of 0-20](#displaying-player-health-as-0-10-instead-of-0-20)
 * [Displaying death counter in tablist](#displaying-death-counter-in-tablist)
