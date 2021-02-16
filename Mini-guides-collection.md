@@ -1,0 +1,26 @@
+# Content
+Sum up all knowledge you gathered reading the wiki to get interesting results, some of them listed here.  
+* [Displaying player health in %](#displaying-player-health-in-)
+* [Displaying player health as 0-10 instead of 0-20](#displaying-player-health-as-0-10-instead-of-0-20)
+
+## Displaying player health in %
+If you're using [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) set
+```
+classic-vanilla-belowname:
+  enabled: true
+  number: "%math_{player_health}*5[precision:0]%"
+  text: "&cHP"
+```
+
+If you're using [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode), run `/tab group _OTHER_ belowname %math_{player_health}*5[precision:0]% &cHP`.  
+
+For all of this to work, you need to install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). Then, run  
+```
+/papi ecloud download math
+/papi ecloud download player
+/papi reload
+```
+
+## Displaying player health as 0-10 instead of 0-20
+Follow [Displaying player health in %](#displaying-player-health-in-), but change placeholder to `%math_{player_health}/2[precision:0]%`.
+
