@@ -4,6 +4,7 @@ Sum up all knowledge you gathered reading the wiki to get interesting results, s
 * [Displaying player health as 0-10 instead of 0-20](#displaying-player-health-as-0-10-instead-of-0-20)
 * [Displaying death counter in tablist](#displaying-death-counter-in-tablist)
 * [Making nametags completely invisible](#making-nametags-completely-invisible)
+* [Taking prefixes/suffixes from permission plugin]
 
 ## Displaying player health in %
 If you're using [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) set
@@ -31,3 +32,12 @@ Follow [Displaying player health in %](#displaying-player-health-in-), but chang
 
 ## Making nametags completely invisible
 Add `invisible-nametags: true` into your config.yml.
+
+## Taking prefixes/suffixes from permission plugin
+Delete all groups and only keep this:
+```
+Groups:
+  _OTHER_:
+    tabprefix: "%vault-prefix%"
+    tabprefix: "%vault-prefix%"
+```
