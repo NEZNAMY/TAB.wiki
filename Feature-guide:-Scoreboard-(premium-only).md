@@ -107,6 +107,7 @@ If enabled, numbers 1-15 will be used in the scoreboard. If disabled, `static-nu
 `static-number: 0`  
 If use-numbers is disabled, this is number to be in all lines.  
 
+### Other
 ```
 disable-in-worlds: 
   - disabledworld
