@@ -7,23 +7,7 @@ Additional configuration file you get when using [premium version of the plugin]
 * [unlimited-nametag-mode-dynamic-lines](#unlimited-nametag-mode-dynamic-lines)
 * [unlimited-nametag-mode-static-lines](#unlimited-nametag-mode-static-lines)
 * [scoreboard](#scoreboard)  
-      [enabled](#scoreboardenabled)  
-      [toggle-command](#scoreboardtoggle-command)  
-      [remember-toggle-choice](#scoreboardremember-toggle-choice)  
-      [use-numbers](#scoreboarduse-numbers)  
-      [disable-in-worlds](#scoreboarddisable-in-worlds)  
-      [default-scoreboard](#scoreboarddefault-scoreboard)  
-      [per-world](#scoreboardper-world)  
-* [scoreboards](#scoreboards)  
-      [`<scoreboard name>`](#scoreboardsscoreboard-name)  
-            [display-condition](#scoreboardsscoreboard-namedisplay-condition)  
-            [if-condition-not-met](#scoreboardsscoreboard-nameif-condition-not-met)  
-            [title](#scoreboardsscoreboard-nametitle)  
-            [lines](#scoreboardsscoreboard-namelines)  
-* [scoreboard-on](#scoreboard-on)  
-* [scoreboard-off](#scoreboard-off)  
 * [placeholder-output-replacements](#placeholder-output-replacements)  
-      [`<placeholder in quotes>`](#placeholder-output-replacementsplaceholder-in-quotes)  
 * [align-tabsuffix-on-the-right](#align-tabsuffix-on-the-right)  
 
 ## sorting-type
@@ -58,80 +42,7 @@ Explained at [Unlimited line count in nametag (**premium only**)](https://github
 Explained at [Unlimited line count in nametag (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-line-count-in-nametag-(premium-only))
 
 ## scoreboard  
-**Data Type:** Map  
-**Description:** The sidebar scoreboard feature (display slot = 1, in Bukkit API DisplaySlot.SIDEBAR).  
-**Limitations:** 32 characters title and 30 characters line limit on <1.13. Maximum 15 lines (client won't display more).  
-
-## scoreboard.enabled  
-**Data Type:** Boolean  
-**Description:** Whether the scoreboard feature should be enabled or not.  
-
-## scoreboard.toggle-command  
-**Data Type:** String  
-**Description:** Command to toggle scoreboard on/off for the user executing the command.  
-
-## scoreboard.remember-toggle-choice  
-**Data Type:** Boolean  
-**Description:** If enabled, toggle choice will be saved into a file and scoreboard not displaying after joining anymore when scoreboard is disabled until user runs [Toggle Command](#scoreboardtoggle-command) again.  
-
-## scoreboard.use-numbers  
-**Data Type:** Boolean  
-**Description:** If enabled, scoreboard will have numbers on the right (1-x, up to 15) instead of 0s everywhere.  
-
-## scoreboard.disable-in-worlds  
-**Data Type:** ArrayList  
-**Description:** List of worlds where scoreboard feature will be disabled entirely.  
-
-## scoreboard.default-scoreboard  
-**Data Type:** String  
-**Description:** Default scoreboard in all worlds. Set to `NONE` to have no default scoreboard (only [per-world ones](#scoreboardper-world)).  
-
-## scoreboard.per-world  
-**Data Type:** Map  
-**Description:** Map<World name, Scoreboard in that world>. Default scoreboards for specified worlds. If a world is not specified, [default scoreboard](#scoreboarddefault-scoreboard) is used.  
-
-## scoreboards  
-**Data Type:** Map  
-**Description:** List of your defined scoreboards.  
-
-## scoreboards.`<scoreboard name>`  
-**Data Type:** Map  
-**Description:** Definition of a scoreboard with any name (names cannot duplicate).  
-
-## scoreboards.`<scoreboard name>`.display-condition  
-**Data Type:** String  
-**Description:** If present, it's a condition or several conditions that all need to be met to display this scoreboard. If at least one condition is not met, scoreboard defined in [if condition not met](#scoreboardsscoreboard-nameif-condition-not-met) will be attempted to be displayed instead. That one is also checked for conditions, allowing unlimited chaining of scoreboards using conditions. Separate multiple conditions using `;`.  
-Currently supported conditions:
-* Permission:  
-* * Format: `permission:<some.permission>`  
-* * Example: `permission:tab.admin`  
-* Exact value of a placeholder:  
-* * Format: `%placeholder%=<value>`  
-* * Example: `%vault-prefix%=&4&lADMIN`  
-* Placeholder value math operations `<` and `>`  
-* * Format: `%placeholder%<operator><numeric value>`  
-* * Example: `%health%>10`  
-
-## scoreboards.`<scoreboard name>`.if-condition-not-met  
-**Data Type:** String  
-**Description:** If [display-condition](#scoreboardsscoreboard-namedisplay-condition) is used and player doesn't meet at least one of the conditions, scoreboard with this name will be attempted to be displayed by checking conditions for it.  
-
-## scoreboards.`<scoreboard name>`.title  
-**Data Type:** String  
-**Description:** Title of the scoreboard.  
-
-## scoreboards.`<scoreboard name>`.lines  
-**Data Type:** ArrayList  
-**Description:** Up to 15 lines of text to be displayed on the scoreboard (client won't display more).  
-**Note:** Using "" as text results in that line not being displayed at all. This is intentional to allow dynamic scoreboard size based on placeholder output. For empty lines use " " for example.  
-
-## scoreboard-on  
-**Data Type:** String  
-**Description:** Message to be sent to player when showing the scoreboard using [scoreboard toggle command](#scoreboardtoggle-command).  
-
-## scoreboard-off  
-**Data Type:** String  
-**Description:** Message to be sent to player when hiding the scoreboard using [scoreboard toggle command](#scoreboardtoggle-command).  
+Explained at [Feature guide: Scoreboard (premium only)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard-(premium-only))
 
 ## placeholder-output-replacements  
 Explained at [Feature guide: Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
