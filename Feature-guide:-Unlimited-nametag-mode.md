@@ -17,6 +17,11 @@ To enable the feature, set
 unlimited-nametag-prefix-suffix-mode:
   enabled: true
 ```
+To make this work, you must have the original nametag function enabled as well. This can be done by setting  
+```
+change-nametag-prefix-suffix: true
+```
+in config.yml.
 
 # Configuration
 By default, only 1 line of text is displayed, which represents the original nametag (combination of tagprefix + customtagname + tagsuffix).  
