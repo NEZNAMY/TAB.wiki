@@ -48,7 +48,7 @@ If you want more than 3 lines, check out [Unlimited line count in nametag](https
 When enabled, performs invisible name modification to NPCs from plugins to prevent those from taking nametag properties from online players with the same name (prefix, suffix, nametag visibility), causing these to have invisible name due to this feature making nametags invisible so it can display armor stands instead.  
   
 `  use-marker-tag-for-1-8-x-clients: false`  
-Taking advantage of a feature introduced in 1.8.1 allowing armor stands to have zero hitbox, making the risk of hitting an armor stand instead of player none. The problem is that all 1.8.x versions have the same protocol version, so it's not possible to know if a player is using 1.8.0 because his killaura wasn't updated for later versions or a 1.8.1+ having it. This is automatically enabled for 1.9+ clients.  
+Taking advantage of a feature introduced in 1.8.1 allowing armor stands to have zero hitbox, making the risk of hitting an armor stand instead of player none. The problem is that all 1.8.x versions have the same protocol version, so it's not possible to know if a player is using 1.8.0 because his killaura wasn't updated for later versions or 1.8.1+. This is automatically enabled for 1.9+ clients.  
 When this is enabled, 1.8.0 players will see armor stands 2 blocks higher than they're supposed to.  
 When this is disabled, accidental hitting of armor stands are redirected to armor stand owner, which should be impossible to notice, but some killaura-oriented servers complained they were able to notice.  
   
