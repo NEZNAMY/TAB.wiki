@@ -32,7 +32,8 @@ Follow [Displaying player health in %](#displaying-player-health-in-), but chang
 **Note:** This is taken from server stats. You can modify / reset this for each player in `<world>/stats/<player uuid>.json` file.  
 
 ## Making nametags completely invisible
-Add `invisible-nametags: true` into your config.yml.
+Add `invisible-nametags: true` into your config.yml.  
+**Note:** This still requires nametag handling feature enabled (`change-nametag-prefix-suffix: true`).  
 
 ## Taking prefixes/suffixes from permission plugin
 Delete all groups and only keep this:
