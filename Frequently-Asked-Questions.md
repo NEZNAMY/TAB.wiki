@@ -32,7 +32,7 @@ More info about these placeholders available on [Placeholders page](https://gith
 This thing shows nametags completely differently than vanilla. As a result, hacked clients that allow you to see your own nametag will not work for this. To see the result, you need another person to look at you. You can also use /tab ntpreview to temporarily display the text for yourself (the command is a toggle).  
 
 ## How to make player heads visible in tablist ?
-online-mode=true in server.properties or get a plugin like [FastLogin](https://www.spigotmc.org/resources/14153/) that changes connections of premium players to online connections. There's no way a cracked player can see heads.  
+online-mode=true in server.properties. There's no way a cracked player can see heads. If you want your server in offline mode but use online connection for premium usernames, check out plugins like [FastLogin](https://www.spigotmc.org/resources/14153/) or [JPremium](https://www.spigotmc.org/resources/27766/) that change connections of premium players to online connections. 
 
 ## How can I add more columns in tablist ?
 Players are put into columns by the client, it is not managed by the server. The only way is to get more players. They automatically split into more columns at 21, 41 and 61 players.  
