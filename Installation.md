@@ -15,3 +15,6 @@ Disadvantages compared to installing on all bukkit servers instead:
 * No [per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)  
 * No per world settings  
 * No unlimited nametag mode ([#143](https://github.com/NEZNAMY/TAB/issues))  
+
+# Upgrading from free to premium version
+Delete free jar and upload the premium one instead. You don't need to reset your configuration files as all new features are in a new [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml) file, which will automatically be generated.
