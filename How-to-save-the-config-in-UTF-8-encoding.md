@@ -6,11 +6,11 @@
 
 ### Notepad
 Open the file > Click file > Save as... > Set encoding to UTF-8 > Click save
-![](https://cdn.discordapp.com/attachments/736875982291599382/802959983653158982/unknown.png)
+![](https://i.ibb.co/zQHbL3p/notepad.png)
 
 ***
 
 ### Notepad++
 Open the file > Click encoding > Click UTF-8  
-![](https://cdn.discordapp.com/attachments/736875982291599382/802957529533382677/unknown.png)
+![](https://i.ibb.co/qNdj80Q/notepad.png)
 
