@@ -34,6 +34,7 @@ Follow [Displaying player health in %](#displaying-player-health-in-), but chang
 ## Making nametags completely invisible
 Add `invisible-nametags: true` into your config.yml.  
 **Note:** This still requires nametag handling feature enabled (`change-nametag-prefix-suffix: true`).  
+**Note 2:** [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) must be **disabled**.
 
 ## Taking prefixes/suffixes from permission plugin
 Delete all groups and only keep this:
