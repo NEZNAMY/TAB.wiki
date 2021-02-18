@@ -50,4 +50,4 @@ group-sorting-priority-list:
 ```
 Give those with highest priority permission `tab.sort.1`, next `tab.sort.2` and last `tab.sort.3`.  
   
-**Note:** This method can be used if you want multiple groups with the same sorting priority. Simply give them all the same sorting permission.
+**Note:** This method is handy when trying to sort specific players without assigning them into a group, just giving a permission.  
