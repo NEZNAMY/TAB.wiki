@@ -77,7 +77,7 @@ default-bars:
 These bars are visible all the time if they display condition is met.  
 If you don't want any permanently visible bossbars, set it to `default-bars: []`.  
 
-## Per-world bossbars
+## Per-world / per-server bossbars
 ```
 per-world:
   testworld: 
