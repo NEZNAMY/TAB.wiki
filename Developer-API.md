@@ -86,12 +86,6 @@ Then, send your scoreboard using `TabPlayer#showScoreboard(Scoreboard)`.
 ## Removing custom scoreboard
 Use `TabPlayer#removeCustomScoreboard()`. This will remove current scoreboard sent using the API and reactivate automatic scoreboard sending based on configuration.  
 
-# Events
-Plugin only has 1 event, which is different for every platform:  
-`BukkitTABLoadEvent`  
-`BungeeTABLoadEvent`  
-It is called once the plugin fully loads. This includes server startup, reload, plugman reload and /tab reload.  
-
 # Other notable TabPlayer methods
 `String getName()` - returns player's name  
 `UUID getUniqueId()` - returns player's UUID  
@@ -101,3 +95,9 @@ It is called once the plugin fully loads. This includes server startup, reload, 
 `void sendPacket(Object packet)` - sends the player a platform-specific packet  
 `void sendMessage(String message, boolean translateColors)` - sends a message to the player  
 `String getGroup()` - returns primary permission group chosen based on [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
+
+# Events
+Currently the plugin only has 1 event, which is different for every platform:  
+`BukkitTABLoadEvent`  
+`BungeeTABLoadEvent`  
+It is called once the plugin fully loads. This includes server startup, reload, plugman reload and /tab reload.  
