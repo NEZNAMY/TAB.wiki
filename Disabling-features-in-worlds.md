@@ -41,12 +41,12 @@ disable-features-in-servers:
   belowname:
     - disabledserver
 ```
-`header-footer` - List of server where [header/footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) feature will be disabled.  
-`tablist-names` - List of server where tablist prefix/suffix feature will be disabled.  
-`nametag` - List of server where nametags (**and sorting**) will be disabled.  
-`yellow-number` - List of server where [yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature will be disabled.  
-`bossbar` - List of server where [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) will be disabled.  
-`belowname` - List of server where [belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) will be disabled.  
+`header-footer` - List of servers where [header/footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) feature will be disabled.  
+`tablist-names` - List of servers where tablist prefix/suffix feature will be disabled.  
+`nametag` - List of servers where nametags (**and sorting**) will be disabled.  
+`yellow-number` - List of servers where [yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature will be disabled.  
+`bossbar` - List of servers where [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) will be disabled.  
+`belowname` - List of servers where [belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) will be disabled.  
   
 When entering a disabled server, disabled features will be unloaded except `tablist-names` due to an issue i'm working on.  
   
