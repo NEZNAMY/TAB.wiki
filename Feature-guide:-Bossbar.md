@@ -1,10 +1,25 @@
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)
 
+# Content
+* [Enabling](#enabling)
+* [Defining bossbars](#defining-bossbars)
+  * [style](#style)
+  * [color](#color)
+  * [progress](#progress)
+  * [text](#text)
+* [Using bossbars](#using-bossbars)
+  * [Permanent bossbars](#permanent-bossbars)
+  * [Per-world / per-server bossbars](#per-world--per-server-bossbars)
+  * [Announce command](#announce-command)
+  * API
+* [Additional settings](#additional-settings)
+* [Limitations on <1.9](#limitations-on-19)
+
 # Enabling  
 To enable this feature, open **bossbar.yml** and set  
 `bossbar-enabled: true`.  
   
-# Step 1 - Defining bossbars
+# Defining bossbars
 ```
 bars:
   MyBossbar:
@@ -65,7 +80,7 @@ bars:
 
 You can also use some level progress placeholder in bossbar progress to make it look even better.   
 
-# Step 2 - Using bossbars
+# Using bossbars
 There are 3 ways to display a bossbar  
 
 ## Permanent bossbars
@@ -94,7 +109,7 @@ Where `testworld` is a name of world where the bossbars should be visible and `t
 
 When using a bossbar announcement, you have a new placeholder available: `%countdown%` that shows remaining time of the announce in seconds.  
 
-# Step 3 - Additional settings
+# Additional settings
 `bossbar-enabled: false`  
 When enabled, enabled the entire bossbar feature.  
 
