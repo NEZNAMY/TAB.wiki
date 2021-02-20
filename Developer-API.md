@@ -49,7 +49,7 @@ These return instance of player, which you can then further work with. They will
 # Affecting nametags
 
 ## Changing prefix/name/suffix
-To change these values, you have 2 methods you can use:
+To change these values, you have 2 methods you can use:  
 `void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
 `void setValuePermanently(EnumProperty type, String value)` - permanently (saves into config) changes property value of player  
 As EnumProperty you can use `TAGPREFIX` and `TAGSUFFIX`. After [enabling unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#enabling) you will unlock additional properties:  `CUSTOMTAGNAME` (name itself), `ABOVENAME` (a line of text above nametag), `BELOWNAME` (a line of text below nametag).  
