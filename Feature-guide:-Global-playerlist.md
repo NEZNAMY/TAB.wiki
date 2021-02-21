@@ -1,5 +1,18 @@
+# Content
+* [About](#about)
+* [Enabling](#enabling)
+* [Configuration](#configuration)
+  * [Grouping players only from certain servers](#grouping-players-only-from-certain-servers)
+  * [Configuring isolated servers](#configuring-isolated-servers)
+  * [Seeing all players on the network from some server](#seeing-all-players-on-the-network-from-some-server)
+  * [Additional settings](#additional-settings)
+* [Compatibility with vanish plugins](#compatibility-with-vanish-plugins)
+
+
+
 # About
-To use this feature, you need [TAB installed on bungeecord](https://github.com/NEZNAMY/TAB/wiki/Installation#bungeecord). This option is not available on bukkit and will not be added. To apply config changes, simply run **/btab reload**. 
+To use this feature, you need [TAB installed on bungeecord](https://github.com/NEZNAMY/TAB/wiki/Installation#bungeecord). This option is not available on bukkit and will not be added. To apply config changes, simply run **/btab reload**.  
+
 # Enabling
 Open **config.yml** and find this section:
 ```
@@ -27,7 +40,7 @@ global-playerlist:
 
 # Configuration
 
-### Grouping players only from certain servers
+## Grouping players only from certain servers
 In case you want multiple servers to share playerlist, but not with every server, simply create a server group and put servers there. The default example
 ```
 global-playerlist:
@@ -43,7 +56,7 @@ contains 2 groups, each of them consisting of 2 servers. Server group name can b
 
 With this setup, "lobby1" and "lobby2" will share playerlist, as well as "server1" with "server2". All unlisted servers are automatically put into a hidden default group and share playerlist. This means that all other servers except these 4 will share playerlist.
 
-### Configuring isolated servers
+## Configuring isolated servers
 If you want servers which are isolated (no one will see these players and they will not see anyone on other servers), simply create a new group and only put that 1 server there. For example:  
 ```
 global-playerlist:
@@ -54,7 +67,7 @@ global-playerlist:
       - isolatedServer2
 ```
 
-### Seeing all players on the network from some server
+## Seeing all players on the network from some server
 If despite configuring server groups you want players to see everyone on the network if they're connected to specific server(s), you can simply list those servers at
 ```
 global-playerlist:
@@ -64,7 +77,7 @@ global-playerlist:
 ```
 Now, players connected to "spyserver1" or "spyserver2" will see everyone on the network in tablist, but no one else (unless on another spy server / in the same server group) will see them.  
 
-### Additional settings
+## Additional settings
 `  display-others-as-spectators: false`  
 If enabled, players on different servers will appear as having spectator gamemode in tablist.  
 
