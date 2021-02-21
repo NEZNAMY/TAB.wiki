@@ -41,12 +41,7 @@ To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several 
 `TabPlayer getPlayer(String name)` - returns players based on exact name  
 These return instance of player, which you can then further work with. They will return null if player was not found.  
 
-
-`BossBar createBossBar(String name, String title, float progress, BarColor color, BarStyle style)` - creates a bossbar with specified parameters  
-`BossBar createBossBar(String name, String title, String progress, String color, String style)` - creates a bossbar with specified parameters that can contain placeholders  
-
 # Affecting nametags
-
 ## Changing prefix/name/suffix
 To change these values, you have 2 methods you can use:  
 `void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
