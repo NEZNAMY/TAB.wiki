@@ -10,8 +10,7 @@ It **will** require an update for 1.17 support once it's out.
 ### Modded servers
 * [Mohist](https://mohist.red/) ✔  
 * [Magma](https://magmafoundation.org/) ✔  
-* [Thermos](https://cyberdynecc.github.io/Thermos/index) ✖  
-* KCauldron ✖  
+* [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks ✔  
 
 ### Proxies
 * [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔  
