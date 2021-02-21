@@ -1,4 +1,12 @@
-![](https://proxy.spigotmc.org/8b70c9872b8926fee76c403a1deefad5ce39e476?url=https%3A%2F%2Fimage.prntscr.com%2Fimage%2FYJG-UR9WSUSRT_9L3CGnQw.png)  
+# Content
+* [About](#about)
+* [Enabling](#enabling)
+* [Configuration](#configuration)
+* [Additional info](#additional-info)
+
+# About
+Automatically adding spaces between name and suffix for pixel-perfect tabsuffix alignment for all players.  
+![](https://media.discordapp.net/attachments/737032854923640933/812839735143825448/8b70c9872b8926fee76c403a1deefad5ce39e476.png)  
 
 # Enabling
 To enable this feature, open **premiumconfig.yml** and set  
