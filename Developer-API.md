@@ -9,6 +9,10 @@
   * [Manipulating visibility](#manipulating-visibility)  
   * [Removing custom scoreboard](#removing-custom-scoreboard)  
 * [Other notable TabPlayer methods](#other-notable-tabplayer-methods)  
+* [Creating placeholders](#creating-placeholders)
+  * [Server placeholders](#server-placeholders)
+  * [Player placeholders](#player-placeholders)
+  * [Relational placeholders](#relational-placeholders)
 * [Events](#Events)  
 
 # Maven repository
@@ -37,12 +41,7 @@ To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several 
 `TabPlayer getPlayer(String name)` - returns players based on exact name  
 These return instance of player, which you can then further work with. They will return null if player was not found.  
 
-`boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
-`void enableUnlimitedNameTagModePermanently()` - enabled the feature if it's disabled (bukkit only)  
-`void registerServerPlaceholder(ServerPlaceholder placeholder)` - registers a custom server placeholder (output same for all players)  
-`void registerPlayerPlaceholder(PlayerPlaceholder placeholder)` - registers a custom player placeholder (output may be different for each player)  
-`void registerRelationalPlaceholder(RelationalPlaceholder placeholder)` - registers a custom relational placeholder  
-`Scoreboard createScoreboard(String name, String title, List<String> lines)` - created a custom scoreboard with specified parameters  
+
 `BossBar createBossBar(String name, String title, float progress, BarColor color, BarStyle style)` - creates a bossbar with specified parameters  
 `BossBar createBossBar(String name, String title, String progress, String color, String style)` - creates a bossbar with specified parameters that can contain placeholders  
 
@@ -52,7 +51,8 @@ These return instance of player, which you can then further work with. They will
 To change these values, you have 2 methods you can use:  
 `void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
 `void setValuePermanently(EnumProperty type, String value)` - permanently (saves into config) changes property value of player  
-As EnumProperty you can use `TAGPREFIX` and `TAGSUFFIX`. After [enabling unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#enabling) you will unlock additional properties:  `CUSTOMTAGNAME` (name itself), `ABOVENAME` (a line of text above nametag), `BELOWNAME` (a line of text below nametag).  
+As EnumProperty you can use `TAGPREFIX` and `TAGSUFFIX`.  
+After [enabling unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#enabling) you will unlock additional properties:  `CUSTOMTAGNAME` (name itself), `ABOVENAME` (a line of text above nametag), `BELOWNAME` (a line of text below nametag).  
 
 ## Manipulating visibility
 You can use the following methods in TabPlayer class:  
@@ -62,6 +62,9 @@ You can use the following methods in TabPlayer class:
 `void showNametag(UUID viewer)` - reverts the API call from above  
 `boolean hasHiddenNametag()` - returns true if nametag was hidden using API, false if not  
 Nametag is shown by default, unless it's hidden. Using `hideNametag()` will make it invisible for everyone and the only way to revert is by calling `showNametag()`. When hiding for specific player, this can be reverted by calling show with the viewer uuid. Calling `hideNametag()` and then `showNametag(UUID)` will not work that way.  
+You can also check for it and enable it using  
+`boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
+`void enableUnlimitedNameTagModePermanently()` - enabled the feature if it's disabled (bukkit only)  
 
 # Useful TabPlayer methods  
 `void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
@@ -95,6 +98,55 @@ Use `TabPlayer#removeCustomScoreboard()`. This will remove current scoreboard se
 `void sendPacket(Object packet)` - sends the player a platform-specific packet  
 `void sendMessage(String message, boolean translateColors)` - sends a message to the player  
 `String getGroup()` - returns primary permission group chosen based on [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
+
+# Creating placeholders
+## Server placeholders
+These placeholders return the same value for all players. They can be registered using  
+`void registerServerPlaceholder(ServerPlaceholder placeholder)`,  
+where you must define your own ServerPlaceholder class. The constructor has 2 arguments, first being the identifier and second being refresh interval in milliseconds. Example:  
+```
+TABAPI.registerServerPlaceholder(new ServerPlaceholder("%MyPlaceholder%", 1000) {
+
+	@Override
+	public String get() {
+		return "Welcome to our server";
+	}
+});
+```
+
+## Player placeholders
+These placeholders (may) return different value for each player. They can be registered using  
+`void registerPlayerPlaceholder(PlayerPlaceholder placeholder)`,  
+where you must define your own PlayerPlaceholder class. The constructor has 2 arguments, first being the identifier and second being refresh interval in milliseconds. Example:  
+```
+TABAPI.registerPlayerPlaceholder(new PlayerPlaceholder("%MyPlaceholder%", 1000) {
+
+	@Override
+	public String get(TabPlayer p) {
+		return "Welcome " + p.getName();
+	}
+});
+```
+
+## Relational placeholders
+These placeholders return different output for each pair of players. They can be registered using  
+`void registerRelationalPlaceholder(RelationalPlaceholder placeholder)`,  
+where you must define your own RelationalPlaceholder class. The constructor has 2 arguments, first being the identifier and second being refresh interval in milliseconds. Example:  
+```
+TABAPI.registerRelationalPlaceholder(new RelationalPlaceholder("%rel_world_color%", 10000) {
+
+	@Override
+	public String get(TabPlayer viewer, TabPlayer target) {
+		if (viewer.getWorldName().equals(target.getWorldName())) {
+			//they are in same world
+			return "&7";
+		} else {
+			//they are not in the same world
+			return "&8";
+		}
+	}
+});
+```
 
 # Events
 Currently the plugin only has 1 event, which is different for every platform:  
