@@ -89,7 +89,7 @@ default-bars:
   - MyBossbar
   - MyBossbar2
 ```
-These bars are visible all the time if they display condition is met.  
+These bars are visible all the time if their display condition is met.  
 If you don't want any permanently visible bossbars, set it to `default-bars: []`.  
 
 ## Per-world / per-server bossbars
