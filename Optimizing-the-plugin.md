@@ -40,7 +40,7 @@ TAB has a lot of important placeholders already included. Make sure to use plugi
   
 Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders.  
   
-This only works for PlaceholderAPI placeholders, internal ones have an interval hardcoded already with the value I found the most optimal.  
+This only works for PlaceholderAPI placeholders, internal ones have an interval hardcoded already with values I found the most optimal.  
 
 To begin, find this part in your config  
 ```
@@ -67,7 +67,7 @@ Placeholders put into this category will use `<amount of online players>` times 
 
 **#3 - Relational placeholders**: Placeholder that (may) return different value for each player duo. Typically all placeholders that start with `%rel_`.  
   
-`default-refresh-interval` is refresh interval for all unlisted PlaceholderAPI placeholders. They are automatically treated as `player` placeholders.  
+`default-refresh-interval` is refresh interval for all unlisted PlaceholderAPI placeholders. They are automatically treated as `player` placeholders, except those starting with `%rel_`, which are put into `relational`.  
   
 When using a placeholder you should know whether it's server or player placeholder. If you don't, put it to `player` category.  
 
