@@ -9,7 +9,7 @@ Advantages compared to installing on all bukkit servers instead:
 * Global playerlist option  
 * Ability to use RGB codes for 1.16 clients even if backend servers are <1.16  
 * Avoid bungeecord bug kicking all players with message "Team already exists in this scoreboard"  
-* Not seeing header/footer on servers where you don't want it displayed (explained at [Behind the scenes: Why you can still see header/footer on a bungeecord subserver where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-header%7Cfooter-on-a-bungeecord-subserver-where-TAB-isn't-installed)
+* Not seeing header/footer on servers where you don't want it displayed (explained further at [Behind the scenes: Why you can still see header/footer on a bungeecord subserver where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-header%7Cfooter-on-a-bungeecord-subserver-where-TAB-isn't-installed)
   
     
 Disadvantages compared to installing on all bukkit servers instead:  
