@@ -1,6 +1,6 @@
 When using a placeholder, you should know if it's a [TAB's internal placeholder](https://github.com/NEZNAMY/TAB/wiki/Placeholders) or a PlaceholderAPI placeholder.  
   
-**Note:** Don't forget that using `%` symbol will mess up placeholder starts and ends. To avoid this, you can for example create a single frame animation and just put the `%` symbol as text and use it. Since the next TAB release, using `%%` will be a new way around this which will display the symbol correctly.
+**Note:** Don't forget that using `%` symbol will mess up placeholder starts and ends. To make the symbol display correctly without messing up placeholders, use `%%` instead (you need a [pre-release](https://github.com/NEZNAMY/TAB/releases) for this).
 
 # Internal placeholder is not working
 All TAB's internal placeholders are listed on the [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page. Some of them are bukkit only (meaning they won't work on bungeecord) and some are bungee only. **Trying to use a bukkit-only placeholder on bungeecord as a result of copypasting the config from bukkit version thinking it's identical will not work for you and those placeholders will not work.**  
