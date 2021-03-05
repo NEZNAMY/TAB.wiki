@@ -41,7 +41,6 @@ The main configuration file to modify the main features of the plugin.
 These are not in config by default to not confuse people, they are only used by the person who requested them at the moment anyway. They need to be added manually into config.
 
 List:
-* [ntx-space](#ntx-space)
 * [invisible-nametags](#invisible-nametags)
 * [unregister-before-register](#unregister-before-register)
 * [remove-ghost-players](#remove-ghost-players)
@@ -164,11 +163,6 @@ Explained at [Feature guide: Unlimited nametag mode](https://github.com/NEZNAMY/
 Explained at [Feature guide: Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist)
 
 # Hidden config options
-
-### ntx-space  
-**Data Type:** Double  
-**Default value:** `ntx-space: 0.22`  
-**Description:** Distance in blocks between lines of unlimited nametag mode.  
 
 ### invisible-nametags  
 **Data Type:** Boolean  
