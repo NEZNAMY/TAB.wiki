@@ -11,6 +11,7 @@ unlimited-nametag-prefix-suffix-mode:
   modify-npc-names: false
   use-marker-tag-for-1-8-x-clients: false
   disable-on-boats: true
+  space-between-lines: 0.22
 ```
 To enable the feature, set
 ```
@@ -54,6 +55,9 @@ When this is disabled, accidental hitting of armor stands are redirected to armo
   
 `  disable-on-boats: true`  
 Due to an internal player location updating issue, player's visible location and server-side location do not match, causing armor stands to be delayed when riding boats. Enabling this option will disable the feature for players riding boats to avoid this.  
+  
+`  space-between-lines: 0.22`  
+Distance in blocks between lines. I found this value the most optimal.  
 
 # Additional info
 **#1** This feature makes nametag invisible so it can display armor stands instead. Visibility rule also applies to [Vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), making it not display. In that case, you can just disable it as you won't see it anyway. To restore the visual, run `/tab group _OTHER_ belowname %health% Health`.  
