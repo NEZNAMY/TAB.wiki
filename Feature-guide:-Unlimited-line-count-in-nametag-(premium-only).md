@@ -1,3 +1,5 @@
+# Compatibility
+This feature will only work if TAB is installed in bukkit because you need to enable [unlimited-nametag-prefix-suffix-mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which is only available for bukkit.
 # Defining new lines
 Open **premiumconfig.yml** and find this section:
 ```
