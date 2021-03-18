@@ -6,7 +6,8 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#2 - Using internal placeholders instead of PlaceholderAPI's](#2---using-internal-placeholders-instead-of-placeholderapis)
 * [#3 - Placeholder refresh intervals](#3---placeholder-refresh-intervals)
 * [#4 - Remove strings](#4---remove-strings)
-* [#5 - Don't use RGB](#5---dont-use-rgb)
+* [#5 - Don't use RGB](#5---dont-use-rgb)  
+* [#6 - unregister-before-register option](#6---unregister-before-register-option)
 
 ## #1 - Static text instead of placeholders
 **Impact level: Medium**
@@ -82,3 +83,6 @@ Remove those which you do not use. For empty list use `  remove-strings: []`.
 **Impact level: Very High**  
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time.  
 **Comparison example:** When testing this in header/footer, RGB presence caused the feature to use **5x** more CPU than without RGB colors (0.7% vs 3.5% with 10 online players and many fast animations).  
+
+## #6 - unregister-before-register option
+A hidden config option enabled by default that attempts to bypass a bungeecord bug kicking players with "Team already exists in this scoreboard" message by sending unregister packets before every register packet. If you have TAB installed on a bukkit server which is NOT under a bungeecord network, you can disable this for better performance by adding `unregister-before-register: false` into your config.yml
