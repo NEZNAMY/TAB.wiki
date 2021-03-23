@@ -18,7 +18,7 @@ This placeholder has to be at the end of the player's `tagprefix` as it has to b
 **NOTE: For Minecraft version 1.9 - 1.12 the prefix can't be longer than 14 characters due to [16 character limit](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) total (glow placeholder adds 2 characters - `&` and the color code)**
 
 **Example:**
-This example uses the placeholder of the [eGlow](https://www.spigotmc.org/resources/63295/) plugin
+This example uses the placeholder of the [eGlow](https://www.spigotmc.org/resources/63295/) plugin  
 NOTE: newer version of eGlow use TAB's API to set this value so it's no longer required to set the placeholder for eGlow.
 
 ```
