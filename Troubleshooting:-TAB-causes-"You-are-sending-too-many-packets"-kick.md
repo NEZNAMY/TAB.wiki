@@ -10,5 +10,5 @@ To reduce amount of packets sent by the plugin to refresh placeholders, you must
 Open viaversion config.yml and find these options:  
 `max-pps: 800` - increase it (try doubling until the issue is gone), or set to `-1` to disable the check  
   
-`tracking-period: 6` - this can be set to `-1` to disable the feature
-`tracking-warning-pps: 120` - try increasing it
+`tracking-period: 6` - this can be set to `-1` to disable the feature  
+`tracking-warning-pps: 120` - try increasing it  
