@@ -5,6 +5,7 @@ Sum up all knowledge you gathered reading the wiki to get interesting results, m
 * [Displaying death counter in tablist](#displaying-death-counter-in-tablist)
 * [Making nametags completely invisible](#making-nametags-completely-invisible)
 * [Taking prefixes/suffixes from permission plugin](#taking-prefixessuffixes-from-permission-plugin)
+* [Showing player version in tablist]()
 
 ## Displaying player health in %
 If you're using [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) set
@@ -47,3 +48,6 @@ Groups:
     tagsuffix: "%vault-suffix%"
 ```
 **Note:** If TAB is on bungeecord, use `%vault_prefix%` and `%vault_suffix%` with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
+
+## Showing player version in tablist
+Run `/tab group _OTHER_ tabsuffix &8[&3%player-version&8]`
