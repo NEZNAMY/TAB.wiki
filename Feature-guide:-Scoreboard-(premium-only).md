@@ -25,17 +25,14 @@ Open **premiumconfig.yml** and find this section
 scoreboard:
   enabled: false
   toggle-command: /sb
-  #tab.togglescoreboard
   permission-required-to-toggle: false
   remember-toggle-choice: false
-  #initially hidden until players run toggle command
   hidden-by-default: false
-  #using 1-15 instead of 0s everywhere
   use-numbers: false
   static-number: 0
+  delay-on-join-milliseconds: 0
   disable-in-worlds: 
     - disabledworld
-  #set to NONE to have no default scoreboard
   default-scoreboard: "admin"
   per-world:
     testworld: "twscoreboard"
@@ -134,4 +131,7 @@ List of worlds (servers on bungeecord) to disable scoreboard feature entirely in
 Message to be sent when showing scoreboard using toggle command.  
 
 `scoreboard-off`  
-Message to be sent when hiding scoreboard using toggle command.
+Message to be sent when hiding scoreboard using toggle command.  
+  
+`delay-on-join-milliseconds`  
+Delay in milliseconds to send scoreboard after joining.
