@@ -49,7 +49,6 @@ List:
 * [multi-world-separator](#multi-world-separator)
 * [essentials-nickname-prefix](#essentials-nickname-prefix)
 * [rgb-support](#rgb-support)
-* [auto-command-complete](#auto-command-complete)
 ***
 
 
@@ -206,8 +205,3 @@ Explained at [Feature guide: Global playerlist](https://github.com/NEZNAMY/TAB/w
 **Data Type:** Boolean  
 **Default value:** `rgb-support: true`  
 **Description:** If disabled, TAB will no longer support RGB color codes and keeps them in raw format.  
-
-### auto-command-complete  
-**Data Type:** Boolean  
-**Default value:** `auto-command-complete: true`  
-**Description:** If disabled, command complete for `/tab` subcommands will be disabled.  
