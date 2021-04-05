@@ -1,3 +1,11 @@
+# Content
+* [About](#about)  
+* [errors.log](#errorslog)  
+  * [User errors](#user-errors)  
+  * [Internal errors](#internal-errors)  
+* [PlaceholderAPI.errors.log](#placeholderapierrorslog)  
+* [anti-override.log](#anti-overridelog)  
+
 # About
 TAB logs various events in up to 3 files to keep the console clean. All of these notifications are negative, so they should be looked at.  
   
@@ -8,10 +16,10 @@ All files have their sizes limited to 1MB to avoid giant files consisting of the
 # errors.log
 This file contains 2 types of content
 
-### User errors
+## User errors
 This typically includes miconfiguration, such as sorting by permissions but not giving any permissions, missing groups in sorting list, trying to use text in number-only fields and so on to quickly show what went wrong without spending a ton of time on it.  
 
-### Internal errors
+## Internal errors
 No one likes having their console spammed with errors. Fixing errors is the most reliable solution, however that takes time and you usually don't get an update fixing an error the second you report it. Because of that, all plugin errors are moved to this file instead.
 
 # PlaceholderAPI.errors.log
