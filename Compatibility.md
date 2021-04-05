@@ -1,18 +1,28 @@
+# Content
+* [Supported server versions](#supported-server-versions)  
+  * [Classic servers](#classic-servers)  
+  * [Modded servers](#modded-servers)  
+  * [Proxies](#proxies)  
+* [Supported platforms](#supported-platforms)  
+* [Supported java versions](#supported-java-versions)  
+* [Reloading the plugin](#reloading-the-plugin)  
+* [Compatibility issues with other plugins](#compatibility-issues-with-other-plugins)  
+
 # Supported server versions
 The plugin supports all versions from _**1.7.x to 1.16.x**_.  
 It **will** require an update for 1.17 support once it's out.  
 
 # Supported platforms
-### Classic servers
+## Classic servers
 * [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔  
 * [Sponge](https://www.spongepowered.org/) ✖  
 
-### Modded servers
+## Modded servers
 * [Mohist](https://mohist.red/) ✔  
 * [Magma](https://magmafoundation.org/) ✔  
 * [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks ✔  
 
-### Proxies
+## Proxies
 * [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔  
 * [Velocity](https://www.velocitypowered.com/) ✖
 
