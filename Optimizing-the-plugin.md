@@ -3,11 +3,12 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 
 # Content
 * [#1 - Static text instead of placeholders](#1---static-text-instead-of-placeholders)  
-* [#2 - Using internal placeholders instead of PlaceholderAPI's](#2---using-internal-placeholders-instead-of-placeholderapis)
-* [#3 - Placeholder refresh intervals](#3---placeholder-refresh-intervals)
-* [#4 - Remove strings](#4---remove-strings)
+* [#2 - Using internal placeholders instead of PlaceholderAPI's](#2---using-internal-placeholders-instead-of-placeholderapis)  
+* [#3 - Placeholder refresh intervals](#3---placeholder-refresh-intervals)  
+* [#4 - Remove strings](#4---remove-strings)  
 * [#5 - Don't use RGB](#5---dont-use-rgb)  
-* [#6 - unregister-before-register option](#6---unregister-before-register-option)
+* [#6 - unregister-before-register option](#6---unregister-before-register-option)  
+* [#7 - Disable anti-override](#7---disable-anti-override)  
 
 ## #1 - Static text instead of placeholders
 **Impact level: Medium**
@@ -88,3 +89,19 @@ Though RGB colors look good, they require the text to be split into several comp
 A hidden config option enabled by default that attempts to bypass a bungeecord bug kicking players with "Team already exists in this scoreboard" message by sending unregister packets before every register packet. This results in an error in the client, but much better than getting kicked from bungeecord.  
   
 If you have TAB installed on a bukkit server which is NOT under a bungeecord network, you can disable this for better performance by adding `unregister-before-register: false` into your config.yml. Now the plugin won't be sending additional unnecessary packets resulting in better performance.  
+
+## #7 - Disable anti-override
+**Note:** You need a [pre-release](https://github.com/NEZNAMY/TAB/releases) for this.  
+
+By default, TAB prevents other plugins from overriding it. This is because many server owners are not competent enough to configure their plugins correctly, such as disabling CMI collision handling which breaks nametags or CMI header/footer. This obviously causes higher CPU usage. TAB logs all override attemps into [anti-override.log](https://github.com/NEZNAMY/TAB/wiki/Action-logging#anti-overridelog) file. If you didn't get the file, it looks like you configured your plugins correctly. In that case, you can disable anti-override in TAB.  
+
+To disable this function, find this section in your config:
+```
+anti-override:
+  scoreboard-teams: true
+  scoreboard-objectives: true
+  tablist-names: true
+  header-footer: true
+  usernames: true
+```
+and disable parts you don't need.
