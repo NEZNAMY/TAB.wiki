@@ -1,9 +1,9 @@
 # Content
 * [Supported server versions](#supported-server-versions)  
+* [Supported platforms](#supported-platforms)  
   * [Classic servers](#classic-servers)  
   * [Modded servers](#modded-servers)  
   * [Proxies](#proxies)  
-* [Supported platforms](#supported-platforms)  
 * [Supported java versions](#supported-java-versions)  
 * [Reloading the plugin](#reloading-the-plugin)  
 * [Compatibility issues with other plugins](#compatibility-issues-with-other-plugins)  
