@@ -88,7 +88,7 @@ Though RGB colors look good, they require the text to be split into several comp
 ## #6 - unregister-before-register option
 A hidden config option enabled by default that attempts to bypass a bungeecord bug kicking players with "Team already exists in this scoreboard" message by sending unregister packets before every register packet. This results in an error in the client, but much better than getting kicked from bungeecord.  
   
-If you have TAB installed on a bukkit server which is NOT under a bungeecord network, you can disable this for better performance by adding `unregister-before-register: false` into your config.yml. Now the plugin won't be sending additional unnecessary packets resulting in better performance.  
+If you have TAB installed on a bukkit server which is NOT under a bungeecord network, you can disable this by adding `unregister-before-register: false` into your config.yml. Now the plugin won't be sending additional unnecessary packets resulting in better performance and no more errors in the client.  
 
 ## #7 - Disable anti-override
 **Note:** You need a [pre-release](https://github.com/NEZNAMY/TAB/releases) for this.  
