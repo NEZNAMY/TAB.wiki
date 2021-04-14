@@ -19,7 +19,7 @@ disable-features-in-worlds:
 ```
 `header-footer` - List of worlds where [header/footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) feature will be disabled.  
 `tablist-names` - List of worlds where tablist prefix/suffix feature will be disabled.  
-`nametag` - List of worlds where nametags (**and sorting**) will be disabled.  
+`nametag` - List of worlds where nametags (**and sorting**) will be disabled. This also disables [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) if enabled.  
 `yellow-number` - List of worlds where [yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature will be disabled.  
 `bossbar` - List of worlds where [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) will be disabled.  
 `belowname` - List of worlds where [belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) will be disabled.  
