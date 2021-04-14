@@ -21,8 +21,6 @@ disable-features-in-worlds:
 `yellow-number` - List of worlds where [yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature will be disabled.  
 `bossbar` - List of worlds where [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) will be disabled.  
 `belowname` - List of worlds where [belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) will be disabled.  
-  
-When entering a disabled world, disabled features will be unloaded except `tablist-names` due to an issue i'm working on.  
 
 # Bungee
 Open **config.yml** and find this section:  
@@ -47,8 +45,6 @@ disable-features-in-servers:
 `yellow-number` - List of servers where [yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature will be disabled.  
 `bossbar` - List of servers where [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) will be disabled.  
 `belowname` - List of servers where [belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) will be disabled.  
-  
-When entering a disabled server, disabled features will be unloaded except `tablist-names` due to an issue i'm working on.  
   
 # Configuration for scoreboard
 As you may have noticed, the section above does not contain scoreboard disabling. Instead, it is in **premiumconfig.yml**. You can find this section:  
