@@ -10,7 +10,7 @@
 
 # Supported server versions
 The plugin supports all versions from _**1.7.x to 1.16.x**_.  
-It **will** require an update for 1.17 support once it's out.  
+It **will** require an update for 1.17 support once it's out. No need to spam me when the time comes, I know it.  
 
 # Supported platforms
 ## Classic servers
