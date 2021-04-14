@@ -14,6 +14,8 @@ disable-features-in-worlds:
     - disabledworld
   belowname:
     - disabledworld
+  unlimited-nametags:
+    - disabledworld
 ```
 `header-footer` - List of worlds where [header/footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) feature will be disabled.  
 `tablist-names` - List of worlds where tablist prefix/suffix feature will be disabled.  
@@ -21,6 +23,7 @@ disable-features-in-worlds:
 `yellow-number` - List of worlds where [yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature will be disabled.  
 `bossbar` - List of worlds where [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) will be disabled.  
 `belowname` - List of worlds where [belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) will be disabled.  
+`unlimited-nametags` - List of worlds where [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) will be disabled and classic nametags be displayed instead.  
 
 # Bungee
 Open **config.yml** and find this section:  
