@@ -87,3 +87,4 @@ Got something we don't? Let us know!
 `tab.spectatorbypass` - If [allow-spectator-bypass-permission](https://github.com/NEZNAMY/TAB/wiki/config.yml#do-not-move-spectators-allow-spectator-bypass-permission) is enabled, this is the permission.  
 `tab.togglescoreboard` - If an option is enabled to require permission to toggle scoreboard, this is it.  
 `tab.togglebar` -  If an option is enabled to require permission to toggle bossbar, this is it.  
+`tab.tabcomplete` - Being able to auto complete commands in /tab command.  
