@@ -2,7 +2,7 @@
 Support for all possible minecraft versions containing features the plugin is able to take advantage of, support for multiple platforms (bukkit / bungeecord), everything in a single jar which you can download directly from spigot. No need to browse version history, ask what plugin version do you need for your server version, visiting random websites looking for the download button or anything similar. Same jar for all versions & platforms, latest plugin version will always work for you.  
 
 ## It works  
-The plugin doesn't spam your console with errors, doesn't have compatibility issues with half of the plugins and doesn't break randomly. It just works. Bug reports are fixed with highest priority and preferred over adding new features (I'm not a fan of having with tons of features with even more bugs http://prntscr.com/w4xeew). As you can see the [issues](https://github.com/NEZNAMY/TAB/issues) section, it's really small and only contains feature requests currently.
+The plugin doesn't spam your console with errors, doesn't have compatibility issues with half of the plugins and doesn't break randomly. It just works. Bug reports are fixed with highest priority and preferred over adding new features.  
 
 ## Feature packed
 All of the most requested features in a single plugin. No need to install many plugins, disable features so they don't conflict with each other, being forced to run server on version all of the plugins support in common. All features, all server versions in a single plugin.  
