@@ -1,11 +1,12 @@
 The part we don't like, but must accept. Knowing these in advance can help prevent headaches.  
 
 # Content
-* [Name Tags](#name-tags)
-* [Belowname](#belowname)
-* [Bossbar on <1.9](#boss-bar-on-19)
-* [Yellow number](#yellow-number)
-* [Scoreboard](#scoreboard)
+* [Name Tags](#name-tags)  
+* [Belowname](#belowname)  
+* [Bossbar on <1.9](#boss-bar-on-19)  
+* [Yellow number](#yellow-number)  
+* [Scoreboard](#scoreboard)  
+* [Aligned tabsuffix](#aligned-tabsuffix)  
 
 ## Name Tags  
 * Prefix/suffix length is limited to 16 characters (including color codes) on <1.13.  
@@ -44,3 +45,6 @@ Only supports two types: a yellow number and hearts. Nothing else. Color cannot 
 * Line length is limited to 26 characters (including color codes) on <1.13 (64 on lines with static text).  
 * Only displays up to 15 lines.  
 * No, the red numbers on the right really cannot be removed from the plugin side (a client modification is needed).  
+
+## Aligned tabsuffix
+* The feature does not and will never support custom fonts and resource packs. "Force unicode font" setting in client options must be disabled as well.  
