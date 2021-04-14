@@ -51,13 +51,13 @@ When enabled, performs invisible name modification to NPCs from plugins to preve
 `  use-marker-tag-for-1-8-x-clients: false`  
 Taking advantage of a feature introduced in 1.8.1 allowing armor stands to have zero hitbox, making the risk of hitting an armor stand instead of player none. The problem is that all 1.8.x versions have the same protocol version, so it's not possible to know if a player is using 1.8.0 because their killaura wasn't updated for later versions. This is automatically enabled for 1.9+ clients.  
 When this is enabled, 1.8.0 players will see armor stands 2 blocks higher than they're supposed to.  
-When this is disabled, accidental hitting of armor stands are redirected to armor stand owner, which should be impossible to notice, but some killaura-oriented servers complained they were able to notice.  
+When this is disabled, accidental hits of armor stands are redirected to armor stand owner, which should be impossible to notice, but some killaura-oriented servers complained they were able to notice.  
   
 `  disable-on-boats: true`  
-Due to an internal player location updating issue, player's visible location and server-side location do not match, causing armor stands to be delayed when riding boats. Enabling this option will disable the feature for players riding boats to avoid this.  
+Due to an internal player location updating issue, player's visible location and server-side location do not match, causing armor stands to be out of sync when riding boats. Enabling this option will disable the feature for players riding boats to avoid this.  
   
 `  space-between-lines: 0.22`  
-Distance in blocks between lines. I found this value the most optimal.  
+Distance in blocks between lines. I found this value to be the most optimal.  
 
 # Additional info
 **#1** This feature makes nametag invisible so it can display armor stands instead. Visibility rule also applies to [Vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), making it not display. In that case, you can just disable it as you won't see it anyway. To restore the visual, run `/tab group _OTHER_ belowname %health% Health`.  
