@@ -1,3 +1,12 @@
+# Content
+* [About](#about)  
+* [Enabling](#enabling)  
+* [Configuration](#configuration)  
+  * [Adding more lines](#adding-more-lines)  
+    * [Adding even more lines](#adding-even-more-lines)  
+  * [Additional settings](#additional-settings)  
+* [Additional info](#additional-info)  
+
 # About
 Minecraft's name tags have a lot of limitations, which are listed at [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) page. This feature makes the nametag invisible and places invisible armor stands there instead, bypassing all limits and allowing more lines as well. These are teleported every time players move, making it nearly impossible to notice. They are fully packet based (meaning they don't exist server side) and are processed asynchronously (has NO impact on your TPS).  
 
