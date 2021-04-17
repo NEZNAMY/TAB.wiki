@@ -16,7 +16,7 @@ Nick plugins try to display modified name on 2 places:
 ## Solution
 The solution to get around this issue is to use a placeholder from nick plugins.  
 This placeholder has to be configured as `customtabname` and/or `customtagname` of groups which should use nicknames, or `_OTHER_` group for all groups.  
-**Note:** `customtagname` requires [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) enabled to work.  
+**Note:** `customtagname` requires [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) enabled to work.  
 
 **Example:**
 This example uses the placeholder of Essentials.  
