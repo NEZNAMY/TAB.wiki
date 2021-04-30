@@ -34,4 +34,4 @@ Groups:
 To make this work, you need your nick plugin to change permission group of the player in your permission plugin. If this is not an option (such as losing permissions because of it), you have another option.  
 Make your nick plugin **add** a permission group to the player (such as group default when nicking as a normal player) and use Method 2 from [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups), but instead of the expected way or configuring the list, revert it.  
 When you for example put `default` above `owner` and you have both (got `default` from nick plugin), TAB will choose and sort you as `default`.  
-**Warning:** This will only work if your players only have 1 group at a time. If the owner/admin/whatever already have default group, this will not work for you as it will break base sorting since group assignment will be completely broken.
+**Warning:** This will only work if your players only have 1 group at a time. If the owner/admin/whatever already have default group, this will not work for you as it will break base sorting and group assignment will be completely broken.
