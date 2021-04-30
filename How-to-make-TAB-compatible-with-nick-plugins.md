@@ -4,7 +4,8 @@ This guide will explain how to solve the incompatibility with nick plugins.
 # Content
 * [Reason for compatibility issue](#reason-for-compatibility-issue)
 * [Solution](#Solution)
-* [Examples of compatible plugins](#examples-of-compatible-plugins)
+  * [Making nicknames appear correctly](#making-nicknames-appear-correctly)  
+  * [Making players sorted based on user they are nicked as](#making-players-sorted-based-on-user-they-are-nicked-as)  
 
 ## Reason for compatibility issue
 Nick plugins try to display modified name on 2 places:  
@@ -14,6 +15,7 @@ Nick plugins try to display modified name on 2 places:
 1. Player with modified name would appear on top of tablist (unsorted) because nametag properties (nametag feature handles sorting as well, as mentioned on many places) are bound to player names, for which TAB uses player's real name. This way TAB would not handle sorting for that player.  
 
 ## Solution
+### Making nicknames appear correctly
 The solution to get around this issue is to use a placeholder from nick plugins.  
 This placeholder has to be configured as `customtabname` and/or `customtagname` of groups which should use nicknames, or `_OTHER_` group for all groups.  
 **Note:** `customtagname` requires [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) enabled to work.  
@@ -27,7 +29,8 @@ Groups:
     customtagname: '%essentialsnick%'
 ```
 **Note:** `%essentialsnick%` is plugin's internal placeholder that hooks into essentials. For other nick plugins you need their PlaceholderAPI placeholder.  
-## Examples of compatible plugins
-* [Essentials](https://www.spigotmc.org/resources/9089/) (%essentialsnick%) (Free)
-* [EazyNick](https://www.spigotmc.org/resources/51398/) (%eazynick_display_name%) (Free)
-* ... more ?
+
+### Making players sorted based on user they are nicked as
+To make this work, you need your nick plugin to change permission group of the player in your permission plugin. If this is not an option (such as losing permissions because of it), you have another option.  
+Make your nick plugin **add** a permission group to the player (such as group default when nicking as a normal player) and use Method 2 from [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups), but instead of the expected way or configuring the list, revert it. When you for example put `default` above `owner` and you have both (got `default` from nick plugin), TAB will choose and sort you as `default`.
+**Warning:** This will only work if your players only have 1 group at a time. If the owner/admin/whatever already have default group, this will not work for you as it will break base sorting as group assignment will be completely broken.
