@@ -19,21 +19,13 @@ Example:
 placeholder-output-replacements:
   "%tps%":
     "20": "Running at perfect 20 TPS!"
-```
-**Note 1:** If your placeholder returns `yes` or `no`, you will need to put that into quotes, otherwise snakeyaml will turn it into booleans (true/false), which would not work correctly. For example:  
-```
-placeholder-output-replacements:
-  "%essentials_afk%":
-    "yes": " &7*&7&oAFK&7*&r"
-    "no": ""
   "%essentials_vanished%":
     "yes": " &7[V]"
     "no": ""
 ```
-  
-**Note 2:** If you want to replace empty output, use `""` or `''` on the left side.  
+**Note 1:** If you want to replace empty output, use `""` or `''` on the left side.  
 
-**Note 3:** The text must match exactly, including color codes. To check color codes a placeholder returns use [`/tab parse <placeholder>`](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-parse-text) and check "Without colors" part.  
+**Note 2:** The text must match exactly, including color codes. To check color codes a placeholder returns use [`/tab parse <placeholder>`](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-parse-text) and check "Without colors" part.  
 
 ### Pattern 2: Number intervals
 Output will be replaced if it's numeric and belongs in configured interval.  
