@@ -28,6 +28,7 @@ The main configuration file to modify the main features of the plugin.
 * [use-primary-group](#use-primary-group)
 * [primary-group-finding-list](#primary-group-finding-list)
 * [assign-groups-by-permissions](#assign-groups-by-permissions)
+* [invisible-nametags](#invisible-nametags)
 
 **Bukkit only:**
 * [per-world-playerlist](#per-world-playerlist)  
@@ -41,7 +42,6 @@ The main configuration file to modify the main features of the plugin.
 These are not in config by default to not confuse people, they are only used by the person who requested them at the moment anyway. They need to be added manually into config.
 
 List:
-* [invisible-nametags](#invisible-nametags)
 * [unregister-before-register](#unregister-before-register)
 * [remove-ghost-players](#remove-ghost-players)
 * [unlimited-nametag-prefix-suffix-mode.always-visible](#unlimited-nametag-prefix-suffix-modealways-visible)
