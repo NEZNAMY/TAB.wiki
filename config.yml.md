@@ -144,6 +144,11 @@ Explained at [Disabling certain features in worlds / servers](https://github.com
 **Description:** Makes plugin assign players into groups based on `tab.group.<group name>` permission. List of permissions to look for is taken from [`primary-group-finding-list`](#primary-group-finding-list) in the same order.  
 **Note 1:** This option completely overrides [`use-primary-group`](#use-primary-group) option  
 
+### invisible-nametags  
+**Data Type:** Boolean  
+**Description:** When enabled, everyone will have invisible nametag all the time.  
+**Note:** Doesn't work if the Unlimited Nametag Mode is enabled, disable it if you want to use this option. It wouldn't change anything ingame anyway.  
+
 # Bukkit only options
 
 
@@ -162,12 +167,6 @@ Explained at [Feature guide: Unlimited nametag mode](https://github.com/NEZNAMY/
 Explained at [Feature guide: Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist)
 
 # Hidden config options
-
-### invisible-nametags  
-**Data Type:** Boolean  
-**Default value:** `invisible-nametags: false`  
-**Description:** When enabled, everyone will have invisible nametag all the time.  
-**Note:** Doesn't work if the Unlimited Nametag Mode is enabled, disable it if you want to use this option. It wouldn't change anything ingame anyways  
 
 ### unregister-before-register  
 **Data Type:** Boolean  
