@@ -44,7 +44,6 @@ TAB supports all possible ways of reloading it. This includes:
 * **Nickname plugins** will fail to modify player's name in nametag and tablist. Check [How to make plugin compatible with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins) for more info.
 * **[Nameplates](https://www.spigotmc.org/resources/nameplates-»-completely-unique-customization-mechanic.84797/)** prevents TAB from applying tablist prefix/suffix to players.  
 * **[Tablisknu](https://forums.skunity.com/resources/tablisknu.727/)** (skript addon) prevents TAB from working (sorting & nametags).
-* **per-world-playerlist** might conflict with other plugins hiding players, looking forward to fix this in the future
 * **ViaVersion on bungee** - This results in losing all advantages coming from TAB knowing client's real version. When TAB is on bukkit there's no VV to hook into and when on bungee, viaversion changes version field to match the specific server's. These new issues include, but are not limited to:
   * nametag prefix/suffix being cut to 16 characters even for 1.13+ clients  
   * scoreboard lines limited to ~26 characters even for 1.13+ clients  
@@ -55,4 +54,4 @@ TAB supports all possible ways of reloading it. This includes:
   Solution is to install viaversion on backend servers instead of bungeecord.  
   
   
-Found and (in)compatibility not mentioned above? Let me know.
+Found an (in)compatibility not mentioned above? Let me know.
