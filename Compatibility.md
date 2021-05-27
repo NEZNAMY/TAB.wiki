@@ -31,7 +31,7 @@ It **will** require an update for 1.17 support once it's out. No need to spam me
 * [Velocity](https://www.velocitypowered.com/) ✖
 
 # Supported java versions
-TAB is compiled with Java 8 and should support all versions above it.  
+TAB is compiled with Java 8 and should support all versions above it. It was tested and worked fine on Java 16 as well.  
 
 # Reloading the plugin
 TAB supports all possible ways of reloading it. This includes:  
