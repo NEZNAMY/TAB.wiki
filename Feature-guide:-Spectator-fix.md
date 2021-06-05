@@ -14,6 +14,4 @@ To enable this feature, open **config.yml** and set
 When enabled, players with `tab.spectatorbypass` permission will see spectators the usual way despite this feature being enabled.  
   
 # Additional notes
-**Note 1:** When enabling this feature, it will not immediately take effect. Those who were in spectator gamemode will still appear that way until they change gamemode to something else and then back to spectator. Same with disabling the feature.  
-  
-**Note 2:** Receiving information about going spectator gamemode allows players to clip through walls. Cancelling this on self would result in inability to go through walls. To avoid this, the information will be cancelled for every player except the one going spectator gamemode. Therefore, if you change gamemode to spectator, you will still see yourself on the bottom, but no one else will (unless bypass permission is enabled and someone has it).
+**Note 1:** Receiving information about going spectator gamemode allows players to clip through walls. Cancelling this on self would result in inability to go through walls. To avoid this, the information will be cancelled for every player except the one going spectator gamemode. Therefore, if you change gamemode to spectator, you will still see yourself on the bottom, but no one else will (unless bypass permission is enabled and someone has it).
