@@ -11,6 +11,7 @@
   * [per-world](#per-world)  
   * [announce command](#announce-command)  
   * [API](#api)
+* [Chaining scoreboards](#chaining-scoreboards)
 * [Additional settings](#additional-settings)  
   * [Toggling the scoreboard](#toggling-the-scoreboard)  
   * [Numbers](#numbers)  
@@ -99,6 +100,29 @@ Sending a new scoreboard:
 where `name` is a name of the scoreboard which you can then use in configuration. This returns an instance of scoreboard. Send it then using  
 `TABAPI.getPlayer(String name).showScoreboard(Scoreboard scoreboard)`.
 
+# Chaining scoreboards
+Display conditions allow you to chain scoreboards with priorities. Let's say we have 3 scoreboards: `scoreboard1`, `scoreboard2` and `scoreboard3` and want the priorities in that order - `scoreboard1 -> scoreboard2 -> scoreboard3`.  
+First, we need to start this chain using one of the methods above. Let's say we use default-scoreboard option. This can be configured as
+```
+default-scoreboard: "scoreboard1"
+
+scoreboards:
+  scoreboard1:
+    display-condition: "%my_placeholder%=something"
+    if-condition-not-met: scoreboard2
+    ... title & lines
+
+  scoreboard2:
+    display-condition: "permission:my.permission"
+    if-condition-not-met: scoreboard3
+    ... title & lines
+
+  scoreboard3:
+    ... title & lines
+```
+In this case, if `%my_placeholder%` returns `something`, player will see `scoreboard1`. If not, condition of `scoreboard2` is checked (`my.permission` permission). If player has that one, they will see `scoreboard2`. If not, they will see `scoreboard3`.  
+
+You can chain as many scoreboards as you want. If last scoreboard has a condition which is not met and no further scoreboard is defined, player won't see any.  
 # Additional settings
 ## Toggling the scoreboard
 `toggle-command: /sb`  
