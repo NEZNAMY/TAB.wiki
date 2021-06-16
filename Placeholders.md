@@ -18,8 +18,16 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %memory-used-gb% - used RAM of server in GB
 %memory-max-gb%  - total RAM of server in GB
 %player-version% - version of player, such as "1.14.4"
+%player-version-id% - network ID of player's version
 %luckperms-prefix% - prefix from LuckPerms
 %luckperms-suffix% - suffix from LuckPerms
+%canseeonline%
+    amount of online players the player can see in tablist (typically everyone except vanished players)  
+    Note: This counts how many players the viewer sees in tablist. It should work with all vanish plugins  
+    that remove vanished players from tablist. If your vanish plugin doesn't hide vanished players from tablist,
+    then this placeholder won't work. In that case, check if they offer a placeholder for PlaceholderAPI 
+    that you can use instead.
+%canseestaffonline% - combination of %canseeonline% and %staffonline%
 ```
 
 ## Bukkit only
@@ -31,13 +39,6 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %tps%               - TPS of server from the last minute (measured by server)
 %vault-prefix%      - prefix of player detected by Vault
 %vault-suffix%      - suffix of player detected by Vault
-%canseeonline%
-    amount of online players the player can see in tablist (typically everyone except vanished players)  
-    Note: This counts how many players the viewer sees in tablist. It should work with all vanish plugins  
-    that remove vanished players from tablist. If your vanish plugin doesn't hide vanished players from tablist,
-    then this placeholder won't work. In that case, check if they offer a placeholder for PlaceholderAPI 
-    that you can use instead.
-%canseestaffonline% - combination of %canseeonline% and %staffonline%
 %xPos%              - X position of player
 %yPos%              - Y position of player
 %zPos%              - Z position of player
@@ -52,8 +53,6 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %server%                    - name of server where player is
 %serveronline%              - amount of online players on server where the player is
 %online_<servername>%       - online players on specified server
-%canseeonline%              - amount of non-vanished (using PremiumVanish) online players
-%canseestaffonline%         - combination of %canseeonline% and %staffonline%
 %canseeonline_<servername>% - amount of non-vanished (using PremiumVanish) online players on a specified server
 ```
 
