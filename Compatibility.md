@@ -13,7 +13,7 @@
 The only requirement to run the plugin is Java 8 and higher. It requires no other plugins to run.
 
 # Supported server versions
-The plugin supports all versions from **1.5.x to 1.17**.  
+The plugin supports all versions from **1.5.x** to **1.17**.  
 
 # Supported platforms
 ## Classic servers
