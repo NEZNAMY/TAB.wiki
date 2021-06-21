@@ -50,6 +50,9 @@ To change these values, you have 2 methods you can use:
 `void setValuePermanently(EnumProperty type, String value)` - permanently (saves into config) changes property value of player  
 As EnumProperty you can use `TAGPREFIX` and `TAGSUFFIX`.  
 After [enabling unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#enabling) you will unlock additional properties:  `CUSTOMTAGNAME` (name itself), `ABOVENAME` (a line of text above nametag), `BELOWNAME` (a line of text below nametag).  
+You can also check for it and enable it using  
+`boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
+`void enableUnlimitedNameTagModePermanently()` - enabled the feature if it's disabled (bukkit only)  
 
 ## Manipulating visibility
 You can use the following methods in TabPlayer class:  
@@ -59,9 +62,6 @@ You can use the following methods in TabPlayer class:
 `void showNametag(UUID viewer)` - reverts the API call from above  
 `boolean hasHiddenNametag()` - returns true if nametag was hidden using API, false if not  
 Nametag is shown by default, unless it's hidden. Using `hideNametag()` will make it invisible for everyone and the only way to revert is by calling `showNametag()`. When hiding for specific player, this can be reverted by calling show with the viewer uuid. Calling `hideNametag()` and then `showNametag(UUID)` will not work that way.  
-You can also check for it and enable it using  
-`boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
-`void enableUnlimitedNameTagModePermanently()` - enabled the feature if it's disabled (bukkit only)  
 
 ## Collision
 `TabPlayer#setCollisionRule(Boolean)` - forces collision rule of player (true = enabled, false = disabled). Setting it to null removes forced value and lets plugin's internal logic control collision again.  
