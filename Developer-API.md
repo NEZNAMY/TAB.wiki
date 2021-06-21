@@ -5,6 +5,8 @@
   * [Changing prefix/name/suffix](#changing-prefixnamesuffix)  
   * [Manipulating visibility](#manipulating-visibility)  
   * [Collision](#collision)
+  * [Altering team names](#altering-team-names)
+  * [Disabling team handling](#disabling-team-handling)
 * [Sidebar scoreboard](#sidebar-scoreboard)  
   * [Sending a scoreboard defined in premiumconfig.yml](#sending-a-scoreboard-defined-in-premiumconfigyml)  
   * [Sending a custom scoreboard](#sending-a-custom-scoreboard)  
@@ -66,6 +68,15 @@ Nametag is shown by default, unless it's hidden. Using `hideNametag()` will make
 ## Collision
 `TabPlayer#setCollisionRule(Boolean)` - forces collision rule of player (true = enabled, false = disabled). Setting it to null removes forced value and lets plugin's internal logic control collision again.  
 `TabPlayer#getCollisionRule()` - returns forced value or null if no value is forced.
+
+## Altering team names
+`TabPlayer#forceTeamName(String)` - forces team name of player. TAB will no longer try to refresh player's team name. Calling this method unregisters player's current team and registers new one. Team name cannot be longer than 16 characters long. Calling this method with `null` argument removes forced name, resumes refreshing and registers team with original name.  
+`TabPlayer#getForcedTeamName()` - returns forced team name if set. Returns `null` if no team name is forced.  
+
+## Disabling team handling
+`TabPlayer#pauseTeamHandling()` - unregisters player's team and no longer handles it, as well as disables anti-override for teams. If team handling was paused already, nothing happens.  
+`TabPlayer#resumeTeamHandling()` - registers player's team andm resumes team handling if it was before paused, if not, nothing happens.  
+`TabPlazer#hasTeamHandlingPaused()` - returns true if team handling is paused, false if not.  
 
 # Sidebar scoreboard
 Forcing a scoreboard to player will automatically disable automatic scoreboard assignment so it doesn't overwrite your scoreboard until you unregister it.  
