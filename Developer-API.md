@@ -41,6 +41,7 @@ To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several 
 `TabPlayer getPlayer(UUID id)` - returns player based on uuid  
 `TabPlayer getPlayer(String name)` - returns players based on exact name  
 These return instance of player, which you can then further work with. They will return null if player was not found.  
+**Warning: You can't use these methods in PlayerJoinEvent immediately, because TAB loads players asynchronously to not drop down server TPS. You'll need to delay the task, 1 tick should be enough in most cases.**  
 
 # Scoreboard teams
 ## Changing prefix/name/suffix
