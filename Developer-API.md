@@ -83,10 +83,12 @@ Then, send your scoreboard using `TabPlayer#showScoreboard(Scoreboard)`.
 Use `TabPlayer#removeCustomScoreboard()`. This will remove current scoreboard sent using the API and reactivate automatic scoreboard sending based on configuration.  
 
 # Creating placeholders
+Each placeholder constructor has 2 arguments, first being the identifier and second being refresh interval in milliseconds.  
+
 ## Server placeholders
 These placeholders return the same value for all players. They can be registered using  
 `void registerServerPlaceholder(ServerPlaceholder placeholder)`,  
-where you must define your own ServerPlaceholder class. The constructor has 2 arguments, first being the identifier and second being refresh interval in milliseconds. Example:  
+where you must define your own ServerPlaceholder class. Example:  
 ```
 TABAPI.registerServerPlaceholder(new ServerPlaceholder("%MyPlaceholder%", 1000) {
 
@@ -100,7 +102,7 @@ TABAPI.registerServerPlaceholder(new ServerPlaceholder("%MyPlaceholder%", 1000) 
 ## Player placeholders
 These placeholders (may) return different value for each player. They can be registered using  
 `void registerPlayerPlaceholder(PlayerPlaceholder placeholder)`,  
-where you must define your own PlayerPlaceholder class. The constructor has 2 arguments, first being the identifier and second being refresh interval in milliseconds. Example:  
+where you must define your own PlayerPlaceholder class. Example:  
 ```
 TABAPI.registerPlayerPlaceholder(new PlayerPlaceholder("%MyPlaceholder%", 1000) {
 
@@ -114,7 +116,7 @@ TABAPI.registerPlayerPlaceholder(new PlayerPlaceholder("%MyPlaceholder%", 1000) 
 ## Relational placeholders
 These placeholders return different output for each pair of players. They can be registered using  
 `void registerRelationalPlaceholder(RelationalPlaceholder placeholder)`,  
-where you must define your own RelationalPlaceholder class. The constructor has 2 arguments, first being the identifier and second being refresh interval in milliseconds. Example:  
+where you must define your own RelationalPlaceholder class. Example:  
 ```
 TABAPI.registerRelationalPlaceholder(new RelationalPlaceholder("%rel_world_color%", 10000) {
 
