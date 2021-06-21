@@ -52,7 +52,7 @@ As EnumProperty you can use `TAGPREFIX` and `TAGSUFFIX`.
 After [enabling unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#enabling) you will unlock additional properties:  `CUSTOMTAGNAME` (name itself), `ABOVENAME` (a line of text above nametag), `BELOWNAME` (a line of text below nametag).  
 You can also check for it and enable it using  
 `boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
-`void enableUnlimitedNameTagModePermanently()` - enabled the feature if it's disabled (bukkit only)  
+`void enableUnlimitedNameTagModePermanently()` - enables the feature if it's disabled (bukkit only)  
 
 ## Manipulating visibility
 You can use the following methods in TabPlayer class:  
