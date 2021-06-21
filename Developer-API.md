@@ -1,18 +1,19 @@
 # Content
 * [Maven repository](#maven-repository)  
 * [Getting started](#getting-started)  
-* [Manipulating scoreboard](#manipulating-scoreboard)  
-  * [Sending a scoreboard defined in premiumconfig.yml](#sending-a-scoreboard-defined-in-premiumconfigyml)  
-  * [Sending a custom scoreboard](#sending-a-custom-scoreboard)  
-* [Affecting nametags](#affecting-nametags)  
+* [Scoreboard teams](#scoreboard-teams)  
   * [Changing prefix/name/suffix](#changing-prefixnamesuffix)  
   * [Manipulating visibility](#manipulating-visibility)  
+  * [Collision](#collision)
+* [Sidebar scoreboard](#sidebar-scoreboard)  
+  * [Sending a scoreboard defined in premiumconfig.yml](#sending-a-scoreboard-defined-in-premiumconfigyml)  
+  * [Sending a custom scoreboard](#sending-a-custom-scoreboard)  
   * [Removing custom scoreboard](#removing-custom-scoreboard)  
-* [Other notable TabPlayer methods](#other-notable-tabplayer-methods)  
 * [Creating placeholders](#creating-placeholders)
   * [Server placeholders](#server-placeholders)
   * [Player placeholders](#player-placeholders)
   * [Relational placeholders](#relational-placeholders)
+* [Other notable TabPlayer methods](#other-notable-tabplayer-methods)  
 * [Events](#Events)  
 
 # Maven repository
@@ -41,7 +42,7 @@ To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several 
 `TabPlayer getPlayer(String name)` - returns players based on exact name  
 These return instance of player, which you can then further work with. They will return null if player was not found.  
 
-# Affecting nametags
+# Scoreboard teams
 ## Changing prefix/name/suffix
 To change these values, you have 2 methods you can use:  
 `void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
@@ -61,15 +62,11 @@ You can also check for it and enable it using
 `boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
 `void enableUnlimitedNameTagModePermanently()` - enabled the feature if it's disabled (bukkit only)  
 
-# Useful TabPlayer methods  
-`void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
-`void setValuePermanently(EnumProperty type, String value)` - permanently (saves into config) changes property value of player  
-`String getTemporaryValue(EnumProperty type)` - returns temporary value set using API or null if none is set  
-`boolean hasTemporaryValue(EnumProperty type)` - returns true if temporary value is assigned, false if not  
-`void removeTemporaryValue(EnumProperty type)` - removes temporary value if any is set  
-`String getOriginalValue(EnumProperty type)` - returns original value configured in config.yml, useful if you want to add something to it but keep original value  
+## Collision
+`TabPlayer#setCollisionRule(Boolean)` - forces collision rule of player (true = enabled, false = disabled). Setting it to null removes forced value and lets plugin's internal logic control collision again.  
+`TabPlayer#getCollisionRule()` - returns forced value or null if no value is forced.
 
-# Manipulating scoreboard
+# Sidebar scoreboard
 Forcing a scoreboard to player will automatically disable automatic scoreboard assignment so it doesn't overwrite your scoreboard until you unregister it.  
 
 ## Sending a scoreboard defined in premiumconfig.yml
@@ -83,16 +80,6 @@ Then, send your scoreboard using `TabPlayer#showScoreboard(Scoreboard)`.
 
 ## Removing custom scoreboard
 Use `TabPlayer#removeCustomScoreboard()`. This will remove current scoreboard sent using the API and reactivate automatic scoreboard sending based on configuration.  
-
-# Other notable TabPlayer methods
-`String getName()` - returns player's name  
-`UUID getUniqueId()` - returns player's UUID  
-`ProtocolVersion getVersion()` - returns player's protocol version  
-`Object getPlayer()` - returns platform-specific player object, casting is required  
-`void sendCustomPacket(UniversalPacketPlayOut packet)` - sends the player a packet defined in `me.neznamy.tab.shared.packets`  
-`void sendPacket(Object packet)` - sends the player a platform-specific packet  
-`void sendMessage(String message, boolean translateColors)` - sends a message to the player  
-`String getGroup()` - returns primary permission group chosen based on [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
 
 # Creating placeholders
 ## Server placeholders
@@ -142,6 +129,22 @@ TABAPI.registerRelationalPlaceholder(new RelationalPlaceholder("%rel_world_color
 	}
 });
 ```
+
+# Other notable TabPlayer methods
+`String getName()` - returns player's name  
+`UUID getUniqueId()` - returns player's UUID  
+`ProtocolVersion getVersion()` - returns player's protocol version  
+`Object getPlayer()` - returns platform-specific player object, casting is required  
+`void sendCustomPacket(UniversalPacketPlayOut packet)` - sends the player a packet defined in `me.neznamy.tab.shared.packets`  
+`void sendPacket(Object packet)` - sends the player a platform-specific packet  
+`void sendMessage(String message, boolean translateColors)` - sends a message to the player  
+`String getGroup()` - returns primary permission group chosen based on [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
+`void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
+`void setValuePermanently(EnumProperty type, String value)` - permanently (saves into config) changes property value of player  
+`String getTemporaryValue(EnumProperty type)` - returns temporary value set using API or null if none is set  
+`boolean hasTemporaryValue(EnumProperty type)` - returns true if temporary value is assigned, false if not  
+`void removeTemporaryValue(EnumProperty type)` - removes temporary value if any is set  
+`String getOriginalValue(EnumProperty type)` - returns original value configured in config.yml, useful if you want to add something to it but keep original value  
 
 # Events
 Currently the plugin only has 1 event, which is different for every platform:  
