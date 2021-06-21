@@ -76,7 +76,7 @@ Nametag is shown by default, unless it's hidden. Using `hideNametag()` will make
 ## Disabling team handling
 `TabPlayer#pauseTeamHandling()` - unregisters player's team and no longer handles it, as well as disables anti-override for teams. If team handling was paused already, nothing happens.  
 `TabPlayer#resumeTeamHandling()` - registers player's team andm resumes team handling if it was before paused, if not, nothing happens.  
-`TabPlazer#hasTeamHandlingPaused()` - returns true if team handling is paused, false if not.  
+`TabPlayer#hasTeamHandlingPaused()` - returns true if team handling is paused, false if not.  
 
 # Sidebar scoreboard
 Forcing a scoreboard to player will automatically disable automatic scoreboard assignment so it doesn't overwrite your scoreboard until you unregister it.  
