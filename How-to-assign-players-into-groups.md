@@ -9,9 +9,9 @@ TAB uses groups to assign properties (such as tabprefix) and sort players in tab
   
 Methods 1 and 2 hook into your permission plugin and take groups from it. Therefore, your permission plugin must be supported.  
 
-**Supported permission plugins on bukkit**:  **LuckPerms** and **UltraPermissions** directly, other plugins through **Vault** (if you're using PowerRanks, you must enable `vault_permissions` option in PowerRanks config).  
+**Supported permission plugins on bukkit**:  **LuckPerms** and **UltraPermissions** directly, other plugins through **Vault**.  
 
-**Supported permission plugins on bungeecord**: **Luckperms**, **UltraPermissions** and **BungeePerms**.  
+**Supported permission plugins on bungeecord**: **Luckperms** and **UltraPermissions**.  
   
 If your permission plugin is not supported, you can still use [Method 3](#method-3-permission-nodes).  
   
