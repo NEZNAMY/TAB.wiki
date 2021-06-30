@@ -70,7 +70,7 @@ Nametag is shown by default, unless it's hidden. Using `hideNametag()` will make
 `TabPlayer#getCollisionRule()` - returns forced value or null if no value is forced.
 
 ## Altering team names
-`TabPlayer#forceTeamName(String)` - forces team name of player. TAB will no longer try to refresh player's team name. Calling this method unregisters player's current team and registers new one. Team name cannot be longer than 16 characters long. Calling this method with `null` argument removes forced name, resumes refreshing and registers team with original name.  
+`TabPlayer#forceTeamName(String)` - forces team name of player. TAB will no longer try to refresh player's team name. Calling this method unregisters player's current team and registers new one. Team name cannot be longer than 16 characters. Calling this method with `null` argument removes forced name, resumes refreshing and registers team with original name.  
 `TabPlayer#getForcedTeamName()` - returns forced team name if set. Returns `null` if no team name is forced.  
 
 ## Disabling team handling
