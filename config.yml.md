@@ -124,7 +124,7 @@ Explained at [Feature guide: Spectator fix](https://github.com/NEZNAMY/TAB/wiki/
 **Description:** Better output of `%rank%` depending on user's permission group. If user's group is not in the list, `_OTHER_` is used. Group names are NOT case sensitive.  
 
 ### disable-features-in-worlds  
-Explained at [Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-certain-features-in-worlds---servers)
+Explained at [Disabling certain features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers)
 
 ### sort-players-by-permissions
 **Data Type:** Boolean  
