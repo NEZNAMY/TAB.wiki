@@ -42,7 +42,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %xPos%              - X position of player
 %yPos%              - Y position of player
 %zPos%              - Z position of player
-%afk%               - afk status of player, detected by xAntiAFK / AFKPlus / AutoAFK / Essentials / AntiAFKPlus
+%afk%               - afk status of player, detected by Essentials / AFKPlus / AntiAFKPlus / Purpur
 %displayname%       - display name set by permission plugin, typically prefix + name + suffix
 %deaths%            - death count of a player
 %essentialsnick%    - nickname of player set by essentials (if no nickname is set, uses player's name)
