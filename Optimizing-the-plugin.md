@@ -13,8 +13,6 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, for example %maxplayers% since that doesn't change. Another optipon is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
 
 ## #2 - Placeholder refresh intervals
-**Impact level: Very High**  
-  
 Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders.  
   
 This only works for PlaceholderAPI placeholders, internal ones have an interval hardcoded already with values I found the most optimal.  
