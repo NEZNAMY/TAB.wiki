@@ -3,11 +3,11 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 
 # Content
 * [#1 - Static text instead of placeholders](#1---static-text-instead-of-placeholders)  
-* [#2 - Placeholder refresh intervals](#3---placeholder-refresh-intervals)  
-* [#3 - Remove strings](#4---remove-strings)  
-* [#4 - Don't use RGB](#5---dont-use-rgb)  
-* [#5 - unregister-before-register option](#6---unregister-before-register-option)  
-* [#6 - Disable anti-override](#7---disable-anti-override)  
+* [#2 - Placeholder refresh intervals](#2---placeholder-refresh-intervals)  
+* [#3 - Remove strings](#3---remove-strings)  
+* [#4 - Don't use RGB](#4---dont-use-rgb)  
+* [#5 - unregister-before-register option](#5---unregister-before-register-option)  
+* [#6 - Disable anti-override](#6---disable-anti-override)  
 
 ## #1 - Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, for example %maxplayers% since that doesn't change. Another optipon is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
