@@ -7,7 +7,7 @@
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 * [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
 
-## Core feature guides
+## Core features
 * [Aligned tabsuffix (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix-(premium-only))
 * [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
 * [Bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
@@ -23,12 +23,12 @@
 * [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
 * [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)
 
-## Side feature guides
-* [Action logging](https://github.com/NEZNAMY/TAB/wiki/Action-logging)
+## Functions
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
 * [Conditional placeholders (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders-(premium-only))
 * [Disabling features in worlds | servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers)
 * [Placeholder output replacements (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
+* [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 * [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
 * [Sorting players in tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)  
@@ -40,10 +40,10 @@
 * [How to configure weights in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities)
 * [Mini guides collection](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection)
 
-## Documentation
+## Files
+* [Action logging](https://github.com/NEZNAMY/TAB/wiki/Action-logging)
 * [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
 * [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml)  
-* [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
   
 ## Troubleshooting
 * [A placeholder is not working](https://github.com/NEZNAMY/TAB/wiki/Troubleshooting:-A-placeholder-is-not-working)
