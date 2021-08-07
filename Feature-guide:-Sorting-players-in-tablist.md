@@ -1,3 +1,12 @@
+# Content
+* [Enabling](#enabling)
+* [Sorting by primary group](#sorting-by-primary-group)
+* [Sorting by permission nodes](#sorting-by-permission-nodes)
+* [Additional sorting types with premium version](#additional-sorting-types-with-premium-version)
+  * [Sorting types](#sorting-types)
+  * [Configuration](#configuration)
+  * [Additional info](#additional-info)
+
 # Enabling  
 To enable sorting, you must set  
 `change-nametag-prefix-suffix: true`.  
@@ -51,3 +60,39 @@ group-sorting-priority-list:
 Give those with highest priority permission `tab.sort.1`, next `tab.sort.2` and last `tab.sort.3`.  
   
 **Note:** This method is handy when trying to sort specific players without assigning them into a group, just giving a permission.  
+
+# Additional sorting types with premium version
+With premium version you are able to combine multiple sorting elements, allowing you to sort players by multiple criteria with specified priorities. Plugin offers following sorting elements:  
+  
+## Sorting types
+`GROUPS` - equal to [Sorting by primary group](#sorting-by-primary-group)  
+  
+`GROUP_PERMISSIONS` - [Sorting by permission nodes](#sorting-by-permission-nodes)  
+  
+`PLACEHOLDER` - sorting by predefined placeholder values defined in `placeholder-order` config option. Higher position in list means being sorted higher.   
+  
+`PLACEHOLDER_A_TO_Z` - sorting alphabetically by sorting placeholder. Every character used in placeholder has it's ID, which is used. That means it properly support non-alphanumeric characters as well.  
+  
+`PLACEHOLDER_Z_TO_A` - sorting alphabetically by sorting placeholder from Z to A. This only reverts letters, other character are unaffected.  
+  
+`PLACEHOLDER_LOW_TO_HIGH` - sorting by value of a numeric placeholder from lowest to highest. This requires a placeholder that returns a number.  
+  
+`PLACEHOLDER_HIGH_TO_LOW` - sorting by value of a numeric placeholder from highest to lowest. This requires a placeholder that returns a number.  
+
+## Configuration
+Defining sorting type can be done in **premiumconfig.yml** using  
+```
+sorting-type: <TYPE>
+sorting-placeholder: "%placeholder%"
+```
+
+Sorting type is the type from above. You can use more types at once with one sorting type being primary and another one secondary. This can be achieved by putting both types into sorting type and separating with `_THEN_`, for example `GROUPS_THEN_PLACEHOLDER_A_TO_Z`. In this example players will be sorted by groups, those with same group by placeholder.  
+  
+Sorting placeholder is placeholder to sort by if using a sorting type that uses placeholder. This value supports multiple placeholders, but it may not work correctly after (see below). If not using a sorting type that uses placeholder, this value is unused.  
+  
+Since sorting placeholder is a shared option for all sorting types, you are currently limited to only being able to use up to 2 sorting types (since you are unable to use 2 different sorting types with a different placeholder for each). This will be possible in a future version of TAB.
+  
+## Additional info
+By installing premium version this is immediately active and config option `sort-players-by-permissions` is no longer used. Therefore, if you enabled sorting by permissions, it will automatically disable (since default sorting type is `GROUPS`). To get it back, set sorting type to `GROUP_PERMISSIONS`.  
+  
+All sorting elements and player names must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for `GROUPS`, `GROUP_PERMISSIONS` and `PLACEHOLDER`, however the rest is completely up to user. When trying to sort by a custom placeholder that returns multiple independent values or just using multiple sorting types, this might result in second placeholder being entirely cut off. To avoid this, cut the placeholders yourself, for example only taking first 4 charactes from each one. If possible, use sorting by `PLACEHOLDER` with predefined values which will avoid this issue.  
