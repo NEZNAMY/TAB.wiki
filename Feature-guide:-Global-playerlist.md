@@ -11,6 +11,7 @@
 
 
 # About
+This feature allows you to see players from other servers under a bungeecord network, instead of only seeing players on the same server.  
 To use this feature, you need [TAB installed on bungeecord](https://github.com/NEZNAMY/TAB/wiki/Installation#bungeecord). This option is not available on bukkit and will not be added. To apply config changes, simply run **/btab reload**.  
 
 # Enabling
@@ -88,4 +89,4 @@ If enabled, vanished players will show as in spectator gamemode for those, who h
 When enabled, servers not listed in any group will not share playerlist with any other server, instead of sharing it with other unlisted servers.
 
 # Compatibility with vanish plugins
-Since this feature takes over the tablist, it will result in compatibility issue with vanish plugins. Currently, the only way is to install PremiumVanish on bungeecord, which TAB will hook into to retrieve vanish status. Support for more vanish plugins will be added in the future (will require bukkit bridge installed to take data from bukkit plugins).
+Since this feature takes over the tablist, it will result in compatibility issue with vanish plugins. To make it work correctly, you either need PremiumVanish on bungeecord, or a vanish plugin on backend servers with [TAB-BukkitBridge](https://www.spigotmc.org/resources/83966/) plugin installed.
