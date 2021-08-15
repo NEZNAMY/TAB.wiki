@@ -47,7 +47,8 @@ Groups:
     tabsuffix: "%vault-suffix%"    
     tagsuffix: "%vault-suffix%"
 ```
-**Note:** If TAB is on bungeecord, use `%vault_prefix%` and `%vault_suffix%` with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
+If you have luckperms installed on the same server instance, you can use `%luckperms-prefix%` (and suffix) instead.
+**Note:** If TAB is on bungeecord and you want prefixes to be taken from backend servers, use `%vault_prefix%` (or `%luckperms_prefix%`) with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
 
 ## Showing player version in tablist
 Run `/tab group _OTHER_ tabsuffix " &8[&3%player-version%&8]"` or any other color combination you want.  
