@@ -11,25 +11,10 @@ Additional configuration file you get when using [premium version of the plugin]
 * [align-tabsuffix-on-the-right](#align-tabsuffix-on-the-right)  
 
 ## sorting-type
-**Data Type: Enum Constant**  
-**Description:** Way to sort players.  
-**Enum Constants:**  
-`GROUPS`: The classic option using [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list)  
-`GROUP_PERMISSIONS`: Sorting by groups, but players need `tab.sort.<group>` permission to be considered in that group.  
-`TABPREFIX_A_TO_Z`: Sorting players alphabetically by their `tabprefix`.  
-`PLACEHOLDER_LOW_TO_HIGH`: Sorting by a numeric placeholder from lowest to highest (from 0 to 2147483647).  
-`PLACEHOLDER_HIGH_TO_LOW`: Sorting by a numeric placeholder from highest to lowest (from 2147483647 to 0).  
-`PLACEHOLDER_A_TO_Z`: Sorting alphabetically by a placeholder from A to Z.  
-`GROUPS_THEN_PLACEHOLDER_LOW_TO_HIGH`: Primary sorting by groups, players with the same group will be sorted by a numeric placeholder from lowest to highest.  
-`GROUPS_THEN_PLACEHOLDER_HIGH_TO_LOW`: Primary sorting by groups, players with the same group will be sorted by a numeric placeholder from highest to lowest.  
-`GROUPS_THEN_PLACEHOLDER_A_TO_Z`: Primary sorting by groups, players with the same group will be sorted by a placeholder from A to Z.  
-`GROUP_PERMISSIONS_THEN_PLACEHOLDER_LOW_TO_HIGH`: combination of `GROUP_PERMISSIONS` and `PLACEHOLDER_LOW_TO_HIGH`  
-`GROUP_PERMISSIONS_THEN_PLACEHOLDER_HIGH_TO_LOW`: combination of `GROUP_PERMISSIONS` and `PLACEHOLDER_HIGH_TO_LOW`  
-`GROUP_PERMISSIONS_THEN_PLACEHOLDER_A_TO_Z`: combination of `GROUP_PERMISSIONS` and `PLACEHOLDER_A_TO_Z`  
+Explained at [Sorting players in tablist - Additional sorting types with premium version](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#additional-sorting-types-with-premium-version).
 
 ## sorting-placeholder  
-**Data Type:** String  
-**Description:** Placeholder to sort players by, defined by [sorting-type](#sorting-type).  
+Explained at [Sorting players in tablist - Additional sorting types with premium version](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#additional-sorting-types-with-premium-version).
 
 ## case-sentitive-sorting  
 **Data Type:** Boolean  
