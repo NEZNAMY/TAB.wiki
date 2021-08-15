@@ -41,8 +41,8 @@
 * [Mini guides collection](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection)
 
 ## Files
-* [Action logging](https://github.com/NEZNAMY/TAB/wiki/Action-logging)
 * [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
+* [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)  
 * [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml)  
   
 ## Troubleshooting
