@@ -47,6 +47,7 @@ Groups:
     tabsuffix: "%vault-suffix%"    
     tagsuffix: "%vault-suffix%"
 ```
+This requires Vault and a permission plugin to work.  
 If you have luckperms installed on the same server instance, you can use `%luckperms-prefix%` (and suffix) instead.  
 **Note:** If TAB is on bungeecord and you want prefixes to be taken from backend servers, use `%vault_prefix%` (or `%luckperms_prefix%`) with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
 
