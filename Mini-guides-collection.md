@@ -30,7 +30,7 @@ Follow [Displaying player health in %](#displaying-player-health-in-), but chang
 
 ## Displaying death counter in tablist
 `yellow-number-in-tablist: "%deaths%"`  
-**Note:** This is taken from server stats. You can modify / reset this for each player in `<world>/stats/<player uuid>.json` file.  
+**Note:** This is taken from server stats. You can modify / reset this for each player in `<main world>/stats/<player uuid>.json` file.  
 
 ## Making nametags completely invisible
 Set `invisible-nametags: true` in config.yml.  
