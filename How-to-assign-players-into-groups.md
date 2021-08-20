@@ -1,30 +1,24 @@
 # Content
 * [About](#about)
-* [Method 1: Primary group from permission plugin](#method-1-primary-group-from-permission-plugin)  
-* [Method 2: Choosing from group list](#method-2-choosing-from-group-list)  
-* [Method 3: Permission nodes](#method-3-permission-nodes)
+* [Option 1: Primary group from permission plugin](#option-1-primary-group-from-permission-plugin)  
+* [Option 2: Permission nodes](#option-2-permission-nodes)
 
 ## About
 TAB uses groups to assign properties (such as tabprefix) and sort players in tablist (if sorting by groups). You have 3 ways of configuring primary groups of players in TAB.  
   
-Methods 1 and 2 hook into your permission plugin and take groups from it. Therefore, your permission plugin must be supported.  
+First option hooks into your permission plugin and takes groups from it. Therefore, your permission plugin must be supported.  
 
 **Supported permission plugins on bukkit**:  **LuckPerms** and **UltraPermissions** directly, other plugins through **Vault**.  
 
 **Supported permission plugins on bungeecord**: **Luckperms** and **UltraPermissions**.  
   
-If your permission plugin is not supported, you can still use [Method 3](#method-3-permission-nodes).  
+If your permission plugin is not supported, you can use [Option 2](#option-2-permission-nodes).  
   
-## Method 1: Primary group from permission plugin
-This is the default method. TAB will ask your permission plugin for player's primary group.  
-1. Put players into groups in your permission plugin (don't forget to configure weights - for luckperms /lp group \<group\> setweight \<number\>).
+## Option 1: Primary group from permission plugin
+This is the default method and recommended. TAB will ask your permission plugin for player's primary group.  
+Put players into groups in your permission plugin (don't forget to configure weights - for luckperms /lp group \<group\> setweight \<number\>).
 
-## Method 2: Choosing from group list
-TAB will ask your permission plugin for full list of groups a player is in and picks one based on your settings.  
-1. Go to [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) and set [`use-primary-group: false`](https://github.com/NEZNAMY/TAB/wiki/config.yml#use-primary-group)
-2. Put all groups from your permission plugin to [primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#primary-group-finding-list) in order you want them to be picked. Out of player's groups the highest one in this list will be chosen as primary.  
-
-## Method 3: Permission nodes
+## Option 2: Permission nodes
 None of the above worked or do you simply prefer permission nodes?
 1. Go to [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) and set [`assign-groups-by-permissions: true`](https://github.com/NEZNAMY/TAB/wiki/config.yml#assign-groups-by-permissions).  
 2. Give `tab.group.<group name>` permission to the user/permission group.
