@@ -14,6 +14,8 @@ First option hooks into your permission plugin and takes groups from it. Therefo
   
 If your permission plugin is not supported, you can use [Option 2](#option-2-permission-nodes).  
   
+There is 1 more way, however listing it here only confuses people and makes them use it while only following half of steps. It will be removed in the future and therefore is no longer documented.  
+  
 ## Option 1: Primary group from permission plugin
 This is the default method and recommended. TAB will ask your permission plugin for player's primary group.  
 Put players into groups in your permission plugin (don't forget to configure weights - for luckperms /lp group \<group\> setweight \<number\>).
