@@ -37,6 +37,7 @@ Refresh interval is in milliseconds.
 
 **#1 - Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, many expansions offer both server and player placeholders.  
 Placeholders put into this category will use `<amount of online players>` times less CPU than if put into `player` category.  
+**Warning: If TAB is on bungeecord, this section does not apply for placeholderapi placeholders anymore, because players are on different servers with different values of placeholders such as TPS.**  
 
 **#2 - Player placeholders**: Placeholders that (may) return different output each player, for example %vault_prefix% - every player can have a different prefix.  
 
