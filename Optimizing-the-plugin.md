@@ -47,7 +47,7 @@ Placeholders put into this category will use `<amount of online players>` times 
   
 When using a placeholder you should know whether it's server or player placeholder. If you don't, put it to `player` category.  
 
-**Warning!** Some placeholders return the same for all values and could be put into `server` category, however they contain a pointless null check for player argument which will prevent them from working. In that case you will need to put them into `player` category. Contacting expansion's author about this is recommended.
+**Warning!** Some placeholders return the same value for all players and could be put into `server` category, however they contain a pointless null check for player argument which will prevent them from working. In that case you will need to put them into `player` category. Contacting expansion's author about this is recommended.
 
 ## #3 - Remove strings
 The config.yml option [remove-strings](https://github.com/NEZNAMY/TAB/wiki/config.yml#placeholdersremove-strings). Every value is an additional check.  
