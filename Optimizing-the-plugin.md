@@ -4,10 +4,9 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 # Content
 * [#1 - Static text instead of placeholders](#1---static-text-instead-of-placeholders)  
 * [#2 - Placeholder refresh intervals](#2---placeholder-refresh-intervals)  
-* [#3 - Remove strings](#3---remove-strings)  
-* [#4 - Don't use RGB](#4---dont-use-rgb)  
-* [#5 - unregister-before-register option](#5---unregister-before-register-option)  
-* [#6 - Disable anti-override](#6---disable-anti-override)  
+* [#3 - Don't use RGB](#3---dont-use-rgb)  
+* [#4 - unregister-before-register option](#4---unregister-before-register-option)  
+* [#5 - Disable anti-override](#5---disable-anti-override)  
 
 ## #1 - Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, for example %maxplayers% since that doesn't change. Another optipon is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
@@ -49,19 +48,15 @@ When using a placeholder you should know whether it's server or player placehold
 
 **Warning!** Some placeholders return the same value for all players and could be put into `server` category, however they contain a null check for player argument copypasted from placeholderapi's tutorial which will prevent them from working. In that case you will need to put them into `player` category. Contacting expansion's author about this is recommended.
 
-## #3 - Remove strings
-The config.yml option [remove-strings](https://github.com/NEZNAMY/TAB/wiki/config.yml#placeholdersremove-strings). Every value is an additional check.  
-Remove those which you do not use. For empty list use `  remove-strings: []`.  
-
-## #4 - Don't use RGB
+## #3 - Don't use RGB
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time. Sticking to legacy colors results in better performance.  
 
-## #5 - unregister-before-register option
+## #4 - unregister-before-register option
 A hidden config option enabled by default that attempts to bypass a bungeecord bug kicking players with "Team already exists in this scoreboard" message by sending unregister packets before every register packet. This results in an error in the client, but much better than getting kicked from bungeecord.  
   
 If you have TAB installed on a bukkit server which is NOT under a bungeecord network, you can disable this by adding `unregister-before-register: false` into your config.yml. Now the plugin won't be sending additional unnecessary packets resulting in better performance and no more errors in the client.  
 
-## #6 - Disable anti-override
+## #5 - Disable anti-override
 By default, TAB prevents other plugins from overriding it. This is because many server owners are not competent enough to configure their plugins correctly, such as disabling CMI collision handling which breaks nametags or CMI header/footer. This obviously causes higher CPU usage. TAB logs all override attemps into [anti-override.log](https://github.com/NEZNAMY/TAB/wiki/Action-logging#anti-overridelog) file. If you didn't get the file, it looks like you configured your plugins correctly. In that case, you can disable anti-override in TAB.  
 
 To disable this function, find this section in your config:
