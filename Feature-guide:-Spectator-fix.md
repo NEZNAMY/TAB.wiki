@@ -1,6 +1,3 @@
-# Before              After
-![](https://images-ext-1.discordapp.net/external/8-aEZhllVn5jd7GA9Ma5HP9fumHbx-RRrZdFkRgPhEA/https/image.prntscr.com/image/dOkiRv9XT6CTpQ_bWv9fAw.png) ![](https://images-ext-2.discordapp.net/external/Le9TYu2xM2UzMdXdpHuqrMwzjUfE-h4RHwu_UVfVDDs/https/image.prntscr.com/image/LO8nK9KeRpipXfuZFajwWA.png)
-
 # About
 With the introduction of spectator gamemode in 1.8, players having it automatically appear on the bottom of tablist with transparent name and missing [Yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number). This feature cancels gamemode change packets to spectator gamemode, cancelling this minecraft feature.
 
