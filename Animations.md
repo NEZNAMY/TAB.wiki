@@ -8,27 +8,27 @@ Animations can be created in **animations.yml** file.
 To begin, you can copy an already existing animation or directly modify already existing one.  
 Let's take a look at an example:
 ```animations:  
-  Welcome:  #this is name of the animation
-    change-interval: 400  #this is refresh interval of the animation in milliseconds
-    texts:  #the frames of animation
-      - "&7&lW_"  
-      - "&7&lW_"  
-      - "&7&lWe_"  
-      - "&7&lWel_"  
-      - "&7&lWelc_"  
-      - "&7&lWelco_"  
-      - "&7&lWelcom_"  
-      - "&7&lWelcome_"  
-      - "&7&lWelcome_"  
-      - "&7&lWelcome_"  
-      - "&7&lWelcome_"  
-      - "&7&lWelcom_"  
-      - "&7&lWelco_"  
-      - "&7&lWelc_"  
-      - "&7&lWel_"  
-      - "&7&lWe_"  
-      - "&7&lW_"  
-      - "&7&lW_"
+Welcome:  #this is name of the animation
+  change-interval: 400  #this is refresh interval of the animation in milliseconds
+  texts:  #the frames of animation
+    - "&7&lW_"  
+    - "&7&lW_"  
+    - "&7&lWe_"  
+    - "&7&lWel_"  
+    - "&7&lWelc_"  
+    - "&7&lWelco_"  
+    - "&7&lWelcom_"  
+    - "&7&lWelcome_"  
+    - "&7&lWelcome_"  
+    - "&7&lWelcome_"  
+    - "&7&lWelcome_"  
+    - "&7&lWelcom_"  
+    - "&7&lWelco_"  
+    - "&7&lWelc_"  
+    - "&7&lWel_"  
+    - "&7&lWe_"  
+    - "&7&lW_"  
+    - "&7&lW_"
 ```
 This is an animation called `Welcome` with `change-interval` of `400` milliseconds, which is 2.5 refreshes per second. `Texts` are the actual frames of animation.  
 
