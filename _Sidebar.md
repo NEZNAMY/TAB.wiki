@@ -18,7 +18,6 @@
 * [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
 * [Scoreboard (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard-(premium-only))
 * [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix)
-* Tablist layout (in development) (**premium only**)
 * Tablist name formatting
 * [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
 * [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)
