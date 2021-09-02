@@ -3,6 +3,8 @@ Installation on bukkit is as simple as it can be. Just put the plugin into plugi
 
 # BungeeCord
 On bungeecord you have 2 options: install it either on proxy or all backend servers. Backend server installation is explained above, let's focus on proxy installation here.  
+
+## Proxy installation
 Put the plugin into plugins folder of the proxy server and restart it.  
 **Recommended**: Install [TAB-BukkitBridge](https://www.spigotmc.org/resources/83966/) on your backend servers for PlaceholderAPI support and more.  
 
