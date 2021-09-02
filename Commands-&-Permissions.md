@@ -22,7 +22,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 **List of properties:**  
 For tablist: `tabprefix` `customtabname` `tabsuffix`  
 For nametag: `tagprefix` `tagsuffix`  
-Additional lines when unlimited nametag mode is enabled: `abovename` `belowname` `customtagname`  
+Additional ones when [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) is enabled: `abovename` `belowname` `customtagname`  
 **Note:**  `playeruuid` argument requires name of an **online player** to apply given value.  
 **Note 2:** If no value is set, that property will be removed instead.
 
@@ -33,20 +33,23 @@ Additional lines when unlimited nametag mode is enabled: `abovename` `belowname`
 
 ## /tab debug [player]  
 **Permission:** `tab.debug`  
-**Description:**  Shows info about given player, such as primary group and properties applied to that player. If something looks different than it should, you misconfigured something. If it says your primary group is different than you expect it to be, check out [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups). If player argument is not entered, the player executing the command is debugged. If the command is ran without player argument from console, only plugin info is displayed.  
+**Description:**  Shows server version, plugin version, permission group choice logic and sorting type. If player argument is filled, shows info about that player:
+*  Sorting value & explanation, useful to see what went wrong if players are not sorted correctly.  
+*  Primary group set using [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
+*  List of all configured properties of players, their values and source.
 
 ## /tab cpu  
 **Permission:** `tab.cpu`  
-**Description:**  Shows approximate CPU usage of the plugin from the 10 seconds. There are parts which are impossible to be measured, so this shows slighty less than the real value is. It also includes usage of placeholders, so if some placeholder is using too much CPU, increase it's refresh interval.  
+**Description:**  Shows approximate CPU usage of the plugin from the 10 seconds. There are parts which are impossible to be measured, so this shows slighty less than the real value is. It also includes usage of placeholders, which can be optimized by [increasing refresh interval](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin).
 
 ## /tab announce bar \<name\> \<length\>  
 **Permission:** `tab.announce.bar`  
-**Description:**  Temporarily shows bossbar `name` to all players for `length` seconds. Does not support animations yet and placeholders displayed do not update either.
+**Description:**  Temporarily shows bossbar `name` to all players for `length` seconds.
 
 ## /tab ntpreview  
 **Permission:** `tab.ntpreview`  
-**Description:**  Since unlimited nametag mode works differently than vanilla nametags, hacked clients that allow you to see your own nametag won't work for abovename/belowname lines. For this reason, this command was made so you can see your own and test if it looks like you want.  
-**Note 1:** There's a delay in armor stand movement. This is caused by ping and movement animations. Better explanation soon. This delay is not present when looking at other players.  
+**Description:**  Since unlimited nametag mode uses armor stands instead of vanilla nametags, clients that allow you to see your own nametag won't work for abovename/belowname lines. For this reason, this command was made so you can see your own armor stands and test if it looks like you want.  
+**Note 1:** There's a delay in armor stand movement. This is caused by ping and movement animations. This delay is not present when looking at other players.  
 **Note 2:** This command is a toggle.
 
 ## /tab parse \<text\>  
