@@ -15,7 +15,7 @@ Advantages compared to installing on all backend servers instead:
 * Not seeing header/footer on servers where you don't want it displayed (explained further at [Behind the scenes: Why you can still see visuals on a bungeecord subserver where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-visuals-on-a-bungeecord-subserver-where-TAB-isn't-installed))
   
 Disadvantages compared to installing on all backend servers instead:  
-* No [per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)(can be achieved by installing the plugin on all backend servers and disabling all features except per world playerlist)  
+* No [per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) (can be achieved by installing the plugin on all backend servers and disabling all features except per world playerlist)  
 * No per world settings  
 * No unlimited nametag mode ([#143](https://github.com/NEZNAMY/TAB/issues))  
 
