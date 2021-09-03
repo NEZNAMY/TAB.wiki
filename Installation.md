@@ -12,7 +12,7 @@ Advantages compared to installing on all backend servers instead:
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) feature  
 * Ability to use RGB codes for 1.16 clients even if backend servers are <1.16  
 * Avoid bungeecord bug kicking all players with message "Team already exists in this scoreboard"  
-* Not seeing header/footer on servers where you don't want it displayed (explained further at [Behind the scenes: Why you can still see header/footer on a bungeecord subserver where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-header%7Cfooter-on-a-bungeecord-subserver-where-TAB-isn't-installed))
+* Not seeing header/footer on servers where you don't want it displayed (explained further at [Behind the scenes: Why you can still see visuals on a bungeecord subserver where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-visuals-on-a-bungeecord-subserver-where-TAB-isn't-installed))
   
 Disadvantages compared to installing on all backend servers instead:  
 * No [per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)(can be achieved by installing the plugin on all backend servers and disabling all features except per world playerlist)  
