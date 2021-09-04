@@ -35,7 +35,7 @@ This thing shows nametags completely differently than vanilla. As a result, hack
 online-mode=true in server.properties. There's no way a cracked player can see heads. If you want your server in offline mode but use online connection for premium usernames, check out plugins like [FastLogin](https://www.spigotmc.org/resources/14153/) or [JPremium](https://www.spigotmc.org/resources/27766/) that change connections of premium players to online connections. 
 
 ## How can I add more columns in tablist ?
-Players are put into columns by the client, it is not managed by the server. The only way is to get more players. They automatically split into more columns at 21, 41 and 61 players.  
+Players are put into columns by the client, it is not managed by the server. The only way is to get more players. They automatically split into more columns at 21, 41 and 61 players (due to limit of 20 entries per column).  
 There could be a way in a future to do that aswell as add fake players slots in the tablist but it isn't a priority yet.  
 You can check the progress about this feature [here](https://github.com/NEZNAMY/TAB/issues/31).
 
