@@ -1,6 +1,7 @@
 # Content
 * [Introduction](#introduction)
 * [Usage](#usage)
+  * [Magic codes](#magic-codes)
 * [Invalid code handling](#invalid-code-handling)
 * [Compatibility with <1.16](#compatibility-with-116)
   * [Manually defining legacy color](#manually-defining-legacy-color)
@@ -27,7 +28,12 @@ TAB uses the first by default, but is able to accept the other types as well wit
 **Don't forget to replace `RRGGBB` with actual hexadecimal numbers, for example `FFAA00`**:  
 This color code has 256 red, 170 green and 0 blue. It is equal to the legacy color `6` (gold/orange).  
 
-You can use a tool like [this one](https://htmlcolorcodes.com/) to easily find suitable colors. 
+You can use a tool like [this one](https://htmlcolorcodes.com/) to easily find suitable colors.  
+
+## Magic codes
+Just like with legacy colors, use color first, then magic codes (in any order). For example with **bold**: #00FFFF&lText.  
+
+For gradients, put the magic codes at the beginning of text. For example <#00FF00>&lBold gradient text</#FF00FF>.  
 
 # Invalid code handling
 In case you accidentally use invalid hex color code, the plugin will simply ignore it and keep it in raw format.
