@@ -11,6 +11,8 @@
   * [Constant changes](#constant-changes)
   * [Missing features are unlikely to be added](#missing-features-are-unlikely-to-be-added)
 * [Nobody uses it](#nobody-uses-it)
+* [Velocity is going abandoned](#velocity-is-going-abandoned)
+* [Author is a joke](#author-is-a-joke)
 
 # Who is behind it
 ## History with TAB
@@ -34,7 +36,13 @@ First they decide to use optionals in the code, then make a thread explaining it
 
 ## Missing features are unlikely to be added
 Over the past 2 years I requested scoreboard packets to be added 3 times, yet they still show no interest in doing so. At the same time they disliked when BTLP author said he won't add velocity support due to missing features without actually naming them. I named them. It had no effect.  
-Someone opened a [pull request](https://github.com/VelocityPowered/Velocity/pull/556) adding team API, which athough is just 1/4 of the missing content and the present API has flaws, is a good start. The PR got declined, because velocity author wants kyori/adventure devs to do this, while they don't. There was no complaint about the actual PR content, which may have caused it.
+Someone opened a [pull request](https://github.com/VelocityPowered/Velocity/pull/556) adding team API, which athough is just 1/4 of the missing content, is a good start. Yes, it has flaws, but they were not even pointed at. The PR got declined, because velocity author wants kyori/adventure devs to do this, while they don't. There was no complaint about the actual PR content, which may have caused it.
 
 # Nobody uses it
 On top of everything, almost no one uses velocity and those who do, don't use TAB on it. According to bStats, very few are using TAB on velocity right now. Going through all of this for a few free users is simply not worth the time.
+
+# Velocity is going abandoned
+[An announcement was made that velocity is going abandoned](https://gist.github.com/astei/9e972b9194288413cf61f82ebed84b65). Although title doesn't say this, the content does. Looking at paper's 200 issues and 100 open PRs from 2-3 years ago it doesn't look like they have any more time to spare. Velocity becoming "a community project" is a KEKW too, when suggested features are not implemented and when PR'ed, declined.
+
+# Author is a joke
+What we saw so far was a lot already. But there's more! He decided to accept monthly donations which will turn into more time spent into Velocity.  Although it may not sound weird at first, with the slightly-above-minimum-wage 100$/h rate his current goal is 400$/h month, which will turn into an entire hour (3600 seconds!) every single week put into Velocity development. At time of writing this he is at 47%, which means he will put 28 minutes and 12 seconds every week into Velocity right now. I'm wondering if he sets up the clock for that to not exceed it.
