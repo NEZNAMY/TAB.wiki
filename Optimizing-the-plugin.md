@@ -30,7 +30,7 @@ placeholderapi-refresh-intervals:
   relational:
     "%rel_factionsuuid_relation_color%": 500
 ```
-Refresh interval is in milliseconds.  
+Refresh interval is in milliseconds. It must be divisible by 50, which is refresh interval of the repeating task refreshing placeholders.  
 
 **Placeholders are separated into 3 categories:**  
 
