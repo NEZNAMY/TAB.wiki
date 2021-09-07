@@ -71,7 +71,7 @@ With premium version you are able to combine multiple sorting elements, allowing
   
 `PLACEHOLDER` - sorting by predefined placeholder values defined in `placeholder-order` config option. Higher position in list means being sorted higher.   
   
-`PLACEHOLDER_A_TO_Z` - sorting alphabetically by sorting placeholder. Every character used in placeholder has it's ID, which is used. That means it properly support non-alphanumeric characters as well.  
+`PLACEHOLDER_A_TO_Z` - sorting alphabetically by sorting placeholder. Every character used in placeholder has it's ID, which is used. That means it properly supports non-alphanumeric characters as well.  
   
 `PLACEHOLDER_Z_TO_A` - sorting alphabetically by sorting placeholder from Z to A. This only reverts letters, other character are unaffected.  
   
