@@ -5,21 +5,41 @@ The first major change is distribution change.
   
 Right now, the plugin is divided into free and premium version with just one flag in code changed. Since the plugin is opensource and website like blackspigot existing, people had an easy time getting the premium version for free anyway. It was also annoying to maintain, since every time I compiled the plugin I had to check who am I compiling it for (in case of bug reports and such) and change flag appropriately, sometimes forgetting which resulted in hours of wasted time on debugging the cause.  
   
-With the new update, the plugin will be premium only on mc-market with free download on github. This will help spread previously premium-only features towards wider audience and ending the dark age of paid scoreboard plugins (evil laugh). This is also directly related to discord support changes, see below.  
+With the new update, the plugin will be premium only on mc-market with free download on github. There will be no free/premium version, there will only be the plugin with everything it has. This will help spread previously premium-only features towards wider audience and ending the dark age of paid scoreboard plugins (evil laugh). This is also directly related to discord support changes, see below.  
 
 # Discord support
 Right now, support is provided to everyone with support for premium version only provided to buyers.  
   
 This results in various kind of people asking for help before reading wiki and even if they receive direct wiki link answering their question, they don't read it and just say it didn't work, resulting in wasting my time spoonfeeding them. Some of them then say they don't speak english well, which I don't find as a fair reason to waste my time I could spend improving the plugin for everyone. More than once I delayed my sleep due to an active ticket from someone refusing to read the wiki. Once in the middle of september we got 3 tickets during night who sent a message about 30 minutes after ticket creation that they solved their issue. If they managed to do it without help, others can as well.
   
-Another problem is that even people who decide to get the plugin from blackspigot have no shame asking for help with premium version. They then say they bought it, but "can't verify right now, just help me quick pls I just want this little thing", their server owner bought it, who will never verify, or straight up leave the server after being asked to verify. 
+Another problem is that even people who decide to get the plugin from blackspigot have no shame asking for help with premium version. They then say they bought it, but "can't verify right now, just help me quick pls I just want this little thing", their server owner bought it, who will never verify, or straight up leave the server after being asked to verify. Some say they compiled the plugin themselves and ask for help, despite readme saying they won't get any.  
 Some have noticed the premium mark in debug output and instead of sending a screenshot from game when asked they paste console output but removing "Premium" from version, thinking how great hackers are they, to then just get caught by secret marks of the debug output. Then, they either go back to step 1 or say they aren't asking for help with premium features so what's wrong with it. Disrespecting me and yet demanding my time. That's what is wrong.  
   
 Currently, I spend about same amount of time providing support as developing the plugin, which is completely unacceptable since wiki exists. Yes, helpers on discord exist, but they are doing it for free in their free time, I can't tell them to be available 24/7 for support. With new version, I will mute community support channel and tickets will only be available to buyers. Until then, mc-market will (hopefully) finish their discord verification bot, which they cannot try to fool/beg in any way (saying they don't want to fill discord on mcm profile, saying it doesn't work etc etc). Wiki will also be improved to contain everything users may need. Often I can feel my brain cells dying when talking to some users and when I explain something to my friends, they ask why do I explain it like they were complete idiots. I don't know, I am used to it "for some reason".
 
-# Configuration changes
-## Structure changes
+# Configuration structure changes
+Since there is no free/premium version anymore, premiumconfig file content was moved to config, as well as bossbar.yml, which felt pretty small just for that one feature. Users and groups were moved into separate files users.yml and groups.yml, which will have 2 benefits:
+ * It will remove `Users` and `Groups` keyword, resulting in 1 less indent (2 less spaces) and keyword gone, resulting in lower chance of users making it to discord pasting their syntax error after they removed Groups keyword for some reason or didn't respect spacing.
+ * When a command is ran to alter config (altering groups/users), it will result in all comments of config disappearing. This increases the chance of users making it to our discord asking what an option does, despite first line of their config containing wiki link. Altering another file and not the main config will avoid this issue.  
+Config structure was also changed. Related config options are now grouped together with a switch to toggle the whole feature on/off, helping users recognize which options affect others, such as disabling nametags will disable sorting as well.
 
 # New features
+
+# Placeholder changes
+Some placeholders were changed / removed. For removed placeholders look for their [PlaceholderAPI alternative](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).  
+* removed `%money%`, use `%vault_eco_balance_formatted%`  
+* removed `%deaths%`, use `%statistic_deaths%`  
+* removed `%xPos%`, use `%player_x%`
+* removed `%yPos%`, use `%player_y%`
+* removed `%zPos%`, use `%player_z%`
+* removed `%essentialsnick%`, use `%essentials_nickname%` - this in default config resulted in users copypasting this bukkit-only placeholder to bungeecord and complaining it doesn't work there
+* added `%vanished%` showing vanish status from other plugins.
+* added `%mspt%` showing average tick time (requires paper core)
+* `%afk%` no longer supports plugins which no one uses / have placeholderapi placeholders. Now only supports Essentials, Purpur and AntiAFKPlus. It no longer has directly configurable output in config (previously `afk-yes` and `afk-no`), since [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only)) are now available to everyone
+* `%online%` was removed and `%canseeonline%` was renamed to `%online%`
+* `%staffonline%` was removed and `%canseestaffonline%` was renamed to `%staffonline%`
+* `%world%` placeholder is now available on bungeecord as well with bridge
+* removed `%rank%` and added `%group%` showing primary group, for customization see [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
+
 
 # Other changes
