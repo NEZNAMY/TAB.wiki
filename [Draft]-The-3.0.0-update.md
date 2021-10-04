@@ -15,15 +15,24 @@ This results in various kind of people asking for help before reading wiki and e
 Another problem is that even people who decide to get the plugin from blackspigot have no shame asking for help with premium version. They then say they bought it, but "can't verify right now, just help me quick pls I just want this little thing", their server owner bought it, who will never verify, or straight up leave the server after being asked to verify. Some say they compiled the plugin themselves and ask for help, despite readme saying they won't get any.  
 Some have noticed the premium mark in debug output and instead of sending a screenshot from game when asked they paste console output but removing "Premium" from version, thinking how great hackers are they, to then just get caught by secret marks of the debug output. Then, they either go back to step 1 or say they aren't asking for help with premium features so what's wrong with it. Disrespecting me and yet demanding my time. That's what is wrong.  
   
-Currently, I spend about same amount of time providing support as developing the plugin, which is completely unacceptable since wiki exists. Yes, helpers on discord exist, but they are doing it for free in their free time, I can't tell them to be available 24/7 for support. With new version, I will mute community support channel and tickets will only be available to buyers. Until then, mc-market will (hopefully) finish their discord verification bot, which they cannot try to fool/beg in any way (saying they don't want to fill discord on mcm profile, saying it doesn't work etc etc). Wiki will also be improved to contain everything users may need. Often I can feel my brain cells dying when talking to some users and when I explain something to my friends, they ask why do I explain it like they were complete idiots. I don't know, I am used to it "for some reason".
+Currently, I spend about same amount of time providing support as developing the plugin, which is completely unacceptable since wiki exists. Yes, helpers on discord exist, but they are doing it for free in their free time, I can't tell them to be available 24/7 for support. With new version, I will mute community support channel and tickets will only be available to buyers. Until then, mc-market will (hopefully) finish their discord verification bot, which they cannot try to fool/beg in any way (saying they don't want to fill discord on mcm profile, saying it doesn't work etc etc). Wiki will also be improved to contain everything users may need. Often I can feel my brain cells dying when talking to some users and when I explain something to my friends, they ask why do I explain it like they were complete idiots. I don't know, I am used to it "for some reason". There also has to be a reason for users to actually buy the plugin, since they can get it for free now. Those who did not buy it will not get support and they **will** need it. Someone reacting to this change said he is fine with it, because he doesn't need support anyway. He said this after 5 tickets and 265 messages in public channels. Not sure about that one.
 
-# Configuration structure changes
+# API rework
+The API is reworked to offer a lot more options and generally be cleaner, such as having to go through scoreboard manager interface which is null if scoreboard feature is disabled instead of calling send scoreboard directly to player not knowing what will happen when it's disabled.
+
+# Configuration changes
+## Structure changes
 Since there is no free/premium version anymore, premiumconfig file content was moved to config, as well as bossbar.yml, which felt pretty small just for that one feature. Users and groups were moved into separate files users.yml and groups.yml, which will have 2 benefits:
  * It will remove `Users` and `Groups` keyword, resulting in 1 less indent (2 less spaces) and keyword gone, resulting in lower chance of users making it to discord pasting their syntax error after they removed Groups keyword for some reason or didn't respect spacing.
  * When a command is ran to alter config (altering groups/users), it will result in all comments of config disappearing. This increases the chance of users making it to our discord asking what an option does, despite first line of their config containing wiki link. Altering another file and not the main config will avoid this issue.  
 Config structure was also changed. Related config options are now grouped together with a switch to toggle the whole feature on/off, helping users recognize which options affect others, such as disabling nametags will disable sorting as well.
 
+## Other changes
+TODO (Scoreboard and stuff, sorting)
+
 # New features
+## MySQL Support
+First major addition is MySQL support. This will store users and groups, instead of using the files. It can be enabled in new config section for mysql. Conversion is currently not available, but might be in the future.
 
 # Placeholder changes
 Some placeholders were changed / removed. For removed placeholders look for their [PlaceholderAPI alternative](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).  
@@ -41,5 +50,13 @@ Some placeholders were changed / removed. For removed placeholders look for thei
 * `%world%` placeholder is now available on bungeecord as well with bridge
 * removed `%rank%` and added `%group%` showing primary group, for customization see [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
 
-
 # Other changes
+Just like with every update, various minor changes/fixes are present as well:
+* Fixed issues when bossbar announce command was used several times at once for the same bossbar
+* Sync placeholders will now show as red in /tab cpu to warn about them, since they slow down the server
+* Added world forwarding to bungeecord (requires bridge update), allowing all kinds of per-world settings on bungeecord
+* Reduced CPU usage and memory allocations (massive difference when using animations)
+* Added support for CatServer and Fabric (with cardboard mod)
+* Added missing options to tabcomplete
+* Added `/tab scoreboard show <name> [player]` command sending specified scoreboard to player
+* Improved /tab cpu output with more detailed info on which part of each feature is sending packets
