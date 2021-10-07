@@ -23,5 +23,6 @@ Open the file > Click encoding > Click UTF-8
 ***
 
 # WinSCP
-![](https://winscp.net/eng/data/media/screenshots/login_environment.png)  
-(more info https://winscp.net/eng/docs/ui_login_environment#utf)
+Open the file in WinSCP and check if it is not in UTF-8 encoding already (1). If it is not, click on ENCODING at the top (2), select UTF-8 (3) and then save the file. You can now edit the file as you like and paste in characters.
+![](https://ibb.co/R7RCbxH)
+![](https://ibb.co/QPXXG1H)
