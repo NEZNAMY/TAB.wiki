@@ -4,21 +4,18 @@
 * [Option 2: Permission nodes](#option-2-permission-nodes)
 
 ## About
-TAB uses groups to assign properties (such as tabprefix) and sort players in tablist (if sorting by groups). You have 3 ways of configuring primary groups of players in TAB.  
+TAB uses groups to assign properties (such as tabprefix) and sort players in tablist (if sorting by groups). You have 2 ways of configuring primary groups of players in TAB.  
   
 First option hooks into your permission plugin and takes groups from it. Therefore, your permission plugin must be supported.  
-
-**Supported permission plugins on bukkit**:  **LuckPerms** and **UltraPermissions** directly, other plugins through **Vault**.  
-
-**Supported permission plugins on bungeecord**: **Luckperms** and **UltraPermissions**.  
-  
+**Supported permission plugins**:  **LuckPerms** and **UltraPermissions** directly, other plugins through **Vault**.  
 If your permission plugin is not supported, you can use [Option 2](#option-2-permission-nodes).  
   
-There is 1 more way, however listing it here only confuses people and makes them use it while only following half of steps. It will be removed in the future and therefore is no longer documented.  
+There is 1 more way, however listing it here only confused people and makes them use it while only following half of steps. It will be removed in the future and therefore is no longer documented.  
   
 ## Option 1: Primary group from permission plugin
 This is the default method and recommended. TAB will ask your permission plugin for player's primary group.  
-Put players into groups in your permission plugin (don't forget to configure weights - for luckperms /lp group \<group\> setweight \<number\>).
+Put players into groups in your permission plugin (don't forget to configure weights - for luckperms /lp group \<group\> setweight \<number\>).  
+Verify group using `/tab debug <player>`. It should say `Primary permission group: <your group>`.  
 
 ## Option 2: Permission nodes
 None of the above worked or do you simply prefer permission nodes?
