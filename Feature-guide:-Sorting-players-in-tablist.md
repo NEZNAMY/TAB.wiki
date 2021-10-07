@@ -1,10 +1,13 @@
 # Content
 * [Enabling](#enabling)
 * [Sorting by primary group](#sorting-by-primary-group)
-  * [Step 1 - Activating sorting by groups](#step-1---activating-sorting-by-groups)
+  * [Step 1 - Enabling sorting by groups](#step-1---enabling-sorting-by-groups)
   * [Step 2 - Configuring primary groups](#step-2---configuring-primary-groups)
   * [Step 3 - Configure sorting list](#step-3---configure-sorting-list)
 * [Sorting by permission nodes](#sorting-by-permission-nodes)
+  * [Step 1 - Enabling sorting by permissions](#step-1---enabling-sorting-by-permissions)
+  * [Step 2 - Filling sorting list with entries](#step-2---filling-sorting-list-with-entries)
+  * [Step 3 - Giving sorting permission](#step-3---giving-sorting-permission)
 * [Additional sorting types with premium version](#additional-sorting-types-with-premium-version)
   * [Sorting types](#sorting-types)
   * [Configuration](#configuration)
@@ -19,7 +22,7 @@ To verify you enabled sorting, run `/tab debug`. It will say `Sorting type:` fol
 # Sorting by primary group
 This is the default and recommended method. Players will be sorted by their primary group configured.  
   
-## Step 1 - Activating sorting by groups
+## Step 1 - Enabling sorting by groups
 To make sure you're using this method, keep `sort-players-by-permissions: false` in config.yml. This is false by default, just saying in case you randomly enabled it not knowing what it does or went for sorting by permissions and then changed your mind.  
 Verify sorting type using `/tab debug`. It will say `Sorting system: Groups`.  
 
@@ -42,12 +45,14 @@ To check sorting value of a player, use `/tab debug <player>`. It should say "Pl
   
 # Sorting by permission nodes
 This is not recommended as many low quality servers give OP to every staff and don't know how to negate permissions, making this option not working correctly. If you think you can pull it off and sorting by primary group is not an option, you can try this.  
+This method is however handy when trying to sort specific players without assigning them into a group, just giving a permission.  
 
-To begin, set [`sort-players-by-permissions: true`](https://github.com/NEZNAMY/TAB/wiki/config.yml#sort-players-by-permissions) in config.yml.  
-  
-Now configure [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list) by putting all possible permissions there. These can be group names, numbers, anything really.  
-  
-Finally, give players `tab.sort.<permission>` permission. If your players have more than one permission, the one of group higher in sorting list will be used. This might be unwanted if you give OP to all your staff members. In that case, you need to negate permissions for higher groups.  
+## Step 1 - Enabling sorting by permissions
+Set `sort-players-by-permissions: true` in config.yml.  
+Verify using `/tab debug`. It should say `Sorting type: Permissions`.  
+
+## Step 2 - Filling sorting list with entries
+Now configure [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list) by putting all possible permissions there. These can be group names, numbers, anything you want.  
   
 Example 1:
 ```
@@ -56,8 +61,6 @@ group-sorting-priority-list:
   - "admin"
   - "default"
 ```
-Give owner permission `tab.sort.owner`, admins `tab.sort.admin` and players `tab.sort.default`.  
-
 Example 2:
 ```
 group-sorting-priority-list:
@@ -65,9 +68,12 @@ group-sorting-priority-list:
   - "2"
   - "3"
 ```
-Give those with highest priority permission `tab.sort.1`, next `tab.sort.2` and last `tab.sort.3`.  
   
-**Note:** This method is handy when trying to sort specific players without assigning them into a group, just giving a permission.  
+## Step 3 - Giving sorting permission
+Give players `tab.sort.<permission>` permission to players or groups. For actual permission see your sorting list above.  
+In the first example, use `tab.sort.owner`, `tab.sort.admin` and `tab.sort.default`.  
+In the second example, use `tab.sort.1`, `tab.sort.2` and `tab.sort.3`.  
+If your players have more than one permission, the one higher in sorting list will be used. This might be unwanted if you give OP to all your staff members. In that case, you need to negate permissions for higher groups.  
 
 # Additional sorting types with premium version
 With premium version you are able to combine multiple sorting elements, allowing you to sort players by multiple criteria with specified priorities. Plugin offers following sorting elements:  
