@@ -23,6 +23,6 @@ Open the file > Click encoding > Click UTF-8
 ***
 
 # WinSCP
-Open the file in WinSCP and check if it is not in UTF-8 encoding already (1). If it is not, click on ENCODING at the top (2), select UTF-8 (3) and then save the file. You can now edit the file as you like and paste in characters.
+Open the file in WinSCP and check if it is in UTF-8 encoding already (1). If it is not, click on ENCODING at the top (2), select UTF-8 (3) and then save the file. You can now edit the file as you like and paste in characters.
 ![](https://i.ibb.co/nRxDmHk/Win-SCP-Xlxw-Qfft-Cb.png)
 ![](https://i.ibb.co/dP77yzp/Win-SCP-UXWc4-Xdp2-N.png)
