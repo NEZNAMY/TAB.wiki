@@ -1,1 +1,1 @@
-**This Wiki explains functionality of TAB 2.9.2**. If your config looks different or is missing some features, you are using an old version of the plugin. To get the latest version, check https://github.com/NEZNAMY/TAB/releases/.
+**This Wiki explains functionality of TAB 2.9.2**. If your config looks different or is missing some features, you are using an old version of the plugin. To get the latest version, check [Releases](https://github.com/NEZNAMY/TAB/releases/).
