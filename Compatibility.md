@@ -13,10 +13,10 @@
 The only requirement to run the plugin is Java 8 and higher. It requires no other plugins to run.
 
 # Supported server versions
-The plugin supports all versions from **1.5.x** to **1.17**.  
+The plugin supports all versions from **1.5.x** to **1.17.1**. It **will** require an update for 1.18 support. Plugin will be updated as soon as possible.  
 
 # Supported platforms
-## Classic servers
+## Vanilla server cores
 * [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔  
 * [Sponge](https://www.spongepowered.org/) ✖  
 
@@ -35,7 +35,7 @@ TAB is compiled with Java 8 and should support all versions above it. It was tes
 # Reloading the plugin
 TAB supports all possible ways of reloading it. This includes:  
 * /tab reload ✔
-* /plugman reload tab ✔ (good if you want to update the plugin while server is running)
+* /plugman reload tab ✔ (if you want to update the plugin while server is running)
 * /reload ✔ (not recommended due to other plugins not supporting it)
 
 # Compatibility issues with other plugins
