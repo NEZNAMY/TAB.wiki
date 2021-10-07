@@ -1,6 +1,9 @@
 # Content
 * [Enabling](#enabling)
 * [Sorting by primary group](#sorting-by-primary-group)
+  * [Step 1 - Activating sorting by groups](#step-1---activating-sorting-by-groups)
+  * [Step 2 - Configuring primary groups](#step-2---configuring-primary-groups)
+  * [Step 3 - Configure sorting list](#step-3---configure-sorting-list)
 * [Sorting by permission nodes](#sorting-by-permission-nodes)
 * [Additional sorting types with premium version](#additional-sorting-types-with-premium-version)
   * [Sorting types](#sorting-types)
@@ -11,16 +14,20 @@
 To enable sorting, you must set  
 `change-nametag-prefix-suffix: true`.  
 Why this is required is explained at [Behind the scenes: Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)  
-In free version you have 2 ways how to configure sorting.  
+To verify you enabled sorting, run `/tab debug`. It will say `Sorting type:` followed by anything except `DISABLED`.  
   
 # Sorting by primary group
-This is the default and recommended method.  
+This is the default and recommended method. Players will be sorted by their primary group configured.  
   
-To make it work correctly, you must correctly set primary permission groups for your players. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups). When you're done, verify player group using `/tab debug <player>`.  
-  
+## Step 1 - Activating sorting by groups
 To make sure you're using this method, keep `sort-players-by-permissions: false` in config.yml. This is false by default, just saying in case you randomly enabled it not knowing what it does or went for sorting by permissions and then changed your mind.  
-You can verify sorting type using /tab debug (/btab debug on bungeecord). You should see a message saying `Sorting system: Groups`.  
+Verify sorting type using `/tab debug`. It will say `Sorting system: Groups`.  
 
+## Step 2 - Configuring primary groups
+Put your players into groups in your permission plugin. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).  
+Verify player group using `/tab debug <player>`. It should say `Primary permission group:` followed by group you configured.  
+  
+## Step 3 - Configure sorting list
 Final step is to configure [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list). Put all your groups into the list in the order you want them in tablist. To have multiple groups with the same priority separate them with a space in the same line.  
 Example:  
 ```
@@ -31,6 +38,7 @@ group-sorting-priority-list:
   - default
 ```
 In this example `owner` will be highest, `admin` below owner, then `mod` together with `builder` and `default` lowest. Group names are not case sensitive. There is no limit of groups to be used in the list.  
+To check sorting value of a player, use `/tab debug <player>`. It should say "Player's primary group is #X in sorting list", where X is position number in the list.  
   
 # Sorting by permission nodes
 This is not recommended as many low quality servers give OP to every staff and don't know how to negate permissions, making this option not working correctly. If you think you can pull it off and sorting by primary group is not an option, you can try this.  
