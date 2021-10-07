@@ -41,7 +41,7 @@ group-sorting-priority-list:
   - default
 ```
 In this example `owner` will be highest, `admin` below owner, then `mod` together with `builder` and `default` lowest. Group names are not case sensitive. There is no limit of groups to be used in the list.  
-**Verify** sorting value of a player using `/tab debug <player>`. It should say "Player's primary group is #X in sorting list", where X is position in the list.  
+**Verify** sorting value of a player using `/tab debug <player>`. It should say `Player's primary group is #X in sorting list`, where X is position in the list.  
   
 # Sorting by permission nodes
 This is not recommended as many low quality servers give OP to every staff and don't know how to negate permissions, making this option not working correctly. If you think you can pull it off and sorting by primary group is not an option, you can try this.  
@@ -74,7 +74,7 @@ Give players `tab.sort.<permission>` permission to players or groups. For actual
 In the first example, use `tab.sort.owner`, `tab.sort.admin` and `tab.sort.default`.  
 In the second example, use `tab.sort.1`, `tab.sort.2` and `tab.sort.3`.  
 If your players have more than one permission, the one higher in sorting list will be used. This might be unwanted if you give OP to all your staff members. In that case, you need to negate permissions for higher groups.  
-**Verify** sorting value of a player using `/tab debug <player>`. It should say "Highest sorting permission: tab.sort.X (#Y in sorting list)", where X is highest permission and Y is position in the list.  
+**Verify** sorting value of a player using `/tab debug <player>`. It should say `Highest sorting permission: tab.sort.X (#Y in sorting list)`, where X is highest permission and Y is position in the list.  
 
 # Additional sorting types with premium version
 With premium version you are able to combine multiple sorting elements, allowing you to sort players by multiple criteria with specified priorities. Plugin offers following sorting elements:  
