@@ -6,7 +6,7 @@ This guide will explain how to solve the incompatibility with nick plugins.
 * [Solution](#Solution)
   * [Making nicknames appear correctly](#making-nicknames-appear-correctly)  
   * [Making players sorted based on user they are nicked as](#making-players-sorted-based-on-user-they-are-nicked-as)  
-* [Examples of nick plugins]()
+* [Examples of nick plugins](#examples-of-nick-plugins)
 
 # Reason for compatibility issue
 Nick plugins try to display modified name on 2 places:  
