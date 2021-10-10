@@ -1,3 +1,17 @@
+# Content
+* [About](#about)
+* [Internal placeholders](#internal-placeholders)
+  * [Bukkit + Bungee](#bukkit--bungee)
+  * [Bukkit only](#bukkit-only)
+  * [Bungee only](#bungee-only)
+* [PlaceholderAPI](#placeholderapi)
+* [Refreshing](#refreshing)
+  * [Refresh intervals](#refresh-intervals)
+  * [Async refreshing](#async-refreshing)
+* [Placeholder is not working](#placeholder-is-not-working)
+  * [Internal placeholder is not working](#internal-placeholder-is-not-working)
+  * [PlaceholderAPI placeholder is not working](#placeholderapi-placeholder-is-not-working)
+
 # About
 TAB offers various placeholders to display the most common information. It also supports [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).
 
@@ -63,8 +77,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 # PlaceholderAPI
 PlaceholderAPI is supported and relational placeholders are supported too.  
   
-TAB also offers it's own placeholders into PlaceholderAPI. This was added because it was requested ([#19](https://github.com/NEZNAMY/TAB/issues/19)).  
-## Full list:
+TAB also offers it's own placeholders into PlaceholderAPI. Full list:  
 ```
 Current values with replaced placeholders:
 %tab_tabprefix%
