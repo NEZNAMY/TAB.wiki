@@ -101,3 +101,18 @@ TAB is refreshing placeholders in intervals. For internal placeholders it's usin
 ## Async refreshing
 By default, all placeholders are refreshed asynchronously so they don't slow down the server. Some placeholders however require to be refreshed in the main thread, causing problems or throwing errors. For those, replace them with `%sync:<original placeholder>%` and they will be refreshed in the main thread, for example `%sync:server_total_entities%`.  
 Keep in mind that you should configure reasonable refresh interval for these placeholders to not cause TPS drops. Configured refresh intervals and CPU usage of placeholders can be checked using `/tab cpu`.
+
+# Placeholder is not working
+When using a placeholder, you should know if it's a [TAB's internal placeholder](#internal-placeholders) or a [PlaceholderAPI placeholder](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). If you don't, that's the problem.  
+  
+**Note:** Don't forget that using `%` symbol will mess up placeholder starts and ends, breaking all placeholders after it. To make the symbol display correctly without messing up placeholders, use `%%` instead.
+
+## Internal placeholder is not working
+All TAB's internal placeholders are listed above. Some of them are bukkit only (meaning they won't work on bungeecord) and some are bungee only. **Trying to use a bukkit-only placeholder on bungeecord as a result of copypasting the config from bukkit version thinking it's identical will not work for you and those placeholders will not work.**  
+If you want to use those, [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) and find their PlaceholderAPI equivalent. Large portion of those are included on [PlaceholderAPI's wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).  
+For example you can use %vault_prefix% instead of %vault-prefix%, %essentials_nickname% instead of %essentialsnick%, %essentials_afk% instead of %afk% and so on.  
+
+## PlaceholderAPI placeholder is not working
+If you have TAB installed on bungeecord, make sure you [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) as there is no other way to retrieve data from technically a different server.  
+  
+If you have TAB on bukkit or the previous step did not work, make sure it works when using `/papi parse me <placeholder>`. If it does not work, the issue is not on TAB's end and this should be discussed with author of the placeholder.
