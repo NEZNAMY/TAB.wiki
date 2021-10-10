@@ -1,4 +1,4 @@
-This is a draft containing already made changes as well as planned ones for the next major update called 3.0.0. The release date is planned to match MC 1.18's release date (a few days later once spigot is available). It will become the changelog once the update is out. Now to the actual changes:
+This is a draft containing already made changes as well as planned ones for the next major update called 3.0.0. It will become the changelog once the update is out. Now to the actual changes:
 
 # Distribution change
 The first major change is distribution change.  
@@ -73,3 +73,6 @@ Just like with every update, various minor changes/fixes are present as well:
 * Fixed global playerlist sometimes not working properly with vanish plugins
 * Added config option to disable scoreboard detection from other plugins
 * Fixed a lot of random errors
+
+# Release date
+Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas, although this is not confirmed. Pre-release versions will be available for verified buyers on discord.
