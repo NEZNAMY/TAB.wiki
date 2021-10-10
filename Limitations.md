@@ -38,7 +38,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 
 ## Yellow-Number  
 Only supports two types: a yellow number and hearts. Nothing else. Color cannot be changed, only the value.  
-**Bypass**: Get [premium version](https://www.mc-market.org/resources/14009/) and enable [allign-tabsuffix-on-the-right](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml#allign-tabsuffix-on-the-right). Tabsuffix will now display on the right simulating the effect.  
+**Bypass**: Get [premium version](https://www.mc-market.org/resources/14009/) and enable [allign-tabsuffix-on-the-right](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix-(premium-only)). Tabsuffix will now display on the right simulating the effect.  
 
 ## Scoreboard  
 * Title is limited to 32 characters (including color codes) on <1.13.  
