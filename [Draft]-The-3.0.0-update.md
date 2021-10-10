@@ -69,3 +69,6 @@ Just like with every update, various minor changes/fixes are present as well:
 * Added geyser hook to show scoreboard line values as 1-15 for bedrock users instead of 0s to fix line order
 * Fixed placeholders only used in tab expansion not refreshing
 * Fixed gradient text being black if output is only 1 character long
+* Fixed global playerlist sometimes not working properly with vanish plugins
+* Added config option to disable scoreboard detection from other plugins
+* Fixed a lot of random errors
