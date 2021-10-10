@@ -1,6 +1,10 @@
-# Plugin's own placeholders
+# About
+TAB offers various placeholders to display the most common information. It also supports [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).
 
-Basic placeholders provided by the plugin. Most of these placeholders were added because they were requested by people who don't want to install another plugin just to show username. Some of them have configurable output in config.yml in `Placeholders` section. Unused placeholders do not affect performance in any way.
+# Internal placeholders
+
+Basic placeholders provided by the plugin. Most of these placeholders were added because they were requested by people who don't want to install another plugin just to show username. Some of them have configurable output in config.yml in `Placeholders` section. Unused placeholders do not affect performance in any way.  
+**Warning: Trying to use a bukkit-only placeholder on bungeecord because you decided to copypaste config to bungee installation will result in those placeholders to not work!** Use their PlaceholderAPI alternatives with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
 
 ## Bukkit + Bungee
 ```
@@ -57,13 +61,10 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 ```
 
 # PlaceholderAPI
-PlaceholderAPI is supported and relational placeholders are supported too.\
-\
-TAB also offers it's own placeholders into PlaceholderAPI. This was added because it was requested ([#19](https://github.com/NEZNAMY/TAB/issues/19))\
-Placeholders are in two main categories.
-* `%tab_<property>%` - Showing value of player's currently displayed property
-* `%tab_<property>_raw%` - Showing raw value of a currently used property of a player (without placeholders being parsed)
-### Full list:
+PlaceholderAPI is supported and relational placeholders are supported too.  
+  
+TAB also offers it's own placeholders into PlaceholderAPI. This was added because it was requested ([#19](https://github.com/NEZNAMY/TAB/issues/19)).  
+## Full list:
 ```
 Current values with replaced placeholders:
 %tab_tabprefix%
@@ -91,5 +92,12 @@ Other:
 %tab_ntpreview% - "Enabled" if previewing armor stands using /tab ntpreview, "Disabled" if not  
 %tab_replace_<placeholder>% - applies placeholder output replacements to a PAPI placeholder (for example %tab_replace_essentials_vanished%)
 %tab_placeholder_<placeholder>% - returns value of tab's internal placeholder (such as %tab_placeholder_rank% for %rank%)
-
 ```
+
+# Refreshing
+## Refresh intervals
+TAB is refreshing placeholders in intervals. For internal placeholders it's using values I found the most optimal and set directly in the plugin. Refresh intervals for PlaceholderAPI placeholders can be [configured](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).  
+  
+## Async refreshing
+By default, all placeholders are refreshed asynchronously so they don't slow down the server. Some placeholders however require to be refreshed in the main thread, causing problems or throwing errors. For those, replace them with `%sync:<original placeholder>%` and they will be refreshed in the main thread, for example `%sync:server_total_entities%`.  
+Keep in mind that you should configure reasonable refresh interval for these placeholders to not cause TPS drops. Configured refresh intervals and CPU usage of placeholders can be checked using `/tab cpu`.
