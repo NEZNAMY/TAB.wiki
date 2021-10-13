@@ -74,6 +74,7 @@ Just like with every update, various minor changes/fixes are present as well:
 * Fixed global playerlist sometimes not working properly with vanish plugins
 * Added config option to disable scoreboard detection from other plugins
 * Fixed a lot of random errors
+* Added compensation for rare bug in unlimited nametag mode making armor stands not appear
 
 # Release date
 Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas, although this is not confirmed. Pre-release versions will be available for verified buyers on discord.
