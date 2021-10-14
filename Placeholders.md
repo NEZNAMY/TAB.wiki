@@ -128,4 +128,4 @@ For example you can use %vault_prefix% instead of %vault-prefix%, %essentials_ni
 ## PlaceholderAPI placeholder is not working
 If you have TAB installed on bungeecord, make sure you [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) as there is no other way to retrieve data from technically a different server.  
   
-If you have TAB on bukkit or the previous step did not work, make sure it works when using `/papi parse me <placeholder>`. If it does not work, the issue is not on TAB's end and this should be discussed with author of the placeholder.
+If you have TAB on bukkit or the previous step did not work, make sure it works when using `/papi parse me <placeholder>`. If it does not work, the issue is not on TAB's end.
