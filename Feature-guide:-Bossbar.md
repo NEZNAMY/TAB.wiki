@@ -115,9 +115,6 @@ Where `testworld` is a name of world where the bossbars should be visible and `t
 When using a bossbar announcement, you have a new placeholder available: `%countdown%` that shows remaining time of the announce in seconds.  
 
 ## Additional settings
-`bossbar-enabled: false`  
-When enabled, enabled the entire bossbar feature.  
-
 `bossbar-toggle-command: /bossbar`  
 A command to toggle bossbar visibility for player running the command.  
 
