@@ -34,8 +34,16 @@ Config structure was also changed. Related config options are now grouped togeth
   
 Configuration files will automatically be converted to new format.
 
-## Other changes
-TODO (Scoreboard and stuff, sorting)
+## Scoreboard
+The whole idea of scoreboard chaining using "if-condition-not-met" was removed in favor of a much easier solution which will not confuse new users. Default-scoreboard option was removed as well as defining next scoreboard in chain. Now, scoreboard priorities are defined by their order in config. If a condition for the first one isn't met, second scoreboard is checked etc.  
+  
+Per-world section was also removed, since you can simply use `display-condition: "%world%=worldname"`
+
+## Bossbar
+Just like with scoreboard, per-world section was removed, use `display-condition: "%world%=worldname"` instead.
+
+## Sorting
+The idea of multiple sorting elements was extended and now allows more than 2 (since previously you could only define 1 sorting placeholder), however, keep in mind there's a [limit](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#additional-info).
 
 # New features
 ## MySQL Support
@@ -80,4 +88,4 @@ Just like with every update, various minor changes/fixes are present as well:
 * Global playerlist now updates latency of players on other servers (can be disabled)
 
 # Release date
-Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas, although this is not confirmed. Pre-release versions will be available for verified buyers on discord.
+Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas. Pre-release versions are available for verified buyers on discord.
