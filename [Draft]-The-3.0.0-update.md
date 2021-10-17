@@ -19,7 +19,7 @@ Right now, support is provided to everyone with support for premium version only
   
 With new version, I will mute community support channel and tickets will only be available to buyers. Until then, mc-market will (hopefully) finish their discord verification bot, which they cannot try to fool/beg in any way (saying they don't want to fill discord on mcm profile, saying it doesn't work etc etc). Wiki will also be improved to contain everything users may need. Often I can feel my brain cells dying when talking to some users and when I explain something to my friends, they ask why do I explain it like they were complete idiots. I don't know, I am used to it "for some reason". There also has to be a reason for users to actually buy the plugin, since they can get it for free now.  
 
-**Now, those who did not buy it will not get support and they will want it**. They also won't have access to bug report/feature request channel on discord and not have access to pre-releases. This will be easier for me, as well as motivate users to buy the plugin.  
+**Now, those who did not buy it will not get support and they will want it**. They also won't have access to bug report/feature request channel on discord and will not have access to pre-releases. This will be easier for me, as well as motivate users to buy the plugin.  
 Someone reacting to this change said he is fine with it, because he doesn't need support anyway. He said this after 5 tickets and 265 messages in public channels. Not sure about that one.
 
 # API rework
