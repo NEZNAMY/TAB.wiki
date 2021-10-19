@@ -51,6 +51,11 @@ The idea of multiple sorting elements was extended and now allows more than 2 (s
 First major addition is MySQL support. This will store users and groups, instead of using the files. It can be enabled in new config section for mysql. Conversion is currently not available, but might be in the future.
 
 ## Layout
+![](https://media.discordapp.net/attachments/464328633830473739/900107047503265802/1634672618340.jpg)
+Ability to create a layout with 4 columns (less not supported currently) with conditions for each section, as well as completely different layouts per conditions. Obviously full placeholder support and extremely optimized.  
+
+## RedisBungee support
+Support for cross-proxy player processing - tablist name formatting, nametags, belowname, online counts in online placeholders etc.
 
 # Placeholder changes
 Some placeholders were changed / removed. For removed placeholders look for their [PlaceholderAPI alternative](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).  
