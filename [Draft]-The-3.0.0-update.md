@@ -6,6 +6,19 @@ The first major change is distribution change.
 Right now, the plugin is divided into free and premium version with just one flag in code changed. Since the plugin is opensource and website like blackspigot existing, people had an easy time getting the premium version for free anyway. It was also annoying to maintain, since every time I compiled the plugin I had to check who am I compiling it for (in case of bug reports and such) and change flag appropriately, sometimes forgetting which resulted in hours of wasted time on debugging the cause. We also got several users complaining scoreboard isn't working after updating, turned out they downloaded free version.  
   
 With the new update, **the plugin will be premium only on mc-market with free download on github**. There will be no free/premium version, there will only be the plugin with everything it has. This will help spread previously premium-only features towards wider audience and ending the dark age of paid scoreboard plugins (evil laugh). This is also directly related to discord support changes, see below.  
+  
+This will have several advantages:
+* All users will have access to more features by default, possibly spreading the plugin to more users
+* People who want to test the plugin before buying to make sure all advertised features are actually present are now able to do it easily
+* Less headache for me from discord tickets, as well as more time to work on the plugin
+  
+The only possible disadvantage of this would be lower income from those who would buy it if they didn't have free access. However, they are already able to do so right now, either by compiling source code or using websites like blackspigot to get it. Because of that, I don't think (much) less people will be buying it.  
+  
+Because of this change, buyers will actually need some advatanges to have a reason to buy the plugin (since only relying on donations just doesn't work):
+* High quality discord support
+* Access to pre-releases
+* Access to bug reports/feature requests without being ignored
+* More? Any ideas?
 
 # Discord support
 Right now, support is provided to everyone with support for premium version only provided to buyers. This results in many issues:  
