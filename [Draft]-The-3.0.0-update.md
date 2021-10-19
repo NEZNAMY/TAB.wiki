@@ -90,6 +90,7 @@ Just like with every update, various minor changes/fixes are present as well:
 * Added support for nested placeholders
 * Bossbar and scoreboard now require permission to toggle instead of having an option (`tab.togglebar` and `tab.togglescoreboard`)
 * Improved yaml error assistant
+* `_OTHER_` group keyword was renamed to `_DEFAULT_` as it's more accurate
 
 # Release date
 Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas. Pre-release versions are available for verified buyers on discord.
