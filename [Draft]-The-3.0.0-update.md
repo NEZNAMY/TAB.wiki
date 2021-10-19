@@ -98,7 +98,7 @@ Just like with every update, various minor changes/fixes are present as well:
 * `_OTHER_` group keyword was renamed to `_DEFAULT_` for a more accurate reflection of it's functionality
 
 # Release date
-Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas. Pre-release versions are available for verified buyers on discord.
+Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas. Pre-release versions are available on discord for verified buyers.
 
 # Planned changes
 This update is still in progress and here is my current to-do list:  
