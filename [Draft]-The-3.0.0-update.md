@@ -91,7 +91,7 @@ Just like with every update, various minor changes/fixes are present as well:
 * Fixed issues when bossbar announce command was used several times at once for the same bossbar
 * Sync placeholders will now show as red in /tab cpu to warn about them, since they slow down the server
 * Added world forwarding to bungeecord (requires bridge update), allowing all kinds of per-world settings on bungeecord
-* Significantly reduced CPU usage and memory allocations (massive difference when using animations)
+* Significantly reduced CPU usage and drastically reduced memory allocations (when testing animations I was able to get 100x lower memory allocations with same configuration)
 * Added support for CatServer and Fabric (with cardboard mod)
 * Added missing options to tabcomplete
 * Added `/tab scoreboard show <name> [player]` command sending specified scoreboard to player
