@@ -100,7 +100,7 @@ Just like with every update, various minor changes/fixes are present as well:
 # Release date
 Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas. Pre-release versions are available for verified buyers on discord.
 
-# Planned features
+# Planned changes
 This update is still in progress and this is my current to-do list:  
 * Improve wiki (not directly related to code, but I want wiki to be "perfect" before dropping support for free users)
 * Add everything from [Issues](https://github.com/NEZNAMY/TAB/issues) ([#143](https://github.com/NEZNAMY/TAB/issues/143) and [#347](https://github.com/NEZNAMY/TAB/issues/347) are left)
