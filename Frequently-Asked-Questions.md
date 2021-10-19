@@ -10,6 +10,7 @@
 * [Where can i find current default config files?](https://github.com/NEZNAMY/TAB/tree/master/src/main/resources)  
 * [How can I add more columns?](#how-can-i-add-more-columns-in-tablist-)  
 * [Can i show some text in the variable next to the connection bar in tablist? / Can i change the number's color?](#can-i-show-some-text-in-the-variable-next-to-the-connection-bar-in-tablist---can-i-change-the-numbers-color-)  
+* [How to use space in prefix/suffix command?](#how-to-use-space-in-prefixsuffix-command)
 
 ## How can i make belowname not affect NPCs but keep it for players?
 Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname), enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and run `/tab group _OTHER_ belowname &c%health% Health`.  
@@ -42,3 +43,6 @@ You can check the progress about this feature [here](https://github.com/NEZNAMY/
 ## Can i show some text in the variable next to the connection bar in tablist ? / Can i change the number's color ?
 No, there are only 2 options: yellow number and hearts. Nothing else, color cannot be changed.
 However, [premium version](https://www.mc-market.org/resources/14009/) offers automatic suffix aligning for the same effect but with no limits.  
+
+## How to use space in prefix/suffix command?
+Use "", for example `/tab group owner tabprefix "&2&lOwner&r "`
