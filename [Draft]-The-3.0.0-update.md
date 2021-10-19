@@ -114,6 +114,7 @@ This update is still in progress and here is my current to-do list:
 * Improve default configuration
 * Add width detection command to allow users to override values for tabsuffix align feature when custom resource packs are used
 * Add compatibility for all nick plugins
-* 8 memory optimizations, 5 of which I was able to notice from Airplane's Flare feature
+* Create trigger-placeholder system which only refreshes on triggers (events) instead of periodically. This will probably only be used for internal placeholders, such as %luckperms-prefix% listening to LP event or %health% listening to player health level change.
+* 7 memory optimizations, 5 of which I was able to notice from Airplane's Flare feature
   
 I don't know how many of these will I be able to implement before release since this plugin is not my full time job, but I will try as many as possible.
