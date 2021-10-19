@@ -115,6 +115,7 @@ Release date is not set. It is planned to match MC 1.18's release date (a few da
 
 # Planned changes
 This update is still in progress and here is my current to-do list:  
+* 1.18 support (since this update will be released right after it)
 * Improve wiki (not directly related to code, but I want wiki to be "perfect" before dropping support for free users)
 * Add everything from [Issues](https://github.com/NEZNAMY/TAB/issues) ([#143](https://github.com/NEZNAMY/TAB/issues/143) and [#347](https://github.com/NEZNAMY/TAB/issues/347) are left)
 * Recode bukkit bridge placeholder refreshing to avoid packet spam from proxy & add relational placeholder support
