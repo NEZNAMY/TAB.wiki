@@ -114,6 +114,6 @@ This update is still in progress and here is my current to-do list:
 * Improve default configuration
 * Add width detection command to allow users to override values for tabsuffix align feature when custom resource packs are used
 * Add compatibility for all nick plugins
-* 8 memory optimizations I was able to notice from Airplane's Flare feature
+* 8 memory optimizations, 5 of which I was able to notice from Airplane's Flare feature
   
 I don't know how many of these will I be able to implement before release since this plugin is not my full time job, but I will try as many as possible.
