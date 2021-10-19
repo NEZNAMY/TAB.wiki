@@ -78,7 +78,7 @@ Some placeholders were changed / removed. For removed placeholders look for thei
 * removed `%yPos%`, use `%player_y%`
 * removed `%zPos%`, use `%player_z%`
 * removed `%essentialsnick%`, use `%essentials_nickname%` - this in default config resulted in users copypasting this bukkit-only placeholder to bungeecord and complaining it doesn't work there
-* added `%vanished%` showing vanish status from other plugins (originally added to use internal refreshing system to check for vanish instead of another repeating task, but can be used by users as well).
+* added `%vanished%` showing vanish status from other plugins, original added for internal use, but literal output is not used by the plugin, so it can be freely altered with [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
 * added `%mspt%` showing average tick time (requires paper core)
 * `%afk%` no longer supports plugins which no one uses / have placeholderapi placeholders. Now only supports Essentials, Purpur and AntiAFKPlus. It no longer has directly configurable output in config (previously `afk-yes` and `afk-no`), since [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only)) are now available to everyone
 * `%online%` was removed and `%canseeonline%` was renamed to `%online%`
