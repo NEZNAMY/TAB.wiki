@@ -1,4 +1,4 @@
-This is a draft containing already made changes as well as planned ones for the next major update called 3.0.0. It will become the changelog once the update is out. Now to the actual changes:
+This is a draft containing already made changes as well as planned ones for the next major update called 3.0.0. It will become the changelog once the update is out.  
 
 # Distribution change
 The first major change is distribution change.  
@@ -99,3 +99,21 @@ Just like with every update, various minor changes/fixes are present as well:
 
 # Release date
 Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas. Pre-release versions are available for verified buyers on discord.
+
+# Planned features
+This update is still in progress and this is my current to-do list:  
+* Improve wiki (not directly related to code, but I want wiki to be "perfect" before dropping support for free users)
+* Add everything from [Issues](https://github.com/NEZNAMY/TAB/issues) ([#143](https://github.com/NEZNAMY/TAB/issues/143) and [#347](https://github.com/NEZNAMY/TAB/issues/347) are left)
+* Recode bukkit bridge placeholder refreshing to avoid packet spam from proxy & add relational placeholder support
+* Add missing bukkit-only features to bridge (unlimited nametags, pet fix feature, unlimited nametags)
+* Finish API rework
+* Add all missing translations from commands
+* Add back support for world groups and `*` symbol in per world settings (dropped when recoding groups/users data handling)
+* Add layout features (possibly using less than 4 columns, option to change playernames to emotes to partially fix tabcomplete)
+* Find a way to completely drop default-bars option for bossbar but still allow non-permanent bossbars (for announcements)
+* Improve default configuration
+* Add width detection command to allow users to override values for tabsuffix align feature when custom resource packs are used
+* Add compatibility for all nick plugins
+* 8 memory optimizations I was able to notice from Aitplane's Flare feature
+  
+I don't know how many of these will I be able to implement before release since this plugin is not my full time job, but I will try as many as possible.
