@@ -122,7 +122,6 @@ This update is still in progress and here is my current to-do list:
 * Add missing bukkit-only features to bridge (unlimited nametags, pet fix feature, unlimited nametags)
 * Finish API rework
 * Add all missing translations from commands
-* Add back support for world groups and `*` symbol in per world settings (dropped when recoding groups/users data handling)
 * Add layout features (possibly using less than 4 columns, option to change playernames to emotes to partially fix tabcomplete)
 * Find a way to completely drop default-bars option for bossbar but still allow non-permanent bossbars (for announcements)
 * Improve default configuration
