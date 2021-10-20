@@ -125,7 +125,6 @@ This update is still in progress and here is my current to-do list:
 * Add layout features (possibly using less than 4 columns, option to change playernames to emotes to partially fix tabcomplete)
 * Find a way to completely drop default-bars option for bossbar but still allow non-permanent bossbars (for announcements)
 * Improve default configuration
-* Add width detection command to allow users to override values for tabsuffix align feature when custom resource packs are used
 * Add compatibility for all nick plugins to automatically work without placeholder being needed
 * Create trigger-placeholder system which only refreshes on triggers (events) instead of periodically. This will probably only be used for internal placeholders, such as %luckperms-prefix% listening to LP event or %health% listening to player health level change.
 * 6 memory optimizations, 5 of which I was able to notice from Airplane's Flare feature
