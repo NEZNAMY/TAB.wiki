@@ -122,7 +122,7 @@ This update is still in progress and here is my current to-do list:
 * Improve wiki (not directly related to code, but I want wiki to be "perfect" before dropping support for free users)
 * Add everything from [Issues](https://github.com/NEZNAMY/TAB/issues) ([#143](https://github.com/NEZNAMY/TAB/issues/143) and [#347](https://github.com/NEZNAMY/TAB/issues/347) are left)
 * Recode bukkit bridge placeholder refreshing to avoid packet spam from proxy & add relational placeholder support
-* Add missing bukkit-only features to bridge (unlimited nametags, pet fix feature, unlimited nametags)
+* Add missing bukkit-only features to bridge (unlimited nametags, pet fix feature, per world playerlist)
 * Finish API rework
 * Add all missing translations from commands
 * Add layout features (possibly using less than 4 columns, option to change playernames to emotes to partially fix tabcomplete)
