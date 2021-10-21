@@ -108,6 +108,7 @@ Just like with every update, various minor changes/fixes are present as well:
 * Added support for nested placeholders
 * Bossbar and scoreboard now require permission to toggle instead of having an option (`tab.togglebar` and `tab.togglescoreboard`)
 * Improved yaml error assistant
+* Bossbar and scoreboard now require permission to toggle
 * `_OTHER_` group keyword was renamed to `_DEFAULT_` for a more accurate reflection of it's functionality
 
 # Release date
