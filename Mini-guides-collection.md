@@ -26,7 +26,8 @@ For all of this to work, you need to install [PlaceholderAPI](https://www.spigot
 ```
 
 ## Displaying player health as 0-10 instead of 0-20
-Instead of using `%health%` use `%math_0_{player_health}/2%`. Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) installed with Math (`/papi ecloud download math`) and Player (`/papi ecloud download player`) expansions downloaded (`/papi reload` to enable them after downloading).
+Instead of using `%health%` use `%math_0_{player_health}/2%`.  
+Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) installed with Math (`/papi ecloud download math`) and Player (`/papi ecloud download player`) expansions downloaded (`/papi reload` to enable them after downloading).
 
 ## Displaying death counter in tablist
 `yellow-number-in-tablist: "%deaths%"`  
