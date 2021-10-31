@@ -43,7 +43,7 @@ TAB supports all possible ways of reloading it. This includes:
 * **Nickname plugins** will fail to modify player's name in nametag and tablist. Check [How to make plugin compatible with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins) for more info.
 * **[Nameplates](https://www.spigotmc.org/resources/nameplates-»-completely-unique-customization-mechanic.84797/)** prevents TAB from applying tablist prefix/suffix to players.  
 * **[Tablisknu](https://forums.skunity.com/resources/tablisknu.727/)** (skript addon) prevents TAB from working (sorting & nametags).
-* **SkBee (skript addon) sends empty scoreboard, causing TAB's to not show sometimes.  
+* **SkBee** (skript addon) sends empty scoreboard, causing TAB's to not show sometimes.  
 * **ViaVersion on bungee** - This results in losing all advantages coming from TAB knowing client's real version. When TAB is on bukkit there's no VV to hook into and when on bungee, viaversion changes version field to match the specific server's. These new issues include, but are not limited to:
   * nametag prefix/suffix being cut to 16 characters even for 1.13+ clients  
   * scoreboard lines limited to ~26 characters even for 1.13+ clients  
