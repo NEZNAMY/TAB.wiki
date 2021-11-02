@@ -128,7 +128,6 @@ This update is still in progress and here is my current to-do list:
 * Add layout features (possibly using less than 4 columns, option to change playernames to emotes to partially fix tabcomplete)
 * Improve default configuration
 * Add compatibility for all nick plugins to automatically work without placeholder being needed
-* Create trigger-placeholder system which only refreshes on triggers (events) instead of periodically. This will probably only be used for internal placeholders, such as %luckperms-prefix% listening to LP event or %health% listening to player health level change.
-* 6 memory optimizations, 5 of which I was able to notice from Airplane's Flare feature
+* Further optimizations
   
 I don't know how many of these I will be able to implement before release since this plugin is not my full time job, but I will try to add as many as possible.
