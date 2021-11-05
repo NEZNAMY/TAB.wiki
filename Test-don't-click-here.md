@@ -12,7 +12,6 @@
   * [Missing features are unlikely to be added](#missing-features-are-unlikely-to-be-added)
 * [Nobody uses it](#nobody-uses-it)
 * [Velocity is going abandoned](#velocity-is-going-abandoned)
-* [Author is a joke](#author-is-a-joke)
 
 # Who is behind it
 ## History with TAB
