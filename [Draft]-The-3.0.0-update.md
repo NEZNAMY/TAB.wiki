@@ -112,6 +112,7 @@ Just like with every update, various minor changes/fixes are present as well:
 * Improved yaml error assistant
 * Bossbar and scoreboard now require permission to toggle
 * `_OTHER_` group keyword was renamed to `_DEFAULT_` for a more accurate reflection of it's functionality
+* Changed parse command syntax to `/tab parse <player> <placeholder>`
 
 # Release date
 Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas. Pre-release versions are available on discord for verified buyers.
