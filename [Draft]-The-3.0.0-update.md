@@ -56,7 +56,7 @@ Per-world section was also removed, since you can simply use `display-condition:
 ## Bossbar
 Just like with scoreboard, per-world section was removed, use `display-condition: "%world%=worldname"` instead.  
   
-(3.0.0-pre2+) default-bars option was removed as well, all bossbars will now be displayed (if display condition is met). For bossbars not enabled by default give `announcement-bar: true` property to it.  
+default-bars option was removed as well, all bossbars will now be displayed (if display condition is met). For bossbars not enabled by default give `announcement-bar: true` property to it.  
 
 ## Sorting
 The idea of multiple sorting elements was extended and now allows more than 2 (since previously you could only define 1 sorting placeholder), however, keep in mind there's a [limit](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#additional-info).
@@ -70,7 +70,7 @@ First major addition is MySQL support. This will store users and groups, instead
 Ability to create a layout with 4 columns (less not supported currently) with conditions for each section, as well as completely different layouts per conditions. Obviously full placeholder support and extremely optimized.  
 
 ## RedisBungee support
-(3.0.0-pre2+) Support for cross-proxy player processing - tablist name formatting, nametags, belowname, online counts in online placeholders etc.
+Support for cross-proxy player processing - tablist name formatting, nametags, belowname, online counts in online placeholders etc.
 
 # Placeholder changes
 Some placeholders were changed / removed. For removed placeholders look for their [PlaceholderAPI alternative](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).  
