@@ -53,5 +53,4 @@
 * [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
 
 ## Behind the scenes
-* [Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)  
 * [Why you can still see visuals on a bungeecord subserver where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-visuals-on-a-bungeecord-subserver-where-TAB-isn't-installed)
