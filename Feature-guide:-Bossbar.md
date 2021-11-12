@@ -14,6 +14,10 @@
     * API
   * [Additional settings](#additional-settings)
 * [Limitations on <1.9](#limitations-on-19)
+* [1.8 vs 1.9 bossbar](#18-vs-19-bossbar)
+  * [Background](#background)
+  * [Execution by plugins](#execution-by-plugins)
+  * [Execution by TAB](#execution-by-tab)
 
 # About
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)  
@@ -133,4 +137,12 @@ If enabled, disabling bossbar using `bossbar-toggle-command` is remembered betwe
 * Text length is limited to 64 characters on <1.7  
 * May not be visible when looking at blocks  
   
-Take a look at [Behind the scenes: 1.8 vs 1.9 bossbar](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-1.8-vs-1.9-bossbar)
+# 1.8 vs 1.9 bossbar
+## Background
+Server owners have always been looking for ways to display information. Another way they discovered is by spawning a fake ender dragon / wither, making it invisible, giving it custom name and teleporting it near player. This way, however, has several flaws explained on [Limitations page](https://github.com/NEZNAMY/TAB/wiki/Limitations#boss-bar-on-19). As of 1.9, mojang decided to add a packet purely for displaying text without requiring an entity. They also added options to set color and style of the bossbar.  
+
+## Execution by plugins
+With introduction of 1.9 bossbar which is much easier to use, plugins have switched over to that method. However, this feature cannot be used for <1.9 clients as the feature did not exist back then. For this reason you can see some bossbar plugins saying "supports 1.9 and higher" as they don't want to mess with entities.
+
+## Execution by TAB
+TAB will attempt to display 1.9 bossbar whenever possible, entity otherwise. 1.9+ clients will always see 1.9 bossbar (even on a 1.8 server thanks to viaversion api). <1.9 clients will see an invisible entity. On bungeecord, however, <1.9 clients won't see anything as bungeecord did not implement entity packets required to make it work.
