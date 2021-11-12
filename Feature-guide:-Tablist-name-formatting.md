@@ -73,7 +73,7 @@ Full list of priorities looks like this:
 This list is browsed through until the first match is found. If no match is found, empty value is used (except `customtabname`, which defaults to player's name).  
 
 ## Placeholder support
-All values fully support [TAB's internal placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#internal-placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). Amount of placeholders is not limited and they can be combined with static text as well.  
+All values fully support [TAB's internal placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#internal-placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) including relational placeholders. Amount of placeholders is not limited and they can be used in combination with static text as well.  
 
 # Tips & Tricks
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups and only keep this:  
