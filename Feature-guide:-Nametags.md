@@ -31,7 +31,7 @@ Nametags are controlled by a feature called scoreboard teams. They offer 6 prope
 * Collision rule
 * Team color (1.13+) - used to set name and glow color
   
-When enabling this feature, TAB will control all of these. It is not possible to take values from 2 different teams (plugins).
+When enabling this feature, TAB will control all of these. It is not possible to take values from 2 different teams (plugins). Compatibility with other plugins can be achieved with placeholders. If you want sorting but not nametags, just don't configure any prefix/suffix. If you want another plugin to handle teams, configure sorting in that plugin.
 
 ## Groups and users
 Properties can be applied in 2 ways: groups and users. Users can be defined by both username and their UUID. Values applied to users take priority over groups.  
