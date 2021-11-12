@@ -138,6 +138,8 @@ If enabled, disabling bossbar using `bossbar-toggle-command` is remembered betwe
 * May not be visible when looking at blocks  
   
 # 1.8 vs 1.9 bossbar
+The way of displaying information in bossbar is completely different on 1.8 and 1.9+. Here you can find out why.  
+
 ## Background
 Server owners have always been looking for ways to display information. Another way they discovered is by spawning a fake ender dragon / wither, making it invisible, giving it custom name and teleporting it near player. This way, however, has several flaws explained on [Limitations page](https://github.com/NEZNAMY/TAB/wiki/Limitations#boss-bar-on-19). As of 1.9, mojang decided to add a packet purely for displaying text without requiring an entity. They also added options to set color and style of the bossbar.  
 
