@@ -1,0 +1,118 @@
+# Content
+* [Enabling](#enabling)
+* [Configuration](#configuration)
+  * [Introduction](#introduction)
+  * [Groups and users](#groups-and-users)
+  * [Per-world / per-server](#per-world--per-server)
+  * [Priority system](#priority-system)
+  * [Placeholder support](#placeholder-support)
+  * [Additional settings]()
+* [Tips & Tricks](#tips--tricks)
+* [Additional info](#additional-info)
+  * [Additional note 1](#additional-note-1)
+  * [Additional note 2](#additional-note-2)
+  * [Additional note 3](#additional-note-3)
+
+# Enabling
+To enable the feature, set
+```
+change-nametag-prefix-suffix: true
+```
+in **config.yml**.  
+Keep in mind this enables handling of scoreboard teams with everything that comes with it, including sorting and collision.  
+
+# Configuration
+## Introduction
+Nametags are controlled by a feature called scoreboard teams. They offer 6 properties:  
+* Team name - used for sorting players in tablist, see [Sorting guide](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist) for more info
+* Prefix - prefix displayed in nametag, it will be referred to as `tagprefix`  
+* Suffix - suffix displayed in nametag, it will be referred to as `tagsuffix`  
+* Nametag visibility rule
+* Collision rule
+* Team color (1.13+) - used to set name and glow color
+  
+When enabling this feature, TAB will control all of these. It is not possible to take values from 2 different teams (plugins).
+
+## Groups and users
+Properties can be applied in 2 ways: groups and users. Users can be defined by both username and their UUID. Values applied to users take priority over groups.  
+```
+Groups:
+  admin:
+    tagprefix: "&4&lAdmin &r"
+```
+```
+Users:
+  _NEZNAMY_:
+    tagprefix: "&6&lTAB &r"
+
+  # An alternate way using UUID
+  237d8b55-3f97-4749-aa60-e9fe97b45062:
+    tagprefix: "&6&lTAB &r"
+```
+
+Properties can also be set as "default" for everyone who does not have them defined. For that purpose, a group keyword `_OTHER_` was made.  
+```
+Groups:
+  admin:
+    tagprefix: "&4&lAdmin &r"
+  _OTHER_:
+    tagprefix: "&7" # This will be displayed on everyone except admin
+```
+
+## Per-world / per-server
+Values can also be applied per-world (per-server on bungeecord), where they can be defined per group/user. These values take priority over global settings. Example:  
+```
+per-world-settings:
+  world1:
+    Groups:
+      _OTHER_:
+        tagprefix: "&a" # Everyone in world "world1" will have this prefix
+```
+  
+## Priority system
+Full list of priorities looks like this:  
+1. per-world / per-server applied to username
+2. per-world / per-server applied to uuid
+3. value applied to username
+4. value applied to uuid
+5. per-world / per-server applied to player's group
+6. per-world / per-server applied to group `_OTHER_`
+7. value applied to player's group
+8. value applied to group `_OTHER_`
+
+This list is browsed through until the first match is found. If no match is found, empty value is used.  
+Values are taken independently from each other. This means you can set per-world tagprefix, but only keep one global tagsuffix for example.  
+
+## Placeholder support
+All values fully support [TAB's internal placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#internal-placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) including relational placeholders. Amount of placeholders is not limited and they can be used in combination with static text as well.  
+
+## Additional settings
+`enable-collision: true`  
+Controls collision rule. Setting value to false disables collision.  
+
+`invisible-nametags: false`  
+When enabled, everyone will have invisible nametag all the time.  
+
+`anti-override:
+  scoreboard-teams: true`  
+While enabled, prevents other plugins from assigning online players into teams and making TAB not work correctly. They should be configured to not use teams, however many users fail to disable features in other plugins that they don't want, making this option required. Did you know even Paper uses teams?
+
+# Tips & Tricks
+If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups and only keep this:  
+```
+Groups:
+  _OTHER_:
+    tagprefix: "%vault-prefix%"
+    tagsuffix: "%vault-suffix%"
+```
+This uses vault hook to get values from permission plugin. If you're using LuckPerms, you can use `%luckperms-prefix%` and `%luckperms-suffix%` instead and you don't need vault (for more info about these placeholders see [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page).  
+
+# Additional info
+## Additional note 1
+When [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) is disabled, nametag prefix/suffix will be displayed in tablist instead. This is a minecraft mechanic. If you don't want any prefixes in tablist, keep the feature enabled but don't set any prefixes. Disabling it is only useful to allow other plugins to use the feature.
+
+## Additional note 2
+Teams are bound to player names, not uuids or entity ids. Because of that, they will affect all player entities with that name. This includes NPCs with same names as online players and prefixes/suffixes will be displayed on those as well. To avoid it, make their names not match any online player and use holograms to display them instead (Citizens has an option for this).
+
+## Additional note 3
+Since 1.9 teams affect tamed animals as well, displaying prefix/suffix on them as well. If you want to avoid it, check out [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix).
