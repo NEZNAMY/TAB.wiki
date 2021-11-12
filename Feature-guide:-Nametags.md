@@ -8,10 +8,12 @@
   * [Placeholder support](#placeholder-support)
   * [Additional settings]()
 * [Tips & Tricks](#tips--tricks)
+* [Limitations](#limitations)
 * [Additional info](#additional-info)
   * [Additional note 1](#additional-note-1)
   * [Additional note 2](#additional-note-2)
   * [Additional note 3](#additional-note-3)
+  * [Additional note 4](#additional-note-4)
 
 # Enabling
 To enable the feature, set
@@ -107,6 +109,15 @@ Groups:
 ```
 This uses vault hook to get values from permission plugin. If you're using LuckPerms, you can use `%luckperms-prefix%` and `%luckperms-suffix%` instead and you don't need vault (for more info about these placeholders see [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page).  
 
+
+# Limitations
+* Prefix/suffix length is limited to 16 characters (including color codes) on <1.13.  
+* Name cannot be effectively changed and plugin doesn't offer it.  
+* Since 1.13 the name can only have one code. That is either color or magic code (such as &4 or &l), but not both.  
+* Name does not support RGB codes
+
+**Bypass (not available on bungeecord)**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)  
+
 # Additional info
 ## Additional note 1
 When [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) is disabled, nametag prefix/suffix will be displayed in tablist instead. This is a minecraft mechanic. If you don't want any prefixes in tablist, keep the feature enabled but don't set any prefixes. Disabling it is only useful to allow other plugins to use the feature.
@@ -116,3 +127,6 @@ Teams are bound to player names, not uuids or entity ids. Because of that, they 
 
 ## Additional note 3
 Since 1.9 teams affect tamed animals as well, displaying prefix/suffix on them as well. If you want to avoid it, check out [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix).
+
+## Additional note 4
+Teams do not allow to change the nametag name itself. Changing name is a complicated and painful process which is slightly out of scope of the plugin as well, this is what nick plugins are about. On top of that, it's a pain requiring a ton of different packets which change their structure every version and with how many versions TAB supports it doesn't like sound fun doing. This effect can however be achieved by making vanilla nametag invisible and using armor stands instead. If you're interested in this, check out [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode).
