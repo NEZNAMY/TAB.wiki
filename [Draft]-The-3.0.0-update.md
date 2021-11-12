@@ -115,7 +115,7 @@ Just like with every update, various minor changes/fixes are present as well:
 * Changed parse command syntax to `/tab parse <player> <placeholder>`
 
 # Release date
-Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which mojang plans to release around Christmas. Pre-release versions are available on discord for verified buyers.
+Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which we can expect in a few weeks. Pre-release versions are available on discord for verified buyers.
 
 # Planned changes
 This update is still in progress and here is my current to-do list:  
