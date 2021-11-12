@@ -120,7 +120,6 @@ Release date is not set. It is planned to match MC 1.18's release date (a few da
 # Planned changes
 This update is still in progress and here is my current to-do list:  
 * 1.18 support (since this update will be released right after it)
-* Improve wiki (not directly related to code, but I want wiki to be "perfect" before dropping support for free users)
 * Add everything from [Issues](https://github.com/NEZNAMY/TAB/issues) ([#143](https://github.com/NEZNAMY/TAB/issues/143) and [#347](https://github.com/NEZNAMY/TAB/issues/347) are left)
 * Recode bukkit bridge placeholder refreshing to avoid packet spam from proxy & add relational placeholder support
 * Add missing bukkit-only features to bridge (unlimited nametags, pet fix feature, per world playerlist)
@@ -128,7 +127,5 @@ This update is still in progress and here is my current to-do list:
 * Add all missing translations from commands
 * Add layout features (possibly using less than 4 columns, option to change playernames to emotes to partially fix tabcomplete)
 * Improve default configuration
-* Add compatibility for all nick plugins to automatically work without placeholder being needed
-* Further optimizations
   
 I don't know how many of these I will be able to implement before release since this plugin is not my full time job, but I will try to add as many as possible.
