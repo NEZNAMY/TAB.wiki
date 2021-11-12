@@ -1,8 +1,13 @@
 # Content
-* [Enabling]()
-* [Configuration]()
-* [Tips & Tricks]
-* [Additional info]()
+* [Enabling](#enabling)
+* [Configuration](#configuration)
+  * [Introduction](#introduction)
+  * [Groups and users](#groups-and-users)
+  * [Per-world / per-server](#per-world--per-server)
+  * [Priority system](#priority-system)
+  * [Placeholder support](#placeholder-support)
+* [Tips & Tricks](#tips--tricks)
+* [Additional info](#additional-info)
 
 # Enabling
 To enable the feature, set
@@ -12,11 +17,13 @@ change-tablist-prefix-suffix: true
 in **config.yml**.
 
 # Configuration
+## Introduction
 The display name is split into 3 parts for convenience:  
 `tabprefix` - first part of the text, this is where prefix is usually configured  
 `customtabname` - second part of the text, it will be used as player name. If customtabname is not defined at all (not just setting empty value!), player's original name will be used instead  
 `tabsuffix` - last part of the text, this is where suffix is usually configured  
   
+## Groups and users
 Properties can be applied in 2 ways: groups and users. Users can be defined by both username and their UUID. Values applied to users take priority over groups.  
 ```
 Groups:
@@ -42,6 +49,7 @@ Groups:
     tabprefix: "&7" # This will be displayed on everyone except admin
 ```
 
+## Per-world / per-server
 Values can also be applied per-world (per-server on bungeecord), where they can be defined per group/user. These values take priority over global settings. Example:  
 ```
 per-world-settings:
@@ -51,6 +59,7 @@ per-world-settings:
         tabprefix: "&a" # Everyone in world "world1" will have this prefix
 ```
   
+## Priority system
 Full list of priorities looks like this:  
 1. per-world / per-server applied to username
 2. per-world / per-server applied to uuid
@@ -63,6 +72,7 @@ Full list of priorities looks like this:
 
 This list is browsed through until the first match is found. If no match is found, empty value is used (except `customtabname`, which defaults to player's name).  
 
+## Placeholder support
 All values fully support [TAB's internal placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#internal-placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). Amount of placeholders is not limited and they can be combined with static text as well.  
 
 # Tips & Tricks
