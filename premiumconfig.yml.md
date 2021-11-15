@@ -3,7 +3,7 @@ Additional configuration file you get when using [premium version of the plugin]
 # Content  
 * [sorting-type](#sorting-type)
 * [sorting-placeholder](#sorting-placeholder)
-* [case-sentitive-sorting](#case-sentitive-sorting)
+* [case-sensitive-sorting](#case-sensitive-sorting)
 * [unlimited-nametag-mode-dynamic-lines](#unlimited-nametag-mode-dynamic-lines)
 * [unlimited-nametag-mode-static-lines](#unlimited-nametag-mode-static-lines)
 * [scoreboard](#scoreboard)  
@@ -16,7 +16,7 @@ Explained at [Sorting players in tablist - Additional sorting types with premium
 ## sorting-placeholder  
 Explained at [Sorting players in tablist - Additional sorting types with premium version](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#additional-sorting-types-with-premium-version).
 
-## case-sentitive-sorting  
+## case-sensitive-sorting  
 **Data Type:** Boolean  
 **Description:** If enabled, sorting will be case sensitive A-Z a-z, when disabled, Aa-Zz. This option is automatically enabled in free version.  
 
