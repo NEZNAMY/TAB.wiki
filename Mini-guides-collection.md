@@ -1,33 +1,9 @@
 # Content
 Sum up all knowledge you gathered reading the wiki to get interesting results, most frequently asked ones listed here.  
-* [Displaying player health in %](#displaying-player-health-in-)
-* [Displaying player health as 0-10 instead of 0-20](#displaying-player-health-as-0-10-instead-of-0-20)
 * [Displaying death counter in tablist](#displaying-death-counter-in-tablist)
 * [Making nametags completely invisible](#making-nametags-completely-invisible)
 * [Taking prefixes/suffixes from permission plugin](#taking-prefixessuffixes-from-permission-plugin)
 * [Showing player version in tablist](#showing-player-version-in-tablist)
-
-## Displaying player health in %
-If you're using [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) set
-```
-classic-vanilla-belowname:
-  enabled: true
-  number: "%math_0_{player_health}*5%"
-  text: "&cHP"
-```
-
-If you're using [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode), run `/tab group _OTHER_ belowname %math_0_{player_health}*5% &cHP`.  
-
-For all of this to work, you need to install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). Then, run  
-```
-/papi ecloud download math
-/papi ecloud download player
-/papi reload
-```
-
-## Displaying player health as 0-10 instead of 0-20
-Instead of using `%health%` use `%math_0_{player_health}/2%`.  
-Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) installed with Math (`/papi ecloud download math`) and Player (`/papi ecloud download player`) expansions downloaded (`/papi reload` to enable them after downloading).
 
 ## Displaying death counter in tablist
 `yellow-number-in-tablist: "%deaths%"`  
