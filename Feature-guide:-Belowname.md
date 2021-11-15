@@ -13,7 +13,7 @@
 The scoreboard objective with BELOW_NAME display slot that adds another line of text below nametag of players.  
 ![](https://images-ext-1.discordapp.net/external/YlGPCRDJVeZZI0TPWmVBKyHszxSkjatmclyqUThvTz8/https/image.prntscr.com/image/jcETUzVQQYqectQ2aI4iqQ.png)
   
-This line automatically appears on all player entities when enabled. **Therefore, it is not possible to only display it on some players or not display it on NPCs**.  
+This line automatically appears on all player entities when enabled. **Therefore, it is not possible to only display it on some players or not display it on NPCs**. However, if you want to only display it on real players, you can disable this feature, enable [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) and run `/tab group _OTHER_ belowname %health% Health` (or any other text you want). That way an armor stand will be used to display text instead, not being on NPCs.
   
 The line is formatted as **white number + space + text**, where the text must be same on all players. Therefore, text doesn't support placeholders with player-specific output such as a faction. Only the number can be per-player.  
 
