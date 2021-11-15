@@ -4,6 +4,9 @@
 * [Configuration](#configuration)
 * [Additional info](#additional-info)
 * [Tips & Tricks](#tips--tricks)
+  * [Tip 1](#tip-1---heart-symbol)
+  * [Tip 2](#tip-2---displaying-health-as-0-10)
+  * [Tip 3](#tip-3---display-health-in-)
 * [Limitations](#limitations)
 
 # About
@@ -34,7 +37,19 @@ Shared text that is displayed on all players, doesn't support placeholders with 
 The feature is affected by nametag visibility rule. This means that when nametag is set to invisible, belowname will be invisible as well. This is important to know, especially when enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which makes nametags invisible so it can display armor stands instead. To make it visible again, configure belowname property for your groups again (for example by running `/tab group _OTHER_ belowname &c%health% &fHealth`).  
 
 # Tips & Tricks
-If you want to show health of players and display a heart symbol as text, you can use this one: `❤`. Make sure you save config in UTF-8 encoding so it's loaded correctly.  
+## Tip 1 - Heart symbol
+If you want to show health of players and display a heart symbol as text, you can use this one: `❤`. Make sure you [save config in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) so it's loaded correctly.  
+
+## Tip 2 - Displaying health as 0-10
+If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
+* Install [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
+* Run `/papi ecloud download math`
+* Run `/papi ecloud download player`
+* Run `/papi reload`
+* Set `number` to `"%math_0_{player_health}/2%"`
+
+## Tip 3 - Display health in %
+Follow [Tip 2](#tip-2---displaying-health-as-0-10), except set the placeholder to `%math_0_{player_health}*5%`. Health with now display from 0 to 100(%).
 
 # Limitations
 * The format is a **white number + space + shared text**.  
