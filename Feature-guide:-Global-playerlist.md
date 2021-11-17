@@ -94,4 +94,4 @@ If enabled, vanished players will show as in spectator gamemode for those, who h
 When enabled, servers not listed in any group will not share playerlist with any other server, instead of sharing it with other unlisted servers.
 
 # Compatibility with vanish plugins
-Since this feature takes over the tablist, it will result in compatibility issue with vanish plugins. To make it work correctly, you either need PremiumVanish on bungeecord, or a vanish plugin on backend servers with [TAB-BukkitBridge](https://www.mc-market.org/resources/21641/) plugin installed.
+Since this feature takes over the tablist, it will result in compatibility issue with vanish plugins. To make it work correctly, you either need PremiumVanish on bungeecord, or a vanish plugin on backend servers with [TAB-Bridge](https://www.mc-market.org/resources/21641/) plugin installed.
