@@ -25,13 +25,13 @@ Gradients:
 
 TAB uses the first by default, but is able to accept the other types as well without leaving any characters (such as `{}`) behind.  
 
-**Don't forget to replace `RRGGBB` with actual hexadecimal numbers, for example `FFAA00`**:  
+**Don't forget to replace `RRGGBB` with actual hexadecimal numbers, for example `FFAA00`** (yes, some people straight up copy "RRGGBB" and ask why is it not working):  
 This color code has 256 red, 170 green and 0 blue. It is equal to the legacy color `6` (gold/orange).  
 
 You can use a tool like [this one](https://htmlcolorcodes.com/) to easily find suitable colors.  
 
 ## Magic codes
-Just like with legacy colors, use color first, then magic codes (in any order). For example with **bold**: #00FFFF&lText.  
+Just like with legacy colors, use color first, then magic codes (in any order). For example with **bold**: `#00FFFF&lText`.  
 
 For gradients, put the magic codes at the beginning of text. For example <#00FF00>&lBold gradient text</#FF00FF>.  
 
