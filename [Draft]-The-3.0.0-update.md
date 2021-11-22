@@ -113,9 +113,18 @@ Just like with every update, various minor changes/fixes are present as well:
 * Bossbar and scoreboard now require permission to toggle
 * `_OTHER_` group keyword was renamed to `_DEFAULT_` for a more accurate reflection of it's functionality
 * Changed parse command syntax to `/tab parse <player> <placeholder>`
+* Fixed bossbar visibility issues on 1.8
+* Conditions will now have automatically chosen refresh interval based on fastest nested placeholder (permission checks count as 1000ms) instead of using values from config
+* Fixed rare bungeecord error leading to a kick
+* Added detection for name changes with nick plugins to properly apply nametags & sorting
+* Reworked command messages, file is now called messages.yml and contains even more messages to customize
+* Added support for CMI's {#RRGGBB<>} shortcut in gradients
+* Added <#RRGGBB> RGB format
+* Configuration files should automatically come with UTF-8 encoding
+* Scoreboard line numbers will now update correctly when a line hides and use-numbers is set to true
 
 # Release date
-Release date is not set. It is planned to match MC 1.18's release date (a few days later once spigot is out), which we can expect in a few weeks. Pre-release versions are available on discord for verified buyers.
+Release date is not set. It is planned to match MC 1.18's release date (a few days later once paper is out and plugin tested there), which we can expect around Dec 2-3. Pre-release versions are available on discord for verified buyers.
 
 # Planned changes
 This update is still in progress and here is my current to-do list:  
@@ -123,9 +132,5 @@ This update is still in progress and here is my current to-do list:
 * Add everything from [Issues](https://github.com/NEZNAMY/TAB/issues) ([#143](https://github.com/NEZNAMY/TAB/issues/143) and [#347](https://github.com/NEZNAMY/TAB/issues/347) are left)
 * Recode bukkit bridge placeholder refreshing to avoid packet spam from proxy & add relational placeholder support
 * Add missing bukkit-only features to bridge (unlimited nametags, pet fix feature, per world playerlist)
-* Finish API rework
-* Add all missing translations from commands
-* Add layout features (possibly using less than 4 columns, option to change playernames to emotes to partially fix tabcomplete)
-* Improve default configuration
   
 I don't know how many of these I will be able to implement before release since this plugin is not my full time job, but I will try to add as many as possible.
