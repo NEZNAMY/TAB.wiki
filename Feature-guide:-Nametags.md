@@ -14,6 +14,7 @@
   * [Additional note 2](#additional-note-2)
   * [Additional note 3](#additional-note-3)
   * [Additional note 4](#additional-note-4)
+  * [Additional note 5](#additional-note-5)
 
 # Enabling
 To enable the feature, set
@@ -132,3 +133,6 @@ Since 1.9 teams affect tamed animals as well, displaying prefix/suffix on them a
 
 ## Additional note 4
 Teams do not allow to change the nametag name itself. Changing name is a complicated and painful process which is slightly out of scope of the plugin as well, this is what nick plugins are about. On top of that, it's a pain requiring a ton of different packets which change their structure every version and with how many versions TAB supports it doesn't like sound fun doing. This effect can however be achieved by making vanilla nametag invisible and using armor stands instead. If you're interested in this, check out [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode).
+
+## Additional note 5
+Using teams causes player nametags to remain visible when using F1 view. This cannot be avoided by the plugin in any way. The only possible solution would be to modify the client.
