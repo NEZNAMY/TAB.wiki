@@ -122,6 +122,7 @@ Just like with every update, various minor changes/fixes are present as well:
 * Added <#RRGGBB> RGB format
 * Configuration files should automatically come with UTF-8 encoding
 * Scoreboard line numbers will now update correctly when a line hides and use-numbers is set to true
+* Changed `tab.togglebar` permission to `tab.bossbar.toggle` and `tab.togglescoreboard` to `tab.scoreboard.toggle`
 
 # Release date
 Release date is not set. It is planned to match MC 1.18's release date (a few days later once paper is out and plugin tested there), which we can expect around Dec 2-3. Pre-release versions are available on discord for verified buyers.
