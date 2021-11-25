@@ -1,5 +1,5 @@
 # Content
-Combine the knowledge gathered reading the wiki to get interesting results, most frequently asked ones listed here.  
+Combine the knowledge gathered by reading the wiki to get interesting results, most frequently asked ones listed here.  
 * [Displaying death counter in tablist](#displaying-death-counter-in-tablist)
 * [Taking prefixes/suffixes from permission plugin](#taking-prefixessuffixes-from-permission-plugin)
 * [Showing player version in tablist](#showing-player-version-in-tablist)
