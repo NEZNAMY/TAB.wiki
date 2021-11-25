@@ -6,7 +6,7 @@ Combine the knowledge gathered by reading the wiki to get interesting results, m
 
 ## Displaying death counter in tablist
 `yellow-number-in-tablist: "%statistic_deaths%"`  
-Make sure you have PlaceholderAPI installed with statistic expansion (`/papi ecloud download statistic`)  
+Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) installed with statistic expansion (`/papi ecloud download statistic`).  
 **Note:** This is taken from server stats. You can modify / reset this for each player in `<main world>/stats/<player uuid>.json` file.  
 
 ## Taking prefixes/suffixes from permission plugin
