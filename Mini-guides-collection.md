@@ -5,7 +5,8 @@ Combine the knowledge gathered by reading the wiki to get interesting results, m
 * [Showing player version in tablist](#showing-player-version-in-tablist)
 
 ## Displaying death counter in tablist
-`yellow-number-in-tablist: "%deaths%"`  
+`yellow-number-in-tablist: "%statistic_deaths%"`  
+Make sure you have PlaceholderAPI installed with statistic expansion (`/papi ecloud download statistic`)  
 **Note:** This is taken from server stats. You can modify / reset this for each player in `<main world>/stats/<player uuid>.json` file.  
 
 ## Taking prefixes/suffixes from permission plugin
