@@ -6,7 +6,7 @@
   * [Per-world / per-server](#per-world--per-server)
   * [Priority system](#priority-system)
   * [Placeholder support](#placeholder-support)
-  * [Additional settings]()
+  * [Additional settings](#additional-settings)
 * [Tips & Tricks](#tips--tricks)
 * [Limitations](#limitations)
 * [Additional info](#additional-info)
