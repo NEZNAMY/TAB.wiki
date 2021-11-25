@@ -1,18 +1,12 @@
 # Content
-Sum up all knowledge you gathered reading the wiki to get interesting results, most frequently asked ones listed here.  
+Combine the knowledge gathered reading the wiki to get interesting results, most frequently asked ones listed here.  
 * [Displaying death counter in tablist](#displaying-death-counter-in-tablist)
-* [Making nametags completely invisible](#making-nametags-completely-invisible)
 * [Taking prefixes/suffixes from permission plugin](#taking-prefixessuffixes-from-permission-plugin)
 * [Showing player version in tablist](#showing-player-version-in-tablist)
 
 ## Displaying death counter in tablist
 `yellow-number-in-tablist: "%deaths%"`  
 **Note:** This is taken from server stats. You can modify / reset this for each player in `<main world>/stats/<player uuid>.json` file.  
-
-## Making nametags completely invisible
-Set `invisible-nametags: true` in config.yml.  
-**Note:** This still requires nametag handling feature enabled (`change-nametag-prefix-suffix: true`).  
-**Note 2:** [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) must be **disabled**.
 
 ## Taking prefixes/suffixes from permission plugin
 Delete all groups and only keep this:
