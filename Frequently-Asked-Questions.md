@@ -1,6 +1,6 @@
 # Content
 * [How can i make belowname not affect NPCs but keep it for players?](#how-can-i-make-belowname-not-affect-npcs-but-keep-it-for-players)
-* [Why does %rank% say "No Rank"?](#why-does-rank-say-no-rank-)  
+* [Why does abovename/belowname not work?](#why-does-abovenamebelowname-not-work)  
 * [Why is player sorting not working?](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)  
 * [How to add players to %staffonline% placeholder?](#how-to-add-players-to-staffonline-placeholder-)  
 * [How do i make %online% not count vanished players?](#how-do-i-make-online-not-count-vanished-players-)  
@@ -15,8 +15,11 @@
 ## How can i make belowname not affect NPCs but keep it for players?
 Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname), enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and run `/tab group _OTHER_ belowname &c%health% Health`.  
 
-## Why does %rank% say "No Rank" ?
-Your primary permission group is not defined in [rank-aliases](https://github.com/NEZNAMY/TAB/wiki/config.yml#rank-aliases).
+## Why does abovename/belowname not work?
+These properties require [Unlimited nametag mode enabled](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode). By default, you don't see it on yourself, just other players. To see it on yourself, use /tab ntpreview. See [Unlimited nametag mode wiki page](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) for more info.
+
+## Why is player sorting not working?
+The most common causes for this include sorting being disabled, weights not configured correctly in luckperms and enabling sorting by permissions but not configuring it correctly / giving OP to everyone. See [Sorting guide](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist) for more info.
 
 ## How to add players to %staffonline% placeholder ?
 Give them `tab.staff` permission.  
