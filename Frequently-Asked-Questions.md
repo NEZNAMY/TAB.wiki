@@ -1,7 +1,7 @@
 # Content
 * [How can i make belowname not affect NPCs but keep it for players?](#how-can-i-make-belowname-not-affect-npcs-but-keep-it-for-players)
 * [Why does abovename/belowname not work?](#why-does-abovenamebelowname-not-work)  
-* [Why is player sorting not working?](https://github.com/NEZNAMY/TAB/wiki/Why-is-player-sorting-not-working-%3F)  
+* [Why is player sorting not working?](#why-is-player-sorting-not-working)  
 * [How to add players to %staffonline% placeholder?](#how-to-add-players-to-staffonline-placeholder-)  
 * [How do i make %online% not count vanished players?](#how-do-i-make-online-not-count-vanished-players-)  
 * [How do i disable ping in tablist?](#how-do-i-disable-ping-in-tablist-)  
