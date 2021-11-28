@@ -12,7 +12,7 @@
 * [Compatibility issues with other plugins](#compatibility-issues-with-other-plugins)  
 
 # Requirements
-The only requirement to run the plugin is Java 8. TAB does not have any dependencies on other plugins, though it can be optionally enhanced by the following plugins:
+The only requirement to run the plugin is Java 8. TAB does not have any direct dependencies on other plugins, though it can be optionally enhanced by the following plugins:
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - Adds a lot more placeholders from other plugins. Only available on Bukkit (and BungeeCord with the [Bukkit Bridge](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord))
 - [LuckPerms](https://luckperms.net) - For permission and group management.
 - [Vault](https://www.spigotmc.org/resources/vault.34315/) - For permission and group management. Only available on Bukkit.
