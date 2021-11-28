@@ -2,55 +2,74 @@
 * [Requirements](#requirements)
 * [Supported server versions](#supported-server-versions)  
 * [Supported platforms](#supported-platforms)  
-  * [Classic servers](#classic-servers)  
-  * [Modded servers](#modded-servers)  
-  * [Proxies](#proxies)  
+  * [Classic servers](#classic-servers)
+  * [Modded servers](#modded-servers)
+  * [Hybrid servers](#hybrid-servers)
+  * [Other servers](#other-servers)
+  * [Proxies](#proxies)
 * [Supported java versions](#supported-java-versions)  
 * [Reloading the plugin](#reloading-the-plugin)  
 * [Compatibility issues with other plugins](#compatibility-issues-with-other-plugins)  
 
 # Requirements
+The only requirement to run the plugin is Java 8. TAB does not have any dependencies on other plugins, though it can be optionally enhanced by the following plugins:
+- [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - Adds a lot more placeholders from other plugins. Only available on Bukkit (and BungeeCord with the [Bukkit Bridge](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord))
+- [LuckPerms](https://luckperms.net) - For permission and group management.
+- [Vault](https://www.spigotmc.org/resources/vault.34315/) - For permission and group management. Only available on Bukkit.
+- [UltraPermissions](https://www.spigotmc.org/resources/ultra-permissions.42678/) - For permissions and group management. Only available on Bukkit.
+- [Essentials](https://www.spigotmc.org/resources/essentialsx.9089/) - For vanishing. Only available on Bukkit.
+- [Lib's Disguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) - For determining collisions and whether nametags should be visible for disguised players. Only available on Bukkit.
+- [ViaVersion](https://www.spigotmc.org/resources/viaversion.19254/) - For determining the version that clients are running on, so features can be better supported for them.
+- [ProtocolSupport](https://www.spigotmc.org/resources/protocolsupport.7201/) - Same as ViaVersion. Only available on Bukkit.
+- [RedisBungee](https://www.spigotmc.org/resources/redisbungee.87700/) - For synchronising data across multiple BungeeCord proxies. Only available on BungeeCord.
 The only requirement to run the plugin is Java 8 and higher. It requires no other plugins to run.
 
 # Supported server versions
-The plugin supports all versions from **1.5.x** to **1.17.1**. It **will** require an update for 1.18 support. Plugin will be updated as soon as possible.  
+The plugin supports all versions from **1.5.x** to **1.17.1**. It **will** require an update for 1.18 support. Plugin will be updated as soon as possible.
 
 # Supported platforms
-## Vanilla server cores
-* [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔  
-* [Sponge](https://www.spongepowered.org/) ✖  
+## Classic servers
+* [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔
+* [Sponge](https://www.spongepowered.org/) ✖
 
 ## Modded servers
-* [Mohist](https://mohist.red/) ✔  
-* [Magma](https://magmafoundation.org/) ✔  
-* [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks ✔  
+* [Fabric](https://fabricmc.net) ✖
+* [Forge](https://minecraftforge.net) ✖
+
+## Hybrid servers
+* [Mohist](https://mohist.red/) ✔
+* [Magma](https://magmafoundation.org/) ✔
+* [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks ✔
+
+## Other servers
+* [Krypton](https://kryptonmc.org) ✔
 
 ## Proxies
-* [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔  
+* [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔
 * [Velocity](https://www.velocitypowered.com/) ✖
 
-# Supported java versions
-TAB is compiled with Java 8 and should support all versions above it. It was tested and worked fine on Java 16 as well.  
+# Supported Java versions
+TAB is compiled with Java 8 and should support all versions above it. It was tested and worked fine on Java 16 as well.
 
 # Reloading the plugin
 TAB supports all possible ways of reloading it. This includes:  
 * /tab reload ✔
-* /plugman reload tab ✔ (if you want to update the plugin while server is running)
-* /reload ✔ (not recommended due to other plugins not supporting it)
+* /plugman reload tab ✔ (For if you want to update the plugin while server is running. Bukkit only)
+* /reload ✔ (Not recommended due to other plugins not supporting it. Bukkit only)
 
 # Compatibility issues with other plugins
-* **Glow plugins** will fail to apply glow color correctly. Check [How to make plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more info.
-* **Nickname plugins** will fail to modify player's name in nametag and tablist. Check [How to make plugin compatible with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins) for more info.
+* **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
+* **Nickname plugins** will fail to modify the player's name in the nametag and tablist. Check [How to make the plugin compatible with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins) for more information.
 * **[Tablisknu](https://forums.skunity.com/resources/tablisknu.727/)** (skript addon) prevents TAB from working (sorting & nametags).
-* **SkBee** (skript addon) sends empty scoreboard, causing TAB's to not show sometimes.  
-* **ViaVersion on bungeecord** - This results in losing all advantages coming from TAB knowing client's real version. When TAB is on bukkit there's no VV to hook into and when on bungee, viaversion changes version field to match the specific server's. These new issues include, but are not limited to:
-  * nametag prefix/suffix being cut to 16 characters even for 1.13+ clients  
-  * scoreboard lines limited to ~26 characters even for 1.13+ clients  
-  * scoreboard lines limited to 14 characters for <1.13 clients  
-  * RGB colors displaying as legacy colors for 1.16 clients  
+* **SkBee** (skript addon) sends empty scoreboard, causing TAB's to not show sometimes.
+* **ViaVersion on BungeeCord** - This results in losing all advantages coming from TAB knowing client's real version. When TAB is on your backend server, there's no ViaVersion to hook into, and when on BungeeCord, ViaVersion changes the version field to match the backend server's. These new issues include, but are not limited to:
+  * Nametag prefix/suffix being cut to 16 characters, even for 1.13+ clients  
+  * Scoreboard lines limited to ~26 characters, even for 1.13+ clients  
+  * Scoreboard lines limited to 14 characters, even for < 1.13 clients  
+  * RGB colors displaying as legacy colors for 1.16+ clients 
   
   The more versions between client and server version, the more of these you will experience.  
   Solution is to install viaversion on backend servers instead of bungeecord.  
   
   
-Found an (in)compatibility not mentioned above? Let me know.
+Found an (in)compatibility not mentioned above? Let us know by opening a ticket on our [Discord](https://discord.gg/EaSvdk6).
