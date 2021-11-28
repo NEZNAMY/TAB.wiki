@@ -4,6 +4,8 @@ Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plug
 # Krypton
 Installation on Krypton is exactly the same as on Bukkit. Just put the plugin in to your plugins folder and restart the server.
 
+If you're confused about what the hell this "Krypton" thing is, see [here](https://kryptonmc.org).
+
 # BungeeCord
 On BungeeCord, you have 2 options: **either** install TAB on the proxy server (BungeeCord), **or** all of your backend servers. As the backend server installation is explained above, we're going to focus on proxy installation here.
 
