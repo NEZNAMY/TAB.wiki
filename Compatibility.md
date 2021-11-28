@@ -1,5 +1,6 @@
 # Content
 * [Requirements](#requirements)
+* [Optional Dependencies](#optional-dependencies)
 * [Supported server versions](#supported-server-versions)  
 * [Supported platforms](#supported-platforms)  
   * [Classic servers](#classic-servers)
