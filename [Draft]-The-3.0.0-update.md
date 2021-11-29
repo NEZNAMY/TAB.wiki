@@ -129,11 +129,3 @@ Just like with every update, various minor changes/fixes are present as well:
 
 # Release date
 Release date is not set. It is planned to match MC 1.18's release date (once paper is out and plugin tested there), which we can expect around Dec 1. Pre-release versions are available on discord for verified buyers.
-
-# Planned changes
-This update is still in progress and here is my current to-do list:  
-* Add everything from [Issues](https://github.com/NEZNAMY/TAB/issues) ([#143](https://github.com/NEZNAMY/TAB/issues/143) and [#347](https://github.com/NEZNAMY/TAB/issues/347) are left)
-* Recode bukkit bridge placeholder refreshing to avoid packet spam from proxy & add relational placeholder support
-* Add missing bukkit-only features to bridge (unlimited nametags, pet fix feature, per world playerlist)
-  
-I don't know how many of these I will be able to implement before release since this plugin is not my full time job, but I will try to add as many as possible.
