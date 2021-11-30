@@ -1,3 +1,4 @@
+TODO update to 3.0.0.  
 # Compatibility
 This feature will only work if TAB is installed in bukkit because you need to enable [unlimited-nametag-prefix-suffix-mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which is only available for bukkit.
 # Defining new lines
