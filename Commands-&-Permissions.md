@@ -57,12 +57,12 @@ Additional ones when [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wik
 **Description:** Replaces all placeholders (both the plugin's internal ones, and those from PlaceholderAPI if it is installed) in the given `text`. Can be used to test if a placeholder works as expected.
 
 ## Additional permissions
-`tab.admin` - Allows the player to execute all commands.  
-`tab.bypass` - If per-world player list is enabled as well as this permission, it allows the player to see everyone on the server, regardless of what the per-world player list settings allow. For example, if your per-world player list is set up to isolate worlds A and B, players with this permission will see all players from both A and B on their player list, whereas players that don't will only see either players from world A or players from world B, depending on what world they are in.
-`tab.bossbar.<barname>` - Allows the player to see the boss bar with the given `barname`, if that boss bar requires permission to view.
-`tab.staff` - Allows the player to be counted in the `%staffonline%` (and `%canseestaffonline%`) placeholders.
-`tab.sort.<group>` - If sorting by permission nodes is enabled, this sorts the player in the given `group.
-`tab.spectatorbypass` - If [allow-spectator-bypass-permission](https://github.com/NEZNAMY/TAB/wiki/config.yml#do-not-move-spectators-allow-spectator-bypass-permission) is enabled, this is the permission.  
-`tab.togglescoreboard` - If the option to only allow scoreboards to be toggled by players with a specific permission is enabled, this is the permission.
-`tab.togglebar` - If the option to only allow boss bars to be toggled by players with a specific permission is enabled, this is the permission.
-`tab.tabcomplete` - Allows the player to tab-complete the `/tab` or `/btab` command, depending on what server it is granted.
+* `tab.admin` - Allows the player to execute all commands.  
+* `tab.bypass` - If per-world player list is enabled as well as this permission, it allows the player to see everyone on the server, regardless of what the per-world player list settings allow. For example, if your per-world player list is set up to isolate worlds A and B, players with this permission will see all players from both A and B on their player list, whereas players that don't will only see either players from world A or players from world B, depending on what world they are in.
+* `tab.bossbar.<barname>` - Allows the player to see the boss bar with the given `barname`, if that boss bar requires permission to view.
+* `tab.staff` - Allows the player to be counted in the `%staffonline%` (and `%canseestaffonline%`) placeholders.
+* `tab.sort.<group>` - If sorting by permission nodes is enabled, this sorts the player in the given `group.
+* `tab.spectatorbypass` - If [allow-spectator-bypass-permission](https://github.com/NEZNAMY/TAB/wiki/config.yml#do-not-move-spectators-allow-spectator-bypass-permission) is enabled, this is the permission.  
+* `tab.togglescoreboard` - If the option to only allow scoreboards to be toggled by players with a specific permission is enabled, this is the permission.
+* `tab.togglebar` - If the option to only allow boss bars to be toggled by players with a specific permission is enabled, this is the permission.
+* `tab.tabcomplete` - Allows the player to tab-complete the `/tab` or `/btab` command, depending on what server it is granted.
