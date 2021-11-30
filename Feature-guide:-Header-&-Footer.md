@@ -5,18 +5,21 @@ Minecraft feature **introduced in 1.8** showing text above and below playerlist.
 
 # Enabling
 To enable this feature, open **config.yml** and set  
-`enable-header-footer: true`.  
-Setting it to `false` will disable the feature.  
+```
+header-footer:
+  enabled: true
+```
 
 # Configuring  
 The example above is using this configuration:  
 ```
-header:
-- "This is the first line of header"
-- "2nd line of header"
-footer:
-- "This is the first line of footer"
-- "2nd line of footer"
+header-footer:
+  header:
+  - "This is the first line of header"
+  - "2nd line of header"
+  footer:
+  - "This is the first line of footer"
+  - "2nd line of footer"
 ```
 
 It is the default header/footer for everyone, unless overridden in some way.  
@@ -31,40 +34,3 @@ Groups:
     footer:
       - "This is a footer for example group"
 ```
-
-### Priority system
-Since you may not want the same header and footer for everyone on your server, you can configure some per group, player or world.  
-List of all possible ways you can use as well as their priority order can be seen on the following example:  
-```
-header:
-  - "Header with priority 6"
-footer:
-  - "Global footer for everyone"
-Groups:
-  Admin:
-    header:
-      - "Header with priority 5"
-Users:
-  TestUser:
-    header:
-      - "Header with priority 2"
-
-per-world-settings:
-  world:
-    header:
-      - "Header with priority 4"
-    Users:
-      Test:
-        header:
-          - "Header with priority 1"
-    Groups:
-      Admin:
-        header:
-          - "Header with priority 3"
-```
-Where priority 1 is highest and 6 lowest.  
-Note that these properties (header and footer) are taken independently from each other. That means you can use per-world header for example, but keep the same footer everywhere without needing to copypaste footer everywhere with the same content as default footer has. This is intentional to avoid unnecessary duplicated lines of config for better readability, maintainability and a shorter file.  
-In the example above everyone will have the same footer, but header will depend on world, group or username.  
-
-# Differences when TAB is installed on bungeecord
-When TAB is on bungeecord, you are able to configure per-server-settings instead of per-world. Everything else is same, just name of the config option and it's separation (per server instead of world). It is (currently) not possible to configure per world on bungeecord.
