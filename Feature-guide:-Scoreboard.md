@@ -38,7 +38,7 @@ scoreboard:
 ```
 
 # Creating a scoreboard
-Scoreboards can be created in `scoreboards` section.  
+Scoreboards can be created in `scoreboards` section. You can define as many scoreboards as you want. Each scoreboard can have a condition requirement, which must be met to display the scoreboard. If it's not met, the next defined scoreboard is checked and so on. If the last defined scoreboard has a condition requirement which isn't met, player won't see anything.
   
 Each scoreboard defines up to 3 parameters:
 
