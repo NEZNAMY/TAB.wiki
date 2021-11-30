@@ -1,5 +1,5 @@
 # Creating a conditional placeholder
-Open **premiumconfig.yml** and find this section:
+Open **config.yml** and find this section:
 ```
 conditions:
   health:
@@ -47,8 +47,6 @@ In these cases yes/no texts are unused, therefore, they do not need to be define
   
 # Short format
 If trying to use a condition on place where it's available (bossbar display condition, scoreboard display condition) where you don't need the yes/no values, you can use a short format instead.  
-  
-**To use these, you don't even need premium version.** You only need a place where they're accepted. In free version they are only accepted in bossbar, so you can use these there.  
 
 This can be use by simply creating all subconditions and separating them with `;` for `AND` condition type. `OR` is currently not supported.  
 
