@@ -7,11 +7,8 @@
     * [color](#color)
     * [progress](#progress)
     * [text](#text)
-  * [Using bossbars](#using-bossbars)
-    * [Permanent bossbars](#permanent-bossbars)
-    * [Per-world / per-server bossbars](#per-world--per-server-bossbars)
-    * [Announce command](#announce-command)
-    * API
+    * [announcement-bar](#announcement-bar)
+  * [Announce command](#announce-command)
   * [Additional settings](#additional-settings)
 * [Limitations on <1.9](#limitations-on-19)
 * [1.8 vs 1.9 bossbar](#18-vs-19-bossbar)
@@ -24,18 +21,22 @@
 Bars with text on top of the screen originally designed to display health of ender dragon & wither, but plugins found another use for it. In 1.9 mojang added a packet dedicated to displaying text without requiring an entity and allowing customizable color and style as well.  
 
 # Enabling  
-To enable this feature, open **bossbar.yml** and set  
-`bossbar-enabled: true`.  
+To enable this feature, open **config.yml** and set  
+```
+bossbar:
+  enabled: true
+```
   
 # Configuration
 ## Defining bossbars
 ```
-bars:
-  MyBossbar:
-    style: "PROGRESS"
-    color: "%animation:barcolors%"
-    progress: "100"
-    text: "&fWebsite: &bwww.domain.com"
+bossbar:
+  bars:
+    MyBossbar:
+      style: "PROGRESS"
+      color: "%animation:barcolors%"
+      progress: "100"
+      text: "&fWebsite: &bwww.domain.com"
 ```
 Every bossbar line has 4 properties:  
 
@@ -68,65 +69,46 @@ Text of the bossbar.
 In the next example, the bossbar text will switch between the four texts we added in our animation:
 **animations.yml**
 ``` 
-animations:
-  bossbarText:
-    change-interval: 10000
-    texts:
-      - "&avote.domain.com"
-      - "&a&nvote.domain.com"
-      - "&5vote.domain.com"
-      - "&5&nvote.domain.com"
+bossbarText:
+  change-interval: 10000
+  texts:
+    - "&avote.domain.com"
+    - "&a&nvote.domain.com"
+    - "&5vote.domain.com"
+    - "&5&nvote.domain.com"
 ``` 
-**bossbar.yml**
+**config.yml**
 ```
-bars:
-  MyBossbar:
-    style: "PROGRESS"
-    color: "BLUE"
-    progress: "100"
-    text: "%animation:bossbarText%"
+bossbar:
+  bars:
+    MyBossbar:
+      style: "PROGRESS"
+      color: "BLUE"
+      progress: "100"
+      text: "%animation:bossbarText%"
+      announcement-bar: false
 ``` 
 
 You can also use some level progress placeholder in bossbar progress to make it look even better.   
 
-## Using bossbars
-There are 3 ways to display a bossbar  
+### announcement-bar
+When set to true, the bossbar will not appear by default, only when used in announce command.
 
-### Permanent bossbars
-```
-default-bars:
-  - MyBossbar
-  - MyBossbar2
-```
-These bars are visible all the time if their display condition is met.  
-If you don't want any permanently visible bossbars, set it to `default-bars: []`.  
-
-### Per-world / per-server bossbars
-```
-per-world:
-  testworld: 
-    - "testbar1"
-    - "testbar2"
-```
-Where `testworld` is a name of world where the bossbars should be visible and `testbar1` with `testbar2` are bossbars visible only in that world.  
-  
-**Note:** per-world works as per server on bungeecord. Simply put names of servers into per-world category. This is due to universal file so I don't need to create another one just for bungeecord with a single word changed.  
-
-### Announce command
+## Announce command
 `/tab announce bar <name> <time>`  
 `name` is name of bossbar defined in bossbar.yml, `time` is length of display time in seconds.  
 
 When using a bossbar announcement, you have a new placeholder available: `%countdown%` that shows remaining time of the announce in seconds.  
 
 ## Additional settings
-`bossbar-toggle-command: /bossbar`  
-A command to toggle bossbar visibility for player running the command.  
-
-`permission-required-to-toggle: false`  
-If enabled, `tab.togglebar` permission is required to perform `bossbar-toggle-command`.
+`toggle-command: /bossbar`  
+A command to toggle bossbar visibility for player running the command. This command requires `tab.bossbar.toggle` permission.  
 
 `remember-toggle-choice: false`  
 If enabled, disabling bossbar using `bossbar-toggle-command` is remembered between reloads and restarts.  
+
+`hidden-by-default: false`  
+When enabled, bossbar will automatically be hidden until toggle command is used.  
 
 # Limitations on <1.9
 * **Will not display at all if TAB is installed on bungeecord** (bungeecord is missing entity packets needed to make it work)
