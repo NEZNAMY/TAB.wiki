@@ -12,7 +12,8 @@
 # Enabling
 To enable the feature, set
 ```
-change-tablist-prefix-suffix: true
+tablist-name-formatting:
+  enabled: true
 ```
 in **config.yml**.
 
@@ -25,41 +26,41 @@ The display name is split into 3 parts for convenience:
   
 ## Groups and users
 Properties can be applied in 2 ways: groups and users. Users can be defined by both username and their UUID. Values applied to users take priority over groups.  
+**groups.yml**
 ```
-Groups:
-  admin:
-    tabprefix: "&4&lAdmin &r"
+admin:
+  tabprefix: "&4&lAdmin &r"
 ```
 This can also be achieved with commands, in this case `/tab group admin tabprefix "&4&lAdmin &r"`.  
   
+**users.yml**
 ```
-Users:
-  _NEZNAMY_:
-    tabprefix: "&6&lTAB &r"
+_NEZNAMY_:
+  tabprefix: "&6&lTAB &r"
 
-  # An alternate way using UUID
-  237d8b55-3f97-4749-aa60-e9fe97b45062:
-    tabprefix: "&6&lTAB &r"
+# An alternate way using UUID
+237d8b55-3f97-4749-aa60-e9fe97b45062:
+  tabprefix: "&6&lTAB &r"
 ```
-This can also be achieved with commands, in this case `/tab player _NEZNAMY_tabprefix "&4&lAdmin &r"` or `/tab playeruuid _NEZNAMY_tabprefix "&4&lAdmin &r"`.  
+This can also be achieved with commands, in this case `/tab player _NEZNAMY_ tabprefix "&4&lAdmin &r"` or `/tab playeruuid _NEZNAMY_ tabprefix "&4&lAdmin &r"`.  
   
-Properties can also be set as "default" for everyone who does not have them defined. For that purpose, a group keyword `_OTHER_` was made.  
+Properties can also be set as "default" for everyone who does not have them defined. For that purpose, a group keyword `_DEFAULT_` was made.  
+**groups.yml**
 ```
-Groups:
-  admin:
-    tabprefix: "&4&lAdmin &r"
-  _OTHER_:
-    tabprefix: "&7" # This will be displayed on everyone except admin
+admin:
+  tabprefix: "&4&lAdmin &r"
+_DEFAULT_:
+  tabprefix: "&7" # This will be displayed on everyone except admin
 ```
 
 ## Per-world / per-server
-Values can also be applied per-world (per-server on bungeecord), where they can be defined per group/user. These values take priority over global settings. Example:  
+Values can also be applied per-world (and per-server on bungeecord), where they can be defined per group/user. These values take priority over global settings. Example:  
+**groups.yml**  
 ```
-per-world-settings:
+per-world:
   world1:
-    Groups:
-      _OTHER_:
-        tabprefix: "&a" # Everyone in world "world1" will have this prefix
+    _DEFAULT_:
+      tabprefix: "&a" # Everyone in world "world1" will have this prefix
 ```
   
 ## Priority system
@@ -69,9 +70,9 @@ Full list of priorities looks like this:
 3. value applied to username
 4. value applied to uuid
 5. per-world / per-server applied to player's group
-6. per-world / per-server applied to group `_OTHER_`
+6. per-world / per-server applied to group `_DEFAULT_`
 7. value applied to player's group
-8. value applied to group `_OTHER_`
+8. value applied to group `_DEFAULT_`
 
 This list is browsed through until the first match is found. If no match is found, empty value is used (except `customtabname`, which defaults to player's name).  
 Values are taken independently from each other. This means you can set per-world tabprefix, but only keep one global tabsuffix for example.  
