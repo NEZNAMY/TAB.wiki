@@ -6,30 +6,32 @@ Combine the knowledge gathered by reading the wiki to get interesting results, m
 * [Replicating Purpur's TPSBar](#replicating-purpurs-tpsbar)
 
 # Displaying death counter in tablist
-`yellow-number-in-tablist: "%statistic_deaths%"`  
+``yellow-number-in-tablist: 
+  enabled: true
+  value: "%statistic_deaths%"
+```  
 Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) installed with statistic expansion (`/papi ecloud download statistic`).  
 **Note:** This is taken from server stats. You can modify / reset this for each player in `<main world>/stats/<player uuid>.json` file.  
 
 # Taking prefixes/suffixes from permission plugin
-Delete all groups and only keep this:
+Delete all groups from **groups.yml** and only keep this:
 ```
-Groups:
-  _OTHER_:
-    tabprefix: "%vault-prefix%"
-    tagprefix: "%vault-prefix%"    
-    tabsuffix: "%vault-suffix%"    
-    tagsuffix: "%vault-suffix%"
+_DEFAULT_:
+  tabprefix: "%vault-prefix%"
+  tagprefix: "%vault-prefix%"    
+  tabsuffix: "%vault-suffix%"    
+  tagsuffix: "%vault-suffix%"
 ```
 This requires Vault and a permission plugin to work.  
 If you have luckperms installed on the same server instance, you can use `%luckperms-prefix%` (and suffix) instead.  
 **Note:** If TAB is on bungeecord and you want prefixes to be taken from backend servers, use `%vault_prefix%` (or `%luckperms_prefix%`) with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
 
 # Showing player version in tablist
-Run `/tab group _OTHER_ tabsuffix " &8[&3%player-version%&8]"` or any other color combination you want.  
-If you're using premium version and want it aligned on the right, enable [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix-(premium-only)).
+Run `/tab group _DEFAULT_ tabsuffix " &8[&3%player-version%&8]"` or any other color combination you want.  
+If you want it aligned on the right, enable [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix).
 
 # Replicating Purpur's TPSBar
-By default, Purpur's TPSBar shows server's TPS, MSPT and player ping. These change color from green to red based on value. The easier way to achieve this is with [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only)), however, it alters placeholders everywhere inside TAB, which would result in features like [Yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) to stop working correctly when %ping% is used, since it would contain color codes now. For that reason, we will use [Conditions](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders-(premium-only)) instead.  
+By default, Purpur's TPSBar shows server's TPS, MSPT and player ping. These change color from green to red based on value. The easier way to achieve this is with [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only)), however, it alters placeholders everywhere inside TAB, which would result in features like [Yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) to stop working correctly when %ping% is used, since it would contain color codes now. For that reason, we will use [Conditions](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) instead.  
   
 When TPS is above 19, it displays as `<#55FF55>value</#00AA00>`. When above 15, `<#FFFF55>value</#FFAA00>`, otherwise `<#FF5555>value</#AA0000>`. This can be achieved with 2 conditions:  
 ```
@@ -47,7 +49,6 @@ conditions:
 ```
 To use this, we will use `%condition:tps%`.  
 Now, repeat for mspt and ping. For mspt, purpur's intervals are <40, <50, 50+. For ping, it's <100, <200, 200+.  
-**Note**: This uses placeholder `%mspt%`, which will be available in the next plugin version.  
   
 Conditions for mspt and ping may look something like this:  
 ```
