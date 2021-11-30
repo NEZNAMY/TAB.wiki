@@ -62,7 +62,6 @@ TAB supports all possible ways of reloading it. This includes:
 
 # Compatibility issues with other plugins
 * **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
-* **Nickname plugins** will fail to modify the player's name in the nametag and tablist. Check [How to make the plugin compatible with nick plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-nick-plugins) for more information.
 * **[Tablisknu](https://forums.skunity.com/resources/tablisknu.727/)** (skript addon) prevents TAB from working (sorting & nametags).
 * **SkBee** (skript addon) sends empty scoreboard, causing TAB's to not show sometimes.
 * **ViaVersion on BungeeCord** - This results in losing all advantages coming from TAB knowing client's real version. When TAB is on your backend server, there's no ViaVersion to hook into, and when on BungeeCord, ViaVersion changes the version field to match the backend server's. These new issues include, but are not limited to:
