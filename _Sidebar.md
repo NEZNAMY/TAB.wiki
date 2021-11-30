@@ -42,7 +42,6 @@
 ## Files
 * [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
 * [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)  
-* [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml)  
   
 ## Troubleshooting
 * [TAB causes "You are sending too many packets" kick](https://github.com/NEZNAMY/TAB/wiki/Troubleshooting:-TAB-causes-%22You-are-sending-too-many-packets%22-kick)
