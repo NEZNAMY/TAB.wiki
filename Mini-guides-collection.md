@@ -6,7 +6,8 @@ Combine the knowledge gathered by reading the wiki to get interesting results, m
 * [Replicating Purpur's TPSBar](#replicating-purpurs-tpsbar)
 
 # Displaying death counter in tablist
-```yellow-number-in-tablist: 
+```
+yellow-number-in-tablist: 
   enabled: true
   value: "%statistic_deaths%"
 ```  
