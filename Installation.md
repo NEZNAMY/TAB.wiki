@@ -23,6 +23,3 @@ Disadvantages compared to installing on all backend servers instead:
 * No [per-world player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) (can be achieved by installing the plugin on all backend servers and disabling all features except the per-world player list)
 * No per-world settings
 * No unlimited nametag mode (see [#143](https://github.com/NEZNAMY/TAB/issues/143))
-
-# Upgrading from the free to the premium version
-Delete the free JAR and upload the premium one instead. You don't need to reset your configuration files, as all new features are in a new [premiumconfig.yml](https://github.com/NEZNAMY/TAB/wiki/premiumconfig.yml) file, which will automatically appear when the plugin is first ran.
