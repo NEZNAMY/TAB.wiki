@@ -24,14 +24,13 @@
 
 ## Functions
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
-* [Conditional placeholders (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders-(premium-only))
-* [Disabling features in worlds | servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers)
-* [Placeholder output replacements (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements-(premium-only))
+* [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders)
+* [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
 * [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord)
 * [RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
 * [Sorting players in tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)  
-* [Unlimited line count in nametag (**premium only**)](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-line-count-in-nametag-(premium-only))
+* [Unlimited line count in nametag](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-line-count-in-nametag)
 
 ## Other guides
 * [How to setup compatibility with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins)
