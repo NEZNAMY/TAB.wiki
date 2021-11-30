@@ -12,20 +12,24 @@ The scoreboard objective with PLAYER_LIST display slot. It supports 2 display ty
 
 Since over 99,9% of those with the feature enabled use the number display type, feature name was based on it to try to make it idiot-proof because when it was named more appropriately according to it's functionality, server owners with lower intellectual ability kept getting confused and asking what does it mean. It's not like this solved everything, but it helped a lot. It's also a lot more obvious the number's color cannot be changed.  
 
-# Configuration
-Open **config.yml** and find this option:  
+# Enabling
+Open **config.yml** and set:  
+```
+yellow-number-in-tablist:
+  enabled: true
+```
+Setting it to false will disable the feature.
 
-`yellow-number-in-tablist: '%ping%'`  
-You can set this to any placeholder that outputs a number. Setting value to [`%health%`, `%player_health%` or `%player_health_rounded%`](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/features/TabObjective.java#L44) will result in the display type being changed to hearts instead of number.
+# Configuration
+`value` defines value displayed.  
+You can set this to any placeholder that outputs a number. Setting value to [`%health%`, `%player_health%` or `%player_health_rounded%`](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/features/YellowNumber.java#L25-L26) will result in the display type being changed to hearts instead of number.
 
 ![](https://images-ext-2.discordapp.net/external/RxWu_5hBSLUWqS7vCvSPY9PnNxkYfAMQQXwkbi6GEyU/https/image.prntscr.com/image/edpM4XpOT1q3SsQ5vYNjzQ.png)  
 If you want to display health but as a number not hearts, set value to `0%health%` for example.  
-  
-**To disable this feature, set `yellow-number-in-tablist: ''`**.  
 
 # Additional notes
 **Note 1:** The feature will not be visible on players with spectator gamemode. To resolve this, check out [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) feature.  
   
 # Limitations
 Only 2 display types are supported - number and hearts. As the name implies, number's color is yellow and cannot be changed.  
-This can be bypassed with premium version's [Aligned Tabsuffix feature](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix-(premium-only)).
+This can be bypassed with premium version's [Aligned Tabsuffix feature](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix).
