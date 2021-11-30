@@ -1,0 +1,91 @@
+# Content
+* [About](#about)  
+* [Enabling](#enabling)  
+* [Creating a scoreboard](#creating-a-scoreboard)  
+  * [title](#title)  
+  * [lines](#lines)  
+  * [display-condition](#display-condition)  
+* [Announce command](#announce-command)  
+* [API](#api)
+* [Chaining scoreboards](#chaining-scoreboards)
+* [Additional settings](#additional-settings)  
+  * [Toggling the scoreboard](#toggling-the-scoreboard)  
+  * [Numbers](#numbers)  
+  * [Other](#other)
+
+# About
+Scoreboard objective with SIDEBAR display slot.  
+
+# Enabling
+Open **config.yml** and find this section  
+```
+scoreboard:
+  enabled: false
+  toggle-command: /sb
+  remember-toggle-choice: false
+  hidden-by-default: false
+  use-numbers: false
+  static-number: 0
+  delay-on-join-milliseconds: 0
+  respect-other-plugins: true
+  disable-in-worlds: 
+    - disabledworld
+```
+To enable the feature, set
+```
+scoreboard:
+  enabled: true
+```
+
+# Creating a scoreboard
+Scoreboards can be created in `scoreboards` section.  
+  
+Each scoreboard defines up to 3 parameters:
+
+## title
+Title of the scoreboard.
+
+## lines
+Up to 15 lines of text. You can define more, but client won't display them.  
+  
+**Note:** Empty lines will be hidden. This is intentional to allow dynamic scoreboard size based on placeholder output. If you want an empty line to be displayed, set it to `" "` for example.  
+
+## display-condition
+A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met to display this scoreboard. If it isn't met for the player, the next scoreboard's condition is checked.  
+
+# Announce command
+This takes priority over current scoreboard. Once the announce is over, previous scoreboard is restored.  
+`/tab announce scoreboard <name> <time>`  
+name - name of scoreboard to be displayed  
+time - amount of seconds to display the scoreboard for
+
+# Additional settings
+## Toggling the scoreboard
+`toggle-command: /sb`  
+Command that can be used to toggle scoreboard for the player running the command. Players need `tab.scoreboard.toggle` permission to use it.  
+
+`remember-toggle-choice: false`  
+When enabled, toggling decision is saved into a file to remember it even after reloads/restarts/reconnects.  
+
+`hidden-by-default: false`  
+If enabled, scoreboard will automatically be hidden on join until toggle command is used to show it.  
+
+## Numbers
+`use-numbers: false`  
+If enabled, numbers 1-15 will be used in the scoreboard. If disabled, `static-number` is shown everywhere.  
+
+`static-number: 0`  
+If use-numbers is disabled, this is number to be in all lines.  
+
+## Other
+`delay-on-join-milliseconds: 0`  
+Delay in milliseconds to send scoreboard after joining.
+
+`respect-other-plugins: true`  
+When enabled, TAB will hide it's scoreboard if another plugin sent one and send it back once the other plugin's scoreboard is hidden.  
+
+```
+disable-in-worlds: 
+  - disabledworld
+```
+List of worlds where to disable scoreboard feature entirely in.  
