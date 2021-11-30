@@ -15,43 +15,43 @@ Bukkit only - this option is not available on bungeecord.
 
 Open config.yml and find this section  
 ```
-unlimited-nametag-prefix-suffix-mode:
-  enabled: false
-  modify-npc-names: false
-  use-marker-tag-for-1-8-x-clients: false
-  disable-on-boats: true
-  space-between-lines: 0.22
+  unlimited-nametag-prefix-suffix-mode:
+    enabled: false
+    modify-npc-names: false
+    use-marker-tag-for-1-8-x-clients: false
+    disable-on-boats: true
+    space-between-lines: 0.22
 ```
 To enable the feature, set
 ```
-unlimited-nametag-prefix-suffix-mode:
-  enabled: true
+  unlimited-nametag-prefix-suffix-mode:
+    enabled: true
 ```
 To make this work, you must have the original nametag function enabled as well. This can be done by setting  
 ```
-change-nametag-prefix-suffix: true
+scoreboard-teams: 
+  enabled: true
 ```
-in config.yml.
 
 # Configuration
 By default, only 1 line of text is displayed, which represents the original nametag (combination of tagprefix + customtagname + tagsuffix).  
 
 ## Adding more lines
 To add more lines, you can configure `belowname` and `abovename` properties for your groups. Example:  
+**groups.yml**
 ```
-Groups:
-  owner:
-    abovename: "The best one"
+owner:
+  abovename: "The best one"
 ```
   
-To affect all groups that do not define that property, use `_OTHER_` group keyword instead. Example:  
+To affect all groups that do not define that property, use `_DEFAULT_` group keyword instead. Example:  
+**groups.yml**  
 ```
-Groups:
-  _OTHER_:
-    belowname: "&cHealth: %health%"
+_DEFAULT_:
+  belowname: "&cHealth: %health%"
 ```
 ### Adding even more lines
-If you want more than 3 lines, check out [Unlimited line count in nametag](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-line-count-in-nametag-(premium-only)).  
+If you want more than 3 lines, check out [Unlimited line count in nametag](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-line-count-in-nametag).  
 
 ## Additional settings
 `  use-marker-tag-for-1-8-x-clients: false`  
