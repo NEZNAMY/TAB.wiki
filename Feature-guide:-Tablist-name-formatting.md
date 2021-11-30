@@ -84,7 +84,7 @@ All values fully support [TAB's internal placeholders](https://github.com/NEZNAM
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups and only keep this:  
 ```
 Groups:
-  _OTHER_:
+  _DEFAULT_:
     tabprefix: "%vault-prefix%"
     tabsuffix: "%vault-suffix%"
 ```
