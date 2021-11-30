@@ -1,5 +1,6 @@
 # Content
 * [Enabling](#enabling)
+* [Sorting types](#sorting-types)
 * [Sorting by primary group](#sorting-by-primary-group)
   * [Step 1 - Enabling sorting by groups](#step-1---enabling-sorting-by-groups)
   * [Step 2 - Configuring primary groups](#step-2---configuring-primary-groups)
@@ -9,104 +10,84 @@
   * [Step 2 - Filling sorting list with entries](#step-2---filling-sorting-list-with-entries)
   * [Step 3 - Giving sorting permission](#step-3---giving-sorting-permission)
 * [Additional sorting types with premium version](#additional-sorting-types-with-premium-version)
-  * [Sorting types](#sorting-types)
   * [Configuration](#configuration)
   * [Additional info](#additional-info)
 
 # Enabling  
-To enable sorting, you must set  
-`change-nametag-prefix-suffix: true`.  
+To enable sorting, you must set `enabled` to `true` under `scoreboard-teams`.  
 Why this is required is explained at [Behind the scenes: Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)  
-To **verify** you enabled sorting, run `/tab debug`. It will say `Sorting type:` followed by anything except `DISABLED`.  
-  
-# Sorting by primary group
-This is the default and recommended method. Players will be sorted by their primary group configured.  
-  
-## Step 1 - Enabling sorting by groups
-To make sure you're using this method, keep `sort-players-by-permissions: false` in config.yml. This is false by default, just saying in case you randomly enabled it not knowing what it does or went for sorting by permissions and then changed your mind.  
-**Verify** sorting type using `/tab debug`. It will say `Sorting system: Groups`.  
+To **verify** you enabled sorting, run `/tab debug`. It will say `Sorting type:` followed by anything except `DISABLED`.
 
-## Step 2 - Configuring primary groups
-Put your players into groups in your permission plugin. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).  
-**Verify** player group using `/tab debug <player>`. It should say `Primary permission group:` followed by group you configured.  
-  
-## Step 3 - Configure sorting list
-Final step is to configure [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list). Put all your groups into the list in the order you want them in tablist. To have multiple groups with the same priority separate them with a space in the same line.  
-Example:  
-```
-group-sorting-priority-list:
-  - owner
-  - admin
-  - mod builder
-  - default
-```
-In this example `owner` will be highest, `admin` below owner, then `mod` together with `builder` and `default` lowest. Group names are not case sensitive. There is no limit of groups to be used in the list.  
-**Verify** sorting value of a player using `/tab debug <player>`. It should say `Player's primary group is #X in sorting list`, where X is position in the list.  
-  
-# Sorting by permission nodes
-This is not recommended as many low quality servers give OP to every staff and don't know how to negate permissions, making this option not working correctly. If you think you can pull it off and sorting by primary group is not an option, you can try this.  
-This method is however handy when trying to sort specific players without assigning them into a group, just giving a permission.  
+You can then choose your sorting types by setting them in `sorting-types` under `scoreboard-teams`. Each sorting type takes arguments for how it should be applied to a user. For example, to configure the `GROUPS` sorting type with the groups `owner`, `admin`, `mod`, and `default`, you would write something like `GROUPS:owner,admin,mod,default`.
 
-## Step 1 - Enabling sorting by permissions
-Set `sort-players-by-permissions: true` in config.yml.  
-**Verify** using `/tab debug`. It should say `Sorting type: Permissions`.  
-
-## Step 2 - Filling sorting list with entries
-Now configure [group-sorting-priority-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#group-sorting-priority-list) by putting all possible permissions there. These can be group names, numbers, anything you want.  
-  
-Example 1:
-```
-group-sorting-priority-list:
-  - "owner"
-  - "admin"
-  - "default"
-```
-Example 2:
-```
-group-sorting-priority-list:
-  - "1"
-  - "2"
-  - "3"
-```
-  
-## Step 3 - Giving sorting permission
-Give players `tab.sort.<permission>` permission to players or groups. For actual permission see your sorting list above.  
-In the first example, use `tab.sort.owner`, `tab.sort.admin` and `tab.sort.default`.  
-In the second example, use `tab.sort.1`, `tab.sort.2` and `tab.sort.3`.  
-If your players have more than one permission, the one higher in sorting list will be used. This might be unwanted if you give OP to all your staff members. In that case, you need to negate permissions for higher groups.  
-**Verify** sorting value of a player using `/tab debug <player>`. It should say `Highest sorting permission: tab.sort.X (#Y in sorting list)`, where X is highest permission and Y is position in the list.  
-
-# Additional sorting types with premium version
-With premium version you are able to combine multiple sorting elements, allowing you to sort players by multiple criteria with specified priorities. Plugin offers following sorting elements:  
-  
 ## Sorting types
-`GROUPS` - equal to [Sorting by primary group](#sorting-by-primary-group)  
-  
-`GROUP_PERMISSIONS` - [Sorting by permission nodes](#sorting-by-permission-nodes)  
-  
-`PLACEHOLDER` - sorting by predefined placeholder values defined in `placeholder-order` config option. Higher position in list means being sorted higher.   
-  
-`PLACEHOLDER_A_TO_Z` - sorting alphabetically by sorting placeholder. Every character used in placeholder has it's ID, which is used. That means it properly supports non-alphanumeric characters as well.  
-  
-`PLACEHOLDER_Z_TO_A` - sorting alphabetically by sorting placeholder from Z to A. This only reverts letters, other character are unaffected.  
-  
-`PLACEHOLDER_LOW_TO_HIGH` - sorting by value of a numeric placeholder from lowest to highest. This requires a placeholder that returns a number.  
-  
-`PLACEHOLDER_HIGH_TO_LOW` - sorting by value of a numeric placeholder from highest to lowest. This requires a placeholder that returns a number.  
+* `GROUPS` - equal to [Sorting by primary group](#sorting-by-primary-group)
+* `GROUP_PERMISSIONS` - [Sorting by permission nodes](#sorting-by-permission-nodes)
+* `PLACEHOLDER` - sorting by predefined placeholder values defined in `placeholder-order` config option. Higher position in list means being sorted higher.
+* `PLACEHOLDER_A_TO_Z` - sorting alphabetically by sorting placeholder. Every character used in placeholder has it's ID, which is used. That means it properly supports non-alphanumeric characters as well.
+* `PLACEHOLDER_Z_TO_A` - sorting alphabetically by sorting placeholder from Z to A. This only reverts letters, other character are unaffected.
+* `PLACEHOLDER_LOW_TO_HIGH` - sorting by value of a numeric placeholder from lowest to highest. This requires a placeholder that returns a number.
+* `PLACEHOLDER_HIGH_TO_LOW` - sorting by value of a numeric placeholder from highest to lowest. This requires a placeholder that returns a number.
 
-## Configuration
-Defining sorting type can be done in **premiumconfig.yml** using  
+# Methods of sorting
+Below are all of the different methods that you can use to sort players in TAB.
+
+## Sorting by primary group
+This is the default and recommended method. Players will be sorted by their primary group, according to the configured sorting type.
+
+### Step 1 - Configure primary groups
+Put your players into groups in your permission plugin. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).  
+**Verify** player group using `/tab debug <player>`. It should say `Primary permission group:` followed by group you configured.
+
+### Step 2 - Configure sorting
+Place all of your groups in to a comma separated list **in order of priority**. For example, if you have the groups `owner`, `admin`, `mod`, and `default`, and want to have groups assigned in that order, you would end up with a configuration like `GROUPS:owner,admin,mod,default`.  
+This line should then be placed under `sorting-types`, which is under `scoreboard-teams`. This should look something like this:  
+```yaml
+scoreboard-teams:
+  sorting-types:
+    - "GROUPS:owner,admin,mod,default"
 ```
-sorting-type: <TYPE>
-sorting-placeholder: "%placeholder%"
+  
+## Sorting by permission nodes
+This is not recommended, as many low quality servers give OP to every staff member and don't know how to negate permissions, making this option not function as intended. If you think you can pull it off, and sorting by primary group is not an option, you can give this a try.  
+This method is, however, handy when trying to sort specific players **without** assigning them into a group.
+
+### Step 1 - Configure permissions
+Give your players permissions based on how you want them sorted. If you don't know how to do this, you can find out on your respective permission plugin's documentation.
+If you don't know what a permission plugin is, or even what permissions are, don't use this method.
+
+### Step 2 - Configure sorting
+Place all of your permssions in to a comma separated list **in order of priority**.  
+For example, if you have the permissions `my.permission.1`, `my.permission.2`, `my.permission.3`, and `my.permission.4`, and want to have players sorted in that order, you would end up with a configuration like `PERMISSIONS:my.permission.1,my.permission.2,my.permission.3,my.permission.4`.  
+This line should then be placed under `sorting-types`, which is under `scoreboard-teams`. This should look something like this:  
+```yaml
+scoreboard-teams:
+  sorting-types:
+    - "PERMISSIONS:my.permission.1,my.permission.2,my.permission.3,my.permission.4"
 ```
 
-Sorting type is the type from above. You can use more types at once with one sorting type being primary and another one secondary. This can be achieved by putting both types into sorting type and separating with `_THEN_`, for example `GROUPS_THEN_PLACEHOLDER_A_TO_Z`. In this example players will be sorted by groups, those with same group by placeholder.  
-  
-Sorting placeholder is placeholder to sort by if using a sorting type that uses placeholder. This value supports multiple placeholders, but it may not work correctly after (see below). If not using a sorting type that uses placeholder, this value is unused.  
-  
-Since sorting placeholder is a shared option for all sorting types, you are currently limited to only being able to use up to 2 sorting types (since you are unable to use 2 different sorting types with a different placeholder for each). This will be possible in a future version of TAB.
-  
+## Sorting by placeholder - pre-defined values
+This method sorts players using the output of a placeholder and comparing that to pre-defined values.
+
+To configure this sorting type, write the placeholder that you want to use, followed by a colon (`:`), followed by a comma separated list of outputs to check against.  
+For example, if you want to sort players using the output of the `%afk%` placeholder, depending on whether it is `yes` or `no`, you would do that using a configuration such as `PLACEHOLDER:%afk%:yes,no`, where players who the placeholder outputs `yes` for will be sorted above players who the placeholder outputs `no` for in this case. This should look something like this:  
+```yaml
+scoreboard-teams:
+  sorting-types:
+    - "PLACEHOLDER:%afk%:yes,no"
+```
+
+## Sorting by placeholder - A to Z
+This method sorts players alphabetically according to the output of a placeholder.
+
+To configure this sorting type, write the placeholder that you want to use. That's it.  
+For example, if you want to sort players using the output of the `%displayname%` placeholder, you would do that using a configuration such as `PLACEHOLDER_A_TO_Z:%displayname%`. This should look something like this:  
+```yaml
+scoreboard-teams:
+  sorting-types:
+    - "PLACEHOLDER_A_TO_Z:%displayname%"
+```
+
 ## Additional info
 By installing premium version this is immediately active and config option `sort-players-by-permissions` is no longer used. Therefore, if you enabled sorting by permissions, it will automatically disable (since default sorting type is `GROUPS`). To get it back, set sorting type to `GROUP_PERMISSIONS`.  
   
