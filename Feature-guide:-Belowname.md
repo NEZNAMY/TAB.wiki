@@ -14,14 +14,14 @@ The scoreboard objective with BELOW_NAME display slot that adds another line of 
 ![](https://images-ext-1.discordapp.net/external/YlGPCRDJVeZZI0TPWmVBKyHszxSkjatmclyqUThvTz8/https/image.prntscr.com/image/jcETUzVQQYqectQ2aI4iqQ.png)
   
 This line automatically appears on all player entities when enabled. **Therefore, it is not possible to only display it on some players or not display it on NPCs**.  
-However, if you want to only display it on real players, you can disable this feature, enable [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) and run `/tab group _OTHER_ belowname %health% Health` (or any other text you want). That way an armor stand will be used to display text instead, not being on NPCs.
+However, if you want to only display it on real players, you can disable this feature, enable [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) and run `/tab group _DEFAULT_ belowname %health% Health` (or any other text you want). That way an armor stand will be used to display text instead, not being on NPCs.
   
 The line is formatted as **white number + space + text**, where the text must be same on all players. Therefore, text doesn't support placeholders with player-specific output such as a faction. Only the number can be per-player.  
 
 # Enabling
 To enable this feature, open **config.yml** and set  
 ```
-classic-vanilla-belowname:
+belowname-objective:
   enabled: true
 ```
 To disable this feature, set it to `false`.  
@@ -35,7 +35,7 @@ Shared text that is displayed on all players, doesn't support placeholders with 
 
 
 # Additional Info
-The feature is affected by nametag visibility rule. This means that when nametag is set to invisible, belowname will be invisible as well. This is important to know, especially when enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which makes nametags invisible so it can display armor stands instead. To make it visible again, configure belowname property for your groups again (for example by running `/tab group _OTHER_ belowname &c%health% &fHealth`).  
+The feature is affected by nametag visibility rule. This means that when nametag is set to invisible, belowname will be invisible as well. This is important to know, especially when enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which makes nametags invisible so it can display armor stands instead. To make it visible again, configure belowname property for your groups again (for example by running `/tab group _DEFAULT_ belowname &c%health% &fHealth`).  
 
 # Tips & Tricks
 ## Tip 1 - Heart symbol
@@ -59,4 +59,4 @@ Follow [Tip 2](#tip-2---displaying-health-as-0-10), except set the placeholder t
 * It appears on all entites of player type. **This includes player NPCs.**  
 * Text length is limited to 32 characters on <1.13  
 
-All of these limits can be bypassed by enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and configuring belowname property for your groups (for example by running `/tab group _OTHER_ belowname &c%health% &fHealth`).  
+All of these limits can be bypassed by enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) and configuring belowname property for your groups (for example by running `/tab group _DEFAULT_ belowname &c%health% &fHealth`).  
