@@ -3,7 +3,6 @@
 * [Why does abovename/belowname not work?](#why-does-abovenamebelowname-not-work)
 * [Why is player sorting not working?](#why-is-player-sorting-not-working)
 * [How to add players to %staffonline% placeholder?](#how-to-add-players-to-staffonline-placeholder-)
-* [How do i make %online% not count vanished players?](#how-do-i-make-online-not-count-vanished-players-)
 * [How do i disable ping in tablist?](#how-do-i-disable-ping-in-tablist-)
 * [So, i enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why?](#so-i-enabled-unlimited-nametag-mode-understanding-its-experimental-but-it-doesnt-seem-to-work-why-)
 * [How to make player heads visible in tablist?](#how-to-make-player-heads-visible-in-tablist-)
@@ -13,7 +12,7 @@
 * [How to use space in prefix/suffix command?](#how-to-use-space-in-prefixsuffix-command)
 
 ## How can I make belowname not affect NPCs but keep it for players?
-Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname), enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and run `/tab group _OTHER_ belowname &c%health% Health`.
+Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname), enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and run `/tab group _DEFAULT_ belowname &c%health% Health`.
 
 ## Why do the abovename/belowname properties not work?
 These properties require [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode). By default, you won't see your nametag, you will only see other players' nametags. To see your own, use /tab ntpreview. See the [Unlimited nametag mode wiki page](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) for more information.
@@ -24,13 +23,11 @@ The most common causes for this include sorting being disabled, weights not bein
 ## How to add players to the %staffonline% placeholder?
 Give them the `tab.staff` permission.
 
-## How do i make %online% not count vanished players?
-Use %canseeonline% instead. This placeholder will display the amount of players the viewer can actually see in the tablist. That means vanished admins will still see the real player count because they can see themselves obviously, but (other) players won't.  
-Same with %staffonline% -> %canseestaffonline%.
-More information about these placeholders is available on the [Placeholders page](https://github.com/NEZNAMY/TAB/wiki/Placeholders).  
-
 ## How do i disable the ping in tablist?
-`yellow-number-in-tablist: ''`
+```
+yellow-number-in-tablist:
+enabled: false
+```
 
 ## So, I enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why?
 This thing shows nametags completely differently than vanilla. As a result, hacked clients that allow you to see your own nametag will not work for this. To see your nametag, you need another person to look at you. You can also use /tab ntpreview to temporarily display your nametag for yourself (the command is a toggle). 
