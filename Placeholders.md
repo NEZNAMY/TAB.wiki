@@ -22,7 +22,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 
 ## Bukkit + Bungee
 ```
-%online%         - total online player count
+%online%         - total online player count except vanished players which player can't see
 %maxplayers%     - player limit configured in server files
 %ping%           - player's ping (measured by server)
 %player%         - player's real name, result of .getName(), cannot be fooled by plugins that change player name
@@ -39,13 +39,6 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %player-version-id% - network ID of player's version
 %luckperms-prefix% - prefix from LuckPerms
 %luckperms-suffix% - suffix from LuckPerms
-%canseeonline%
-    amount of online players the player can see in tablist (typically everyone except vanished players)  
-    Note: This counts how many players the viewer sees in tablist. It should work with all vanish plugins  
-    that remove vanished players from tablist. If your vanish plugin doesn't hide vanished players from tablist,
-    then this placeholder won't work. In that case, check if they offer a placeholder for PlaceholderAPI 
-    that you can use instead.
-%canseestaffonline% - combination of %canseeonline% and %staffonline%
 ```
 
 ## Bukkit only
@@ -57,13 +50,9 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %tps%               - TPS of server from the last minute (measured by server)
 %vault-prefix%      - prefix of player detected by Vault
 %vault-suffix%      - suffix of player detected by Vault
-%xPos%              - X position of player
-%yPos%              - Y position of player
-%zPos%              - Z position of player
 %afk%               - afk status of player, detected by Essentials / AFKPlus / AntiAFKPlus / Purpur
 %displayname%       - display name set by permission plugin, typically prefix + name + suffix
-%deaths%            - death count of a player
-%essentialsnick%    - nickname of player set by essentials (if no nickname is set, uses player's name)
+%mspt%              - server's current MSPT (requires paper core)
 ```
 
 ## Bungee only
@@ -71,7 +60,6 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %server%                    - name of server where player is
 %serveronline%              - amount of online players on server where the player is
 %online_<servername>%       - online players on specified server
-%canseeonline_<servername>% - amount of non-vanished (using PremiumVanish) online players on a specified server
 ```
 
 # PlaceholderAPI
@@ -105,6 +93,7 @@ Other:
 %tab_ntpreview% - "Enabled" if previewing armor stands using /tab ntpreview, "Disabled" if not  
 %tab_replace_<placeholder>% - applies placeholder output replacements to a PAPI placeholder (for example %tab_replace_essentials_vanished%)
 %tab_placeholder_<placeholder>% - returns value of tab's internal placeholder (such as %tab_placeholder_rank% for %rank%)
+%tab_scoreboard_name% - player's currently displayed scoreboard
 ```
 
 # Refreshing
