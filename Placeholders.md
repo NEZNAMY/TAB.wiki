@@ -28,7 +28,6 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %player%         - player's real name, result of .getName(), cannot be fooled by plugins that change player name
 %time%           - current real time, output configurable in config.yml
 %date%           - current date, output configurable in config.yml
-%rank%           - permission group of player, output can be improved with rank-aliases in config
 %staffonline%    - amount of online players with tab.staff permission
 %nonstaffonline% - amount of online players without tab.staff permission ( online - staffonline )
 %memory-used%    - used RAM of server in MB
