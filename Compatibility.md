@@ -28,7 +28,7 @@ The following plugins can be installed to enhance TAB's features:
 - [RedisBungee](https://www.spigotmc.org/resources/redisbungee.87700/) - For synchronising data across multiple BungeeCord proxies. Only available on BungeeCord.
 
 # Supported server versions
-The plugin supports all versions from **1.5.x** to **1.17.1**. It **will** require an update for 1.18 support. Plugin will be updated as soon as possible.
+The plugin supports all versions from **1.5.x** to **1.18**.
 
 # Supported platforms
 ## Classic servers
@@ -52,7 +52,7 @@ The plugin supports all versions from **1.5.x** to **1.17.1**. It **will** requi
 * [Velocity](https://www.velocitypowered.com/) ✖
 
 # Supported Java versions
-TAB is compiled with Java 8 and should support all versions above it. It was tested and worked fine on Java 16 as well.
+TAB is compiled with **Java 8** and should support all versions above it. It was tested and worked fine on **Java 17** as well.
 
 # Reloading the plugin
 TAB supports all possible ways of reloading it. This includes:  
