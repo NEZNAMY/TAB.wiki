@@ -20,148 +20,166 @@
 
 # Maven repository
 
-```
+For Maven users, you can add the API dependency like this:
+
+```xml
 <repositories>
   <repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
+    <id>krypton</id>
+    <url>https://repo.kryptonmc.org/releases</url>
   </repository>
 </repositories>
 
 <dependencies>
   <!-- TAB -->
   <dependency>
-    <groupId>com.github.NEZNAMY</groupId>
-    <artifactId>TAB</artifactId>
-    <version>2.9.0</version>
+    <groupId>me.neznamy</groupId>
+    <artifactId>tab-api</artifactId>
+    <version>3.0.0</version>
   </dependency>
 </dependencies>
  ```
 
+Or, for those who prefer Gradle, here's a few examples:
+
+Groovy:
+```groovy
+repositories {
+    maven { url 'https://repo.kryptonmc.org/releases' }
+}
+
+dependencies {
+    compileOnly 'me.neznamy:tab-api:3.0.0'
+}
+```
+
+Kotlin:
+```kotlin
+repositories {
+    maven("https://repo.kryptonmc.org/releases")
+}
+
+dependencies {
+    compileOnly("me.neznamy", "tab-api", "3.0.0")
+}
+```
+
 # Getting started
-To start, import `me.neznamy.tab.api.TABAPI` class. Here you can access several static methods, most notably being  
-`TabPlayer getPlayer(UUID id)` - returns player based on uuid  
-`TabPlayer getPlayer(String name)` - returns players based on exact name  
-These return instance of player, which you can then further work with. They will return null if player was not found.  
-**Warning: You can't use these methods in PlayerJoinEvent immediately, because TAB loads players asynchronously to not drop down server TPS. You'll need to delay the task, 1 tick should be enough in most cases.**  
+First of all, you need to get an instance of the API. You can do this with `TabAPI.getInstance()`.  
+The `TabAPI` class that you want to import is located in the `me.neznamy.tab.api` package. If you do not see this imported, or it is imported but the package is not `me.neznamy.tab.api`, then you have the **wrong class**.
+
+Now you have the instance, you can get a `TabPlayer` with the methods `getPlayer(UUID)` and `getPlayer(String)`, to get players by UUID and name respectively.  
+It is recommended to get players by **UUID** if you are dealing with players that may be offline, as names are not unique past a single session (players can log out, change their username, and log back in again, and they'll have a different username).  
+If no player was found with the UUID or the name that you gave, these methods will return `null`. It is important that you catch this, to avoid running in to a `NullPointerException`. You should **NOT** assume that just because a player has logged in that TAB will already have a player for them, as players are processed asynchronously. This will be especially true for join events like `PlayerJoinEvent` (`JoinEvent` on Krypton), as TAB's join handler may not fire before yours if it is at a lower priority to yours.
+
+If you want to be 100% sure that the player you want is loaded when you want to process them, use `TabPlayerLoadEvent`. This will give you the `TabPlayer` that has been loaded, so that you can process that `TabPlayer`.
 
 # Scoreboard teams
-## Changing prefix/name/suffix
-To change these values, you have 2 methods you can use:  
-`void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
-`void setValuePermanently(EnumProperty type, String value)` - permanently (saves into config) changes property value of player  
-As EnumProperty you can use `TAGPREFIX` and `TAGSUFFIX`.  
-After [enabling unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#enabling) you will unlock additional properties:  `CUSTOMTAGNAME` (name itself), `ABOVENAME` (a line of text above nametag), `BELOWNAME` (a line of text below nametag).  
-You can also check for it and enable it using  
-`boolean isUnlimitedNameTagModeEnabled()` - returns true if it is, false if not  
-`void enableUnlimitedNameTagModePermanently()` - enables the feature if it's disabled (bukkit only)  
+
+## Changing prefix and suffix
+To change these, you first need access to a `TabPlayer` instance. See above for how to get one of those.  
+You can then use the `TeamManager` to do this.
+
+First, get an instance of the `TeamManager` with `TabAPI.getInstance().getTeamManager()`, then set the prefix of a player with `TeamManager#setPrefix(TabPlayer, String)`, or if you want to set the suffix, use `TeamManager#setSuffix(TabPlayer, String)`.
+
+For properties that require the unlimited nametag feature, you can get the team manager with `TabAPI.getInstance().getTeamManager()`, and check if it is an instance of the `UnlimitedNametagManager` with `TabAPI.getInstance().getTeamManager() instanceof UnlimitedNametagManager`.
+
+## Unlimited nametags
+Unlimited nametags is a feature that uses armour stands instead of scoreboard teams to allow much greater freedom and customisation for nametags.  
+This is an optional, opt-in feature, meaning not all servers will have it enabled. To check if the server has this enabled, check if the `TeamManager` is an `UnlimitedNametagManager`.
+
+To set a custom nametag name for a player, use `UnlimitedNametagManager#setName(TabPlayer, String)`.  
+To reset a player's nametag back to it's original value, use `UnlimitedNametagManager#resetName(TabPlayer)`.
+
+To set the above/below name lines, use `UnlimitedNametagManager#setLine(TabPlayer, String, String)`. The `line` parameter must either be `abovename` or `belowname`.  
+To reset a specific line, either above or below the player's nametag, use `UnlimtedNametagManager#resetLine(TabPlayer)`.
+
+You can retrieve the values through their respective `get methods. For example, to get a player's custom (the one set in the API) nametag name, use `UnlimitedNametagManager#getCustomName(TabPlayer)`, or to get the original value, use `UnlimitedNametagManager#getOriginalName(TabPlayer)`.
 
 ## Manipulating visibility
-You can use the following methods in TabPlayer class:  
-`void hideNametag()` - makes player's nametag invisible to everyone  
-`void showNametag()` - reverts the API call from above  
-`void hideNametag(UUID viewer)` - makes player's nametag invisible for that specific viewer  
-`void showNametag(UUID viewer)` - reverts the API call from above  
-`boolean hasHiddenNametag()` - returns true if nametag was hidden using API, false if not  
-Nametag is shown by default, unless it's hidden. Using `hideNametag()` will make it invisible for everyone and the only way to revert is by calling `showNametag()`. When hiding for specific player, this can be reverted by calling show with the viewer uuid. Calling `hideNametag()` and then `showNametag(UUID)` will not work that way.  
+To change whether a player's nametag is visible, you first need a `TabPlayer`. Then, you can do so using the `TeamManager`.
+
+To hide a player's nametag from everyone, you can use `TeamManager#hideNametag(TabPlayer)`, or to hide it from a specific player, you can use `TeamManager#hideNametag(TabPlayer, TabPlayer)`, where the first `TabPlayer` is the player who's nametag you want to hide, and the second `TabPlayer` is the player who you want to hide the first player's nametag from.
+
+To show a player's nametag to everyone, you can use `TeamManager#showNametag(TabPlayer)`, or to show it to a specific player, you can use `TeamManager#showNametag(TabPlayer, TabPlayer)`, where the first `TabPlayer` is the player who's nametag you want to show, and the second `TabPlayer` is the player who you want to show the first player's nametag to.
+
+To see if a player's nametag is hidden from everyone, you can use `TeamManager#hasHiddenNametag(TabPlayer)`, or to see if a player's nametag is hidden from a specific player, you can use `TeamManager#hasHiddenNametag(TabPlayer, TabPlayer)`, where the first `TabPlayer` is the player who's nametag you want to check is hidden, and the second `TabPlayer` is the player who you want to check if they can see the first player's nametag.
 
 ## Collision
-`TabPlayer#setCollisionRule(Boolean)` - forces collision rule of player (true = enabled, false = disabled). Setting it to null removes forced value and lets plugin's internal logic control collision again.  
-`TabPlayer#getCollisionRule()` - returns forced value or null if no value is forced.
+To access collision rules for players, you need to use the `TeamManager`. Get it using `TabAPI.getInstance().getTeamManager()`.
+
+To get the collision rule for a player, use `TeamManager#getCollisionRule(TabPlayer)`.  
+To set the collision rule for a player, use `TeamManager#setCollisionRule(TabPlayer, Boolean)`, where the `Boolean` is whether the collision rule is enabled or not.
 
 ## Altering team names
-`TabPlayer#forceTeamName(String)` - forces team name of player. TAB will no longer try to refresh player's team name. Calling this method unregisters player's current team and registers new one. Team name cannot be longer than 16 characters. Calling this method with `null` argument removes forced name, resumes refreshing and registers team with original name.  
-`TabPlayer#getForcedTeamName()` - returns forced team name if set. Returns `null` if no team name is forced.  
+To alter team names for players, you need to use the `TeamManager`.  Get it using `TabAPI.getInstance().getTeamManager()`.
+
+To get the forced team name, use `TeamManager#getForcedTeamName(TabPlayer)`.  
+To force the player to have a specific team name, use `TeamManager#forceTeamName(TabPlayer, String)`, where the `String` is the forced name of the team.
 
 ## Disabling team handling
-`TabPlayer#pauseTeamHandling()` - unregisters player's team and no longer handles it, as well as disables anti-override for teams. If team handling was paused already, nothing happens.  
-`TabPlayer#resumeTeamHandling()` - registers player's team andm resumes team handling if it was before paused, if not, nothing happens.  
-`TabPlayer#hasTeamHandlingPaused()` - returns true if team handling is paused, false if not.  
+To disable team handling, you need to use the `TeamManager`. Get it using `TabAPI.getInstance().getTeamManager()`.
 
-# Sidebar scoreboard
-Forcing a scoreboard to player will automatically disable automatic scoreboard assignment so it doesn't overwrite your scoreboard until you unregister it.  
+To pause team handling for a specific player, use `TeamManager#pauseTeamHandling(TabPlayer)`. This will unregister the player's team and disable anti-override for teams. If team handling was already paused for the player, this simply returns.  
+To resume team handling for a specific player, use `TeamManager#resumeTeamHandling(TabPlayer)`. This will register the player's team and enable anti-override for teams. If team handling was not already paused for the player, this simply returns.  
+To determine whether a player has their team handling paused, use `TeamManager#hasTeamHandlingPaused(TabPlayer)`.
 
-## Sending a scoreboard defined in premiumconfig.yml
-Get an instance of TabPlayer from TABAPI class and use `TabPlayer#showScoreboard(String name)` where `name` is name of the scoreboard defined in premiumconfig.yml  
+# Scoreboards
+For scoreboard management, you should use the `ScoreboardManager`. Get it using `TabAPI.getInstance().getScoreboardManager()`.
 
-## Sending a custom scoreboard
-First, create a scoreboard using `TABAPI.createScoreboard(String name, String title, List<String> lines)`.  
-`name` is name of scoreboard (can be anything you want), this will allow you to use that scoreboard in premiumconfig.yml despite it not being defined directly. If you don't want to do it, just put any name.  
-`title` and `lines` support placeholders that update automatically by the plugin, so you don't need to do anything to refresh it.  
-Then, send your scoreboard using `TabPlayer#showScoreboard(Scoreboard)`.  
+## Creating custom scoreboards
 
-## Removing custom scoreboard
-Use `TabPlayer#removeCustomScoreboard()`. This will remove current scoreboard sent using the API and reactivate automatic scoreboard sending based on configuration.  
+You can create and register new scoreboards using `ScoreboardManager#createScoreboard(String, String, List<String>)`, where the first `String` is the name, the second `String` is the title that will be displayed, and the `List<String>` is the list of lines that the scoreboard will display.
 
-# Creating placeholders
-Each placeholder constructor has 2 arguments, first being the identifier and second being refresh interval in milliseconds.  
+## Showing custom scoreboards
 
-## Server placeholders
-These placeholders return the same value for all players. They can be registered using  
-`void registerServerPlaceholder(ServerPlaceholder placeholder)`,  
-where you must define your own ServerPlaceholder class. Example:  
-```
-TABAPI.registerServerPlaceholder(new ServerPlaceholder("%MyPlaceholder%", 1000) {
+To show your new scoreboard to a player, you can use `ScoreboardManager#showScoreboard(TabPlayer, Scoreboard)`, where the `TabPlayer` is the player you want to show the scoreboard to, and the `Scoreboard` is the scoreboard you want to show. Doing this will also disable automatic scoreboard updating for the player, so that your scoreboard does not get overridden until you unregister it.  
+To reset the scoreboard that a player is using to the default scoreboard that they should be seeing as determined by the config, use `ScoreboardManager#resetScoreboard(TabPlayer)`.  
+To determine whether a player has a custom scoreboard set (one that was shown through the API), use `ScoreboardManager#hasCustomScoreboard(TabPlayer)`.
 
-	@Override
-	public String get() {
-		return "Welcome to our server";
-	}
-});
-```
+## Toggling scoreboard visibility
 
-## Player placeholders
-These placeholders (may) return different value for each player. They can be registered using  
-`void registerPlayerPlaceholder(PlayerPlaceholder placeholder)`,  
-where you must define your own PlayerPlaceholder class. Example:  
-```
-TABAPI.registerPlayerPlaceholder(new PlayerPlaceholder("%MyPlaceholder%", 1000) {
+To change whether a player can see scoreboards, use `ScoreboardManager#setScoreboardVisible(TabPlayer, boolean, boolean)`, and to determine whether a player can see scoreboards, use `ScoreboardManager#hasScoreboardVisible(TabPlayer)`.  
+To toggle whether a player can see scoreboards, use `ScoreboardManager#toggleScoreboard(TabPlayer, boolean)`. This will either make scoreboards visible if they are not already, or make them hidden if they are currently visible.
 
-	@Override
-	public String get(TabPlayer p) {
-		return "Welcome " + p.getName();
-	}
-});
-```
+## Announcing a scoreboard
 
-## Relational placeholders
-These placeholders return different output for each pair of players. They can be registered using  
-`void registerRelationalPlaceholder(RelationalPlaceholder placeholder)`,  
-where you must define your own RelationalPlaceholder class. Example:  
-```
-TABAPI.registerRelationalPlaceholder(new RelationalPlaceholder("%rel_world_color%", 10000) {
+To announce a scoreboard to all players on the server for a given amount of ticks, use `ScoreboardManager#announceScoreboard(String, int)`, which will lookup a scoreboard with the given `String` name, and if one is found, send it to all players for the given `int` ticks. 
 
-	@Override
-	public String get(TabPlayer viewer, TabPlayer target) {
-		if (viewer.getWorldName().equals(target.getWorldName())) {
-			//they are in same world
-			return "&7";
-		} else {
-			//they are not in the same world
-			return "&8";
-		}
-	}
-});
-```
+# Placeholders
+For working with placeholders, you will need the `PlaceholderManager`. Get it using `TabAPI.getInstance().getPlaceholderManager()`.
 
-# Other notable TabPlayer methods
-`String getName()` - returns player's name  
-`UUID getUniqueId()` - returns player's UUID  
-`ProtocolVersion getVersion()` - returns player's protocol version  
-`Object getPlayer()` - returns platform-specific player object, casting is required  
-`void sendCustomPacket(UniversalPacketPlayOut packet)` - sends the player a packet defined in `me.neznamy.tab.shared.packets`  
-`void sendPacket(Object packet)` - sends the player a platform-specific packet  
-`void sendMessage(String message, boolean translateColors)` - sends a message to the player  
-`String getGroup()` - returns primary permission group chosen based on [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
-`void setValueTemporarily(EnumProperty type, String value)` - temporarily (until plugin reload) changes property value of player  
-`void setValuePermanently(EnumProperty type, String value)` - permanently (saves into config) changes property value of player  
-`String getTemporaryValue(EnumProperty type)` - returns temporary value set using API or null if none is set  
-`boolean hasTemporaryValue(EnumProperty type)` - returns true if temporary value is assigned, false if not  
-`void removeTemporaryValue(EnumProperty type)` - removes temporary value if any is set  
-`String getOriginalValue(EnumProperty type)` - returns original value configured in config.yml, useful if you want to add something to it but keep original value  
+Placeholders have two attributes:
+* An identifier, which is used to uniquely identify the placeholder. This is also what's usually used for replacement. For example, in `%uptime%`, the identifier is `uptime`.
+* A refresh rate, which is how often the placeholder's refresh function will be called, to get a new value to display.
+
+## Types of placeholder
+
+### Server
+Server placeholders are global to the entire plugin. Their values are not dependent on anything.  
+Examples of server placeholders would be uptime and TPS placeholders.
+
+To register a new server placeholder, use `PlaceholderManager#registerServerPlaceholder(String, int, Supplier<Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder.
+
+### Player
+Player placeholders are calculated on a per-player basis. These depend on the player that we want to get the value for.  
+Examples of player placeholders would be nickname and prefix.
+
+To register a new player placeholder, use `PlaceholderManager#registerPlayerPlaceholder(String, int, Function<TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder.
+
+### Relational
+Relational placeholders are calculated using a pair of players, instead of a single one. These depend on the player pair that we want to get the value for.
+
+To register a new relational placeholder, use `PlaceholderManager#registerRelationalPlaceholder(String, int, BiFunction<TabPlayer, TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder.
 
 # Events
-Currently the plugin only has 1 event, which is different for every platform:  
-`BukkitTABLoadEvent`  
-`BungeeTABLoadEvent`  
-It is called once the plugin fully loads. This includes server startup, reload, plugman reload and /tab reload.  
+Currently, the plugin provides two events, though these are only available on the respective platforms.
+
+The events are:
+* `TabLoadEvent` - Called when the plugin has finished its initial load.
+* `TabPlayerLoadEvent` - Called when the plugin has finished loading a player.
+
+# Other information
+The `TabPlayer` interface contains many other methods that may provide you with useful information, or that are not designed for usage, and so have not been documented here.
+
+You should view it's source code and read the documentation for this information. 
