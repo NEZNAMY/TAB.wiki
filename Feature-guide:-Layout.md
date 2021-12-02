@@ -1,0 +1,70 @@
+# Content
+* About(#about)
+* Creating a layout(#creating-a-layout)
+  * Display condition(#display-condition)
+  * Fixed slots(#fixed-slots)
+  * Player groups(#player-groups)
+    * Display condition(#display-condition-1)
+    * Slots(#slots)
+* Managing multiple layouts with conditions(#managing-multiple-layouts-with-conditions)
+* Skins(#skins)
+  * Format(#format)
+* Additional settings(#additional-settings)
+
+# About
+This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported. This feature can be enabled and configured in **layout.yml** file.  
+
+# Creating a layout
+The feature can be configured in **layout.yml** file under `layouts` section. Each layout contains 3 settings: Fixed slots, player groups and display condition (optional).  
+
+## Display condition
+Condition that must be met for player to see the layout. If player does not meet any condition, next defined layout's condition is checked. If player does not meet any defined display condition, they will see default tablist. Display condition is optional and doesn't need to be set.
+
+## Fixed slots
+These are slots with fixed position that contain configurable text and skin.  
+They can be configured under `fixed-slots` option of each layout. The definition syntax is `SLOT|TEXT|SKIN`. If you don't want to define custom skin for that slot, use `SLOT|TEXT`.  
+`SLOT` - the position of the fixed slot. It can be from 1 to 80. By default, the direction is set to columns, so the first column is 1-20.  
+`TEXT` - the text. It supports placeholders.
+`SKIN` - layout's skin, see below for configuration.
+
+## Player groups
+These are groups of players which meet the specified condition.  
+
+### Display condition
+Condition players must meet to be displayed in the group. If a player doesn't meet condition for group, the next group's condition is checked (groups are checked in the order they are defined in config). If player doesn't meet any codnition, they are not displayed at all. Display condition is not required (can be used for default group).
+
+### Slots
+Slot intervals dedicated to the group. Interval `1-5` would mean all slots from 1 to 5. In case you want to define multiple intervals to exclude some slots, define another interval below the first one.  
+Example with all slots from 41 to 80 excluding slots 61, 62 and 63:  
+```
+        slots:
+          - '41-60'
+          - '64-80'
+```
+
+# Managing multiple layouts with conditions
+You can define multiple layouts and display them based on a condition. To do so, define `condition` for layouts. Conditions are checked in the order layouts are defined in config. If layout doesn't specify condition, it is displayed with no requirement. If player does not meet display condition for any layout, they will see the classic tablist.
+
+# Skins
+On slots where players are, their skin is displayed. For fixed slots, if their skin is defined, it is used, otherwise `default-skin` is used. It is also used if invalid skin is specified anywhere.
+
+## Format
+Currently, TAB supports 3 skin formats:  
+`mineskin:ID` - takes ID from mineskin.org (although they deprecated this and hid IDs, uuid will be added in the next update).  
+`player:name` - displays skin of player `name`
+`texture:<texture>` - uses literal skin texture
+
+# Additional settings
+`direction: COLUMNS`  
+defines direction of slots. Options are COLUMNS and ROWS.  
+![](https://media.discordapp.net/attachments/915900718559395890/915900728143388672/unknown.png)
+![](https://media.discordapp.net/attachments/915900718559395890/915900967701073980/unknown.png)
+
+```
+enable-remaining-players-text: true
+remaining-players-text: "... and %s more"
+```
+If enabled, the last slot of player group will show how many more players there are, instead of using the last slot for one more player.  
+
+`default-skin: "mineskin:1753261242"`  
+Default skin to display for fixed slots that do not define a skin, empty slots and fixed slots with invalid skin.
