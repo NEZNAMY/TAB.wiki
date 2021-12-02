@@ -68,6 +68,7 @@ TAB supports all possible ways of reloading it. This includes:
   * Nametag prefix/suffix being cut to 16 characters, even for 1.13+ clients  
   * Scoreboard lines limited to ~26 characters, even for 1.13+ clients  
   * Scoreboard lines limited to 14 characters, even for < 1.13 clients  
+  * Scoreboard lines might be out of order
   * RGB colors displaying as legacy colors for 1.16+ clients 
   
   The more versions between client and server version, the more of these you will experience.  
