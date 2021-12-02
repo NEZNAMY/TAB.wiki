@@ -13,6 +13,7 @@
 * [Bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist)
 * [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer)
+* [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout)
 * [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags)
 * [Per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)
 * [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
