@@ -1,15 +1,15 @@
 # Content
-* About(#about)
-* Creating a layout(#creating-a-layout)
-  * Display condition(#display-condition)
-  * Fixed slots(#fixed-slots)
-  * Player groups(#player-groups)
-    * Display condition(#display-condition-1)
-    * Slots(#slots)
-* Managing multiple layouts with conditions(#managing-multiple-layouts-with-conditions)
-* Skins(#skins)
-  * Format(#format)
-* Additional settings(#additional-settings)
+* [About](#about)
+* [Creating a layout](#creating-a-layout)
+  * [Display condition](#display-condition)
+  * [Fixed slots](#fixed-slots)
+  * [Player groups](#player-groups)
+    * [Display condition](#display-condition-1)
+    * [Slots](#slots)
+* [Managing multiple layouts with conditions](#managing-multiple-layouts-with-conditions)
+* [Skins](#skins)
+  * [Format](#format)
+* [Additional settings](#additional-settings)
 
 # About
 This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported. This feature can be enabled and configured in **layout.yml** file.  
