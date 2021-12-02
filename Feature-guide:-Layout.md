@@ -51,8 +51,8 @@ On slots where players are, their skin is displayed. For fixed slots, if their s
 ## Format
 Currently, TAB supports 3 skin formats:  
 `mineskin:ID` - takes ID from mineskin.org (although they deprecated this and hid IDs, uuid will be added in the next update).  
-`player:name` - displays skin of player `name`
-`texture:<texture>` - uses literal skin texture
+`player:name` - displays skin of player `name`  
+`texture:<texture>` - uses literal skin texture  
 
 # Additional settings
 `direction: COLUMNS`  
