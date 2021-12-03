@@ -21,10 +21,10 @@ This placeholder has to be at the end of the player's `tagprefix` as it has to b
 This example uses the placeholder of the [eGlow](https://www.spigotmc.org/resources/63295/) plugin  
 NOTE: newer version of eGlow use TAB's API to set this value so it's no longer required to set the placeholder for eGlow.
 
+**groups.yml**  
 ```
-Groups:
-  _OTHER_:
-    tagprefix: '%vault-prefix%%eglow_glowcolor%'
+_DEFAULT_:
+  tagprefix: '%vault-prefix%%eglow_glowcolor%'
 ```
 
 ## Examples of compatible plugins
