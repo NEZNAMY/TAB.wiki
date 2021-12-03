@@ -50,15 +50,14 @@ On slots where players are, their skin is displayed. For fixed slots, if their s
 
 ## Format
 Currently, TAB supports 3 skin formats:  
-`mineskin:ID` - takes ID from mineskin.org (although they deprecated this and hid IDs, uuid will be added in the next update).  
+`mineskin:ID` - takes ID from [MineSkin ](https://mineskin.org)(although they deprecated this and hid IDs, uuid will be added in the next update).  
 `player:name` - displays skin of player `name`  
-`texture:<texture>` - uses literal skin texture  
+`texture:<texture>` - uses literal skin texture. This lets you use heads from [Minecraft-Heads](https://minecraft-heads.com/custom-heads) by taking the texture in the `Minecraft-URL` field. ![](https://cdn.discordapp.com/attachments/817789229479624728/916373892237512715/unknown.png)   
 
 # Additional settings
 `direction: COLUMNS`  
 defines direction of slots. Options are COLUMNS and ROWS.  
 ![](https://media.discordapp.net/attachments/915900718559395890/915900728143388672/unknown.png)
-![](https://media.discordapp.net/attachments/915900718559395890/915900967701073980/unknown.png)
 
 ```
 enable-remaining-players-text: true
