@@ -16,7 +16,7 @@ Put the plugin into plugins folder of the proxy server and restart it.
 Advantages compared to installing on all backend servers instead:  
 * Can use the [Global player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) 
 * Can use RGB colors for 1.16 clients even if backend servers are < 1.16
-~~* Avoids a BungeeCord bug that kicks all players with message "Team already exists in this scoreboard"~~ will be resolved in 3.0.1 for good.  
+* ~~Avoids a BungeeCord bug that kicks all players with message "Team already exists in this scoreboard"~~ will be resolved in 3.0.1 for good.  
 * Ability to limit what servers see the header/footer (explained further at [Behind the scenes: Why you can still see visuals on a BungeeCord sub-server where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-visuals-on-a-bungeecord-subserver-where-TAB-isn't-installed))
   
 Disadvantages compared to installing on all backend servers instead:  
