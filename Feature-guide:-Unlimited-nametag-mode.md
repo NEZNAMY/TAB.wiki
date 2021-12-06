@@ -14,21 +14,30 @@ Minecraft's name tags have a lot of limitations, which are listed at [Limitation
 Bukkit only - this option is not available on bungeecord.  
 
 Open config.yml and find this section  
-```
-  unlimited-nametag-prefix-suffix-mode:
+```yml
+scoreboard-teams:
+  unlimited-nametag-mode:
     enabled: false
-    modify-npc-names: false
     use-marker-tag-for-1-8-x-clients: false
     disable-on-boats: true
     space-between-lines: 0.22
+    disable-in-worlds:
+      - disabledworld
+    dynamic-lines:
+      - abovename
+      - nametag #the original one, combination of tagprefix + customtagname + tagsuffix
+      - belowname
+      - another
+    static-lines:
+      myCustomLine: 0.66
 ```
 To enable the feature, set
-```
-  unlimited-nametag-prefix-suffix-mode:
+```yml
+  unlimited-nametag-mode:
     enabled: true
 ```
 To make this work, you must have the original nametag function enabled as well. This can be done by setting  
-```
+```yml
 scoreboard-teams: 
   enabled: true
 ```
@@ -36,18 +45,30 @@ scoreboard-teams:
 # Configuration
 By default, only 1 line of text is displayed, which represents the original nametag (combination of tagprefix + customtagname + tagsuffix).  
 
-## Adding more lines
-To add more lines, you can configure `belowname` and `abovename` properties for your groups. Example:  
+## Defining new lines
+### Dynamic lines
+Lines with dynamic height based on presence of other lines. Starting at 0, adding 0.22 blocks for every visible non-empty line to build lines. To add more, simply add your own lines with any name you want into the list in position where you want it to be compared to other lines.  
+**Note:** `nametag` keyword represents the original line - combination of tagprefix + customtagname + tagsuffix
+
+### Static lines
+Lines with fixed height. Higher number = higher position. 0 is equal to height of the first dynamic line, 1 would be 1 block higher. Accepts decimal values. To add more, simply define more with their fixed height.
+
+# Using new lines
+You can use these lines in config like the tagprefix, tagsuffix and other properties, for example:
 **groups.yml**
 ```
-owner:
-  abovename: "The best one"
+test:
+  belowname: "belowname line"
+  another: "line of text under belowname"
+  myCustomLine: "my line with fixed height"
 ```
   
 To affect all groups that do not define that property, use `_DEFAULT_` group keyword instead. Example:  
 **groups.yml**  
 ```
 _DEFAULT_:
+  another: "LVL: %player_level%"
+  abovename: "%group%"
   belowname: "&cHealth: %health%"
 ```
 ### Adding even more lines
