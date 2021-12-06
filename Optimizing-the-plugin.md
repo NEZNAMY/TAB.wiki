@@ -17,7 +17,7 @@ Some placeholders take a long time to process and result in high cpu usage. Howe
 This only works for PlaceholderAPI placeholders, internal ones have an interval hardcoded already with values I found the most optimal.  
 
 To begin, find this part in your config  
-```
+```yml
 placeholderapi-refresh-intervals:
   default-refresh-interval: 100
   server:
@@ -59,12 +59,9 @@ If you have TAB installed on a bukkit server which is NOT under a bungeecord net
 ## #5 - Disable anti-override
 By default, TAB prevents other plugins from overriding it. This is because many server owners are not competent enough to configure their plugins correctly, such as disabling CMI collision handling which breaks nametags or CMI header/footer. This obviously causes higher CPU usage. TAB logs all override attemps into [anti-override.log](https://github.com/NEZNAMY/TAB/wiki/Action-logging#anti-overridelog) file. If you didn't get the file, it looks like you configured your plugins correctly. In that case, you can disable anti-override in TAB.  
 
-To disable this function, find this section in your config:
+To disable this function, go to each feature in your config to find
+```yml
+feature-name:
+  anti-override: true
 ```
-anti-override:
-  scoreboard-teams: true
-  scoreboard-objectives: true
-  tablist-names: true
-  usernames: true
-```
-and disable parts you don't need.
+and set it to false to disable it.
