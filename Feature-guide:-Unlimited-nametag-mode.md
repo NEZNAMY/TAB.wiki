@@ -71,8 +71,6 @@ _DEFAULT_:
   abovename: "%group%"
   belowname: "&cHealth: %health%"
 ```
-### Adding even more lines
-If you want more than 3 lines, check out [Unlimited line count in nametag](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-line-count-in-nametag).  
 
 ## Additional settings
 `  use-marker-tag-for-1-8-x-clients: false`  
