@@ -1,3 +1,5 @@
+# THIS WIKI PAGE HAS NOT BEEN UPDATED FOR TAB 3.0 YET
+
 The main configuration file to modify the main features of the plugin.
 
 # Content  
