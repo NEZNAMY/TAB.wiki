@@ -45,6 +45,14 @@ scoreboard-teams:
 # Configuration
 By default, only 1 line of text is displayed, which represents the original nametag (combination of tagprefix + customtagname + tagsuffix).  
 
+To affect all groups that do not define that property, use `_DEFAULT_` group keyword instead. Example:  
+**groups.yml**  
+```yml
+_DEFAULT_:
+  abovename: "%group%"
+  belowname: "&cHealth: %health%"
+```
+
 ## Defining new lines
 ### Dynamic lines
 Lines with dynamic height based on presence of other lines. Starting at 0, adding 0.22 blocks for every visible non-empty line to build lines. To add more, simply add your own lines with any name you want into the list in position where you want it to be compared to other lines.  
@@ -53,23 +61,14 @@ Lines with dynamic height based on presence of other lines. Starting at 0, addin
 ### Static lines
 Lines with fixed height. Higher number = higher position. 0 is equal to height of the first dynamic line, 1 would be 1 block higher. Accepts decimal values. To add more, simply define more with their fixed height.
 
-# Using new lines
+## Using new lines
 You can use these lines in config like the tagprefix, tagsuffix and other properties, for example:
 **groups.yml**
-```
+```yml
 test:
   belowname: "belowname line"
   another: "line of text under belowname"
   myCustomLine: "my line with fixed height"
-```
-  
-To affect all groups that do not define that property, use `_DEFAULT_` group keyword instead. Example:  
-**groups.yml**  
-```
-_DEFAULT_:
-  another: "LVL: %player_level%"
-  abovename: "%group%"
-  belowname: "&cHealth: %health%"
 ```
 
 ## Additional settings
