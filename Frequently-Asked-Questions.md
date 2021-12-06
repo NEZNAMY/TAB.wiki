@@ -6,7 +6,7 @@
 * [How do i disable ping in tablist?](#how-do-i-disable-the-ping-in-tablist)
 * [So, i enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why?](#so-i-enabled-unlimited-nametag-mode-understanding-its-experimental-but-it-doesnt-seem-to-work-why)
 * [How to make player heads visible in tablist?](#how-to-make-player-heads-visible-in-tablist)
-* [Where can i find current default config files?](https://github.com/NEZNAMY/TAB/tree/master/src/main/resources)
+* [Where can i find current default config files?](https://github.com/NEZNAMY/TAB/tree/master/shared/src/main/resources)
 * [How can I add more columns?](#how-can-i-add-more-columns-in-tablist)
 * [Can i show some text in the variable next to the connection bar in tablist? / Can i change the number's color?](#can-i-show-some-text-in-the-variable-next-to-the-connection-bar-in-tablist--can-i-change-the-numbers-color)
 * [How to use space in prefix/suffix command?](#how-to-use-spaces-in-prefixsuffix-command)
