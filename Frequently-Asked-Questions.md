@@ -1,15 +1,15 @@
 # Content
 * [How can i make belowname not affect NPCs but keep it for players?](#how-can-i-make-belowname-not-affect-npcs-but-keep-it-for-players)
-* [Why does abovename/belowname not work?](#why-does-abovenamebelowname-not-work)
+* [Why does abovename/belowname not work?](#why-do-the-abovenamebelowname-properties-not-work)
 * [Why is player sorting not working?](#why-is-player-sorting-not-working)
-* [How to add players to %staffonline% placeholder?](#how-to-add-players-to-staffonline-placeholder-)
-* [How do i disable ping in tablist?](#how-do-i-disable-ping-in-tablist-)
-* [So, i enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why?](#so-i-enabled-unlimited-nametag-mode-understanding-its-experimental-but-it-doesnt-seem-to-work-why-)
-* [How to make player heads visible in tablist?](#how-to-make-player-heads-visible-in-tablist-)
+* [How to add players to %staffonline% placeholder?](#how-to-add-players-to-the-staffonline-placeholder)
+* [How do i disable ping in tablist?](#how-do-i-disable-the-ping-in-tablist)
+* [So, i enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why?](#so-i-enabled-unlimited-nametag-mode-understanding-its-experimental-but-it-doesnt-seem-to-work-why)
+* [How to make player heads visible in tablist?](#how-to-make-player-heads-visible-in-tablist)
 * [Where can i find current default config files?](https://github.com/NEZNAMY/TAB/tree/master/src/main/resources)
-* [How can I add more columns?](#how-can-i-add-more-columns-in-tablist-)
-* [Can i show some text in the variable next to the connection bar in tablist? / Can i change the number's color?](#can-i-show-some-text-in-the-variable-next-to-the-connection-bar-in-tablist---can-i-change-the-numbers-color-)
-* [How to use space in prefix/suffix command?](#how-to-use-space-in-prefixsuffix-command)
+* [How can I add more columns?](#how-can-i-add-more-columns-in-tablist)
+* [Can i show some text in the variable next to the connection bar in tablist? / Can i change the number's color?](#can-i-show-some-text-in-the-variable-next-to-the-connection-bar-in-tablist--can-i-change-the-numbers-color)
+* [How to use space in prefix/suffix command?](#how-to-use-spaces-in-prefixsuffix-command)
 
 ## How can I make belowname not affect NPCs but keep it for players?
 Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname), enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and run `/tab group _DEFAULT_ belowname &c%health% Health`.
@@ -24,9 +24,9 @@ The most common causes for this include sorting being disabled, weights not bein
 Give them the `tab.staff` permission.
 
 ## How do i disable the ping in tablist?
-```
+```yml
 yellow-number-in-tablist:
-enabled: false
+  enabled: false
 ```
 
 ## So, I enabled unlimited nametag mode understanding it's experimental, but it doesn't seem to work. Why?
