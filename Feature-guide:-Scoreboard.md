@@ -7,7 +7,6 @@
   * [display-condition](#display-condition)  
 * [Announce command](#announce-command)  
 * [API](#api)
-* [Chaining scoreboards](#chaining-scoreboards)
 * [Additional settings](#additional-settings)  
   * [Toggling the scoreboard](#toggling-the-scoreboard)  
   * [Numbers](#numbers)  
