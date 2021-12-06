@@ -22,7 +22,7 @@ You can then choose your sorting types by setting them in `sorting-types` under 
 
 ## Sorting types
 * `GROUPS` - equal to [Sorting by primary group](#sorting-by-primary-group)
-* `GROUP_PERMISSIONS` - [Sorting by permission nodes](#sorting-by-permission-nodes)
+* `PERMISSIONS` - [Sorting by permission nodes](#sorting-by-permission-nodes)
 * `PLACEHOLDER` - sorting by predefined placeholder values defined in `placeholder-order` config option. Higher position in list means being sorted higher.
 * `PLACEHOLDER_A_TO_Z` - sorting alphabetically by sorting placeholder. Every character used in placeholder has it's ID, which is used. That means it properly supports non-alphanumeric characters as well.
 * `PLACEHOLDER_Z_TO_A` - sorting alphabetically by sorting placeholder from Z to A. This only reverts letters, other character are unaffected.
@@ -89,8 +89,8 @@ scoreboard-teams:
 ```
 
 ## Additional info
-By installing premium version this is immediately active and config option `sort-players-by-permissions` is no longer used. Therefore, if you enabled sorting by permissions, it will automatically disable (since default sorting type is `GROUPS`). To get it back, set sorting type to `GROUP_PERMISSIONS`.  
+By installing premium version this is immediately active and config option `sort-players-by-permissions` is no longer used. Therefore, if you enabled sorting by permissions, it will automatically disable (since default sorting type is `GROUPS`). To get it back, set sorting type to `PERMISSIONS`.  
   
-All sorting elements and player names must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for `GROUPS`, `GROUP_PERMISSIONS` and `PLACEHOLDER` - values are internally replaced with numbers 1-9 (01-99 if 10+ results are defined etc) to avoid this limit as much as possible, however the rest is completely up to user. When trying to sort by a custom placeholder that returns multiple independent values or just using multiple sorting types, this might result in second placeholder being entirely cut off. To avoid this, cut the placeholders yourself, for example only taking first 4 charactes from each one. If possible, use sorting by `PLACEHOLDER` with predefined values which will avoid this issue.  
+All sorting elements and player names must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for `GROUPS`, `PERMISSIONS` and `PLACEHOLDER` - values are internally replaced with numbers 1-9 (01-99 if 10+ results are defined etc) to avoid this limit as much as possible, however the rest is completely up to user. When trying to sort by a custom placeholder that returns multiple independent values or just using multiple sorting types, this might result in second placeholder being entirely cut off. To avoid this, cut the placeholders yourself, for example only taking first 4 characters from each one. If possible, use sorting by `PLACEHOLDER` with predefined values which will avoid this issue.  
   
 Defining per-world sorting type is not supported, however this can be achieved with [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders-(premium-only)). Simply check for %world% and return one placeholder if it matches, another one if not.
