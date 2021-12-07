@@ -1,6 +1,9 @@
 # Content
 * [Adding the dependency](#adding-the-dependency)
 * [Getting started](#getting-started)
+* [The tab list](#the-tab-list)
+  * [Formatting](#formatting)
+  * [Header and footer](#header-and-footer)
 * [Scoreboard teams](#scoreboard-teams)
   * [Changing prefix and suffix](#changing-prefix-and-suffix)
   * [Unlimited nametags](#unlimited-nametags)
