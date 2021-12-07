@@ -18,7 +18,7 @@
 * [Other notable TabPlayer methods](#other-notable-tabplayer-methods)  
 * [Events](#Events)  
 
-# Maven repository
+# Adding the dependency
 
 For Maven users, you can add the API dependency like this:
 
@@ -40,7 +40,7 @@ For Maven users, you can add the API dependency like this:
 </dependencies>
  ```
 
-Or, for those who prefer Gradle, here's a few examples:
+Or, for Gradle users, here's a few examples:
 
 Groovy:
 ```groovy
