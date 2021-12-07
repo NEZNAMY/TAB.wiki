@@ -29,6 +29,9 @@ You can then choose your sorting types by setting them in `sorting-types` under 
 * `PLACEHOLDER_LOW_TO_HIGH` - sorting by value of a numeric placeholder from lowest to highest. This requires a placeholder that returns a number.
 * `PLACEHOLDER_HIGH_TO_LOW` - sorting by value of a numeric placeholder from highest to lowest. This requires a placeholder that returns a number.
 
+## Case sensitive sorting
+If this option is set to true, the case of the sorting options entered in to each sorting type is important. For example, when sorting is case sensitive, `Joe` will be considered different from `joe`, and depending on the sorting type, may appear in a different place.
+
 # Methods of sorting
 Below are all of the different methods that you can use to sort players in TAB.
 
@@ -88,9 +91,43 @@ scoreboard-teams:
     - "PLACEHOLDER_A_TO_Z:%displayname%"
 ```
 
-## Additional info
-By installing premium version this is immediately active and config option `sort-players-by-permissions` is no longer used. Therefore, if you enabled sorting by permissions, it will automatically disable (since default sorting type is `GROUPS`). To get it back, set sorting type to `PERMISSIONS`.  
-  
-All sorting elements and player names must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for `GROUPS`, `PERMISSIONS` and `PLACEHOLDER` - values are internally replaced with numbers 1-9 (01-99 if 10+ results are defined etc) to avoid this limit as much as possible, however the rest is completely up to user. When trying to sort by a custom placeholder that returns multiple independent values or just using multiple sorting types, this might result in second placeholder being entirely cut off. To avoid this, cut the placeholders yourself, for example only taking first 4 characters from each one. If possible, use sorting by `PLACEHOLDER` with predefined values which will avoid this issue.  
-  
-Defining per-world sorting type is not supported, however this can be achieved with [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). Simply check for %world% and return one placeholder if it matches, another one if not.
+## Sorting by placeholder - Z to A
+This method sorts players reverse alphabetically according to the output of a placeholder.  
+This is identical to the above A to Z sorting, except that the alphabet is backwards, so Z comes first, and A comes last.
+
+To configure this sorting type, write the placeholder that you want to use. That's it.  
+For example, if you want to sort players using the output of the `%displayname%` placeholder, you would do that using a configuration such as `PLACEHOLDER_Z_TO_A:%displayname%`. This should look something like this:  
+```yaml
+scoreboard-teams:
+  sorting-types:
+    - "PLACEHOLDER_Z_TO_A:%displayname%"
+```
+
+## Sorting by placeholder - high to low
+This method sorts players numerically according to their natural sorting order (i.e. 10 comes before 1), depending on the output of a **numeric** placeholder.  
+**Only placeholders that output number values will work with this sorting type!**
+
+To configure this sorting type, write the placeholder that you want to use. That's it.  
+For example, if you want to sort players using the output of the `%health%` placeholder, you would do that using a configuration such as `PLACEHOLDER_HIGH_TO_LOW:%health%`. This should look something like this:  
+```yaml
+scoreboard-teams:
+  sorting-types:
+    - "PLACEHOLDER_HIGH_TO_LOW:%health%"
+```
+
+## Sorting by placeholder - low to high
+This method sorts players numerically according to the reverse of their natural sorting order (i.e. 1 comes before 10), depending on the output of a **numeric** placeholder.  
+**Only placeholders that output number values will work with this sorting type!**
+
+To configure this sorting type, write the placeholder that you want to use. That's it.  
+For example, if you want to sort players using the output of the `%health%` placeholder, you would do that using a configuration such as `PLACEHOLDER_LOW_TO_HIGH:%health%`. This should look something like this:  
+```yaml
+scoreboard-teams:
+  sorting-types:
+    - "PLACEHOLDER_LOW_TO_HIGH:%health%"
+```
+
+# Additional info
+All sorting elements and player names must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for all sorting types - values are internally replaced with numbers 1-9 (01-99 if 10+ results are defined etc) to avoid this limit as much as possible, however the rest is completely up to user. When trying to sort by a custom placeholder that returns multiple independent values or just using multiple sorting types, this might result in a second placeholder being entirely cut off. To avoid this, cut the placeholders yourself. For example, by only taking the first 4 characters from each one. If possible, use the `PLACEHOLDER` sorting type, which sorts by pre-defined values, to avoid this issue.  
+
+Defining a per-world sorting type is not supported. However, this can be achieved with [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). Simply check for %world% and return one placeholder if it matches, another one if not.
