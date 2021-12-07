@@ -74,6 +74,41 @@ If no player was found with the UUID or the name that you gave, these methods wi
 
 If you want to be 100% sure that the player you want is loaded when you want to process them, use `TabPlayerLoadEvent`. This will give you the `TabPlayer` that has been loaded, so that you can process that `TabPlayer`.
 
+# The tab list
+
+## Formatting
+To view or update the formatting for a player, you first need access to a `TabPlayer` instance. See above for how to get one of those.  
+You can then use the `TablistFormatManager` to do this. Get its instance using `TabAPI.getInstance().getTablistFormatManager()`.
+
+To get the values for the respective formatting, use the following:
+* For prefixes, use `TablistFormatManager#getCustomPrefix(TabPlayer)` to get the current custom prefix, or `TablistFormatManager#getOriginalPrefix(TabPlayer)` to get the original prefix.
+* For names, use `TablistFormatManager#getCustomName(TabPlayer)` to get the current custom name, or `TablistFormatManager#getOriginalName(TabPlayer)` to get the original name.
+* For suffixes, use `TablistFormatManager#getCustomSuffix(TabPlayer)` to get the current custom suffix, or `TablistFormatManager#getOriginalSuffix(TabPlayer)` to get the original suffix.
+  
+To set the values for the respective formatting, use the following:
+* For prefixes, use `TablistFormatManager#setPrefix(TabPlayer, String)`.
+* For names, use `TablistFormatManager#setName(TabPlayer, String)`.
+* For suffixes, use `TablistFormatManager#setSuffix(TabPlayer, String)`.
+
+To reset the values for the respective formatting back to their original values, use the following:
+* For prefixes, use `TablistFormatManager#resetPrefix(TabPlayer)`.
+* For names, use `TablistFormatManager#resetName(TabPlayer)`.
+* For suffixes, use `TablistFormatManager#resetSuffix(TabPlayer)`.
+
+## Header and footer
+To view or update the formatting for a player, you first need access to a `TabPlayer` instance. See above for how to get one of those.  
+You can then use the `HeaderFooterManager` to do this. Get its instance using `TabAPI.getInstance().getHeaderFooterManager()`.
+
+To set the header and/or footer for a player, use the following:
+* For just the header, use `HeaderFooterManager#setHeader(TabPlayer, String)`.
+* For just the footer, use `HeaderFooterManager#setFooter(TabPlayer, String)`.
+* For both the header and the footer, use `HeaderFooterManager#setHeaderAndFooter(TabPlayer, String, String)`.
+
+To reset the header and/or footer for a player back to their original values, use the following:
+* For just the header, use `HeaderFooterManager#resetHeader(TabPlayer, String)`.
+* For just the footer, use `HeaderFooterManager#resetFooter(TabPlayer, String)`.
+* For both the header and the footer, use `HeaderFooterManager#resetHeaderAndFooter(TabPlayer, String, String)`.
+
 # Scoreboard teams
 
 ## Changing prefix and suffix
@@ -182,4 +217,4 @@ The events are:
 # Other information
 The `TabPlayer` interface contains many other methods that may provide you with useful information, or that are not designed for usage, and so have not been documented here.
 
-You should view it's source code and read the documentation for this information. 
+You should view it's source code and read the documentation for this information.
