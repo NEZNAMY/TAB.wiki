@@ -20,6 +20,9 @@ To **verify** you enabled sorting, run `/tab debug`. It will say `Sorting type:`
 
 You can then choose your sorting types by setting them in `sorting-types` under `scoreboard-teams`. Each sorting type takes arguments for how it should be applied to a user. For example, to configure the `GROUPS` sorting type with the groups `owner`, `admin`, `mod`, and `default`, you would write something like `GROUPS:owner,admin,mod,default`.
 
+In addition, if you require that your sorting be done case sensitive, you can enable `case-sensitive-sorting`.  
+If this option is set to true, the case of the sorting options entered in to each sorting type is important. For example, when sorting is case sensitive, `Joe` will be considered different from `joe`, and depending on the sorting type, may appear in a different place.
+
 ## Sorting types
 * `GROUPS` - equal to [Sorting by primary group](#sorting-by-primary-group)
 * `PERMISSIONS` - [Sorting by permission nodes](#sorting-by-permission-nodes)
@@ -28,9 +31,6 @@ You can then choose your sorting types by setting them in `sorting-types` under 
 * `PLACEHOLDER_Z_TO_A` - sorting alphabetically by sorting placeholder from Z to A. This only reverts letters, other character are unaffected.
 * `PLACEHOLDER_LOW_TO_HIGH` - sorting by value of a numeric placeholder from lowest to highest. This requires a placeholder that returns a number.
 * `PLACEHOLDER_HIGH_TO_LOW` - sorting by value of a numeric placeholder from highest to lowest. This requires a placeholder that returns a number.
-
-## Case sensitive sorting
-If this option is set to true, the case of the sorting options entered in to each sorting type is important. For example, when sorting is case sensitive, `Joe` will be considered different from `joe`, and depending on the sorting type, may appear in a different place.
 
 # Methods of sorting
 Below are all of the different methods that you can use to sort players in TAB.
