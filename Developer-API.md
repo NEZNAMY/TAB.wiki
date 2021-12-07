@@ -1,22 +1,22 @@
 # Content
-* [Maven repository](#maven-repository)  
-* [Getting started](#getting-started)  
-* [Scoreboard teams](#scoreboard-teams)  
-  * [Changing prefix/name/suffix](#changing-prefixnamesuffix)  
-  * [Manipulating visibility](#manipulating-visibility)  
+* [Adding the dependency](#adding-the-dependency)
+* [Getting started](#getting-started)
+* [Scoreboard teams](#scoreboard-teams)
+  * [Changing prefix and suffix](#changing-prefix-and-suffix)
+  * [Unlimited nametags](#unlimited-nametags)
+  * [Manipulating visibility](#manipulating-visibility)
   * [Collision](#collision)
   * [Altering team names](#altering-team-names)
   * [Disabling team handling](#disabling-team-handling)
-* [Sidebar scoreboard](#sidebar-scoreboard)  
-  * [Sending a scoreboard defined in premiumconfig.yml](#sending-a-scoreboard-defined-in-premiumconfigyml)  
-  * [Sending a custom scoreboard](#sending-a-custom-scoreboard)  
-  * [Removing custom scoreboard](#removing-custom-scoreboard)  
-* [Creating placeholders](#creating-placeholders)
-  * [Server placeholders](#server-placeholders)
-  * [Player placeholders](#player-placeholders)
-  * [Relational placeholders](#relational-placeholders)
-* [Other notable TabPlayer methods](#other-notable-tabplayer-methods)  
-* [Events](#Events)  
+* [Scoreboards](#scoreboards)
+  * [Creating custom scoreboards](#creating-custom-scoreboards)
+  * [Showing custom scoreboards](#showing-custom-scoreboards)
+  * [Toggling scoreboard visibility](#toggling-scoreboard-visibility)
+  * [Announcing a scoreboard](#announcing-a-scoreboard)
+* [Placeholders](#placeholders)
+  * [Types of placeholders](#types-of-placeholders)
+* [Events](#Events)
+* [Other information](#other-information)
 
 # Adding the dependency
 
@@ -153,7 +153,7 @@ Placeholders have two attributes:
 * An identifier, which is used to uniquely identify the placeholder. This is also what's usually used for replacement. For example, in `%uptime%`, the identifier is `uptime`.
 * A refresh rate, which is how often the placeholder's refresh function will be called, to get a new value to display.
 
-## Types of placeholder
+## Types of placeholders
 
 ### Server
 Server placeholders are global to the entire plugin. Their values are not dependent on anything.  
