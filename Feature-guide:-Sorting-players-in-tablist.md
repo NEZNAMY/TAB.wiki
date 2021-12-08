@@ -15,7 +15,7 @@
 
 # Enabling  
 To enable sorting, you must set `enabled` to `true` under `scoreboard-teams`.  
-Why this is required is explained at [Behind the scenes: Why nametags affect sorting and glow color](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:-Why-nametags-affect-sorting-and-glow-color)  
+Why this is required is explained in the Nametags feature's [Introduction](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#introduction)  
 To **verify** you enabled sorting, run `/tab debug`. It will say `Sorting type:` followed by anything except `DISABLED`.
 
 You can then choose your sorting types by setting them in `sorting-types` under `scoreboard-teams`. Each sorting type takes arguments for how it should be applied to a user. For example, to configure the `GROUPS` sorting type with the groups `owner`, `admin`, `mod`, and `default`, you would write something like `GROUPS:owner,admin,mod,default`.
