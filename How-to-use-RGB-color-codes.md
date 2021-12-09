@@ -15,7 +15,6 @@ Supported RGB formats:
 `&#RRGGBB`  
 `{#RRGGBB}`  
 `#<RRGGBB>`  
-`<#RRGGBB>`  
 `&x&R&R&G&G&B&B`  
 
 Gradients:  
