@@ -188,7 +188,7 @@ To announce a scoreboard to all players on the server for a given amount of tick
 For working with placeholders, you will need the `PlaceholderManager`. Get it using `TabAPI.getInstance().getPlaceholderManager()`.
 
 Placeholders have two attributes:
-* An identifier, which is used to uniquely identify the placeholder. This is also what's usually used for replacement. For example, in `%uptime%`, the identifier is `uptime`.
+* An identifier, which is used to uniquely identify the placeholder. This is also what's usually used for replacement. For example, in `%uptime%`, the identifier is `%uptime%`.
 * A refresh rate, which is how often the placeholder's refresh function will be called, to get a new value to display.
 
 ## Types of placeholders
