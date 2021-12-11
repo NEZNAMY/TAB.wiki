@@ -49,7 +49,7 @@ The plugin supports all versions from **1.5.x** to **1.18**.
 
 ## Proxies
 * [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔
-* [Velocity](https://www.velocitypowered.com/) ✖ (most features are missing due to lack of API and the rest is unstable)  
+* [Velocity](https://www.velocitypowered.com/) ⚠ (most features are missing due to lack of API and the rest is unstable)  
 
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it. It was tested and worked fine on **Java 17** as well.
