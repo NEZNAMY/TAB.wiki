@@ -38,7 +38,7 @@ For Maven users, you can add the API dependency like this:
   <dependency>
     <groupId>me.neznamy</groupId>
     <artifactId>tab-api</artifactId>
-    <version>3.0.0</version>
+    <version>3.0.1</version>
   </dependency>
 </dependencies>
  ```
@@ -52,7 +52,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'me.neznamy:tab-api:3.0.0'
+    compileOnly 'me.neznamy:tab-api:3.0.1'
 }
 ```
 
@@ -63,7 +63,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("me.neznamy", "tab-api", "3.0.0")
+    compileOnly("me.neznamy", "tab-api", "3.0.1")
 }
 ```
 
@@ -216,6 +216,8 @@ Currently, the plugin provides two events, though these are only available on th
 The events are:
 * `TabLoadEvent` - Called when the plugin has finished its initial load.
 * `TabPlayerLoadEvent` - Called when the plugin has finished loading a player.
+
+Note: These are only available from directly depending on the platforms. This will change soon, with the introduction of an event bus in the API.
 
 # Other information
 The `TabPlayer` interface contains many other methods that may provide you with useful information, or that are not designed for usage, and so have not been documented here.
