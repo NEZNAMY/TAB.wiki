@@ -4,6 +4,7 @@ Combine the knowledge gathered by reading the wiki to get interesting results, m
 * [Taking prefixes/suffixes from permission plugin](#taking-prefixessuffixes-from-permission-plugin)
 * [Showing player version in tablist](#showing-player-version-in-tablist)
 * [Replicating Purpur's TPSBar](#replicating-purpurs-tpsbar)
+* [Adding nickname prefix](#adding-nickname-prefix)
 
 # Displaying death counter in tablist
 ```
@@ -86,3 +87,16 @@ To use them, we will use `%condition:mspt%` and `%condition:ping`. Purpur's TPSB
 ```
 
 The last step is to configure when should this bossbar be displayed. One way is to use bossbar announce/send command. Another is to use display conditions. An example can look like `display-condition: "%permission:tab.tpsbar%`. Now, only players with the permission will see the bossbar.
+
+# Adding nickname prefix
+Create a new condition:
+```yml
+conditions:
+  nick:
+    conditions:
+    - '%essentials_nickname%=%player%'
+    yes: "%player%" " If nickname = player name -> player is not nicked
+    no: "~%essentials_nickname%" # If nickname != player name -> player is nicked
+```
+Then use %condition:nick% in your customtabname & customtagname.  
+If you want another nickname prefix than `~`, change it in the `no:` part of the condition
