@@ -49,7 +49,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %tps%               - TPS of server from the last minute (measured by server)
 %vault-prefix%      - prefix of player detected by Vault
 %vault-suffix%      - suffix of player detected by Vault
-%afk%               - afk status of player, detected by Essentials / AFKPlus / AntiAFKPlus / Purpur
+%afk%               - afk status of player, detected by Essentials / Purpur
 %displayname%       - display name set by permission plugin, typically prefix + name + suffix
 %mspt%              - server's current MSPT (requires paper core)
 ```
