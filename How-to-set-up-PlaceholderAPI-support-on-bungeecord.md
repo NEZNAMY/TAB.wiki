@@ -6,4 +6,4 @@
   
 **WARNING!** This **does not** add support for [TAB's internal bukkit-only placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#bukkit-only), only [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)!  
 
-**Note**: PlaceholderAPI placeholders will display their identifier on plugin reload/join at first before values are initialiazed. You can avoid display the identifier by using [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide%3A-Placeholder-output-replacements/) and replace identifier itself with empty text (or whatever you want).
+**Note**: PlaceholderAPI placeholders will display their identifier on plugin reload/join at first before values are initialiazed. You can avoid display the identifier by using [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide%3A-Placeholder-output-replacements/) and replace identifier itself with empty text (or whatever you want). This delay is mostly visible only in scoreboard. Another solution would be to set up join delay for scoreboard (set it just slightly higher than placeholder with slowest refresh).
