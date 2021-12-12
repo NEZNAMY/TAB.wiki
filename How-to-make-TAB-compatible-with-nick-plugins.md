@@ -22,15 +22,16 @@ This placeholder has to be configured as `customtabname` and/or `customtagname` 
 **Note:** `customtagname` requires [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) enabled to work.  
 
 **Example:**
-This example uses the placeholder of Essentials using TAB's internal %essentialsnick% placeholder.  
+This example uses the Essentials placeholder `%essentials_nickname%` from PlaceholderAPI, don't forget to get the PAPI expansion.  
 ```
 Groups:
   _OTHER_:
-    customtabname: '%essentialsnick%'
-    customtagname: '%essentialsnick%'
+    customtabname: '%essentials_nickname%'
+    customtagname: '%essentials_nickname%'
 ```
-This can also be done via commands by running
-**Note:** `%essentialsnick%` is plugin's internal placeholder that hooks into essentials. For other nick plugins you need their PlaceholderAPI placeholder.  
+This can also be done via commands by running  
+  
+If you want to add a prefix before your nickname (like Essentials does in the chat with `~`), check [this](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#adding-nickname-prefix).
 
 # Examples of nick plugins
 Here are a few PlaceholderAPI placeholders from the most commonly used nickname plugins. For other check their documentation or [PlaceholderAPI list](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).  
