@@ -95,8 +95,8 @@ conditions:
   nick:
     conditions:
     - '%essentials_nickname%=%player%'
-    yes: "%player%" # If nickname = player name -> player is not nicked
+    yes: "%player%"              # If nickname = player name -> player is not nicked
     no: "~%essentials_nickname%" # If nickname != player name -> player is nicked
 ```
-Then use %condition:nick% in your customtabname & customtagname.  
+Then use `%condition:nick%` in your `customtabname` & `customtagname`.  
 If you want another nickname prefix than `~`, change it in the `no:` part of the condition
