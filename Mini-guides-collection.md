@@ -5,6 +5,7 @@ Combine the knowledge gathered by reading the wiki to get interesting results, m
 * [Showing player version in tablist](#showing-player-version-in-tablist)
 * [Replicating Purpur's TPSBar](#replicating-purpurs-tpsbar)
 * [Adding nickname prefix](#adding-nickname-prefix)
+* [BedWars1058 compatibility](#bedwars1058-compatibility)
 
 # Displaying death counter in tablist
 ```
@@ -100,3 +101,33 @@ conditions:
 ```
 Then use `%condition:nick%` in your `customtabname` & `customtagname`.  
 If you want another nickname prefix than `~`, change it in the `no:` part of the condition
+
+# BedWars1058 compatibility
+## Sorting
+To sort teams through TAB, add the PLACEHOLDER_A_TO_Z sorting type with the %bw1058_player_team% placeholder. Example:
+```yml
+sorting-types:
+  - "PLACEHOLDER_A_TO_Z:
+%bw1058_player_team%"
+  - "GROUPS:admin,mod,default"
+  - "PLACEHOLDER_A_TO_Z:%player%"
+```
+## Team name in tablist/nametag
+To display the team name in the tablist, use this command: `/tab group _DEFAULT_ tabprefix %bw1058_player_team%`  
+The same goes for the nametag, but with tagprefix instead: `/tab group _DEFAULT_ tagprefix %bw1058_player_team%`  
+
+To display only the first letter of the team, download this PlaceholderAPI expansion: https://api.extendedclip.com/expansions/bw1058plus/
+and use `%bw1058plus_team_letter%` instead, if you want the color as well, put `%bw1058plus_team_color%` right before.
+
+## Rank in lobby & Team name in game
+If you want to display the rank of the player while he's in the lobby or waiting lobby, BUT show the team name while in game, then don't worry, there's a way =)  
+You can create a condition which checks if the player's current team = nothing (which means the player isn't playing), and return either the rank or the team name depending on that condition. Example:
+```yml
+conditions:
+  rankOrTeam:
+    conditions:
+      - "%bw1058_player_team%="
+    yes: "%luckperms-prefix%"
+    no: "%bw1058_player_team%"
+```
+And then do `/tab group _DEFAULT_ tabprefix %condition:rankOrTeam%` and `/tab group _DEFAULT_ tagprefix %condition:rankOrTeam%` so it shows in your nametag and in your tablist name.
