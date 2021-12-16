@@ -4,7 +4,7 @@ ViaVersion offers a check for packet per second limit and kick those sending mor
 TAB contributes towards this when installed on bungecord and [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) is set up and used. This is due to plugin message packets going through the player to retrieve placeholder outputs. To minimize this problem, you have 2 options:  
 
 ## Fix #1 - Reducing amount of packets sent  
-To reduce amount of packets sent by the plugin to refresh placeholders, you must increase refresh intervals of those. This is explained at [Optimizing the plugin - Placeholder refresh intervals](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#3---placeholder-refresh-intervals).  
+To reduce amount of packets sent by the plugin to refresh placeholders, you must increase refresh intervals of those. This is explained at [Optimizing the plugin - Placeholder refresh intervals](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).  
   
 ## Fix #2 - Increase/remove the limit in ViaVersion config
 Open viaversion config.yml and find these options:  
