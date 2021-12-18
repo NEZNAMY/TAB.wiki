@@ -6,11 +6,11 @@
   * [lines](#lines)  
   * [display-condition](#display-condition)  
 * [Announce command](#announce-command)  
-* [API](#api)
 * [Additional settings](#additional-settings)  
   * [Toggling the scoreboard](#toggling-the-scoreboard)  
   * [Numbers](#numbers)  
   * [Other](#other)
+* [Limitations](#limitations)
 
 # About
 Scoreboard objective with SIDEBAR display slot.  
@@ -88,3 +88,9 @@ disable-in-worlds:
   - disabledworld
 ```
 List of worlds where to disable scoreboard feature entirely in.  
+
+# Limitations
+* Title is limited to 32 characters (including color codes) on <1.13.  
+* Line length is limited to 26 characters (including color codes) on <1.13 (64 on lines with static text).  
+* Only displays up to 15 lines.  
+* No, the red numbers on the right really cannot be removed from the plugin side (a client modification is needed).  
