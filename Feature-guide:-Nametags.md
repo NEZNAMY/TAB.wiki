@@ -7,6 +7,7 @@
   * [Priority system](#priority-system)
   * [Placeholder support](#placeholder-support)
   * [Additional settings](#additional-settings)
+* [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Tips & Tricks](#tips--tricks)
 * [Limitations](#limitations)
 * [Additional info](#additional-info)
@@ -104,6 +105,23 @@ When enabled, everyone will have invisible nametag all the time.
 
 `anti-override: true`  
 While enabled, prevents other plugins from assigning online players into teams and making TAB not work correctly. They should be configured to not use teams, however many users fail to disable features in other plugins that they don't want, making this option required. Did you know even Paper uses teams?
+
+## Disabling in worlds / servers
+```
+scoreboard-teams:
+  disable-in-worlds:
+    - disabledworld
+  disable-in-servers:
+    - disabledserver
+```
+To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
+```
+scoreboard-teams:
+  disable-in-worlds:
+    - WHITELIST
+    - enabledworld
+```
+**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Tips & Tricks
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups and only keep this:  
