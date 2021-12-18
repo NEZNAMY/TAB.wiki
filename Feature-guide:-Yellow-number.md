@@ -1,6 +1,7 @@
 # Content
 * [About](#about)  
 * [Configuration](#configuration)  
+* [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Additional notes](#additional-notes)  
 * [Limitations](#limitations)  
 
@@ -26,6 +27,23 @@ You can set this to any placeholder that outputs a number. Setting value to [`%h
 
 ![](https://images-ext-2.discordapp.net/external/RxWu_5hBSLUWqS7vCvSPY9PnNxkYfAMQQXwkbi6GEyU/https/image.prntscr.com/image/edpM4XpOT1q3SsQ5vYNjzQ.png)  
 If you want to display health but as a number not hearts, set value to `0%health%` for example.  
+
+# Disabling in worlds / servers
+```
+yellow-number-in-tablist:
+  disable-in-worlds:
+    - disabledworld
+  disable-in-servers:
+    - disabledserver
+```
+To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
+```
+yellow-number-in-tablist:
+  disable-in-worlds:
+    - WHITELIST
+    - enabledworld
+```
+**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Additional notes
 **Note 1:** The feature will not be visible on players with spectator gamemode. To resolve this, check out [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) feature.  
