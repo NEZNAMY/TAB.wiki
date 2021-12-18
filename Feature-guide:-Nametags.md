@@ -104,7 +104,7 @@ Controls collision rule. Setting value to false disables collision.
 When enabled, everyone will have invisible nametag all the time.  
 
 `anti-override: true`  
-While enabled, prevents other plugins from assigning online players into teams and making TAB not work correctly. They should be configured to not use teams, however many users fail to disable features in other plugins that they don't want, making this option required. Did you know even Paper uses teams?
+While enabled, prevents other plugins from assigning online players into teams and making TAB not work correctly. They should be configured to not use teams, however many users fail to disable features in other plugins that they don't want, making this option required. Some features don't even say they use teams to achieve their goals. Did you know even Paper uses teams?
 
 ## Disabling in worlds / servers
 ```
