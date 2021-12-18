@@ -68,7 +68,7 @@ per-world:
 ```
 Same for users, which can be configured in **users.yml**.
 
-## Disabling in worlds / servers
+# Disabling in worlds / servers
 ```
 header-footer:
   disable-in-worlds:
