@@ -76,7 +76,7 @@ header-footer:
   disable-in-servers:
     - disabledserver
 ```
-To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds instead. Example:  
+To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
 ```
 header-footer:
   disable-in-worlds:
