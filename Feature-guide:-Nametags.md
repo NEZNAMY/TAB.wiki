@@ -69,10 +69,10 @@ _DEFAULT_:
 ```
 
 ## Per-world / per-server
-Values can also be applied per-world (per-server on bungeecord), where they can be defined per group/user. These values take priority over global settings. Example:  
+Values can also be applied per-world (and per-server on bungeecord), where they can be defined per group/user. These values take priority over global settings. Example:  
 **groups.yml**  
 ```
-per:
+per-world:
   world1:
     _DEFAULT_:
       tagprefix: "&a" # Everyone in world "world1" will have this prefix
