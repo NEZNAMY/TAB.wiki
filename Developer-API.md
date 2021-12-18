@@ -132,7 +132,7 @@ To reset a player's nametag back to it's original value, use `UnlimitedNametagMa
 To set the above/below name lines, use `UnlimitedNametagManager#setLine(TabPlayer, String, String)`. The `line` parameter must be defined in static or dynamic lines in configuration, by default `abovename` and `belowname`.  
 To reset a specific line, either above or below the player's nametag, use `UnlimtedNametagManager#resetLine(TabPlayer)`.
 
-You can retrieve the values through their respective `get methods. For example, to get a player's custom (the one set in the API) nametag name, use `UnlimitedNametagManager#getCustomName(TabPlayer)`, or to get the original value, use `UnlimitedNametagManager#getOriginalName(TabPlayer)`.
+You can retrieve the values through their respective `get` methods. For example, to get a player's custom (the one set in the API) nametag name, use `UnlimitedNametagManager#getCustomName(TabPlayer)`, or to get the original value, use `UnlimitedNametagManager#getOriginalName(TabPlayer)`.
 
 ## Manipulating visibility
 To change whether a player's nametag is visible, you first need a `TabPlayer`. Then, you can do so using the `TeamManager`.
