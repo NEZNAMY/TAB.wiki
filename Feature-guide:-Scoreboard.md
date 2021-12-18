@@ -10,6 +10,7 @@
   * [Toggling the scoreboard](#toggling-the-scoreboard)  
   * [Numbers](#numbers)  
   * [Other](#other)
+* [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Limitations](#limitations)
 
 # About
@@ -83,11 +84,22 @@ Delay in milliseconds to send scoreboard after joining.
 `respect-other-plugins: true`  
 When enabled, TAB will hide it's scoreboard if another plugin sent one and send it back once the other plugin's scoreboard is hidden.  
 
+# Disabling in worlds / servers
 ```
-disable-in-worlds: 
-  - disabledworld
+scoreboard:
+  disable-in-worlds:
+    - disabledworld
+  disable-in-servers:
+    - disabledserver
 ```
-List of worlds where to disable scoreboard feature entirely in.  
+To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
+```
+scoreboard:
+  disable-in-worlds:
+    - WHITELIST
+    - enabledworld
+```
+**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Limitations
 * Title is limited to 32 characters (including color codes) on <1.13.  
