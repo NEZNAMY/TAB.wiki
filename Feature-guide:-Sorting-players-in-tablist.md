@@ -13,6 +13,7 @@
   * [Sorting by placeholder - Z to A](#sorting-by-placeholder---z-to-a)
   * [Sorting by placeholder - high to low](#sorting-by-placeholder---high-to-low)
   * [Sorting by placeholder - low to high](#sorting-by-placeholder---low-to-high)
+* [Additional settings](#additional-settings)
 * [Additional info](#additional-info)
 
 # Enabling  
@@ -128,6 +129,10 @@ scoreboard-teams:
   sorting-types:
     - "PLACEHOLDER_LOW_TO_HIGH:%health%"
 ```
+
+# Additional settings
+`case-sensitive-sorting: true`  
+When enabled, players will be sorted as A-Z a-z. When disabled, Aa-Zz.
 
 # Additional info
 All sorting elements and player names must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for all sorting types - values are internally replaced with numbers 1-9 (01-99 if 10+ results are defined etc) to avoid this limit as much as possible, however the rest is completely up to user. When trying to sort by a custom placeholder that returns multiple independent values or just using multiple sorting types, this might result in a second placeholder being entirely cut off. To avoid this, cut the placeholders yourself. For example, by only taking the first 4 characters from each one. If possible, use the `PLACEHOLDER` sorting type, which sorts by pre-defined values, to avoid this issue.  
