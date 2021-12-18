@@ -6,6 +6,7 @@
   * [Per-world / per-server](#per-world--per-server)
   * [Priority system](#priority-system)
   * [Placeholder support](#placeholder-support)
+  * [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Tips & Tricks](#tips--tricks)
 * [Additional info](#additional-info)
 
@@ -79,6 +80,23 @@ Values are taken independently from each other. This means you can set per-world
 
 ## Placeholder support
 All values fully support [TAB's internal placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#internal-placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) including relational placeholders. Amount of placeholders is not limited and they can be used in combination with static text as well.  
+
+## Disabling in worlds / servers
+```
+tablist-name-formatting:
+  disable-in-worlds:
+    - disabledworld
+  disable-in-servers:
+    - disabledserver
+```
+To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
+```
+tablist-name-formatting:
+  disable-in-worlds:
+    - WHITELIST
+    - enabledworld
+```
+**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Tips & Tricks
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups and only keep this:  
