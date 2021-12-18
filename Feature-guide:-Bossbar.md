@@ -10,6 +10,7 @@
     * [announcement-bar](#announcement-bar)
   * [Announce command](#announce-command)
   * [Additional settings](#additional-settings)
+* [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Limitations on <1.9](#limitations-on-19)
 * [1.8 vs 1.9 bossbar](#18-vs-19-bossbar)
   * [Background](#background)
@@ -109,6 +110,23 @@ If enabled, disabling bossbar using `bossbar-toggle-command` is remembered betwe
 
 `hidden-by-default: false`  
 When enabled, bossbar will automatically be hidden until toggle command is used.  
+
+# Disabling in worlds / servers
+```
+bossbar:
+  disable-in-worlds:
+    - disabledworld
+  disable-in-servers:
+    - disabledserver
+```
+To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
+```
+bossbar:
+  disable-in-worlds:
+    - WHITELIST
+    - enabledworld
+```
+**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Limitations on <1.9
 * **Will not display at all if TAB is installed on bungeecord** (bungeecord is missing entity packets needed to make it work)
