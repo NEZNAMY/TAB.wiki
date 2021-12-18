@@ -2,6 +2,7 @@
 * [About](#about)
 * [Enabling](#enabling)
 * [Configuration](#configuration)
+* [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Additional info](#additional-info)
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1](#tip-1---heart-symbol)
@@ -33,6 +34,22 @@ An integer from -2147483648 to 2147483647, doesn't support decimal values. The n
 `text: "Health"`  
 Shared text that is displayed on all players, doesn't support placeholders with player-specific output.  
 
+# Disabling in worlds / servers
+```
+belowname-objective:
+  disable-in-worlds:
+    - disabledworld
+  disable-in-servers:
+    - disabledserver
+```
+To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
+```
+belowname-objective:
+  disable-in-worlds:
+    - WHITELIST
+    - enabledworld
+```
+**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Additional Info
 The feature is affected by nametag visibility rule. This means that when nametag is set to invisible, belowname will be invisible as well. This is important to know, especially when enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which makes nametags invisible so it can display armor stands instead. To make it visible again, configure belowname property for your groups again (for example by running `/tab group _DEFAULT_ belowname &c%health% &fHealth`).  
