@@ -2,6 +2,31 @@
 
 The main configuration file to modify the main features of the plugin.
 
+# Content
+* [header-footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer)
+* [tablist-name-formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting)
+   * [align-tabsuffix-on-the-right](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix)
+* [scoreboard-teams](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags)
+   * [sorting-types](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)
+   * [unlimited-nametag-mode **(BUKKIT ONLY)**](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)
+* [yellow-number-in-tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
+* [global-playerlist **(PROXY ONLY)**](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist)
+* [belowname-objective](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
+* [prevent-spectator-effect](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix)
+* [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
+* [per-world-playerlist **(BUKKIT ONLY)**](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)
+* [scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard)
+* ping-spoof
+* [fix-pet-names **(BUKKIT ONLY)**](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
+* placeholders
+* [placeholders-output-replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements)
+* [conditions](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders)
+* [placeholderapi-refresh-intervals](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals)
+* [assign-groups-by-permissions & primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
+* debug
+* mysql
+* use-bukkit-permissions-manager **(PROXY ONLY)**
+
 # Content  
 * [change-nametag-prefix-suffix](#change-nametag-prefix-suffix)
 * [change-tablist-prefix-suffix](#change-tablist-prefix-suffix)
