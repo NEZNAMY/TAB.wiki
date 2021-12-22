@@ -22,7 +22,7 @@ The main configuration file to modify the main features of the plugin.
 * [placeholderapi-refresh-intervals](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals)
 * [assign-groups-by-permissions & primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
 * [debug](#debug)
-* [mysql](#mysql)
+* [mysql](https://github.com/NEZNAMY/TAB/wiki/MySQL)
 * [use-bukkit-permissions-manager **(PROXY ONLY)**](#use-bukkit-permissions-manager)
 
 **Hidden config options**  
@@ -64,17 +64,6 @@ You can get help from [this website](https://docs.oracle.com/javase/7/docs/api/j
 **Default value:** `debug: false`  
 **Description:** Unlocks a few bonus console messages. They change a lot, so no promises.   
 
-### mysql
-```yml
-mysql:
-  enabled: false     # enable mysql feature
-  host: 127.0.0.1    # the ip of your MySQL
-  port: 3306         # the port of your MySQL
-  database: tab      # the name of the MySQL database that TAB will use
-  username: user     # the username to access MySQL
-  password: password # the password to access MySQL
-```
-
 ### use-bukkit-permissions-manager
 **Data Type:** Boolean  
 **Default value:** `use-bukkit-permissions-manager: false`  
@@ -96,7 +85,7 @@ mysql:
 **Data Type:** Boolean  
 **Default value:**  
 ```yml
-unlimited-nametag-prefix-suffix-mode:
+unlimited-nametag-mode:
   always-visible: false
 ```
 **Description:** When enabled, all armor stands of all players will always be visible despite using invisibility potion, going into vanish and similar.  
