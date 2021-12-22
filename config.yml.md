@@ -16,7 +16,7 @@ The main configuration file to modify the main features of the plugin.
 * [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
 * [per-world-playerlist **(BUKKIT ONLY)**](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)
 * [scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard)
-* ping-spoof
+* [ping-spoof](#ping-spoof)
 * [fix-pet-names **(BUKKIT ONLY)**](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
 * [placeholders](#placeholders)
 * [placeholders-output-replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements)
@@ -25,7 +25,7 @@ The main configuration file to modify the main features of the plugin.
 * [assign-groups-by-permissions & primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
 * [debug](#debug)
 * [mysql](#mysql)
-* [use-bukkit-permissions-manager **(PROXY ONLY)**](#Bukkit-Permission-Manager)
+* [use-bukkit-permissions-manager **(PROXY ONLY)**](#use-bukkit-permissions-manager)
 
 **Hidden config options**  
 These are not in config by default to not confuse people, they are only used by the person who requested them at the moment anyway. They need to be added manually into config.
@@ -35,6 +35,14 @@ List:
 * [remove-ghost-players](#remove-ghost-players)
 * [unlimited-nametag-mode.always-visible](#unlimited-nametag-prefix-suffix-modealways-visible)
 ***
+
+### ping-spoof
+```yml
+ping-spoof:
+  enabled: false # when enabled, this will show everyone's ping as the value
+  value: 0
+```
+
 
 ### placeholders
 ```yml
