@@ -107,8 +107,7 @@ If you want another nickname prefix than `~`, change it in the `no:` part of the
 To sort teams through TAB, add the PLACEHOLDER_A_TO_Z sorting type with the %bw1058_player_team% placeholder. Example:
 ```yml
 sorting-types:
-  - "PLACEHOLDER_A_TO_Z:
-%bw1058_player_team%"
+  - "PLACEHOLDER_A_TO_Z:%bw1058_player_team%"
   - "GROUPS:admin,mod,default"
   - "PLACEHOLDER_A_TO_Z:%player%"
 ```
