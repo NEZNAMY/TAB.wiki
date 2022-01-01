@@ -71,5 +71,5 @@ After:
 ```
 scoreboards:
   myScoreboard:
-    display-condition: %my_placeholder%=something;%money%>1000"
+    display-condition: "%my_placeholder%=something;%money%>1000"
 ```
