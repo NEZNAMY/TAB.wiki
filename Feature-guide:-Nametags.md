@@ -77,6 +77,10 @@ per-world:
   world1:
     _DEFAULT_:
       tagprefix: "&a" # Everyone in world "world1" will have this prefix
+per-server:
+  server1:
+    _DEFAULT_:
+      tagprefix: "&a" # Everyone in server "server1" will have this prefix
 ```
   
 ## Priority system
