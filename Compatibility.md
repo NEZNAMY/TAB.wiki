@@ -28,7 +28,7 @@ The following plugins can be installed to enhance TAB's features:
 - [RedisBungee](https://www.spigotmc.org/resources/redisbungee.87700/) - For synchronising data across multiple BungeeCord proxies. Only available on BungeeCord.
 
 # Supported server versions
-The plugin supports all versions from **1.5.x** to **1.18**.
+The plugin supports all versions from **1.5.x** to **1.18.1**.
 
 # Supported platforms
 ## Classic servers
