@@ -17,7 +17,11 @@
 * [Additional info](#additional-info)
 
 # Enabling  
-To enable sorting, you must set `enabled` to `true` under `scoreboard-teams`.  
+To enable sorting, you must set  
+```
+scoreboard-teams:
+  enabled: true
+```
 Why this is required is explained in the Nametags feature's [Introduction](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#introduction)  
 To **verify** you enabled sorting, run `/tab debug`. It will say `Sorting type:` followed by anything except `DISABLED`.
 
