@@ -7,6 +7,8 @@
     * [Pattern 3: else](#pattern-3-else)
   * [Supported content in values](#supported-content-in-values)
 * [Using in other plugins](#using-in-other-plugins)
+* [Additional info](#additional-info)
+  * [Additional note 1](#additional-note-1)
 
 
 # About  
@@ -79,3 +81,14 @@ These replacements are only supported inside TAB. They won't work in other plugi
 If you want to use these in other plugins, you'll need to use tab's PlaceholderAPI expansion (which is installed automatically) and use `%tab_replace_<placeholder>%`. If you for example configure output for %player_health%, use `%tab_replace_player_health%`.  
   
 This only works for PlaceholderAPI placeholders, not TAB's internal ones. For TAB's internal ones use `%tab_placeholder_<placeholder>`, such as for %health% use `%tab_placeholder_health%`.  
+
+# Additional info
+## Additional note 1
+When using a placeholder which contains `.` (for example a permission check), the usual syntax won't work. This is caused by `.` symbol being internally used to split the config path. To get it working, simply split your placeholder at every `.`. Example using `%player_has_permission_test.permission%`:  
+```
+placeholder-output-replacements:
+  "%player_has_permission_test":
+    "permission%":
+      yes: "Permission present"
+      no: "No permission"
+```
