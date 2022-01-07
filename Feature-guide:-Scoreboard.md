@@ -55,7 +55,7 @@ Up to 15 lines of text. You can define more, but client won't display them.
 A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met to display this scoreboard. If it isn't met for the player, the next scoreboard's condition is checked.  
 
 # Chaining scoreboards
-When defining more than 1 scoreboard in config, the plugin will display the correct scoreboard based on conditions. Conditions for each scoreboard is checked until the first match - either condition is met or not set. In other words, plugin goes through all defined scoreboards, starting with the scoreboard on top. If the scoreboard's condition is met or not set, it is displayed. If not, next defined scoreboard is checked. If no suitable scoreboard is found (the last one has a condition requirement which wasn't met), none is displayed.
+When defining more than 1 scoreboard in config, the plugin will display the correct scoreboard based on conditions. Condition for each scoreboard is checked until the first match - either condition is met or not set. In other words, plugin goes through all defined scoreboards, starting with the scoreboard on top. If the scoreboard's condition is met or not set, it is displayed. If not, next defined scoreboard is checked and so on. If no suitable scoreboard is found (the last one has a condition requirement which wasn't met), none is displayed.
 
 # Announce command
 This takes priority over current scoreboard. Once the announce is over, previous scoreboard is restored.  
