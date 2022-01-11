@@ -49,7 +49,7 @@ The plugin supports all versions from **1.5.x** to **1.18.1**.
 
 ## Proxies
 * [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔
-* [Velocity](https://www.velocitypowered.com/) ⚠ (most features are missing due to lack of API and the rest is unstable)  
+* [Velocity](https://www.velocitypowered.com/) ⚠ (most features are **missing** due to lack of API ([Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) / [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist), [Ping Spoof](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Ping-Spoof), [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard), [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix), [Yellow number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)) and the rest is unstable)  
 
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it. It was tested and worked fine on **Java 17** as well.
