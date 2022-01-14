@@ -25,7 +25,7 @@ This placeholder has to be configured as `customtabname` and/or `customtagname` 
 This example uses the Essentials placeholder `%essentials_nickname%` from PlaceholderAPI, don't forget to get the PAPI expansion.  
 ```
 Groups:
-  _OTHER_:
+  _DEFAULT_:
     customtabname: '%essentials_nickname%'
     customtagname: '%essentials_nickname%'
 ```
