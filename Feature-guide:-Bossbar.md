@@ -8,6 +8,7 @@
     * [progress](#progress)
     * [text](#text)
     * [announcement-bar](#announcement-bar)
+    * [display-condition](#display-condition)
   * [Announce command](#announce-command)
   * [Additional settings](#additional-settings)
 * [Disabling in worlds / servers](#disabling-in-worlds--servers)
@@ -94,6 +95,28 @@ You can also use some level progress placeholder in bossbar progress to make it 
 
 ### announcement-bar
 When set to true, the bossbar will not appear by default, only when used in announce command.
+```
+bossbar:
+  bars:
+    MyBossbar:
+      style: "PROGRESS"
+      color: "BLUE"
+      progress: "100"
+      text: "Text"
+      announcement-bar: true #false or undefined means it will be visible all the time
+```
+### display-condition
+[Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for player to see the bossbar. Even when using announce command on a bossbar with display condition, players must meet it to see the bossbar. When condition is not defined, bossbar has no requirement to be displayed.
+```
+bossbar:
+  bars:
+    MyBossbar:
+      style: "PROGRESS"
+      color: "BLUE"
+      progress: "100"
+      text: "This bossbar is only visible in world 'world'"
+      display-condition: "%world%=world"
+```
 
 ## Announce command
 `/tab announce bar <name> <time>`  
