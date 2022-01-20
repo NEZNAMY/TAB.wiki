@@ -1,4 +1,60 @@
-# Creating a conditional placeholder
+# Content
+* [About](#about)
+* [Condition types](#condition-types)
+  * [Number comparations](#number-comparations)
+  * [Text operations](#text-operations)
+  * [Permission](#permission)
+* [Multiple condition requirements](#multiple-condition-requirements)
+* [Condition output](#condition-output)
+* [Configuration](#configuration)
+* [Usage](#usage)
+* [Short format](#short-format)
+
+# About
+Conditions / conditional placeholders allow you to create output which depends on output of other placeholders or permission requirement.  
+They have 2 main uses in the plugin:
+* Display condition which must be met to be able to see something (bossbar, scoreboard, layout)
+* Conditional placeholders which return defined outputs in both cases if condition passes or fails
+
+# Condition types
+## Number comparations
+`>=`: greater than or equal to  
+Example: `%ping%>=100` will pass if the player's ping is greater than or equal to `100`.
+  
+`>`: greater than   
+Example: `%ping%>100` will pass if the player's ping is greater than `100`.  
+  
+`<=`: less than or equal to  
+Example: `%ping%<=100` will pass if the player's ping is less than or equal to `100`.  
+  
+`<`: less than  
+Example: `%ping%<100` will pass if the player's ping is less than `100`.  
+
+## Text operations
+`=`: equal to (must match exactly)  
+Example: `%world%=world` will pass if player is in world `world`.  
+
+`!=`: not equal to (opposite of the above)  
+Example: `%world%!=world` will pass if player is in any world except `world`.  
+
+`<-`: contains (left side for full text, right side text to contain)  
+Example: `%world%<-lobby-` will pass if player is in any world that starts with `lobby-` (such as `lobby-1` etc).  
+
+## Permission
+`permission:<value>`: permission requirement  
+Example: `permission:my.permission` will pass if player has `my.permission` permission.  
+
+# Multiple condition requirements
+Each condition has a `conditions` parameter, which a list of conditions. If you define more than 1 condition, you must specify the condition type.  
+This value can be found under `type` field. Types are:
+* `AND` - all sub-conditions must be met for the final condition to pass
+* `OR` - at least one sub-condition must be met for the final condition to pass
+If you only defined one subcondition, you don't need to define type at all, since it's not used for anything.
+
+# Condition output
+If using condition as a placeholder, you can specify output in both cases using `yes` and `no` values. `yes` is used when condition passes, `no` if not. If using condition only as a view requirement, you can leave these values empty / not specify them at all.
+
+# Configuration
 Open **config.yml** and find this section:
 ```
 conditions:
@@ -10,30 +66,13 @@ conditions:
     yes: Healthy!
     no: Damaged!
 ```
-
-### Condition name
-Name can be anything you wish to use. In the example above it's `health`.
-
-### conditions
-List of sub-conditions to check for. Supported types are:  
-`>=`: greater than or equal to (numeric values only)  
-`>`: greater than (numeric values only)  
-`<=`: less than or equal to (numeric values only)  
-`<`: less than (numeric values only)  
-`=`: equal to (must match exactly, works for both numbers and text)  
-`!=`: not equal to  
-`<-`: contains (left side for full text, right side text to contain)  
-`permission:<value>`: permission requirement  
-
-### type
-In case you are using more than 1 subcondition, you can define if all of them should be met (`AND`) or at least one of them (`OR`).  
-If you only use 1 subcondition, you don't need to define the type at all.  
-
-### yes & no
-Values to be returned if the condition passes (`yes`) or when it doesn't pass (`no`).
+`health` is name of our condition in this case.  
+`conditions` is a list of subconditions that must be met for this condition to pass.  
+`type` defines whether all subconditions must be met or at least one.  
+`yes` & `no` define output in both cases.  
 
 # Usage
-You have 2 basic ways to use conditions.  
+You have 2 ways to use conditions.  
   
 One way is to use `%condition:<name>%`, which will output text defined in `yes` or `no` depending on if condition passes or not.  
   
@@ -50,7 +89,8 @@ If trying to use a condition on place where it's available (bossbar display cond
 
 This can be use by simply creating all subconditions and separating them with `;` for `AND` condition type. `OR` is currently not supported.  
 
-### Example
+Example:  
+  
 Before:  
 ```
 scoreboards:
@@ -71,5 +111,5 @@ After:
 ```
 scoreboards:
   myScoreboard:
-    display-condition: "%my_placeholder%=something;%money%>1000"
+    display-condition: "%my_placeholder%=something;%player_ping%>1000"
 ```
