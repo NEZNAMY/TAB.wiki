@@ -73,7 +73,7 @@ The `TabAPI` class that you want to import is located in the `me.neznamy.tab.api
 
 Now you have the instance, you can get a `TabPlayer` with the methods `getPlayer(UUID)` and `getPlayer(String)`, to get players by UUID and name respectively.  
 It is recommended to get players by **UUID** if you are dealing with players that may be offline, as names are not unique past a single session (players can log out, change their username, and log back in again, and they'll have a different username).  
-If no player was found with the UUID or the name that you gave, these methods will return `null`. It is important that you catch this, to avoid running in to a `NullPointerException`. You should **NOT** assume that just because a player has logged in that TAB will already have a player for them, as players are processed asynchronously. This will be especially true for join events like `PlayerJoinEvent` (`JoinEvent` on Krypton), as TAB's join handler may not fire before yours if it is at a lower priority to yours.
+If no player was found with the UUID or the name that you gave, these methods will return `null`. It is important that you catch this, to avoid running in to a `NullPointerException`. You should **NOT** assume that just because a player has logged in that TAB will already have a player for them, as players are processed asynchronously. This will be especially true for join events like `PlayerJoinEvent`, as TAB's join handler may not fire before yours if it is at a lower priority to yours.
 
 If you want to be 100% sure that the player you want is loaded when you want to process them, use `TabPlayerLoadEvent`. This will give you the `TabPlayer` that has been loaded, so that you can process that `TabPlayer`.
 
@@ -130,7 +130,7 @@ To set a custom nametag name for a player, use `UnlimitedNametagManager#setName(
 To reset a player's nametag back to it's original value, use `UnlimitedNametagManager#resetName(TabPlayer)`.
 
 To set the above/below name lines, use `UnlimitedNametagManager#setLine(TabPlayer, String, String)`. The `line` parameter must be defined in static or dynamic lines in configuration, by default `abovename` and `belowname`.  
-To reset a specific line, either above or below the player's nametag, use `UnlimtedNametagManager#resetLine(TabPlayer)`.
+To reset a specific line, either above or below the player's nametag, use `UnlimtedNametagManager#resetLine(TabPlayer, String)`.
 
 You can retrieve the values through their respective `get` methods. For example, to get a player's custom (the one set in the API) nametag name, use `UnlimitedNametagManager#getCustomName(TabPlayer)`, or to get the original value, use `UnlimitedNametagManager#getOriginalName(TabPlayer)`.
 
