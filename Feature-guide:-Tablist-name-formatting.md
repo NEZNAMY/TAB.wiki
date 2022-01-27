@@ -16,7 +16,7 @@ To enable the feature, set
 tablist-name-formatting:
   enabled: true
 ```
-in **config.yml**.
+in **config.yml**. Setting it to `false` will disable the feature.  
 
 # Configuration
 ## Introduction
