@@ -50,4 +50,4 @@ yellow-number-in-tablist:
   
 # Limitations
 Only 2 display types are supported - number and hearts. As the name implies, number's color is yellow and cannot be changed.  
-This can be bypassed with premium version's [Aligned Tabsuffix feature](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix).
+This can be bypassed with [Aligned Tabsuffix feature](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix).
