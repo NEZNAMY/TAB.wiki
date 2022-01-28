@@ -67,6 +67,11 @@ dependencies {
 }
 ```
 
+**WARNING: DO NOT SHADE THE API IN TO YOUR JAR! DO NOT RELOCATE THE API FROM ITS ORIGINAL PACKAGE!**  
+
+If you relocate, the API that you are calling will also get relocated in your code, meaning that you will be trying to call the relocated API. If you shade the API in, your code could load that bundled API, causing class path conflicts.
+Ensure that you are using **`<scope>provided</scope>` for Maven**, or **`compileOnly` for Gradle**.
+
 # Getting started
 First of all, you need to get an instance of the API. You can do this with `TabAPI.getInstance()`.  
 The `TabAPI` class that you want to import is located in the `me.neznamy.tab.api` package. If you do not see this imported, or it is imported but the package is not `me.neznamy.tab.api`, then you have the **wrong class**.
