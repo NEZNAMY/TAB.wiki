@@ -50,12 +50,6 @@ placeholders:
   time-offset: 0                     # offset of %time%, in case it is not accurate for any reason (such as server being located elsewhere, your
                                      # machine is not given correct time etc). The number is amount of hours to be changed. -1 will result in time showing
                                      # 1 hour less than without offset, 1 will result in 1 hour more than with no offset. Accepts decimal numbers too.
-
-  remove-strings:  # List of strings to be removed from everywhere. This can typically be empty brackets in case you are using a placeholder which
-                   # returned empty value (such as a clan, faction ..) to not have empty brackets. Don't forget this must also contain color codes from
-                   # your configuration, such as when using &8[&e%your_placeholder%&8], your remove-string should be &8[&e&8].
-    - "[]"
-    - "< >"
 ```
 You can get help from [this website](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html) to edit the date and time formats.
 
