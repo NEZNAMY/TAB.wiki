@@ -187,7 +187,45 @@ To toggle whether a player can see scoreboards, use `ScoreboardManager#toggleSco
 
 ## Announcing a scoreboard
 
-To announce a scoreboard to all players on the server for a given amount of ticks, use `ScoreboardManager#announceScoreboard(String, int)`, which will lookup a scoreboard with the given `String` name, and if one is found, send it to all players for the given `int` ticks. 
+To announce a scoreboard to all players on the server for a given amount of ticks, use `ScoreboardManager#announceScoreboard(String, int)`, which will lookup a scoreboard with the given `String` name, and if one is found, send it to all players for the given `int` ticks.
+
+# Boss Bars
+
+Boss bars can either be created or retrieved using the `BossBarManager`. Get it using `TabAPI.getInstance().getBossBarManager()`.
+
+A boss bar is made up of a few things:
+* A name. This is either the name given in the config, if the bar was loaded from the config, or the string form of the unique identifier described below.
+* A unique identifier. This is randomly generated, and is designed for use internally on older versions, where dedicated boss bars did not exist, and so an entity had to be used to create a boss bar.
+* A title. This is the display message of the boss bar. If placeholders are used, this will contain their raw identifiers, **without replacement**.
+* The progress. This is used to determine how many bars on the boss bar should be full.
+* The colour. This determines what colour the boss bar will appear when it is shown to clients.
+* The style. This determines how many segments, if any, the boss bar will be split in to.
+* The viewers. This is a list of all the players that can currently see the boss bar.
+
+## Creating a boss bar
+
+To create a boss bar, you can use `BossBarManager#createBossBar`. The first variant of this accepts a title string, the progress as a float, and the colour and style as enum constants.  
+The second variant accepts all of the previous as strings, to allow for placeholders, though the given placeholders must adhere to the following requirements:
+* Progress placeholders MUST return something that can be converted to a float with `Float.valueOf(String)`.
+* Colour and style placeholders MUST return something that can be converted to a `BarColor` or `BarStyle` respectively, using `Enum#valueOf(String)`. Note that `valueOf` is **case sensitive**.
+
+## Retrieving existing boss bars
+
+To retrieve a boss bar, you can either get by name (for boss bars defined in the configuration), or by unique ID (for boss bars defined by the API), using `BossBarManager#getBossBar`.
+
+## Players and boss bars
+
+To temporarily send a boss bar to a player, use `BossBarManager#sendBossBarTemporarily`, which accepts a `TabPlayer`, the target player to send the boss bar to, a `String`, the name of the boss bar to send, and an `int`, the duration that the boss bar will be shown for.
+
+To toggle a player's boss bar, you can use `BossBarManager#toggleBossBar`, which accepts a `TabPlayer`, the target player to toggle the boss bar for, and a `boolean`, whether to send a message to the player indicating that their boss bar has been toggled.
+
+To determine whether a given player can see their boss bar, use `BossBarManager#hasBossBarVisible`, and to set whether they have their boss bar visible, use `BossBarManager#setBossBarVisible`.
+
+## Announcing boss bars
+
+To send a boss bar to all players on the server using `BossBarManager#announceBossBar`, which accepts a `String`, the name of the boss bar, and an `int`, the duration that the boss bar will be displayed for before it disappears.
+
+To retrieve the list of currently announced boss bars with `BossBarManager#getAnnouncedBossBars`.
 
 # Placeholders
 For working with placeholders, you will need the `PlaceholderManager`. Get it using `TabAPI.getInstance().getPlaceholderManager()`.
