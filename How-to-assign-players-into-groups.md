@@ -16,7 +16,7 @@ Put players into groups in your permission plugin (don't forget to configure wei
 Verify group using `/tab debug <player>`. It should say `Primary permission group: <your group>`.  
 
 ## Option 2: Permission nodes
-None of the above worked or do you simply prefer permission nodes?
+Instead of taking whole groups, TAB will check for permission nodes and assign groups based on highest permission.  
 1. Go to [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) and set [`assign-groups-by-permissions: true`](https://github.com/NEZNAMY/TAB/wiki/config.yml#assign-groups-by-permissions).  
 2. Give `tab.group.<group name>` permission to the user/permission group.
 3. Put all possible groups into [primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#primary-group-finding-list). This is needed because:  
