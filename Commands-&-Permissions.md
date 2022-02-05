@@ -88,4 +88,4 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * `tab.scoreboard.toggle.other` - Allows the player to toggle scoreboards of other players.
 * `tab.bossbar.toggle` - Allows the player to toggle their own boss bar.
 * `tab.tabcomplete` - Allows the player to tab-complete the `/tab` or `/btab` command, depending on what server it is granted.
-* `tab.seevanished` - Allows the player to see other vanished players on the global player list.
+* `tab.seevanished` - Allows the player to see other vanished players on the [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) and [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
