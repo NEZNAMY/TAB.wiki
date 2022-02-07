@@ -65,7 +65,7 @@ Notes:
 Replace the text in between the `{}` with the actual placeholder you want to use and `<max_value>` with a valid number (i.e. 20).  
 You cannot use the `%placeholder%` format inside the math placeholder.
 
-Example for showing a player's heath: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
+Example for showing a player's health: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
   
   
 ### text
