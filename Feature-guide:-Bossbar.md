@@ -59,13 +59,19 @@ These were defined by mojang, no other options are available.
 ### progress
 A number from 0 to 100. Accepts decimals. Using values higher than 100 will result in visual glitch.  
 ![](https://images-ext-2.discordapp.net/external/CI5DARupj7NJwudPkm385idBe-phaZ3DMKwgYCvd78s/https/image.prntscr.com/image/2qWvKABwSAWWEWSsFm8oYw.png)  
-If you want to show the progress of a placeholder's value based on a maximum value, you can use the [Math Expansion](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) from PlaceholderAPI and use a placeholder like this one: `%math_{placeholder_current_value}/{placeholder_max_value}*100%` or simply `%math_{placeholder_current_value}/<max_value>*100%` if you have a fixed max value.  
-Note: Replace the placeholders within the {} by what they should be and keep the {} instead of the %%, for the <max_value> you have to remove the <> and replace it by the max amount that you want, for example `%math_{player_health}/20*100%`.
+If you want to show the progress of a placeholder's value relative to a maximum one, you can use the [Math Expansion](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) from PlaceholderAPI and use a placeholder like this one: `%math_{placeholder_current_value}/{placeholder_max_value}*100%` or `%math_{placeholder_current_value}/<max_value>*100%` if your max value is fixed.
+
+Notes:  
+Replace the text in between the `{}` with the actual placeholder you want to use and `<max_value>` with a valid number (i.e. 20).  
+You cannot use the `%placeholder%` format inside the math placeholder.
+
+Example for showing a player's heath: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
   
   
 ### text
-Text of the bossbar.  
-
+Text of the bossbar. Length is not limited, supports RGB codes on 1.16+. Does not support newlines.
+  
+  
 **All 4 properties support placeholders. This includes animations, which can be used to create changing text using a slow animation for example.**
 
 In the next example, the bossbar text will switch between the four texts we added in our animation:
