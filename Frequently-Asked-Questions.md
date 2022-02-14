@@ -10,7 +10,7 @@
 * [How can I split players into multiple columns?](#how-can-i-split-players-into-multiple-columns)
 * [How to use space in prefix/suffix command?](#how-to-use-spaces-in-prefixsuffix-command)
 * [Can I remove the green connection bar in tablist?](#can-i-remove-the-green-connection-bar-in-tablist)
-* [Placeholder is not working, why?]
+* [Placeholder is not working, why?](#placeholder-is-not-working-why)
 
 ## How can I make belowname not affect NPCs but keep it for players?
 Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname), enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and run `/tab group _DEFAULT_ belowname &c%health% Health`.
