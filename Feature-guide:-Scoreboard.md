@@ -67,6 +67,7 @@ time - amount of seconds to display the scoreboard for
 ## Toggling the scoreboard
 `toggle-command: /sb`  
 Command that can be used to toggle scoreboard for the player running the command. Players need `tab.scoreboard.toggle` permission to use it.  
+**Note:** This command will not appear in command auto-complete, because it's not a real registered command. Registered commands must be defined in plugin jar directly and cannot be dynamic. If you want to solve this, you can try getting a dummy private plugin made which registers that command.  
 
 `remember-toggle-choice: false`  
 When enabled, toggling decision is saved into a file to remember it even after reloads/restarts/reconnects.  
