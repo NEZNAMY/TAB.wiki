@@ -10,6 +10,7 @@
 * [How can I split players into multiple columns?](#how-can-i-split-players-into-multiple-columns)
 * [How to use space in prefix/suffix command?](#how-to-use-spaces-in-prefixsuffix-command)
 * [Can I remove the green connection bar in tablist?](#can-i-remove-the-green-connection-bar-in-tablist)
+* [Placeholder is not working, why?]
 
 ## How can I make belowname not affect NPCs but keep it for players?
 Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname), enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and run `/tab group _DEFAULT_ belowname &c%health% Health`.
@@ -44,3 +45,11 @@ Use "", for example `/tab group owner tabprefix "&2&lOwner&r "`
 
 ## Can I remove the green connection bar in tablist?
 This is not possible to control from server side. The only way is to modify the minecraft client.
+
+## Placeholder is not working, why?
+Most common reasons for a placeholder to not work include:  
+* Using % symbol by itself which breaks placeholder starts and ends (use %% to display the symbol)
+* Trying to use a PlaceholderAPI placeholder without downloading it's expansion
+* Trying to use [TAB's internal bukkit-only placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#bukkit-only) on bungeecord
+* Trying to use PlaceholderAPI placeholders on bungeecord without installing [bridge plugin](https://www.mc-market.org/resources/20631/)
+Full list of reasons can be found on [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#placeholder-is-not-working) page.
