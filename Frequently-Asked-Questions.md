@@ -4,7 +4,7 @@
 * [Why is player sorting not working?](#why-is-player-sorting-not-working)
 * [How to add players to %staffonline% placeholder?](#how-to-add-players-to-the-staffonline-placeholder)
 * [How do i disable ping in tablist?](#how-do-i-disable-the-ping-in-tablist)
-* [So, i enabled unlimited nametag mode, but it doesn't seem to work. Why?](#so-i-enabled-unlimited-nametag-mode-but-it-doesnt-seem-to-work-why)
+* [O enabled unlimited nametag mode, but it doesn't seem to work. Why?](#i-enabled-unlimited-nametag-mode-but-it-doesnt-seem-to-work-why)
 * [How to make player heads visible in tablist?](#how-to-make-player-heads-visible-in-tablist)
 * [Where can i find current default config files?](https://github.com/NEZNAMY/TAB/tree/master/shared/src/main/resources)
 * [How can I split players into multiple columns?](#how-can-i-split-players-into-multiple-columns)
@@ -30,8 +30,8 @@ yellow-number-in-tablist:
   enabled: false
 ```
 
-## So, I enabled unlimited nametag mode, but it doesn't seem to work. Why?
-This thing shows nametags completely differently than vanilla. As a result, hacked clients that allow you to see your own nametag will not work for this. To see your nametag, you need another person to look at you. You can also use /tab ntpreview to temporarily display your nametag for yourself (the command is a toggle). 
+## I enabled unlimited nametag mode, but it doesn't seem to work. Why?
+This feature uses fake client-sided armor stands to display text instead of vanilla nametags. They are only sent to other players to avoid annoying permanent text above head all the time. As a result, unofficially modified clients designed to give user an unfair advantage over others that allow you to see your own nametag will not work for this. To see your nametag, you will need another person to look at you. You can also use `/tab ntpreview` to temporarily display your nametag for yourself (the command is a toggle). 
 
 ## How to make player heads visible in tablist?
 Player heads are displayed by the client when connection to the server is an online connection. It cannot be directly controlled by plugins. The most common way to reach this is by setting `online-mode=true` in `server.properties`.  
