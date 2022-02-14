@@ -20,9 +20,11 @@ TAB offers various placeholders to display the most common information. It also 
 Basic placeholders provided by the plugin. Most of these placeholders were added because they were requested by people who don't want to install another plugin just to show username. Some of them have configurable output in config.yml in `Placeholders` section. Unused placeholders do not affect performance in any way.  
 **Warning: Trying to use a bukkit-only placeholder on bungeecord because you decided to copypaste config to bungee installation will result in those placeholders to not work!** Use their PlaceholderAPI alternatives with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
 
-## Bukkit + Bungee
+## Universal
 ```
 %online%         - total online player count except vanished players which player can't see
+%world%          - name of world where player is
+%worldonline%    - amount of players in the same world, might be useful with per-world-playerlist enabled
 %maxplayers%     - player limit configured in server files
 %ping%           - player's ping (measured by server)
 %player%         - player's real name, result of .getName(), cannot be fooled by plugins that change player name
@@ -36,21 +38,19 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %memory-max-gb%  - total RAM of server in GB
 %player-version% - version of player, such as "1.14.4"
 %player-version-id% - network ID of player's version
-%luckperms-prefix% - prefix from LuckPerms
-%luckperms-suffix% - suffix from LuckPerms
+%luckperms-prefix%  - prefix from LuckPerms from the same instance when TAB is installed
+%luckperms-suffix%  - suffix from LuckPerms from the same instance when TAB is installed
+%displayname%       - display name set by permission plugin, typically prefix + name + suffix
 ```
 
 ## Bukkit only
 ```
-%world%             - name of world where player is
-%worldonline%       - amount of players in the same world, might be useful with per-world-playerlist enabled
-%money%             - money of player
 %health%            - health of player
 %tps%               - TPS of server from the last minute (measured by server)
+%mspt%              - Server's milliseconds per tick
 %vault-prefix%      - prefix of player detected by Vault
 %vault-suffix%      - suffix of player detected by Vault
 %afk%               - afk status of player, detected by Essentials / Purpur
-%displayname%       - display name set by permission plugin, typically prefix + name + suffix
 %mspt%              - server's current MSPT (requires paper core)
 ```
 
