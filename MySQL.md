@@ -1,5 +1,5 @@
 # About
-By default, groups and users are stored in separate files. Enabling MySQL will use that as storage instead of the files. The data will, however, not be converted automatically and no conversion is currently available.
+By default, groups and users are stored in separate files (groups.yml and users.yml). Enabling MySQL will use it as storage instead of the files.  
 
 # Configuration
 Find this section in **config.yml**:
@@ -13,3 +13,6 @@ mysql:
   password: password
 ```
 Enabling it will enable MySQL. The other settings are pretty straight forward.
+
+# Data conversion
+Data conversion is currently not available, but will be in the next version.
