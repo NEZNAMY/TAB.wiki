@@ -52,4 +52,5 @@ Most common reasons for a placeholder to not work include:
 * Trying to use a PlaceholderAPI placeholder without downloading it's expansion
 * Trying to use [TAB's internal bukkit-only placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#bukkit-only) on bungeecord
 * Trying to use PlaceholderAPI placeholders on bungeecord without installing [bridge plugin](https://www.mc-market.org/resources/20631/)
+  
 Full list of reasons can be found on [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#placeholder-is-not-working) page.
