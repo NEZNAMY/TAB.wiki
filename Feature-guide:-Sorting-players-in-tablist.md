@@ -15,6 +15,8 @@
   * [Sorting by placeholder - low to high](#sorting-by-placeholder---low-to-high)
 * [Additional settings](#additional-settings)
 * [Additional info](#additional-info)
+  * [Additional note 1](#additional-note-1)
+  * [Additional note 2](#additional-note-2)
 
 # Enabling  
 To enable sorting, you must set  
@@ -139,6 +141,8 @@ scoreboard-teams:
 When enabled, players will be sorted as A-Z a-z. When disabled, Aa-Zz.
 
 # Additional info
+## Additional note 1
 All sorting elements and player names must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for all sorting types - values are internally replaced with numbers 1-9 (01-99 if 10+ results are defined etc) to avoid this limit as much as possible, however the rest is completely up to user. When trying to sort by a custom placeholder that returns multiple independent values or just using multiple sorting types, this might result in a second placeholder being entirely cut off. To avoid this, cut the placeholders yourself. For example, by only taking the first 4 characters from each one. If possible, use the `PLACEHOLDER` sorting type, which sorts by pre-defined values, to avoid this issue.  
 
-Defining a per-world sorting type is not supported. However, this can be achieved with [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). Simply check for %world% and return one placeholder if it matches, another one if not.
+## Additional note 2
+Defining a per-world sorting type is not supported. However, this can be achieved with [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). Simply check for %world% and return one placeholder if it matches, another one if not. This will work with anything, not just worlds (server, regions, etc).
