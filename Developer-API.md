@@ -23,6 +23,9 @@
   * [Announcing boss bars](#announcing-boss-bars)
 * [Placeholders](#placeholders)
   * [Types of placeholders](#types-of-placeholders)
+    * [Server](#server)
+    * [Player](#player)
+    * [Relational](#relational)
 * [Events](#Events)
 * [Other information](#other-information)
 
