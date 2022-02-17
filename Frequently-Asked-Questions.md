@@ -4,7 +4,7 @@
 * [Why is player sorting not working?](#why-is-player-sorting-not-working)
 * [How to add players to %staffonline% placeholder?](#how-to-add-players-to-the-staffonline-placeholder)
 * [How do i disable ping in tablist?](#how-do-i-disable-the-ping-in-tablist)
-* [O enabled unlimited nametag mode, but it doesn't seem to work. Why?](#i-enabled-unlimited-nametag-mode-but-it-doesnt-seem-to-work-why)
+* [I enabled unlimited nametag mode, but it doesn't seem to work. Why?](#i-enabled-unlimited-nametag-mode-but-it-doesnt-seem-to-work-why)
 * [How to make player heads visible in tablist?](#how-to-make-player-heads-visible-in-tablist)
 * [Where can i find current default config files?](https://github.com/NEZNAMY/TAB/tree/master/shared/src/main/resources)
 * [How can I split players into multiple columns?](#how-can-i-split-players-into-multiple-columns)
