@@ -88,7 +88,7 @@ Now, players connected to "spyserver1" or "spyserver2" will see everyone on the 
 If enabled, players on different servers will appear as having spectator gamemode in tablist.  
 
 `  display-vanished-players-as-spectators: true`  
-If enabled, vanished players will show as in spectator gamemode for those, who have permission to see vanished players (tab.seevanished).  
+If enabled, vanished players will show as in spectator gamemode for those, who have permission to see vanished players (tab.seevanished) (others will obviously not see them at all). Vanished players will still see themselves in the gamemode they are actually in, since changing that would cause problems (client would think it's in spectator gamemode while it isn't).  
   
 `  isolate-unlisted-servers: false`  
 When enabled, servers not listed in any group will not share playerlist with any other server, instead of sharing it with other unlisted servers.
