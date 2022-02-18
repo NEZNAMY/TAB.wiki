@@ -82,6 +82,19 @@ per-server:
     _DEFAULT_:
       tagprefix: "&a" # Everyone in server "server1" will have this prefix
 ```
+
+For multiple worlds/servers to share the same settings, separate them with a`;`.  
+For worlds/server starting with a specified text, use `*` after shared part.  
+Example:  
+```
+per-world:
+  world1;world2:
+    _DEFAULT_:
+      tagsuffix: "Shared tabsuffix in worlds world1 and world2"
+  lobby-*:
+    _DEFAULT_:
+      tagsuffix: "Suffix in all worlds starting with lobby-"
+```
   
 ## Priority system
 Full list of priorities looks like this:  
