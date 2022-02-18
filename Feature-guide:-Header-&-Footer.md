@@ -50,9 +50,21 @@ header-footer:
       footer:
         - "Footer in specified server"
 ```
-To use the same values in multiple worlds, separate them with `;`. For example `world1;world2`.  
+
+For multiple worlds/servers to share the same settings, separate them with a`;`.  
+For worlds/server starting with a specified text, use `*` after shared part.  
+Example:  
+```
+per-world:
+  world1;world2:
+    header:
+      - "Shared header in worlds world1 and world2"
+  lobby-*:
+    header:
+      - "Header in all worlds starting with lobby-"
+```
   
-**Note**: Per-world is only available on backend (Bukkit) servers. To make per-world work on BungeeCord, install the [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on your backend servers.
+**Note**: To make per-world work on BungeeCord, install the [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on your backend servers.
 
 ## Per-group / per-player
 **groups.yml**
