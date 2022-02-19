@@ -9,6 +9,7 @@
 * [Using in other plugins](#using-in-other-plugins)
 * [Additional info](#additional-info)
   * [Additional note 1](#additional-note-1)
+* [Tips & Tricks]()
 
 
 # About  
@@ -91,4 +92,12 @@ placeholder-output-replacements:
     "permission%":
       yes: "Permission present"
       no: "No permission"
+```
+
+# Tips & Tricks
+If you have TAB on bungeecord and don't want to see placeholder identifiers for a split second before they are loaded, you can use this feature to replace identifier itself with any (including empty) value. Example:  
+```
+placeholder-output-replacements:
+  "%my_placeholder%":
+    "%my_placeholder%": "" # This will display empty value before placeholder is loaded
 ```
