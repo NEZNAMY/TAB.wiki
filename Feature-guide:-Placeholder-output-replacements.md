@@ -95,7 +95,7 @@ placeholder-output-replacements:
 ```
 
 # Tips & Tricks
-If you have TAB on bungeecord and don't want to see placeholder identifiers for a split second before they are loaded, you can use this feature to replace identifier itself with any (including empty) value. Example:  
+If you have TAB installed on bungeecord and don't want to see placeholder identifiers for a split second before they are loaded, you can use this feature to replace identifier itself with any (including empty) value. Example:  
 ```
 placeholder-output-replacements:
   "%my_placeholder%":
