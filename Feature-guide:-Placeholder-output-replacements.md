@@ -9,7 +9,7 @@
 * [Using in other plugins](#using-in-other-plugins)
 * [Additional info](#additional-info)
   * [Additional note 1](#additional-note-1)
-* [Tips & Tricks]()
+* [Tips & Tricks](#tips--tricks)
 
 
 # About  
