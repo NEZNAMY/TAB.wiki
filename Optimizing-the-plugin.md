@@ -7,7 +7,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#3 - Don't use RGB](#3---dont-use-rgb)  
 * [#4 - unregister-before-register option](#4---unregister-before-register-option)  
 * [#5 - Disable anti-override](#5---disable-anti-override)  
-* [#6 - Disabling ByteBuf deserialiation (BungeeCord only)]()
+* [#6 - Disabling ByteBuf deserialization (BungeeCord only)](#6---disabling-bytebuf-deserialization-bungeecord-only)
 
 ## #1 - Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, such as placeholder for max player counts, since that value doesn't change at runtime. Another option is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
@@ -68,7 +68,7 @@ scoreboard-teams:
   anti-override: false
 ```
 
-## #6 - Disabling ByteBuf deserialiation (BungeeCord only)
+## #6 - Disabling ByteBuf deserialization (BungeeCord only)
 In order for anti-override to work properly, some packets must be manually deserialized due to BungeeCord not doing it. If you don't need it, you can disable those functions, which will also disable the deserialization completely. To do so, disable:  
 ```
 scoreboard-teams:
