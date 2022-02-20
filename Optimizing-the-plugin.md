@@ -9,7 +9,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#5 - Disable anti-override](#5---disable-anti-override)  
 
 ## #1 - Static text instead of placeholders
-Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, for example %maxplayers% since that doesn't change. Another optipon is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
+Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, such as placeholder for max player counts, since that value doesn't change at runtime. Another option is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
 
 ## #2 - Placeholder refresh intervals
 Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders.  
@@ -57,11 +57,12 @@ A hidden config option enabled by default that attempts to bypass a bungeecord b
 If you have TAB installed on a bukkit server which is NOT under a bungeecord network, you can disable this by adding `unregister-before-register: false` into your config.yml. Now the plugin won't be sending additional unnecessary packets resulting in better performance and no more errors in the client.  
 
 ## #5 - Disable anti-override
-By default, TAB prevents other plugins from overriding it. This is because many server owners are not competent enough to configure their plugins correctly, such as disabling CMI collision handling which breaks nametags or CMI header/footer. This obviously causes higher CPU usage. TAB logs all override attemps into [anti-override.log](https://github.com/NEZNAMY/TAB/wiki/Action-logging#anti-overridelog) file. If you didn't get the file, it looks like you configured your plugins correctly. In that case, you can disable anti-override in TAB.  
+By default, TAB prevents other plugins from overriding it. This is because many server owners are not competent enough to configure their plugins correctly, such as disabling CMI collision handling which breaks nametags or even disabling team handling in paper. This obviously causes higher CPU usage. TAB logs all override attemps into [anti-override.log](https://github.com/NEZNAMY/TAB/wiki/Action-logging#anti-overridelog) file. If you didn't get the file, it looks like you configured your plugins correctly. In that case, you can disable anti-override in TAB.  
 
-To disable this function, go to each feature in your config to find
-```yml
-feature-name:
-  anti-override: true
 ```
-and set it to false to disable it.
+tablist-name-formatting:
+  anti-override: false
+
+scoreboard-teams:
+  anti-override: false
+```
