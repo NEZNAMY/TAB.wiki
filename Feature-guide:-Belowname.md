@@ -2,7 +2,9 @@
 * [About](#about)
 * [Enabling](#enabling)
 * [Configuration](#configuration)
-* [Disabling in worlds / servers](#disabling-in-worlds--servers)
+  * [Number](#number)
+  * [Text](#text)
+  * [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Additional info](#additional-info)
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1](#tip-1---heart-symbol)
@@ -28,13 +30,25 @@ belowname-objective:
 To disable this feature, set it to `false`.  
 
 # Configuration
-`number: "%health%"`  
+
+## Number
+```
+belowname-objective:
+  number: "%health%"
+```
+  
 An integer from -2147483648 to 2147483647, doesn't support decimal values. The number is always white. Supports placeholders with player-specific output, such as player health.  
   
-`text: "Health"`  
-Shared text that is displayed on all players, doesn't support placeholders with player-specific output.  
+## Text
+```
+belowname-objective:
+  text: "Health"
+```
+Text displayed after number. It is formally called scoreboard title, which is displayed on all player entities and value is shared on all players and therefore not bound to specific players, which makes it unable to display the value per-player.  
+It should only contain static text or placeholders which return same value for all players.  
+All inserted placeholders are parsed for the player viewing the text. This is intentional to allow advanced configuration with conditions for per-world values for example.  
 
-# Disabling in worlds / servers
+## Disabling in worlds / servers
 ```
 belowname-objective:
   disable-in-worlds:
