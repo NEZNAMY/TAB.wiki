@@ -13,6 +13,8 @@
   * [Other](#other)
 * [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Limitations](#limitations)
+* [Examples](#examples)
+  * [Example 1 - per-world scoreboards](#example-1---per-world-scoreboards)
 
 # About
 Scoreboard objective with SIDEBAR display slot.  
@@ -111,3 +113,34 @@ scoreboard:
 * Line length is limited to 26 characters (including color codes) on <1.13 (64 on lines with static text).  
 * Only displays up to 15 lines.  
 * No, the red numbers on the right really cannot be removed from the plugin side (a client modification is needed).  
+
+# Examples
+## Example 1 - per-world scoreboards
+We will be using a condition of "equals" (=) type and check for output of `%world%` placeholder. If condition is met, player is in that worlds and scoreboard is displayed. If not, checking for next scoreboard's condition. If none of the conditions are met, display default scoreboard.  
+```
+scoreboard:
+  scoreboards:
+    # start
+    scoreboard1:
+      display-condition: "%world%=world1"
+      title: 'Scoreboard 1'
+      lines:
+      - 'You are in world world1'
+    # first condition didn't pass, try next
+    scoreboard2:
+      display-condition: "%world%=world2"
+      title: 'Scoreboard 2'
+      lines:
+      - 'You are in world world2'
+    # first two conditions didn't pass, try next
+    scoreboard3:
+      display-condition: "%world%=world3"
+      title: 'Scoreboard 3'
+      lines:
+      - 'You are in world world3'
+    # none of the conditions above passed, display default scoreboard
+    default:
+      title: 'Default scoreboard'
+      lines:
+      - 'You are not in any of the worlds listed above'
+```
