@@ -49,10 +49,10 @@ About a year ago, a bug in Adventure (a library Velocity uses) was exposed by TA
 and so on..
 
   
-Later, when I found another kyori bug related to bossbars, I decided to not tell them to avoid this situation again and implemented a workaround with comments explaining why the code looks the way it does. Apparently someone is reading my commits afterall, because despite me not telling anyone, the next day the bug was fixed saying "someone found this bug, but decided not to report it". Then again, I was told on their discord that it's my fault, trying to use bossbar function on proxy, which should not be used on proxy, but backend servers. Great.  
-This conversation happened on the no longer existing velocity discord, so I can't attach screenshots.  
+Later, when I found another Kyori bug related to boss bars, I decided to not tell them to avoid this situation again and implemented a workaround with comments explaining why the code looks the way it does. Apparently, someone is reading my commits after all, because despite me not telling anyone, the next day the bug was fixed saying "someone found this bug, but decided not to report it." Then again, I was told on their Discord that it's my fault, for trying to use the boss bar function on proxy, which should not be used on proxy; rather, backend servers. Great.  
+This conversation all played out on the no longer existing Velocity Discord, so I cannot attach screenshots.  
   
-They don't realize having the plugin support Velocity makes switch from BungeeCord one step easier for their users, if they even care.  
+They don't realize having the plugin support Velocity makes the switch from BungeeCord one step easier for their users, if they even care.  
 
 # API
 ## Lack of functions
