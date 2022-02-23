@@ -29,7 +29,7 @@ Last time I was attacked it was when they saw I was tracking Velocity 2 developm
 The best part about this is that 1 week later, an announcement was made asking developers to start adding v2 support. And then a few days later they cancelled it because why not.  
   
 Just search up "tab" on kyori discord and you'll find a lot of random shit like this  
-![image](https://user-images.githubusercontent.com/6338394/155404006-1650b47a-92ee-454c-a2a2-2714c68cfcc1.png)
+![image](https://user-images.githubusercontent.com/6338394/155405000-6f4c447a-47a8-4f5f-ae9c-1cb9fc81ab29.png)
 
 
 ## Bug report feedback
