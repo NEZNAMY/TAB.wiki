@@ -1,5 +1,3 @@
-# Why most features were deleted on Velocity and full drop may happen in the future
-
 # Content
 * [About](#about)
 * [Who is behind it](#who-is-behind-it)
@@ -15,7 +13,7 @@
 * [Lack of users](#lack-of-users)
 
 # About
-This page, although in chaotic order, explains both subjective and objective reasons why I don't want to support Velocity. It is more complicated than BungeeCord, has far less features, has toxic community and on top of it not many users are actually interested to run TAB on Velocity.
+This page, although in chaotic order, explains both subjective and objective reasons why I don't want to support Velocity. It is more complicated than BungeeCord, has far less features, has toxic community and on top of it not many users are actually interested to run TAB on Velocity. In the current state, the plugin should kinda work on Velocity, but there is go guarantee it will in the future, as I may decide to drop the support entirely.
 
 # Who is behind it
 ## History with TAB
