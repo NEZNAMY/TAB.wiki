@@ -11,6 +11,7 @@
   * [Constant changes](#constant-changes)
   * [Missing features are unlikely to be added](#missing-features-are-unlikely-to-be-added)
 * [Lack of users](#lack-of-users)
+* [Conclusion](#conclusion)
 
 # About
 This page, although in chaotic order, explains both subjective and objective reasons why I don't want to support Velocity. It is more complicated than BungeeCord, has far less features, has toxic community and on top of it not many users are actually interested to run TAB on Velocity. In the current state, the plugin should kinda work on Velocity, but there is go guarantee it will in the future, as I may decide to drop the support entirely.
@@ -25,12 +26,33 @@ Last time I was attacked it was when they saw I was tracking Velocity 2 developm
 ![image](https://user-images.githubusercontent.com/6338394/155391053-0eb686a3-f05c-4696-866c-ae6c65f2e5da.png)  
 ![image](https://user-images.githubusercontent.com/6338394/155391073-861f50c3-fa7e-4940-b5ee-cfcfe05d5e92.png)  
 ![image](https://user-images.githubusercontent.com/6338394/155391098-e4525368-6c60-4440-a39f-66906775c6dc.png)  
-The best part about this is that 1 week later, an announcement was made asking developers to start adding v2 support. And then a few days later they cancelled it because why not.
+The best part about this is that 1 week later, an announcement was made asking developers to start adding v2 support. And then a few days later they cancelled it because why not.  
+  
+Just search up "tab" on kyori discord and you'll find a lot of random shit like this  
+![image](https://user-images.githubusercontent.com/6338394/155404006-1650b47a-92ee-454c-a2a2-2714c68cfcc1.png)
+
 
 ## Bug report feedback
-About a year ago, a bug in adventure (a library velocity uses) was exposed by TAB, which led to the plugin getting called brain-damaged again (https://discord.com/channels/319355592605040642/420342659115122688/750941182502371342 - kyori discord, idk if the link still works) and everyone just ran with irrelevant messages at me when I was asking for explanation behind their statements, which I didn't even end up getting.  
+About a year ago, a bug in adventure (a library velocity uses) was exposed by TAB, which led to the plugin getting called brain-damaged again and everyone just ran with irrelevant messages at me when I was asking for explanation behind their statements, which I didn't even end up getting.  
+![image](https://user-images.githubusercontent.com/6338394/155401304-ecbdbe74-4c52-4d47-a251-d99a8c926a09.png)
+![image](https://user-images.githubusercontent.com/6338394/155401318-6314d485-e6df-438c-a4c5-3f210861663a.png)
+![image](https://user-images.githubusercontent.com/6338394/155401337-68628d73-5657-4ef9-a5b4-f3ba29f497b6.png)
+![image](https://user-images.githubusercontent.com/6338394/155401354-479d0cc1-654d-4f21-8bd0-59e937da754b.png)
+![image](https://user-images.githubusercontent.com/6338394/155401372-7e5a8b94-17b1-4ca2-933c-a7dd9a3d2991.png)
+![image](https://user-images.githubusercontent.com/6338394/155401385-03d76ecf-f840-4f75-bd01-5b2e53086d85.png)
+![image](https://user-images.githubusercontent.com/6338394/155401436-0904de8e-02e0-4a72-82bd-0f3859c283e6.png)
+![image](https://user-images.githubusercontent.com/6338394/155401480-4066b86a-b7c3-4b4c-88dc-aa0d0a083b42.png)
+![image](https://user-images.githubusercontent.com/6338394/155401508-2e59a1f9-74f2-4596-af7c-17cee17ec361.png)
+![image](https://user-images.githubusercontent.com/6338394/155401540-7238c94e-45ea-46f8-b174-9cd504a37ccf.png)
+![image](https://user-images.githubusercontent.com/6338394/155401577-253639d4-2efe-4c91-a504-013059a64e82.png)
+![image](https://user-images.githubusercontent.com/6338394/155401598-cc540a77-a12b-40f9-bfd8-7f3d77058b52.png)  
+and so on..
+
   
 Later, when I found another kyori bug related to bossbars, I decided to not tell them to avoid this situation again and implemented a workaround with comments explaining why the code looks the way it does. Apparently someone is reading my commits afterall, because despite me not telling anyone, the next day the bug was fixed saying "someone found this bug, but decided not to report it". Then again, I was told on their discord that it's my fault, trying to use bossbar function on proxy, which should not be used on proxy, but backend servers. Great.  
+This conversation happened on the no longer existing velocity discord, so I can't attach screenshots.  
+  
+They don't realize having the plugin support Velocity makes switch from BungeeCord one step easier for their users, if they even care.  
 
 # API
 ## Lack of functions
@@ -51,3 +73,8 @@ Someone opened a [pull request](https://github.com/VelocityPowered/Velocity/pull
 
 # Lack of users
 On top of everything, amount of people using TAB is velocity is just really low and not worth all the trouble and time, especially for a free opensource project.
+
+# Conclusion
+Asking me to add support for Velocity is in fact asking me to take a lot of my free time instead of doing what I enjoy doing, to have a hard time implementing any features due to lack of API, dealing with toxic assholes whenever I find a bug / request a feature just to have very poor functionality on server software that I don't use and never will. For no financial reward, requested by free users of a free opensource project. Doesn't sound that good anymore, does it?  
+  
+Ever since minecraft plugins started, authors were not considered humans, but rather a source of free software which can be used to gain profit off of running servers. Since authors are trying to be nice, they fix reported bugs and add requested features, which is being abused by end users and taken for granted. For the first time ever, I will consider abusing the powers given to me by creating a plugin - ability to modify it's code and intentionally not implement requested functionality.
