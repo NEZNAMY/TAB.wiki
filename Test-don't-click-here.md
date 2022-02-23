@@ -21,8 +21,8 @@ This page, (although in chaotic order), explains both subjective and objective r
 Although most server software is led by a different individual, it's quite frequently ran by the same group of people with different positions. This chaos all began with Minecraft 1.14.4, where TAB broke and caused issues on a version that it did not even claim to support at the time: (https://github.com/PaperMC/Paper/pull/2038, from the great Tux himself). I was able to fix the issue and release an update within a few hours (because I was asleep when it happened). However, since that day, they continually called TAB “brain-damaged” and kept telling everyone to uninstall TAB for the next 2 years, calling it buggy whilst still not being able to name a single bug (but since no one asked, they didn't even have to try).  
 
 ## Their behavior
-Every time I say something on one of their discords (kyori, old velocity discord), I get attacked by the same group of people who seemingly have nothing else to do in their lives than sniping me (see link above; https://discord.com/channels/472484458856185878/472486015525847050/840301445341249557; there's more but I can't find it).  
-Last time I was attacked it was when they saw I was tracking Velocity 2 development in the plugin which I was apparently not allowed to.  
+Every time I say something on one of their Discord servers; (kyori, old Velocity Discord), I get attacked by the same group of people whom seemingly have nothing better to be doing, other than sniping me: (see link above; https://discord.com/channels/472484458856185878/472486015525847050/840301445341249557; there's more but I cannot find it).
+Last time I was attacked was when they saw I was tracking Velocity 2.0 development with my plugin, which I was apparently not allowed to do.  
 ![image](https://user-images.githubusercontent.com/6338394/155391053-0eb686a3-f05c-4696-866c-ae6c65f2e5da.png)  
 ![image](https://user-images.githubusercontent.com/6338394/155391073-861f50c3-fa7e-4940-b5ee-cfcfe05d5e92.png)  
 ![image](https://user-images.githubusercontent.com/6338394/155391098-e4525368-6c60-4440-a39f-66906775c6dc.png)  
