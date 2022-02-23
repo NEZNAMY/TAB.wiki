@@ -71,11 +71,11 @@ First, they decided to use 'optionals' in the code, then make a thread explainin
 Over the past two years, I've requested scoreboard packets to be added three times, as well as many, many other users did previously and still request; yet, they still show no interest in doing so. At the same time, they disliked when the BTLP author said that he 'won't add Velocity support due to missing features without actually naming them.' I named them. It made no difference.  
   
 Someone opened a [pull request](https://github.com/VelocityPowered/Velocity/pull/556) adding team API, (which although is just 1/4 of the missing content), is a good start. Yes, it has flaws, but they were not even pointed at. The PR got declined, because the Velocity author wants Kyori/Adventure developers to do this, yet still while they don't. There was no complaint about the actual PR content, which may have caused it.  
-
+  
 As shown in the PR above, no one is interested to add any functions, everyone is just forwarding requests to others, (Velocity wants Kyori to implement a scoreboard API, while they don't want to do it (or Idk, I lost track there)).  
 
 # Lack of users
-On top of everything, amount of people using TAB is velocity is just really low and not worth all the trouble and time, especially for a free opensource project.
+On top of everything, the number of people using TAB on Velocity is simply really low and not worth all of the trouble and time, especially for a free open source project.  
 
 # Conclusion
 Asking me to add support for Velocity is in fact asking me to take a lot of my free time instead of doing what I enjoy doing, to have a hard time implementing any features due to lack of API, dealing with toxic assholes whenever I find a bug / request a feature just to have very poor functionality on server software that I don't use and never will. For no financial reward, requested by free users of a free opensource project. Meanwhile my friends say they earn actual money by coding in their free time, which they can pay with, as well as saying how friendly and respectable their employers / colleagues are about the fact they still study and have limited time. And here I am, doing this and dealing with this community. Doesn't sound that good anymore, does it?  
