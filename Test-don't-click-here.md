@@ -33,7 +33,7 @@ Just search up "tab" on kyori discord and you'll find a lot of random shit like 
 
 
 ## Bug report feedback
-About a year ago, a bug in adventure (a library velocity uses) was exposed by TAB, which led to the plugin getting called brain-damaged again and everyone just ran with irrelevant messages at me when I was asking for explanation behind their statements, which I didn't even end up getting.  
+About a year ago, a bug in Adventure (a library Velocity uses) was exposed by TAB, which led to the plugin getting called "brain-damaged" again and again. Everyone just threw irrelevant messages at me when I was asking for explanation behind their statements, which I didn't even end up getting.  
 ![image](https://user-images.githubusercontent.com/6338394/155401304-ecbdbe74-4c52-4d47-a251-d99a8c926a09.png)
 ![image](https://user-images.githubusercontent.com/6338394/155401318-6314d485-e6df-438c-a4c5-3f210861663a.png)
 ![image](https://user-images.githubusercontent.com/6338394/155401337-68628d73-5657-4ef9-a5b4-f3ba29f497b6.png)
