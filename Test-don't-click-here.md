@@ -14,11 +14,11 @@
 * [Conclusion](#conclusion)
 
 # About
-This page, although in chaotic order, explains both subjective and objective reasons why I don't want to support Velocity. It is more complicated than BungeeCord, has far less features, has toxic community and on top of it not many users are actually interested to run TAB on Velocity. In the current state, the plugin should kinda work on Velocity, but there is go guarantee it will in the future, as I may decide to drop the support entirely.
+This page, (although in chaotic order), explains both subjective and objective reasons why I don't want to support Velocity. It is more complicated than BungeeCord, has far less features, has toxic community and on top of it not many users are actually interested to run TAB on Velocity. In the current state, the plugin should partially work on Velocity, but there is no guarantee it will be supported in the future, as I may decide to drop the support entirely.  
 
 # Who is behind it
 ## History with TAB
-Although every server software is directly led by a different person, it's all the same group of people just with different positions. This originally started with minecraft 1.14.4, where TAB broke and caused issues on version it did not even claim to support at that time (https://github.com/PaperMC/Paper/pull/2038 from the great Tux himself). I was able to fix the issue and release an update within a few hours (because I was asleep when it happened). However, since that point they called TAB brain-damaged and kept telling everyone to uninstall TAB for the next 2 years, call it buggy while not being able to name a single bug (but since no one asked, they didn't even have to try).  
+Although most server software is led by a different individual, it's quite frequently ran by the same group of people with different positions. This chaos all began with Minecraft 1.14.4, where TAB broke and caused issues on a version that it did not even claim to support at the time: (https://github.com/PaperMC/Paper/pull/2038, from the great Tux himself). I was able to fix the issue and release an update within a few hours (because I was asleep when it happened). However, since that day, they continually called TAB “brain-damaged” and kept telling everyone to uninstall TAB for the next 2 years, calling it buggy whilst still not being able to name a single bug (but since no one asked, they didn't even have to try).  
 
 ## Their behavior
 Every time I say something on one of their discords (kyori, old velocity discord), I get attacked by the same group of people who seemingly have nothing else to do in their lives than sniping me (see link above; https://discord.com/channels/472484458856185878/472486015525847050/840301445341249557; there's more but I can't find it).  
