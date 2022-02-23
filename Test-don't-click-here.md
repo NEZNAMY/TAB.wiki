@@ -56,23 +56,23 @@ They don't realize having the plugin support Velocity makes the switch from Bung
 
 # API
 ## Lack of functions
-Out of all TAB's functions, only header/footer, bossbar, tablist name formatting (partially) and global playerlist (partially) are available on velocity. This makes it not worth installing the plugin on proxy.
+Out of all TAB's functions, only header/footer, bossbar, tablist name formatting (partially) and global playerlist (partially) are available on Velocity. This makes it not worth installing on proxy.  
 
 ## Even present functions have issues
-Tablist name format is bound to player uuid, not names. However, velocity has no way of getting player's tablist uuid (they even told me on discord), so that function may or may not work. Same with global playerlist, which might duplicate players because of this. In the end, header/footer is the only actually working feature on velocity.
+Tablist name format is bound to player UUID, not names. However, Velocity has no way of getting player's tablist UUID; (they even told me on Discord), so that function may or may not work. Same with global playerlist, which might duplicate players because of this. In the end, header/footer is the only fully working feature on Velocity.  
 
 ## Hard to add functions
-To make the plugin any worth installing there, I had to add missing features myself by injecting packets velocity is missing. This is obviously not a good solution, however there was no other way. Even this process was complicated, as they refuse to upload velocity proxy module to maven to allow this without manually linking local maven file, which is a pain. I was able to find a way without local file, but it's not as clean, required 2 additional maven projects to be made and just proves they are trying to make it as hard as possible to do this. I ended up dropping that entirely.  
+To make the plugin any bit worth installing on Velocity, I had to add missing features myself by injecting packets that Velocity is missing. This is obviously not a good solution; however, there was no other way. Even this process was complicated, as they refuse to upload the Velocity proxy module to maven to allow this without manually linking the local maven file, which is a pain. I was able to find a way without local file, but it's not as clean, required two additional maven projects to be made and just proves they are trying to make it as hard as possible to do this. I ended up dropping that entirely.  
 
 ## Constant changes
-First they decide to use optionals in the code, then make a thread explaining it's useless. For velocity 2 they decide to remove get/set prefixes from methods, shortly after making a thread argumenting if it should be reverted or not. They ask developers to start porting plugins for velocity 2, a few days later it's not a thing anymore. We could go on.
+First, they decided to use 'optionals' in the code, then make a thread explaining that it's useless. For Velocity 2.0, they decided to remove get/set prefixes from methods, shortly after making a thread arguing if it should be reverted or not. They ask developers to start porting plugins for Velocity 2.0. Just a few days later, it's not a thing anymore. We could go on and on.  
 
 ## Missing features are unlikely to be added
-Over the past 2 years I requested scoreboard packets to be added 3 times, as well as many many other users did, yet they still show no interest in doing so. At the same time they disliked when BTLP author said he won't add velocity support due to missing features without actually naming them. I named them. It had no effect.  
+Over the past two years, I've requested scoreboard packets to be added three times, as well as many, many other users did previously and still request; yet, they still show no interest in doing so. At the same time, they disliked when the BTLP author said that he 'won't add Velocity support due to missing features without actually naming them.' I named them. It made no difference.  
   
-Someone opened a [pull request](https://github.com/VelocityPowered/Velocity/pull/556) adding team API, which athough is just 1/4 of the missing content, is a good start. Yes, it has flaws, but they were not even pointed at. The PR got declined, because velocity author wants kyori/adventure devs to do this, while they don't. There was no complaint about the actual PR content, which may have caused it.  
+Someone opened a [pull request](https://github.com/VelocityPowered/Velocity/pull/556) adding team API, (which although is just 1/4 of the missing content), is a good start. Yes, it has flaws, but they were not even pointed at. The PR got declined, because the Velocity author wants Kyori/Adventure developers to do this, yet still while they don't. There was no complaint about the actual PR content, which may have caused it.  
 
-As shown in the PR above, no one is interested to add any functions, everyone is just forwarding requests to others (velocity wants kyori to implement scoreboard api, which doesn't want to do it or idk, I lost track there).
+As shown in the PR above, no one is interested to add any functions, everyone is just forwarding requests to others, (Velocity wants Kyori to implement a scoreboard API, while they don't want to do it (or Idk, I lost track there)).  
 
 # Lack of users
 On top of everything, amount of people using TAB is velocity is just really low and not worth all the trouble and time, especially for a free opensource project.
