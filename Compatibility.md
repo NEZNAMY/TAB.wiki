@@ -33,11 +33,11 @@ The plugin supports all versions from **1.5.x** to **1.18.1**.
 # Supported platforms
 ## Classic servers
 * [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔
-* [Sponge](https://www.spongepowered.org/) ✖
+* [Sponge](https://www.spongepowered.org/) ❌
 
 ## Modded servers
-* [Fabric](https://fabricmc.net) ✖
-* [Forge](https://minecraftforge.net) ✖
+* [Fabric](https://fabricmc.net) ❌
+* [Forge](https://minecraftforge.net) ❌
 
 ## Hybrid servers
 * [Mohist](https://mohist.red/) ✔
@@ -49,7 +49,7 @@ The plugin supports all versions from **1.5.x** to **1.18.1**.
 
 ## Proxies
 * [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔
-* [Velocity](https://www.velocitypowered.com/) ✖  
+* [Velocity](https://www.velocitypowered.com/) ❌  
 
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it. It was tested and worked fine on **Java 17** as well.
