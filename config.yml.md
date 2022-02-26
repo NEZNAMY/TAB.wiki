@@ -14,7 +14,7 @@ The main configuration file to modify the main features of the plugin.
 * [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
 * [per-world-playerlist **(BUKKIT ONLY)**](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist)
 * [scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard)
-* [ping-spoof](#ping-spoof)
+* [ping-spoof](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Ping-Spoof)
 * [fix-pet-names **(BUKKIT ONLY)**](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix)
 * [placeholders](#placeholders)
 * [placeholders-output-replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements)
@@ -33,14 +33,6 @@ List:
 * [remove-ghost-players](#remove-ghost-players)
 * [unlimited-nametag-mode.always-visible](#unlimited-nametag-prefix-suffix-modealways-visible)
 ***
-
-### ping-spoof
-```yml
-ping-spoof:
-  enabled: false # when enabled, this will show everyone's ping as the value
-  value: 0
-```
-
 
 ### placeholders
 ```yml
