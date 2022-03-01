@@ -9,6 +9,7 @@
 * [Configuration](#configuration)
 * [Usage](#usage)
 * [Short format](#short-format)
+* [Refresh interval](#refresh-interval)
 
 # About
 Conditions / conditional placeholders allow you to create output which depends on output of other placeholders or permission requirement.  
@@ -113,3 +114,9 @@ scoreboards:
   myScoreboard:
     display-condition: "%my_placeholder%=something;%player_ping%>1000"
 ```
+
+# Refresh interval
+Conditions are just placeholders afterall, and, as such, they must be refreshed priodically. Refresh intervals of conditions are not directly configurable. They are based on placeholders used inside (subconditions, yes/no values).  
+Permission checks count as 1000ms.  
+If the condition only contains event-based placeholder(s) (placeholders that refresh when an event is triggered instead of periodically, such as %world% and %server%), refresh interval is set to 500ms (in a future version placeholders will directly update on nested placeholder update and removing this refresh entirely).  
+To configure refresh intervals of placeholders, check out the [Optimization guide](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).
