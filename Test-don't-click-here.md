@@ -51,8 +51,6 @@ and so on..
   
 Later, when I found another Kyori bug related to boss bars, I decided to not tell them to avoid this situation again and implemented a workaround with comments explaining why the code looks the way it does. Apparently, someone is reading my commits after all, because despite me not telling anyone, the next day the bug was fixed saying "someone found this bug, but decided not to report it." Then again, I was told on their Discord that it's my fault, for trying to use the boss bar function on proxy, which should not be used on proxy; rather, backend servers. Great.  
 This conversation all played out on the no longer existing Velocity Discord, so I cannot attach screenshots.  
-  
-They don't realize having the plugin support Velocity makes the switch from BungeeCord one step easier for their users, if they even care.  
 
 # API
 ## Lack of functions
@@ -81,5 +79,7 @@ On top of everything, the number of people using TAB on Velocity is simply reall
 Asking me to add support for Velocity is like asking me to stop doing what I enjoy and instead focus on something that I do not. It's frustrating having to implement features with an API that has virtually no flexibility. To make things worse, dealing with toxic assholes whenever I find a bug/push a feature request; just to have very poor functionality on server software that I don't use nor ever will. For no financial reward, requested by users of a free open source project. Meanwhile, my friends say they earn actual money by coding in their free time, which they can actually use to pay for things with, as well as saying how friendly and respectable their employers/colleagues are about the fact they still study and have limited time. And here I am, doing this and dealing with this community. Doesn't sound too good anymore, does it?  
   
 Ever since Minecraft plugins were first developed, authors were not considered humans; rather, are treated as a source of free software which can be used to gain profit off of running Minecraft servers. Since authors are trying to be nice, they fix reported bugs and add requested features, which are being abused by end-users that are taking all of this for granted. For the first time ever, I will consider abusing the powers given to me by creating a plugin - the ability to modify its code and intentionally not implement requested functionality.  
+  
+Velocity team doesn't realize that by supporting Velocity I made it one step easier for server owners to switch to a new server platform, thanks to more plugins being available. I am not asking for anything in return from them, I did it by myself to help Velocity grow, but their toxic feedback is completely inappropriate and proves that they don't care at all. If they don't care about their software, why should I?  
   
 Consider this as a form of protest, if you wish.
