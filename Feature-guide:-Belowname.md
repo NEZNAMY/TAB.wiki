@@ -71,6 +71,10 @@ The feature is affected by nametag visibility rule. This means that when nametag
 # Tips & Tricks
 ## Tip 1 - Heart symbol
 If you want to show health of players and display a heart symbol as text, you can use this one: `❤`. Make sure you [save config in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) so it's loaded correctly.  
+```
+belowname-objective:
+  text: "&4❤"
+```
 
 ## Tip 2 - Displaying health as 0-10
 If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
