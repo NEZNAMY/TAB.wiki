@@ -16,6 +16,3 @@ Advantages compared to installing on all backend servers instead:
   
 Disadvantages compared to installing on all backend servers instead:  
 * No [per-world player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) (can be achieved by installing the plugin on all backend servers and disabling all features except the per-world player list)
-* No unlimited nametag mode (will be available in the next version)
-* No [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix) (see first point) (will be available in the next version)
-* No TAB expansion for PlaceholderAPI (will be available in the next version)
