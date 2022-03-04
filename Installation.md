@@ -6,7 +6,7 @@ On BungeeCord, you have 2 options: **either** install TAB on the proxy server (B
 
 ## Proxy installation
 Put the plugin into plugins folder of the proxy server and restart it.  
-**Recommended**: Install [TAB-BukkitBridge](https://www.mc-market.org/resources/21641) on your backend servers for PlaceholderAPI support and more.  
+**Recommended**: Install [TAB-Bridge](https://www.mc-market.org/resources/21641) on your backend servers for PlaceholderAPI support and more.  
 
 Advantages compared to installing on all backend servers instead:  
 * Can use the [Global player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) 
