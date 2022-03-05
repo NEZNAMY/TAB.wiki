@@ -11,8 +11,6 @@
 Minecraft's name tags have a lot of limitations, which are listed at [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) page. This feature makes the nametag invisible and places invisible armor stands there instead, bypassing all limits and allowing more lines as well. These are teleported every time players move, making it nearly impossible to notice. They are fully packet based (meaning they don't exist server side) and are processed asynchronously (has NO impact on your TPS).  
 
 # Enabling
-Bukkit only - this option is not available on bungeecord.  
-
 Open config.yml and find this section  
 ```yml
 scoreboard-teams:
@@ -41,7 +39,7 @@ To make this work, you must have the original nametag function enabled as well. 
 scoreboard-teams: 
   enabled: true
 ```
-
+If you have TAB installed on bungeecord, you will need to install [TAB-Bridge](https://www.mc-market.org/resources/21641) on all backend servers to make it work.
 # Configuration
 By default, only 1 line of text is displayed, which represents the original nametag (combination of tagprefix + customtagname + tagsuffix).  
 
