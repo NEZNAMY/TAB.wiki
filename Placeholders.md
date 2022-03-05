@@ -25,7 +25,6 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 %online%         - total online player count except vanished players which player can't see
 %world%          - name of world where player is
 %worldonline%    - amount of players in the same world, might be useful with per-world-playerlist enabled
-%maxplayers%     - player limit configured in server files
 %ping%           - player's ping (measured by server)
 %player%         - player's real name, result of .getName(), cannot be fooled by plugins that change player name
 %time%           - current real time, output configurable in config.yml
