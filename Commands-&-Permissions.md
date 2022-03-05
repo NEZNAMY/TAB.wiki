@@ -8,7 +8,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * [/tab debug [player]](#tab-debug-player)
 * [/tab cpu](#tab-cpu)
 * [/tab announce bar \<name\> \<length\>](#tab-announce-bar-name-length)
-* [/tab ntpreview](#tab-ntpreview)
+* [/tab nametag preview](#tab-nametag-preview)
 * [/tab parse \<text\>](#tab-parse-text)
 * [Additional permissions](#additional-permissions)
 
@@ -63,8 +63,8 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * **Permission:** `tab.scoreboard.show` for showing to yourself, `tab.scoreboard.show.other` for showing to others
 * **Description:** Shows the scoreboard with the given `name`, either to yourself if no `player` was given, or to the given `player`.
 
-## /tab ntpreview
-* **Permission:** `tab.ntpreview`
+## /tab nametag preview
+* **Permission:** `tab.nametag.preview`
 * **Description:**  Since unlimited nametag mode uses armor stands instead of vanilla nametags, clients that allow you to see your own nametag won't work for abovename/belowname lines. For this reason, this command was made so you can see your own armor stands and test if it looks like what you expect it to.
 
 #### Notes
