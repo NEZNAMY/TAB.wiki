@@ -84,4 +84,4 @@ Distance in blocks between lines. I found this value to be the most optimal.
 # Additional info
 **#1** This feature makes nametag invisible so it can display armor stands instead. Visibility rule also applies to [Vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), making it not display. In that case, you can just disable it as you won't see it anyway. To restore the visual, run `/tab group _OTHER_ belowname %health% Health`.  
   
-**#2** As a result of armor stands being spawned on top of you for everyone, using unofficial minecraft modifications won't allow you to see your own armor stands with F5 like with vanilla nametags. If you want to see them, run `/tab ntpreview` (the command is a toggle).
+**#2** As a result of armor stands being spawned on top of you for everyone, using unofficial minecraft modifications won't allow you to see your own armor stands with F5 like with vanilla nametags. If you want to see them, run `/tab nametag preview` (the command is a toggle).
