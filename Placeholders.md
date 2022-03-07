@@ -22,7 +22,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 
 ## Universal
 ```
-%online%         - total online player count except vanished players which player can't see
+%online%         - total online player count except vanished players
 %world%          - name of world where player is
 %worldonline%    - amount of players in the same world, might be useful with per-world-playerlist enabled
 %ping%           - player's ping (measured by server)
