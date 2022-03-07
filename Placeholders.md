@@ -1,7 +1,7 @@
 # Content
 * [About](#about)
 * [Internal placeholders](#internal-placeholders)
-  * [Bukkit + Bungee](#bukkit--bungee)
+  * [Universal](#universal)
   * [Bukkit only](#bukkit-only)
   * [Bungee only](#bungee-only)
 * [PlaceholderAPI](#placeholderapi)
