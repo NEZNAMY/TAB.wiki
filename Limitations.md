@@ -15,7 +15,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * Name does not support RGB codes.
 * Glow color and name color are both determined by the team color, they can't be different.
 
-**Bypass (not available on bungeecord)**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)  
+**Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)  
 
 
 ## Belowname  
@@ -25,7 +25,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * It appears on all entites of player type. **This includes player NPCs.**  
 * Text length is limited to 32 characters on <1.13
 
-**Bypass (not available on bungeecord)**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) and use belowname property instead (run `/tab group _OTHER_ belowname &c%health% Health` to apply for all groups).  
+**Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) and use belowname property instead (run `/tab group _OTHER_ belowname &c%health% Health` to apply for all groups).  
 
 
 ## Boss bar on <1.9
