@@ -33,9 +33,9 @@ In addition, if you require that your sorting be done case sensitive, you can en
 If this option is set to true, the case of the sorting options entered in to each sorting type is important. For example, when sorting is case sensitive, `Joe` will be considered different from `joe`, and depending on the sorting type, may appear in a different place.
 
 ## Sorting types
-* `GROUPS` - equal to [Sorting by primary group](#sorting-by-primary-group)
+* `GROUPS` - [Sorting by primary group](#sorting-by-primary-group)
 * `PERMISSIONS` - [Sorting by permission nodes](#sorting-by-permission-nodes)
-* `PLACEHOLDER` - sorting by predefined placeholder values defined in `placeholder-order` config option. Higher position in list means being sorted higher.
+* `PLACEHOLDER` - sorting by predefined placeholder values.
 * `PLACEHOLDER_A_TO_Z` - sorting alphabetically by sorting placeholder. Every character used in placeholder has it's ID, which is used. That means it properly supports non-alphanumeric characters as well.
 * `PLACEHOLDER_Z_TO_A` - sorting alphabetically by sorting placeholder from Z to A. This only reverts letters, other character are unaffected.
 * `PLACEHOLDER_LOW_TO_HIGH` - sorting by value of a numeric placeholder from lowest to highest. This requires a placeholder that returns a number.
@@ -45,11 +45,11 @@ If this option is set to true, the case of the sorting options entered in to eac
 Below are all of the different methods that you can use to sort players in TAB.
 
 ## Sorting by primary group
-This is the default and recommended method. Players will be sorted by their primary group, according to the configured sorting type.
+This is the default and recommended method. Players will be sorted by their primary group, according to the configured group list.
 
 ### Step 1 - Configure primary groups
 Put your players into groups in your permission plugin. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).  
-**Verify** player group using `/tab debug <player>`. It should say `Primary permission group:` followed by group you configured.
+**Verify** player group using `/tab debug <player>`. It should say `Primary permission group:` followed by group you configured. If not, you did not assign players into groups correctly.  
 
 ### Step 2 - Configure sorting
 Place all of your groups in to a comma separated list **in order of priority**. For example, if you have the groups `owner`, `admin`, `mod`, and `default`, and want to have groups assigned in that order, you would end up with a configuration like `GROUPS:owner,admin,mod,default`.  
