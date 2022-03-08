@@ -51,6 +51,3 @@
 ## Advanced
 * [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
 * [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
-
-## Behind the scenes
-* [Why you can still see visuals on a bungeecord subserver where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-visuals-on-a-bungeecord-subserver-where-TAB-isn't-installed)
