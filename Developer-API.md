@@ -248,7 +248,7 @@ Placeholders have two attributes:
 ### Server
 Server placeholders are global to the entire plugin. Their values are not dependent on player.  
 Examples of server placeholders would be uptime and TPS placeholders.  
-
+  
 To register a new server placeholder, use `PlaceholderManager#registerServerPlaceholder(String, int, Supplier<Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
 ```
 TabAPI.getInstance().getPlaceholderManager().registerServerPlaceholder("%system-time%", 50, () -> System.currentTimeMillis());
@@ -257,8 +257,8 @@ This placeholder will show current system time and update every 50 milliseconds.
 
 ### Player
 Player placeholders are calculated on a per-player basis. These depend on the player that we want to get the value for.  
-Examples of player placeholders would be nickname and prefix.
-
+Examples of player placeholders would be nickname and prefix.  
+  
 To register a new player placeholder, use `PlaceholderManager#registerPlayerPlaceholder(String, int, Function<TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
 ```
 TabAPI.getInstance().getPlaceholderManager().registerPlayerPlaceholder("%player-uuid%", -1, player -> player.getUniqueId());
@@ -266,8 +266,8 @@ TabAPI.getInstance().getPlaceholderManager().registerPlayerPlaceholder("%player-
 This placeholder will show player's UUID and never refreshes, since UUID doesn't change at runtime.  
 
 ### Relational
-Relational placeholders are calculated using a pair of players, instead of a single one. These depend on the player pair that we want to get the value for.
-
+Relational placeholders are calculated using a pair of players, instead of a single one. These depend on the player pair that we want to get the value for. Their identifier must start with `rel_`.  
+  
 To register a new relational placeholder, use `PlaceholderManager#registerRelationalPlaceholder(String, int, BiFunction<TabPlayer, TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
 ```
 TabAPI.getInstance().getPlaceholderManager().registerRelationalPlaceholder("%rel_staff_version%", 1000, (viewer, target) -> {
