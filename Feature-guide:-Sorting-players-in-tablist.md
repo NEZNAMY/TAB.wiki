@@ -15,8 +15,9 @@
   * [Sorting by placeholder - low to high](#sorting-by-placeholder---low-to-high)
 * [Additional settings](#additional-settings)
 * [Additional info](#additional-info)
-  * [Additional note 1](#additional-note-1)
-  * [Additional note 2](#additional-note-2)
+  * [Additional note 1 - Limitations](#additional-note-1---limitations)
+  * [Additional note 2 - per-world sorting](#additional-note-2---per-world-sorting)
+  * [Additional note 3 - Compatibility with other plugins](#additional-note-3---compatibility-with-other-plugins)
 
 # Enabling  
 To enable sorting, you must set  
@@ -141,8 +142,19 @@ scoreboard-teams:
 When enabled, players will be sorted as A-Z a-z. When disabled, Aa-Zz.
 
 # Additional info
-## Additional note 1
+## Additional note 1 - Limitations
 All sorting elements and player names must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for all sorting types - values are internally replaced with numbers 1-9 (01-99 if 10+ results are defined etc) to avoid this limit as much as possible, however the rest is completely up to user. When trying to sort by a custom placeholder that returns multiple independent values or just using multiple sorting types, this might result in a second placeholder being entirely cut off. To avoid this, cut the placeholders yourself. For example, by only taking the first 4 characters from each one. If possible, use the `PLACEHOLDER` sorting type, which sorts by pre-defined values, to avoid this issue.  
 
-## Additional note 2
+## Additional note 2 - per-world sorting
 Defining a per-world sorting type is not supported. However, this can be achieved with [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). Simply check for %world% and return one placeholder if it matches, another one if not. This will work with anything, not just worlds (server, regions, etc).
+
+## Additional note 3 - Compatibility with other plugins
+As you already know by now, sorting is managed by scoreboard teams (their names to be exact). Player can only be member of one team. In other words, only one plugin can handle teams at a time. Having multiple plugins handle teams is supposed to end in a disaster.  
+  
+Fortunately, TAB contains a function that prevents other plugins from assigning players into teams. This can be enabled/disabled by toggling `anti-override` setting under `scoreboard-teams`. This is however highly recommended to keep enabled, unless all of your plugins are configured correctly. When a plugin tries to override TAB's teams, this action is logged into `anti-override.log` file. If your file is empty / does not exist, it means you have no conflicting plugins / settings and can disable this option, slightly boosting performance. If the file exists, most of the time you can guess where the teams some from by their name.  
+Here are a few common teams and their sources:  
+* `collideRule-xxxx` - this comes from Paper. Not going to explain why, but the way you can avoid is by setting collision to true in paper config and false in tab config (yes, collisions will be disabled).
+* `CMIxxxx` - CMI, disable team management in configuration
+* `CIT-xxxx` - Citizens NPC with the same name as online player, make NPC names not match real players and use holograms to display your desired text (/npc name or something)
+
+This detection, however, is not 100%. Because of that, you may still be experiencing a compatibility issue even with anti-override enabled. To identify such issue, check if /tab reload fixes your sorting issue. If it does, it's a compatibility issue of some sort. If not, it is most likely a misconfiguration issue. The most common cause of a compatibility issue is with plugins that hook into TAB, that might be outdated. Most recent compatibility issue was with outdated eGlow versions.
