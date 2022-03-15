@@ -60,6 +60,13 @@ scoreboard-teams:
   sorting-types:
     - "GROUPS:owner,admin,mod,default"
 ```
+If you want 2 or more groups with the same priority, separate them with `|` symbol. Example:  
+```
+scoreboard-teams:
+  sorting-types:
+    - "GROUPS:owner,admin,vip1|vip2,default"
+```
+Where `vip1` and `vip2` will be sorted with the same priority (3).  
   
 ## Sorting by permission nodes
 This is not recommended, as many low quality servers give OP to every staff member and don't know how to negate permissions, making this option not function as intended. If you think you can pull it off, and sorting by primary group is not an option, you can give this a try.  
