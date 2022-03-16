@@ -12,7 +12,7 @@ Advantages compared to installing on all backend servers instead:
 * Can use the [Global player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) 
 * Can use RGB colors for 1.16 clients even if backend servers are < 1.16
 * Ability to limit what servers see the header/footer (explained further at [Behind the scenes: Why you can still see visuals on a BungeeCord sub-server where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-visuals-on-a-bungeecord-subserver-where-TAB-isn't-installed))
-* Configuration files in a single place for easier editing
+* Configuration files in a single place for easier editing / no need to use MySQL for synced data
   
 Disadvantages compared to installing on all backend servers instead:  
 * No [per-world player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) (can be achieved by installing the plugin on all backend servers and disabling all features except the per-world player list)
