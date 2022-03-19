@@ -10,6 +10,7 @@
 * [Skins](#skins)
   * [Format](#format)
 * [Additional settings](#additional-settings)
+* [Additional Note](#additional-note)
 
 # About
 This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported. This feature can be enabled and configured in **layout.yml** file.  
@@ -42,7 +43,6 @@ Example with all slots from 41 to 80 excluding slots 61, 62 and 63:
           - '64-80'
 ```
 
-**Note that the Yellow Number feature is not supported while Layout is enabled, if you want the same effect, use the Aligned Tabsuffix feature.**
 
 # Managing multiple layouts with conditions
 You can define multiple layouts and display them based on a condition. To do so, define `condition` for layouts. Conditions are checked in the order layouts are defined in config. If layout doesn't specify condition, it is displayed with no requirement. If player does not meet display condition for any layout, they will see the classic tablist.
@@ -97,3 +97,9 @@ Red: 1160568696
 White: 1105851698
 Yellow: 1307755006
 ```
+
+# Additional Note
+To avoid showing fake players in tab-complete, TAB uses spaces as the fake players' names.  
+Though Minecraft's scoreboard objectives (which help achieve the Yellow Number feature) only use players' names and not players' UUIDs to define values.  
+As a result, it is impossible for TAB to assign a different value for each fake player, making the [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature incompatible.  
+If you still wish to have this effect, use the [Aligned Tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) feature as a replacement
