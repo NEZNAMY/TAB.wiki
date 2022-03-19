@@ -99,7 +99,7 @@ Yellow: 1307755006
 ```
 
 # Additional Note
-To avoid showing fake players in tab-complete, TAB uses spaces as the fake players' names.  
+To avoid showing fake players in tab-complete, TAB uses an empty string as the fake players' names.  
 Though Minecraft's scoreboard objectives (which help achieve the Yellow Number feature) only use players' names and not players' UUIDs to define values.  
-As a result, it is impossible for TAB to assign a different value for each fake player, making the [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature incompatible.  
+As a result, it is impossible for TAB to assign a different value for each fake player since they all have the same name, making the [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature incompatible.  
 If you still wish to have this effect, use the [Aligned Tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) feature as a replacement
