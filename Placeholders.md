@@ -63,7 +63,14 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 # PlaceholderAPI
 PlaceholderAPI is supported and relational placeholders are supported too.  
   
-TAB also offers it's own placeholders into PlaceholderAPI. Full list:  
+TAB also offers it's own placeholders into PlaceholderAPI. To get the expansion, set
+```
+placeholders:
+  register-tab-expansion: true
+```
+in config.yml.  
+
+Full list of placeholders:  
 ```
 Current values with replaced placeholders:
 %tab_tabprefix%
