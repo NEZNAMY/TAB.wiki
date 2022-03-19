@@ -42,6 +42,8 @@ Example with all slots from 41 to 80 excluding slots 61, 62 and 63:
           - '64-80'
 ```
 
+**Note that the Yellow Number feature is not supported while Layout is enabled, if you want the same effect, use the Aligned Tabsuffix feature.**
+
 # Managing multiple layouts with conditions
 You can define multiple layouts and display them based on a condition. To do so, define `condition` for layouts. Conditions are checked in the order layouts are defined in config. If layout doesn't specify condition, it is displayed with no requirement. If player does not meet display condition for any layout, they will see the classic tablist.
 
