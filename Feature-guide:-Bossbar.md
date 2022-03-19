@@ -13,6 +13,8 @@
   * [Additional settings](#additional-settings)
 * [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Limitations on <1.9](#limitations-on-19)
+* [Additional info](#additional-info)
+  * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
 * [1.8 vs 1.9 bossbar](#18-vs-19-bossbar)
   * [Background](#background)
   * [Execution by plugins](#execution-by-plugins)
@@ -166,6 +168,10 @@ bossbar:
 * You can see the fog if you don't disable particles in options.  
 * Text length is limited to 64 characters on <1.7  
 * May not be visible when looking at blocks  
+
+# Additional info
+## Additional note 1 - Hiding bar itself
+If you want to hide the bossbar itself and only show text, this is possible, but not from the plugin's side. You'll need to create a custom resource pack where the bar doesn't show up and only text does. Then, you need to force your players to get the resource pack.
   
 # 1.8 vs 1.9 bossbar
 The way of displaying information in bossbar is completely different on 1.8 and 1.9+. Here you can find out why.  
