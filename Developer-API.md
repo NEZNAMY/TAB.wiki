@@ -285,9 +285,23 @@ Currently, the plugin provides two events, though these are only available on th
 
 The events are:
 * `TabLoadEvent` - Called when the plugin has finished its initial load.
-* `TabPlayerLoadEvent` - Called when the plugin has finished loading a player.
+* `PlayerLoadEvent` - Called when the plugin has finished loading a player.
+* `PlaceholderRegisterEvent` - Classed when the plugin has finished adding an internal placeholder.
 
-Note: These are only available from directly depending on the platforms. This will change soon, with the introduction of an event bus in the API.
+With the introduction of an event bus in the API the way of working with these events has changed.  
+Take a look at the example below making use of the `PlayerLoadEvent`.
+
+```
+TabAPI.getInstance().getEventBus().register(PlayerLoadEvent.class, event -> {
+   TabPlayer tabPlayer = event.getPlayer();
+
+   if (event.isJoin()) {
+      //Code
+   } else {
+      //Code
+   }
+});
+```
 
 # Other information
 The `TabPlayer` interface contains many other methods that may provide you with useful information, or that are not designed for usage, and so have not been documented here.
