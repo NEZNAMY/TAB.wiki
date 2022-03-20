@@ -124,4 +124,4 @@ To configure refresh intervals of placeholders, check out the [Optimization guid
 
 # Tips & Tricks
 If you are comparing exact placeholder output using `=` operator, don't forget it must match placeholder's output exactly. If you are using [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements), condition must contain the altered output.  
-To see exact output of a placeholder including color codes, use `/tab parse <player> <placeholder>`.
+To see the exact output of a placeholder including color codes, use `/tab parse <player> <placeholder>`.
