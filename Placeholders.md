@@ -7,7 +7,7 @@
 * [PlaceholderAPI](#placeholderapi)
 * [Refreshing](#refreshing)
   * [Refresh intervals](#refresh-intervals)
-  * [Async refreshing](#async-refreshing)
+  * [Sync refreshing](#sync-refreshing)
 * [Placeholder is not working](#placeholder-is-not-working)
   * [Internal placeholder is not working](#internal-placeholder-is-not-working)
   * [PlaceholderAPI placeholder is not working](#placeholderapi-placeholder-is-not-working)
@@ -106,9 +106,9 @@ Other:
 ## Refresh intervals
 TAB is refreshing placeholders in intervals. For internal placeholders it's using values I found the most optimal and set directly in the plugin. Refresh intervals for PlaceholderAPI placeholders can be [configured](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).  
   
-## Async refreshing
-By default, all placeholders are refreshed asynchronously so they don't slow down the server. Some placeholders however require to be refreshed in the main thread, causing problems or throwing errors. For those, replace them with `%sync:<original placeholder>%` and they will be refreshed in the main thread, for example `%sync:server_total_entities%`.  
-Keep in mind that you should configure reasonable refresh interval for these placeholders to not cause TPS drops. Configured refresh intervals and CPU usage of placeholders can be checked using `/tab cpu`.
+## Sync refreshing
+By default, all placeholders are refreshed asynchronously so they don't slow down the server. Some placeholders, however, require to be refreshed in the main thread, causing problems or throwing errors. For those, replace them with `%sync:<original placeholder>%` and they will be refreshed in the main thread, for example `%sync:server_total_entities%`.  
+Keep in mind that now you should configure reasonable refresh interval for these placeholders to not cause TPS drops (previously it didn't really matter). Configured refresh intervals and CPU usage of placeholders can be checked using `/tab cpu`.
 
 # Placeholder is not working
 When using a placeholder, you should know if it's a [TAB's internal placeholder](#internal-placeholders) or a [PlaceholderAPI placeholder](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). If you don't, that's the problem.  
