@@ -281,9 +281,7 @@ TabAPI.getInstance().getPlaceholderManager().registerRelationalPlaceholder("%rel
 This placeholder will show version of players, but only to those, who have `tab.staff` permission. First player in the method is viewer, second player is target. Same order is applied when hooking into PlaceholderAPI as well.
 
 # Events
-Currently, the plugin provides three events, though these are only available on the respective platforms.
-
-The events are:
+Currently, the plugin provides three events:
 * `TabLoadEvent` - Called when the plugin has finished its initial load.
 * `PlayerLoadEvent` - Called when the plugin has finished loading a player.
 * `PlaceholderRegisterEvent` - Classed when the plugin has finished adding an internal placeholder.
