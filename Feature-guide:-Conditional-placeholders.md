@@ -10,6 +10,7 @@
 * [Usage](#usage)
 * [Short format](#short-format)
 * [Refresh interval](#refresh-interval)
+* [Tips & Tricks](#tips--tricks)
 
 # About
 Conditions / conditional placeholders allow you to create output which depends on output of other placeholders or permission requirement.  
@@ -120,3 +121,7 @@ Conditions are just placeholders afterall, and, as such, they must be refreshed 
 Permission checks count as 1000ms.  
 If the condition only contains event-based placeholder(s) (placeholders that refresh when an event is triggered instead of periodically, such as %world% and %server%), refresh interval is set to 500ms (in a future version placeholders will directly update on nested placeholder update and removing this refresh entirely).  
 To configure refresh intervals of placeholders, check out the [Optimization guide](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).
+
+# Tips & Tricks
+If you are comparing exact placeholder output using `=` operator, don't forget it must match placeholder's output exactly. If you are using [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements), condition must contain the altered output.  
+To see exact output of a placeholder including color codes, use `/tab parse <player> <placeholder>`.
