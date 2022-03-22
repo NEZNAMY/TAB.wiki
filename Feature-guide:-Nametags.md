@@ -141,12 +141,11 @@ scoreboard-teams:
 **Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Tips & Tricks
-If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups and only keep this:  
+If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups from **grous.yml** and only keep this:  
 ```
-Groups:
-  _DEFAULT_:
-    tagprefix: "%vault-prefix%"
-    tagsuffix: "%vault-suffix%"
+_DEFAULT_:
+  tagprefix: "%vault-prefix%"
+  tagsuffix: "%vault-suffix%"
 ```
 This uses vault hook to get values from permission plugin. If you're using LuckPerms, you can use `%luckperms-prefix%` and `%luckperms-suffix%` instead and you don't need vault (for more info about these placeholders see [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page).  
 
