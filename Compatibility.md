@@ -20,7 +20,6 @@ The following plugins can be installed to enhance TAB's features:
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - Adds a lot more placeholders from other plugins. Only available on Bukkit (and BungeeCord with the [Bridge](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord))
 - [LuckPerms](https://luckperms.net) - For permission and group management.
 - [Vault](https://www.spigotmc.org/resources/vault.34315/) - For permission and group management. Only available on Bukkit.
-- [UltraPermissions](https://www.spigotmc.org/resources/ultra-permissions.42678/) - For permissions and group management. Only available on Bukkit and BungeeCord.
 - [Essentials](https://www.spigotmc.org/resources/essentialsx.9089/) - For determining whether a player is AFK. Only available on Bukkit.
 - [Lib's Disguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) - For determining collisions and whether nametags should be visible for disguised players. Only available on Bukkit.
 - [ViaVersion](https://www.spigotmc.org/resources/viaversion.19254/) - For determining the version that clients are running on, so features can be better supported for them.
