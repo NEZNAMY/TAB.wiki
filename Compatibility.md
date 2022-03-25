@@ -44,7 +44,7 @@ The plugin supports all versions from **1.5.x** to **1.18.2**.
 * [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks ✔
 
 ## Other servers
-* [Krypton](https://kryptonmc.org) ✔
+* [Krypton](https://kryptonmc.org) ❌
 
 ## Proxies
 * [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔
