@@ -1,4 +1,4 @@
-# Bukkit/Spigot/Paper
+# Bukkit/Spigot
 Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plugin into plugins folder and restart the server. You can also run `/plugman load tab` to load the plugin while server is running.  
 
 # BungeeCord
