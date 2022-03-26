@@ -2,7 +2,6 @@
 * [About](#about)  
 * [Enabling](#enabling)  
 * [Configuration](#configuration)  
-* [Additional info](#additional-info)  
 * [Limitations](#limitations)  
 
 # About
