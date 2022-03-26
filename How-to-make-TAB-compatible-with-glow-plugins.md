@@ -8,9 +8,7 @@ This guide will explain how to solve the incompatibility with glow plugins.
 * [Additional info](#Additional-info)
 
 ## Reason for compatibility issue
-Glow plugins use the player's name tag prefix in order to control the glow color.  
-The reason why it's not working by default is that TAB prevents any changes to the player's nametag from other plugins to make sure it works correctly.  
-This means that when the glow plugin edits the player's prefix it doesn't get applied, which causes the glow color to be last color of player's prefix configured in TAB and not color set by the glow plugin.  
+Glow color is managed by scoreboard teams, which also handle nametag formatting and player sorting in tablist. Only one plugin can handle teams at a time. Because of that, TAB will prevent glow plugins from assigning players into teams.  
 
 ## Solution
 The solution to get around this issue is to use the glow plugin's placeholder (if it has any).  
@@ -18,8 +16,7 @@ This placeholder has to be at the end of the player's `tagprefix` as it has to b
 **NOTE: For Minecraft version 1.9 - 1.12 the prefix can't be longer than 14 characters due to [16 character limit](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) total (glow placeholder adds 2 characters - `&` and the color code)**
 
 **Example:**
-This example uses the placeholder of the [eGlow](https://www.spigotmc.org/resources/63295/) plugin  
-NOTE: newer version of eGlow use TAB's API to set this value so it's no longer required to set the placeholder for eGlow.
+This example uses the placeholder of the [eGlow](https://www.spigotmc.org/resources/63295/) plugin.  
 
 **groups.yml**  
 ```
