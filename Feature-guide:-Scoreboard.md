@@ -57,7 +57,41 @@ Up to 15 lines of text. You can define more, but client won't display them.
 A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met to display this scoreboard. If it isn't met for the player, the next scoreboard's condition is checked.  
 
 # Chaining scoreboards
-When defining more than 1 scoreboard in config, the plugin will display the correct scoreboard based on conditions. Condition for each scoreboard is checked until the first match - either condition is met or not set. In other words, plugin goes through all defined scoreboards, starting with the scoreboard on top. If the scoreboard's condition is met or not set, it is displayed. If not, next defined scoreboard is checked and so on. If no suitable scoreboard is found (the last one has a condition requirement which wasn't met), none is displayed.
+When defining more than 1 scoreboard in config, the plugin will display the correct scoreboard based on conditions. Condition for each scoreboard is checked until the first match - either condition is met or not set. In other words, plugin goes through all defined scoreboards, starting with the scoreboard on top. If the scoreboard's condition is met or not set, it is displayed. If not, next defined scoreboard is checked and so on. If no suitable scoreboard is found (the last one has a condition requirement which wasn't met), none is displayed. See example from default config:  
+```
+  scoreboards:
+    admin:
+      # Only players with tab.scoreboard.admin can see this scoreboard, others will see scoreboard1
+      display-condition: "permission:tab.scoreboard.admin"
+      title: "Admin scoreboard"
+      lines:
+        - "%animation:MyAnimation1%"
+        - "&6Online:"
+        - "* &eOnline&7: &f%online%&7/&4%maxplayers%"
+        - "* &eCurrent World&7: &f%worldonline%"
+        - "* &eStaff&7: &f%staffonline%"
+        - " "
+        - "&6Server Info:"
+        - "* &bTPS&7: %tps%"
+        - "* &bUptime&7: &f%server_uptime%"
+        - "* &bMemory&7: &f%memory-used%&7/&4%memory-max%"
+        - "%animation:MyAnimation1%"
+    scoreboard1:
+      title: "Default"
+      lines:
+        - "%animation:MyAnimation1%"
+        - "&6My Stats:"
+        - "* &eKills&7: &f%statistic_player_kills%"
+        - "* &eDeaths&7: &f%statistic_deaths%"
+        - "* &eHealth&7: &f%health%"
+        - " "
+        - "&6Personal Info:"
+        - "* &bRank&7: &f%group%"
+        - "* &bPing&7: &f%ping%&7ms"
+        - "* &bWorld&7: &f%world%"
+        - "%animation:MyAnimation1%"
+```
+Scoreboard "admin" is checked first. If condition is not met, another scoreboard is checked and displayed in order they are defined in config.  
 
 # Announce command
 This takes priority over current scoreboard. Once the announce is over, previous scoreboard is restored.  
