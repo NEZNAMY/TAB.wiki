@@ -21,7 +21,7 @@ Setting it to false will disable the feature.
 
 # Configuration
 `value` defines value displayed.  
-You can set this to any placeholder that outputs a number. Setting value to [`%health%`, `%player_health%` or `%player_health_rounded%`](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/features/YellowNumber.java#L25-L26) will result in the display type being changed to hearts instead of number.
+You can set this to any placeholder that outputs a number. Setting value to [`%health%`, `%player_health%` or `%player_health_rounded%`](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/features/YellowNumber.java#L35-L36) will result in the display type being changed to hearts instead of number.
 
 ![](https://images-ext-2.discordapp.net/external/RxWu_5hBSLUWqS7vCvSPY9PnNxkYfAMQQXwkbi6GEyU/https/image.prntscr.com/image/edpM4XpOT1q3SsQ5vYNjzQ.png)  
 If you want to display health but as a number not hearts, set value to `0%health%` for example.  
