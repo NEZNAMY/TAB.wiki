@@ -12,7 +12,7 @@ Open the file > Click file > Save as... > Set encoding to UTF-8 > Click save
 ***
 
 # Notepad++
-Open the file > Click encoding > Click UTF-8  
+Open the file > Click encoding > Click UTF-8 (if that didn't work, use Convert to UTF-8)  
 ![](https://i.ibb.co/qNdj80Q/notepad.png)
 
 ***
