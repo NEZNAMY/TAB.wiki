@@ -3,7 +3,7 @@
 * [errors.log](#errorslog)  
   * [User errors](#user-errors)  
   * [Internal errors](#internal-errors)  
-* [PlaceholderAPI.errors.log](#placeholderapierrorslog)  
+* [placeholder-errors.log](#placeholder-errorslog)  
 * [anti-override.log](#anti-overridelog)  
 
 # About
@@ -22,7 +22,7 @@ This typically includes miconfiguration, such as sorting by permissions but not 
 ## Internal errors
 No one likes having their console spammed with errors. Fixing errors is the most reliable solution, however that takes time and you usually don't get an update fixing an error the second you report it. Because of that, all plugin errors are moved to this file instead.
 
-# PlaceholderAPI.errors.log
+# placeholder-errors.log
 This file is used to track errors thrown by PlaceholderAPI expansions when trying to retrieve value of a placeholder. These should be reported to the expansion author. First line(s) of error should give you a good idea which expansion it is, as well as the actual placeholder which threw the error (displayed on top of the error).  
 
 # anti-override.log
