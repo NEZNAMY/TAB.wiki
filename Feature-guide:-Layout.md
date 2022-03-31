@@ -10,7 +10,9 @@
 * [Skins](#skins)
   * [Format](#format)
 * [Additional settings](#additional-settings)
-* [Additional Note](#additional-note)
+* [Additional info](#additional-info)
+  * [Additional note 1 - YellowNumber incompatibility](#additional-note-1---yellownumber-incompatibility)
+  * [Additional note 2 - Global playerlist incompatibility](#additional-note-2---global-playerlist-incompatibility)
 
 # About
 This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported. This feature can be enabled and configured in **layout.yml** file.  
@@ -98,8 +100,14 @@ White: 1105851698
 Yellow: 1307755006
 ```
 
-# Additional Note
+# Additional info
+## Additional note 1 - YellowNumber incompatibility
 To avoid showing fake players in tab-complete, TAB uses an empty string as the fake players' names.  
 Though Minecraft's scoreboard objectives (which help achieve the Yellow Number feature) only use players' names and not players' UUIDs to define values.  
 As a result, it is impossible for TAB to assign a different value for each fake player since they all have the same name, making the [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) feature incompatible.  
 If you still wish to have this effect, use the [Aligned Tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) feature as a replacement
+
+## Additional note 2 - Global playerlist incompatibility
+The way this feature works is by pushing all real players out of the tablist and showing fake players instead.  
+As a result, enabling [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) feature won't make any difference, since real players aren't visible in the tablist.  
+Layout feature is capable of working with all online players connected to the server where TAB is installed, meaning it can show players from all servers when installed on BungeeCord. Because of this, if you use layout, you can just disable global playerlist to reduce resource usage.
