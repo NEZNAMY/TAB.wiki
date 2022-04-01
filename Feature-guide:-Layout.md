@@ -115,7 +115,7 @@ Layout feature is capable of working with all online players connected to the se
 # Examples
 ## Example for custom playerlist-layout
 This example configuration was provided by XDRmc#0001 on our [Discord server](https://discord.gg/EaSvdk6)
-![](https://imgur.com/TiAthfh)
+![](https://i.imgur.com/TiAthfh.png)
 ```
 enabled: true
 direction: COLUMNS
