@@ -101,7 +101,7 @@ header-footer:
 
 # Examples
 ## Custom header/footer by Technofied#2823, verified buyer on [Discord](https://discord.gg/EaSvdk6).
-![](https://i.imgur.com/eht3diF.png)
+![](https://i.imgur.com/UKDsFfh.png)
 <br>Make sure to have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and all the required expansions installed.
 ```
   header:
