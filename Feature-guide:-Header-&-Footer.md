@@ -6,6 +6,12 @@
   * [Per-world / per-server](#per-world--per-server)
   * [Per-group / per-player](#per-group--per-player)
 * [Disabling in worlds / servers](#disabling-in-worlds--servers)
+* [Examples](#examples)
+  * [Example 1](#example-1)
+  * [Example 2](#example-2)
+  * [Example 3](#example-3)
+  * [Example 4](#example-4)
+  * [Example 5](#example-5)
 
 # About
 Minecraft feature **introduced in 1.8** showing text above and below playerlist. It cannot be displayed on 1.7 clients in any way.  
@@ -100,7 +106,8 @@ header-footer:
 **Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Examples
-## Custom header/footer by Technofied#2823, verified buyer on [Discord](https://discord.gg/EaSvdk6).
+## Example 1
+Configuration by Technofied#2823.  
 ![](https://i.imgur.com/UKDsFfh.png)
 <br>Make sure to have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and all the required expansions installed.
 ```
@@ -113,7 +120,8 @@ header-footer:
     - '    #bdc3c7Ping: #00c6ff%player_ping%ms &f| #bdc3c7Balance: #00c6ff$%vault_eco_balance_formatted% &f| #bdc3c7TPS: #00c6ff%server_tps_1%  '
     - '&8&l&m      
 ```
-## Example 2 by LilSadPanda#9989 on [Discord](https://discord.gg/EaSvdk6)
+## Example 2 
+Configuration by LilSadPanda#9989.  
 Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and all required expansions and put the custom animation in your animations.yml. This also requires UTF-8 encoding of the config.yml.
 <br>Staff version:
 <br>![](https://i.imgur.com/syN5J6P.gif)
@@ -204,8 +212,9 @@ gradient:
   - '┈ &#ff5851&m&l━&#ff5554&m&l━&#ff5851&m&l━&#ff5c4d&m&l━&#ff6049&m&l━&#ff6445&m&l━&#ff6841&m&l━&#ff6c3d&m&l━&#ff7039&m&l━&#ff7336&m&l━&#ff7732&m&l━&#ff7b2e&m&l━&#ff7f2a&m&l━&#ff8326&m&l━&#ff8722&m&l━&#ff8b1e&m&l━&#ff8e1b&m&l━&#ff9217&m&l━&#ff9613&m&l━&#ff9a0f&m&l━&#ff9e0b&m&l━&#ffa207&m&l━&#ffa603&m&l━&#ffa902&m&l━&#ffa603&m&l━&#ffa207&m&l━&#ff9e0b&m&l━&#ff9a0f&m&l━&#ff9613&m&l━&#ff9217&m&l━&#ff8e1b&m&l━&#ff8b1e&m&l━&#ff8722&m&l━&#ff8326&m&l━&#ff7f2a&m&l━&#ff7b2e&m&l━&#ff7732&m&l━&#ff7336&m&l━&#ff7039&m&l━&#ff6c3d&m&l━&#ff6841&m&l━&#ff6445&m&l━&#ff6049&m&l━&#ff5c4d&m&l━&r ┈'
   - '┈ &#ff5554&m&l━&#ff5851&m&l━&#ff5c4d&m&l━&#ff6049&m&l━&#ff6445&m&l━&#ff6841&m&l━&#ff6c3d&m&l━&#ff7039&m&l━&#ff7336&m&l━&#ff7732&m&l━&#ff7b2e&m&l━&#ff7f2a&m&l━&#ff8326&m&l━&#ff8722&m&l━&#ff8b1e&m&l━&#ff8e1b&m&l━&#ff9217&m&l━&#ff9613&m&l━&#ff9a0f&m&l━&#ff9e0b&m&l━&#ffa207&m&l━&#ffa603&m&l━&#ffa902&m&l━&#ffa603&m&l━&#ffa207&m&l━&#ff9e0b&m&l━&#ff9a0f&m&l━&#ff9613&m&l━&#ff9217&m&l━&#ff8e1b&m&l━&#ff8b1e&m&l━&#ff8722&m&l━&#ff8326&m&l━&#ff7f2a&m&l━&#ff7b2e&m&l━&#ff7732&m&l━&#ff7336&m&l━&#ff7039&m&l━&#ff6c3d&m&l━&#ff6841&m&l━&#ff6445&m&l━&#ff6049&m&l━&#ff5c4d&m&l━&#ff5851&m&l━&r ┈'
 ```
-## Example by GalaxyVN#9985 using emojis and text.
-Requires UTF-8 encoding and [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).<br>
+## Example 3
+Configuration by GalaxyVN#9985.  
+Requires UTF-8 encoding and [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).  
 ![](https://i.imgur.com/kGU7rOm.png)
 ```
   header:
@@ -221,8 +230,9 @@ Requires UTF-8 encoding and [PlaceholderAPI](https://www.spigotmc.org/resources/
     - ''
 ```
 
-## Example by PrinceMorii#6905 based on iterum#7588 design.
-Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and the specific expansions.<br>
+## Example 4
+Configuration by PrinceMorii#6905 based on iterum#7588 design.  
+Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and the specific expansions.  
 ![](https://i.imgur.com/kT4IR4b.png)
 ```
   header:
@@ -242,7 +252,8 @@ Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245
     - ""
 ```
 
-## Example by Shinto#0355 on [Discord](https://discord.gg/EaSvdk6)
+## Example 5
+Configuration by Shinto#0355.  
 Complete custom header/footer design with its own animation. Works on older versions without RGB as well. <br>
 ![](https://i.imgur.com/iHDVaS1.png)
 ```
