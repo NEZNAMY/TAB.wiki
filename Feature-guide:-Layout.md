@@ -111,3 +111,49 @@ If you still wish to have this effect, use the [Aligned Tabsuffix](https://githu
 The way this feature works is by pushing all real players out of the tablist and showing fake players instead.  
 As a result, enabling [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) feature won't make any difference, since real players aren't visible in the tablist.  
 Layout feature is capable of working with all online players connected to the server where TAB is installed, meaning it can show players from all servers when installed on BungeeCord. Because of this, if you use layout, you can just disable global playerlist to reduce resource usage.
+
+# Examples
+## Example for custom playerlist-layout
+This example configuration was provided by XDRmc#0001 on our [Discord server](https://discord.gg/EaSvdk6)
+![](https://imgur.com/TiAthfh)
+```
+enabled: true
+direction: COLUMNS
+default-skin: "mineskin:1753261242"
+enable-remaining-players-text: true
+remaining-players-text: "... and %s more"
+
+layouts:
+  default:
+    fixed-slots:
+      - '10|&6Website&7:'
+      - '11|&fwww.rubymc.land'
+      - '1|&6User&8:'
+      - '2|&f%player%'
+      - '4|&6Rank&7:'
+      - '5|%vault_group%'
+      - '7|&6Time & Date&7:'
+      - '8|&f%server_time_EEE, d MMM yyyy HH:mm:ss%'
+      - '13|&6Discord&f:'
+      - '14|&fdiscord.rubymc.land'
+      - '16|&6Version&7: &f%viaversion_player_protocol_version%'
+      - '18|&6Ping&7: &f%player_ping%ms'
+      - '20|&6Network level&7: &6%alonsolevels_level_format%'
+      - '21|&bServer Info&7:'
+      - '23|&bUptime&7: &f%server_uptime%'
+      - '25|&bTPS&7: &f%server_tps_1_colored%'
+      - '27|&bServer ID&7: &fmini01B'
+      - '41|     &8[&e%online% &6Player online&8]'
+    groups:
+      players:
+        slots:
+          - '38-60'
+
+      staff:
+        condition: permission:tab.staff
+        slots:
+          - '24-40'
+      players:
+        slots:
+          - '44-80'
+```
