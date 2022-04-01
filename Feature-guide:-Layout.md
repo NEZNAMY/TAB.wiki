@@ -13,7 +13,7 @@
 * [Additional info](#additional-info)
   * [Additional note 1 - YellowNumber incompatibility](#additional-note-1---yellownumber-incompatibility)
   * [Additional note 2 - Global playerlist incompatibility](#additional-note-2---global-playerlist-incompatibility)
-  * [Additional note 3 - Bedrock compatibility]()
+  * [Additional note 3 - Bedrock compatibility](#additional-note-3---bedrock-compatibility)
 * [Examples](#examples)
   * [Example 1](#example-1)
   * [Example 2](#example-2)
