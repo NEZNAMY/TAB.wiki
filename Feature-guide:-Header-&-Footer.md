@@ -98,3 +98,18 @@ header-footer:
     - enabledworld
 ```
 **Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
+
+# Examples
+## Custom header/footer by Technofied#2823, verified buyer on [Discord](https://discord.gg/EaSvdk6).
+![](https://i.imgur.com/eht3diF.png)
+<br>Make sure to have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and all the required expansions installed.
+```
+  header:
+    - '&8&l&m      &r &#00C6FF&lD&#00C0FF&le&#00B9FF&lm&#00B3FF&lo&#00ACFF&lc&#00A6FF&lr&#009FFF&la&#0099FF&lc&#0092FF&ly&#008CFF&lC&#0085FF&lr&#007FFF&la&#0078FF&lf&#0072FF&lt&8&l&m       &r'
+    - '#bdc3c7      There are #00c6ff%server_online% #bdc3c7players online    '
+    - '        &8&l&m                         &r        '
+  footer:
+    - '        &8&l&m                         &r        '
+    - '    #bdc3c7Ping: #00c6ff%player_ping%ms &f| #bdc3c7Balance: #00c6ff$%vault_eco_balance_formatted% &f| #bdc3c7TPS: #00c6ff%server_tps_1%  '
+    - '&8&l&m      
+```
