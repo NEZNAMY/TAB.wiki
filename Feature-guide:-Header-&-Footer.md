@@ -204,3 +204,19 @@ gradient:
   - '┈ &#ff5851&m&l━&#ff5554&m&l━&#ff5851&m&l━&#ff5c4d&m&l━&#ff6049&m&l━&#ff6445&m&l━&#ff6841&m&l━&#ff6c3d&m&l━&#ff7039&m&l━&#ff7336&m&l━&#ff7732&m&l━&#ff7b2e&m&l━&#ff7f2a&m&l━&#ff8326&m&l━&#ff8722&m&l━&#ff8b1e&m&l━&#ff8e1b&m&l━&#ff9217&m&l━&#ff9613&m&l━&#ff9a0f&m&l━&#ff9e0b&m&l━&#ffa207&m&l━&#ffa603&m&l━&#ffa902&m&l━&#ffa603&m&l━&#ffa207&m&l━&#ff9e0b&m&l━&#ff9a0f&m&l━&#ff9613&m&l━&#ff9217&m&l━&#ff8e1b&m&l━&#ff8b1e&m&l━&#ff8722&m&l━&#ff8326&m&l━&#ff7f2a&m&l━&#ff7b2e&m&l━&#ff7732&m&l━&#ff7336&m&l━&#ff7039&m&l━&#ff6c3d&m&l━&#ff6841&m&l━&#ff6445&m&l━&#ff6049&m&l━&#ff5c4d&m&l━&r ┈'
   - '┈ &#ff5554&m&l━&#ff5851&m&l━&#ff5c4d&m&l━&#ff6049&m&l━&#ff6445&m&l━&#ff6841&m&l━&#ff6c3d&m&l━&#ff7039&m&l━&#ff7336&m&l━&#ff7732&m&l━&#ff7b2e&m&l━&#ff7f2a&m&l━&#ff8326&m&l━&#ff8722&m&l━&#ff8b1e&m&l━&#ff8e1b&m&l━&#ff9217&m&l━&#ff9613&m&l━&#ff9a0f&m&l━&#ff9e0b&m&l━&#ffa207&m&l━&#ffa603&m&l━&#ffa902&m&l━&#ffa603&m&l━&#ffa207&m&l━&#ff9e0b&m&l━&#ff9a0f&m&l━&#ff9613&m&l━&#ff9217&m&l━&#ff8e1b&m&l━&#ff8b1e&m&l━&#ff8722&m&l━&#ff8326&m&l━&#ff7f2a&m&l━&#ff7b2e&m&l━&#ff7732&m&l━&#ff7336&m&l━&#ff7039&m&l━&#ff6c3d&m&l━&#ff6841&m&l━&#ff6445&m&l━&#ff6049&m&l━&#ff5c4d&m&l━&#ff5851&m&l━&r ┈'
 ```
+## Example by GalaxyVN#9985 using emojis and text.
+Requires UTF-8 encoding and [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).<br>
+![](https://i.imgur.com/kGU7rOm.png)
+```
+  header:
+    - '&6&l☁ &#e68a00S&#e58305K&#e47d0aY&#e3760fB&#e16f14L&#e06819O&#df621eC&#de5b23K &6&l☁'
+    - ''
+  footer:
+    - ''
+    - '#8a9899Welcome advanture, follow the'
+    - '#8a9899guides and remember to report to'
+    - '#8a9899the staff #5c6663if your find a bug.'
+    - ''
+    - '&2%online%&8/&2%server_max_players% ☻ &7┃ &b%localtime_time_hh:mm aa% ⌚'
+    - ''
+```
