@@ -113,7 +113,6 @@ As a result, enabling [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Fe
 Layout feature is capable of working with all online players connected to the server where TAB is installed, meaning it can show players from all servers when installed on BungeeCord. Because of this, if you use layout, you can just disable global playerlist to reduce resource usage.
 
 # Examples
-## Example for custom playerlist-layout
 This example configuration was provided by XDRmc#0001 on our [Discord server](https://discord.gg/EaSvdk6)
 ![](https://i.imgur.com/TiAthfh.png)
 ```
