@@ -241,3 +241,75 @@ Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245
     - "&#FFDB74Hours Played:&r %statistic_hours_played%hs &7&l|&r #FFDB74Money: &r%vault_eco_balance_formatted% &7&l|&r #FFDB74Ping: &r %ping% "
     - ""
 ```
+
+## Example by Shinto#0355 on [Discord](https://discord.gg/EaSvdk6)
+Complete custom header/footer design with its own animation. Works on older versions without RGB as well. <br>
+![](https://i.imgur.com/iHDVaS1.png)
+```
+  header:
+    - ""
+    - "&7❖ &6&lSynixel&7&lCraft &7❖"
+    - ""
+    - "&8&l| %animation:Synixel% &8&l|"
+    - "&8&l| &7Rank: &e%vault-prefix% &8&l| &7TPS: &e%ping% &8&l|"
+    - "&8&l| &7Version: &e1.8&7-&e1.16 &8&l|"
+    - ""
+    - "&8(&7❖&8)&7&m               &8(&7❖&8)&7&m               &8(&7❖&8)&7&m               &8(&7❖&8)&7&m               &8(&7❖&8)"
+    - ""
+  footer:
+    - ""
+    - "&8(&7❖&8)&7&m               &8(&7❖&8)&7&m               &8(&7❖&8)&7&m               &8(&7❖&8)&7&m               &8(&7❖&8)"
+    - ""
+    - "&8(&7❖&8)&7&m          &8(&7❖&8)&7&m          &8(&7❖&8)"
+    - "&8&l| &estore.synixelcraft.tk &8&l|"
+    - "&8&l| &eplay.synixelcraft.tk &8&l|"
+    - "&8(&7❖&8)&7&m          &8(&7❖&8)&7&m          &8(&7❖&8)"
+    - ""
+```
+```
+Synixel:
+  change-interval: 100
+  texts:
+  - "&c▁&4▂▃▄▅▆▇"
+  - "&4▂&c▁&4▂▃▄▅▆"
+  - "&4▃▂&c▁&4▂▃▄▅"
+  - "&4▄▃▂&c▁&4▂▃▄"
+  - "&4▅▄▃▂&c▁&4▂▃"
+  - "&4▆▅▄▃▂&c▁&4▂"
+  - "&4▇▆▅▄▃▂&c▁"
+  - "&6▇▆▅▄▃▂&e▁"
+  - "&6▆▅▄▃▂&e▁&6▂"
+  - "&6▅▄▃▂&e▁&6▂▃"
+  - "&6▄▃▂&e▁&6▂▃▄"
+  - "&6▃▂&e▁&6▂▃▄▅"
+  - "&6▂&e▁&6▂▃▄▅▆"
+  - "&e▁&6▂▃▄▅▆▇"    
+  - "&a▁&2▂▃▄▅▆▇"
+  - "&2▂&a▁&2▂▃▄▅▆"
+  - "&2▃▂&a▁&2▂▃▄▅"
+  - "&2▄▃▂&a▁&2▂▃▄"
+  - "&2▅▄▃▂&a▁&2▂▃"
+  - "&2▆▅▄▃▂&a▁&2▂"
+  - "&2▇▆▅▄▃▂&a▁"    
+  - "&9▇▆▅▄▃▂&b▁"
+  - "&9▆▅▄▃▂&b▁&9▂"
+  - "&9▅▄▃▂&b▁&9▂▃"
+  - "&9▄▃▂&b▁&9▂▃▄"
+  - "&9▃▂&b▁&9▂▃▄▅"
+  - "&9▂&b▁&9▂▃▄▅▆"
+  - "&b▁&9▂▃▄▅▆▇"      
+  - "&d▁&5▂▃▄▅▆▇"
+  - "&5▂&d▁&5▂▃▄▅▆"
+  - "&5▃▂&d▁&5▂▃▄▅"
+  - "&5▄▃▂&d▁&5▂▃▄"
+  - "&5▅▄▃▂&d▁&5▂▃"
+  - "&5▆▅▄▃▂&d▁&5▂"
+  - "&5▇▆▅▄▃▂&d▁"    
+  - "&8▇▆▅▄▃▂&7▁"
+  - "&8▆▅▄▃▂&7▁&8▂"
+  - "&8▅▄▃▂&7▁&8▂▃"
+  - "&8▄▃▂&7▁&8▂▃▄"
+  - "&8▃▂&7▁&8▂▃▄▅"
+  - "&8▂&7▁&8▂▃▄▅▆"
+  - "&7▁&8▂▃▄▅▆▇"
+```
