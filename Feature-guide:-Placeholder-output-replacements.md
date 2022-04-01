@@ -51,6 +51,7 @@ placeholder-output-replacements:
     "0-5": "Terrible"
 ```
 If you need support for negative values, use `~` for interval instead of `-`.  
+  
 **Note:** If a number is included in more than 1 interval (just like 5 and 15 from the example above), the one higher is used. In this case, 15 would give `Solid` and 5 would give `Bad`.  
 
 ### Pattern 3: else
