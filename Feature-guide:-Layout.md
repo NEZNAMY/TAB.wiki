@@ -13,6 +13,9 @@
 * [Additional info](#additional-info)
   * [Additional note 1 - YellowNumber incompatibility](#additional-note-1---yellownumber-incompatibility)
   * [Additional note 2 - Global playerlist incompatibility](#additional-note-2---global-playerlist-incompatibility)
+* [Examples](#examples)
+  * [Example 1](#example-1)
+  * [Example 2](#example-2)
 
 # About
 This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported. This feature can be enabled and configured in **layout.yml** file.  
@@ -113,7 +116,8 @@ As a result, enabling [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Fe
 Layout feature is capable of working with all online players connected to the server where TAB is installed, meaning it can show players from all servers when installed on BungeeCord. Because of this, if you use layout, you can just disable global playerlist to reduce resource usage.
 
 # Examples
-## Example configuration provided by XDRmc#0001 on our [Discord server](https://discord.gg/EaSvdk6)
+## Example 1
+Configuration provided by XDRmc#0001.  
 ![](https://i.imgur.com/TiAthfh.png)
 ```
 enabled: true
@@ -157,8 +161,9 @@ layouts:
         slots:
           - '44-80'
 ```
-## Example configuration provided by Sappy#8123 on our [Discord server](https://discord.gg/EaSvdk6)
-Also using an [custom animation](https://github.com/NEZNAMY/TAB/wiki/Animations#custom-animation-by-tanguygab5334-on-discord-using-simplymc). Feel free to modify the header and footer as well.
+## Example 2
+Configuration provided by Sappy#8123.  
+Also using a [custom animation](https://github.com/NEZNAMY/TAB/wiki/Animations#custom-animation-by-tanguygab5334-on-discord-using-simplymc).
 ![](https://i.imgur.com/BA8BVLP.png)
 ```
 enabled: true
