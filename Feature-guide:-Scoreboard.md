@@ -178,11 +178,3 @@ scoreboard:
       lines:
       - 'You are not in any of the worlds listed above'
 ```
-
-## McMMO Scoreboard by Wisdom#1500
-Adds various skill-levels with icons to your sideboard. You can also add this to your [header/footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) of course.
-Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). <br>
-![](https://i.imgur.com/6TwM8X8.png)
-```
-- "&c⚔ %mcmmo_level_swords% &f| &6⤜► %mcmmo_level_archery% &f| &e⛏ %mcmmo_level_mining% &f| &a❀ %mcmmo_level_herbalism% &f| &b/! %mcmmo_level_fishing% &f| &9⇮ %mcmmo_level_woodcutting% &f| &5Ɑ– %mcmmo_level_excavation%"
-```
