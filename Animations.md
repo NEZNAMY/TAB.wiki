@@ -47,7 +47,11 @@ https://www.simplymc.art/AnimTAB/
 https://starve-l.github.io/tab-animation.html
 
 # Examples
-## Custom animation by Tanguygab#5334 on [Discord](https://discord.gg/EaSvdk6) using [SimplyMC](https://www.simplymc.art/)  
+## Custom animation by Tanguygab#5334 on [Discord](https://discord.gg/EaSvdk6) using [SimplyMC](https://www.simplymc.art/)
+Swichtes between green and red in an extra smooth way (could replace the default animation bar for a christmas theme).
+Works on 1.16+ only due to RGB/Hex values being used.
+
+![](https://i.imgur.com/P9PN80H.png)
 ```
 MyAnimation1:
   change-interval: 50
