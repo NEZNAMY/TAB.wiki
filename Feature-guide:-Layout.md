@@ -157,3 +157,51 @@ layouts:
         slots:
           - '44-80'
 ```
+## Example configuration provided by Sappy#8123 on our [Discord server](https://discord.gg/EaSvdk6)
+Also using an [custom animation](https://github.com/NEZNAMY/TAB/wiki/Animations#custom-animation-by-tanguygab5334-on-discord-using-simplymc). Feel free to modify the header and footer as well.
+![](https://i.imgur.com/BA8BVLP.png)
+```
+enabled: true
+direction: COLUMNS
+default-skin: "mineskin:1753261242"
+enable-remaining-players-text: true
+remaining-players-text: "... and %s more"
+
+layouts:
+  default:
+    fixed-slots:
+      - '1|&cRAM&f:'
+      - '2|&b%memory-used%MB / %memory-max%MB'
+      - '3|&8&m                       '
+      - '4|&cTPS&f:'
+      - '5|&b%tps%'
+      - '6|&8&m                       '
+      - '7|&cPing&f:'
+      - '8|&b%ping%' 
+      - '9|&8&m                       '
+      - '21|&c                   Owners'
+      - '25|&3                   Admins'
+      - '31|&2                   Staff'
+      - '41|&6                   VIP'
+      - '61|&7                   Players'
+    groups:
+      owner:
+        condition: permission:tab.group.owner
+        slots:
+          - '23-25'
+      admin:
+        condition: permission:tab.group.admin
+        slots:
+          - '27-30'
+      staff:
+        condition: permission:tab.group.staff
+        slots:
+          - '33-40'
+      vip:
+        condition: permission:tab.group.vip
+        slots:
+          - '43-60'
+      players:
+        slots:
+          - '63-80'
+```
