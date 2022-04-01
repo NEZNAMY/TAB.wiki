@@ -114,7 +114,8 @@ header-footer:
     - '&8&l&m      
 ```
 ## Example 2 by LilSadPanda#9989 on [Discord](https://discord.gg/EaSvdk6)
-Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and all required expansions and put the custom animation in your animations.yml. This also requires UTF-8 encoding of the config.yml
+Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and all required expansions and put the custom animation in your animations.yml. This also requires UTF-8 encoding of the config.yml.
+<br>Staff version:
 <br>![](https://i.imgur.com/syN5J6P.gif)
 ```
   header:
@@ -133,6 +134,26 @@ Make sure to download [PlaceholderAPI](https://www.spigotmc.org/resources/placeh
     - ""
     - "&3&lJoin Our Discord!"
     - "&7Discord.link/AfriCraft"
+```
+Player version:<br>
+![](https://i.imgur.com/eQBcqnc.gif)
+```
+  header:
+    - "&r"
+    - "┈  &#ff5a4f&lA&#ff5f4a&lf&#ff6445&lr&#ff6a3f&li&#ff6f3a&lC&#ff7435&lr&#ff7a2f&la&#ff7f2a&lf&#ff8425&lt&#ff8a1f&lN&#ff8f1a&le&#ff9415&lt&#ff9a0f&lw&#ff9f0a&lo&#ffa405&lr&#ffaa00&lk&r  ┈"
+    - "&r&lSkyBlock"
+    - "&r"
+    - "%animation:gradient%"
+  footer:
+    - "%animation:gradient%"
+    - "&r"
+    - "&r%player_ping%ms &7| &7Server TPS: &r%tps%"
+    - "&r%pinger_players_play.africraft.net:25565% &7| &7%server_online% players in this Server."
+    - "&7Time: &f%localtime_time_HH:mm:ss%"
+    - ""
+    - "&3&lJoin Our Discord!"
+    - "&7Discord.link/AfriCraft"
+    - ""
 ```
 ```
 gradient:
