@@ -13,6 +13,7 @@
 * [Additional info](#additional-info)
   * [Additional note 1 - YellowNumber incompatibility](#additional-note-1---yellownumber-incompatibility)
   * [Additional note 2 - Global playerlist incompatibility](#additional-note-2---global-playerlist-incompatibility)
+  * [Additional note 3 - Bedrock compatibility]()
 * [Examples](#examples)
   * [Example 1](#example-1)
   * [Example 2](#example-2)
@@ -114,6 +115,9 @@ If you still wish to have this effect, use the [Aligned Tabsuffix](https://githu
 The way this feature works is by pushing all real players out of the tablist and showing fake players instead.  
 As a result, enabling [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) feature won't make any difference, since real players aren't visible in the tablist.  
 Layout feature is capable of working with all online players connected to the server where TAB is installed, meaning it can show players from all servers when installed on BungeeCord. Because of this, if you use layout, you can just disable global playerlist to reduce resource usage.
+
+## Additional note 3 - Bedrock compatibility
+The way this feature works is by filling up the tablist with fake players (obviously). However, on bedrock, these fake players can be seen even on places where it's unwanted. For that reason, this feature is automatically disabled for bedrock players.
 
 # Examples
 ## Example 1
