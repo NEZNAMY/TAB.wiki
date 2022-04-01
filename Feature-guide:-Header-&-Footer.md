@@ -220,3 +220,24 @@ Requires UTF-8 encoding and [PlaceholderAPI](https://www.spigotmc.org/resources/
     - '&2%online%&8/&2%server_max_players% ☻ &7┃ &b%localtime_time_hh:mm aa% ⌚'
     - ''
 ```
+
+## Example by PrinceMorii#6905 based on iterum#7588 design.
+Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and the specific expansions.<br>
+![](https://i.imgur.com/kT4IR4b.png)
+```
+  header:
+    - "&r&#00ECFFFruitLoop"
+    - ""
+    - "&#FE016E&m                     &r&#FE016E< &#A5E519&nServer Info&r &#FE016E>&r&#FE016E&m                     &r"
+    - ""
+    - "&#FFDB74Online:&r %online%/%server_online_maxplayers% &7&l|&r &#FFDB74Version:&r %player-version%"
+    - ""
+    - '&#00ABFF/Buy &7&l|&r &#00ABFF/Discord &7&l|&r &#00ABFF/Vote &7&l|&r'
+    - ""
+  footer:
+    - ""
+    - "&#FE016E&m                    &r&#FE016E< &#A5E519&nPlayer Info&r &#FE016E>&r&#FE016E&m                     &r"
+    - ""
+    - "&#FFDB74Hours Played:&r %statistic_hours_played%hs &7&l|&r #FFDB74Money: &r%vault_eco_balance_formatted% &7&l|&r #FFDB74Ping: &r %ping% "
+    - ""
+```
