@@ -3,6 +3,8 @@
 * [Using an animation](#using-an-animation)
 * [Tips & Tricks](#tips--tricks)
 * [External tools](#external-tools)
+* [Examples](#examples)
+  * [Example 1](#example-1)
 
 # Creating an animation
 Animations can be created in **animations.yml** file.  
@@ -47,7 +49,7 @@ https://www.simplymc.art/AnimTAB/
 https://starve-l.github.io/tab-animation.html
 
 # Examples
-## Custom animation by Tanguygab#5334 on [Discord](https://discord.gg/EaSvdk6) using [SimplyMC](https://www.simplymc.art/)
+## Example 1
 Swichtes between green and red in an extra smooth way (could replace the default animation bar for a christmas theme).
 Works on 1.16+ only due to RGB/Hex values being used.
 
