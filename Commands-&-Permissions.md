@@ -82,8 +82,8 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 ## Additional permissions
 * `tab.admin` - Allows the player to execute all commands.
 * `tab.bypass` - If per-world player list is enabled as well as this permission, it allows the player to see everyone on the server, regardless of what the per-world player list settings allow. For example, if your per-world player list is set up to isolate worlds A and B, players with this permission will see all players from both A and B on their player list, whereas players that don't will only see either players from world A or players from world B, depending on what world they are in.
-* `tab.staff` - Allows the player to be counted in the `%staffonline%` (and `%canseestaffonline%`) placeholders.
-* `tab.spectatorbypass` - If [allow-spectator-bypass-permission](https://github.com/NEZNAMY/TAB/wiki/config.yml#do-not-move-spectators-allow-spectator-bypass-permission) is enabled, this is the permission.
+* `tab.staff` - Allows the player to be counted in the `%staffonline%` placeholder.
+* `tab.spectatorbypass` - If enabling bypass permission in [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix), this is the permission.
 * `tab.scoreboard.toggle` - Allows the player to toggle their own scoreboard.
 * `tab.scoreboard.toggle.other` - Allows the player to toggle scoreboards of other players.
 * `tab.bossbar.toggle` - Allows the player to toggle their own boss bar.
