@@ -8,6 +8,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * [/tab debug [player]](#tab-debug-player)
 * [/tab cpu](#tab-cpu)
 * [/tab announce bar \<name\> \<length\>](#tab-announce-bar-name-length)
+* [/tab scoreboard show \<name\> \[player\]](#tab-scoreboard-show-name-player)
 * [/tab nametag preview](#tab-nametag-preview)
 * [/tab parse \<text\>](#tab-parse-text)
 * [Additional permissions](#additional-permissions)
