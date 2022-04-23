@@ -62,8 +62,12 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
   * List of all configured properties of players, their values and source.
 
 ## /tab group \<group\>
+* **Permission:** `tab.groupinfo`
+* **Description:** Shows all settings applied to specified groups, both globally and per-world / per-server. Handly when plugin is connected to MySQL, where you have no other way to effectively check group settings.
 
 ## /tab groups
+* **Permission:** `tab.grouplist`
+* **Description:** Shows list of all groups that have anything assigned to them, either globally or per-world / per-server. Handy when plugin is connected to MySQL, where you have no other way to effectively check your groups.
 
 # Bossbar
 ## /tab bossbar
@@ -93,26 +97,31 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 ## /tab nametag preview
 * **Permission:** `tab.nametag.preview`
 * **Description:**  Since unlimited nametag mode uses armor stands instead of vanilla nametags, clients that allow you to see your own nametag won't work for abovename/belowname lines. For this reason, this command was made so you can see your own armor stands and test if it looks like what you expect it to.
-
-## /tab nametag toggle
-
-## /tab setcollision \<player\> \<true|false\>
-* **Permission:** `tab.setcollision`
-* **Description:** Sets whether the given `player` will collide with other entities to the given option, either `true` or `false`.
-
 #### Notes
 * There's a delay in armor stand movement. This is caused by ping and movement animations. This delay is not present when looking at other players.
 * This command is a toggle.
 
+## /tab nametag toggle
+* **Permission:** `tab.nametag.toggle`
+* **Description:** Toggles nametag visibility on all players for player who ran the command. Running the command again will make nametags visible again.
+
+## /tab setcollision \<player\> \<true|false\>
+* **Permission:** `tab.setcollision`
+* **Description:** Forces collision rule for specified player, overriding configuration.
+
 # MySQL
 ## /tab mysql upload
+* **Permission:** `tab.mysql.upload`
+* **Description:** Uploads all data from users.yml and groups.yml to MySQL. Must be enabled and connected for this command to work.
 
 ## /tab mysql download
+* **Permission:** `tab.mysql.download`
+* **Description:** Downloads all data to users.yml and groups.yml from MySQL. Must be enabled and connected for this command to work.
 
 # Other
 ## /tab cpu
 * **Permission:** `tab.cpu`
-* **Description:** Shows approximate CPU usage of the plugin from the 10 seconds. There are parts which are impossible to be measured, so this shows slighty less than the real value is. It also includes usage of placeholders, which can be optimized by [increasing the refresh interval](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin).
+* **Description:** Shows approximate CPU usage of the plugin from the last 10 seconds. There are parts which are impossible to be measured, so this shows slighty less than the real value is. The content is self-explanatory. All ways to decrease CPU usage can be found at [Optimizing the plugin](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin).
 
 ## /tab parse \<player\> \<text\>
 * **Permission:** `tab.parse`
@@ -125,6 +134,5 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * `tab.spectatorbypass` - If enabling bypass permission in [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix), this is the permission.
 * `tab.scoreboard.toggle` - Allows the player to toggle their own scoreboard.
 * `tab.scoreboard.toggle.other` - Allows the player to toggle scoreboards of other players.
-* `tab.bossbar.toggle` - Allows the player to toggle their own boss bar.
-* `tab.tabcomplete` - Allows the player to tab-complete the `/tab` or `/btab` command, depending on what server it is granted.
+* `tab.tabcomplete` - Allows the player to tab-complete the `/tab` command.
 * `tab.seevanished` - Allows the player to see other vanished players on the [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) and [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
