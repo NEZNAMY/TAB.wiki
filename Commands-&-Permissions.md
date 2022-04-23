@@ -20,7 +20,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * [Nametags / Teams](#nametags--teams)
   * [/tab nametag preview](#tab-nametag-preview)
   * [/tab nametag toggle](#tab-nametag-toggle)
-  * [/tab setcollision <player> <true/false>]
+  * [/tab setcollision <player> <true/false>](#tab-setcollision-player-truefalse)
 * [MySQL](#mysql)
   * [/tab mysql upload](#tab-mysql-upload)
   * [/tab mysql download](#tab-mysql-download)
