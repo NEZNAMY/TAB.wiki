@@ -15,17 +15,6 @@
 # Requirements
 The only requirement to run the plugin is Java 8. TAB does not have any direct dependencies on other plugins, however it can be enhanced by other plugins. More information can be found in the section below.
 
-# Optional dependencies
-The following plugins can be installed to enhance TAB's features:
-- [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - Adds a lot more placeholders from other plugins. Only available on Bukkit (and BungeeCord with the [Bridge](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord))
-- [LuckPerms](https://luckperms.net) - For permission and group management.
-- [Vault](https://www.spigotmc.org/resources/vault.34315/) - For permission and group management. Only available on Bukkit.
-- [Essentials](https://www.spigotmc.org/resources/essentialsx.9089/) - For determining whether a player is AFK or vanished. Only available on Bukkit.
-- [Lib's Disguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) - For determining collisions and whether nametags should be visible for disguised players. Only available on Bukkit.
-- [ViaVersion](https://www.spigotmc.org/resources/viaversion.19254/) - For determining the version that clients are running on, so features can be better supported for them.
-- [ProtocolSupport](https://www.spigotmc.org/resources/protocolsupport.7201/) - Same as ViaVersion. Only available on Bukkit.
-- [RedisBungee](https://www.spigotmc.org/resources/redisbungee.87700/) - For synchronising data across multiple BungeeCord proxies. Only available on BungeeCord.
-
 # Supported server versions
 The plugin supports all versions from **1.5.x** to **1.18.2**.
 
