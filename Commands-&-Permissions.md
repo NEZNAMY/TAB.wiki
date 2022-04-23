@@ -24,7 +24,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * [MySQL](#mysql)
   * [/tab mysql upload](#tab-mysql-upload)
   * [/tab mysql download](#tab-mysql-download)
-* [Other]
+* [Other](#other)
   * [/tab cpu](#tab-cpu)
   * [/tab parse \<player\> \<placeholder\>](#tab-parse-player-text)
 * [Additional permissions](#additional-permissions)
