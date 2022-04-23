@@ -6,8 +6,6 @@
     * [Step 1 - Configure primary groups](#step-1---configure-primary-groups)
     * [Step 2 - Configure sorting](#step-2---configure-sorting)
   * [Sorting by permission nodes](#sorting-by-permission-nodes)
-    * [Step 1 - Configure permissions](#step-1---configure-permissions)
-    * [Step 2 - Configure sorting](#step-2---configure-sorting)
   * [Sorting by placeholder - pre-defined values](#sorting-by-placeholder---pre-defined-values)
   * [Sorting by placeholder - A to Z](#sorting-by-placeholder---a-to-z)
   * [Sorting by placeholder - Z to A](#sorting-by-placeholder---z-to-a)
@@ -34,8 +32,9 @@ In addition, if you require that your sorting be done case sensitive, you can en
 If this option is set to true, the case of the sorting options entered in to each sorting type is important. For example, when sorting is case sensitive, `Joe` will be considered different from `joe`, and depending on the sorting type, may appear in a different place.
 
 ## Sorting types
-* `GROUPS` - [Sorting by primary group](#sorting-by-primary-group)
-* `PERMISSIONS` - [Sorting by permission nodes](#sorting-by-permission-nodes)
+Plugin allows you to sort players in many ways. Here is the list of all supported sorting types:  
+* `GROUPS` - Sorting by primary permission group
+* `PERMISSIONS` - Sorting by custom permission nodes
 * `PLACEHOLDER` - sorting by predefined placeholder values.
 * `PLACEHOLDER_A_TO_Z` - sorting alphabetically by sorting placeholder. Every character used in placeholder has it's ID, which is used. That means it properly supports non-alphanumeric characters as well.
 * `PLACEHOLDER_Z_TO_A` - sorting alphabetically by sorting placeholder from Z to A. This only reverts letters, other character are unaffected.
@@ -72,14 +71,9 @@ Where `vip1` and `vip2` will be sorted with the same priority (3).
 This is not recommended, as many low quality servers give OP to every staff member and don't know how to negate permissions, making this option not function as intended. If you think you can pull it off, and sorting by primary group is not an option, you can give this a try.  
 This method is, however, handy when trying to sort specific players **without** assigning them into a group.
 
-### Step 1 - Configure permissions
-Give your players permissions based on how you want them sorted. If you don't know how to do this, you can find out on your respective permission plugin's documentation.
-If you don't know what a permission plugin is, or even what permissions are, don't use this method.
-
-### Step 2 - Configure sorting
-Place all of your permssions in to a comma separated list **in order of priority**.  
+Place all of your permissions in to a comma separated list **in order of priority**.  
 For example, if you have the permissions `my.permission.1`, `my.permission.2`, `my.permission.3`, and `my.permission.4`, and want to have players sorted in that order, you would end up with a configuration like `PERMISSIONS:my.permission.1,my.permission.2,my.permission.3,my.permission.4`.  
-This line should then be placed under `sorting-types`, which is under `scoreboard-teams`. This should look something like this:  
+Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
@@ -90,7 +84,8 @@ scoreboard-teams:
 This method sorts players using the output of a placeholder and comparing that to pre-defined values.
 
 To configure this sorting type, write the placeholder that you want to use, followed by a colon (`:`), followed by a comma separated list of outputs to check against.  
-For example, if you want to sort players using the output of the `%afk%` placeholder, depending on whether it is `yes` or `no`, you would do that using a configuration such as `PLACEHOLDER:%afk%:yes,no`, where players who the placeholder outputs `yes` for will be sorted above players who the placeholder outputs `no` for in this case. This should look something like this:  
+For example, if you want to sort players using the output of the `%afk%` placeholder, depending on whether it is `yes` or `no`, you would do that using a configuration such as `PLACEHOLDER:%afk%:yes,no`, where players who the placeholder outputs `yes` for will be sorted above players who the placeholder outputs `no` for in this case.  
+Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
@@ -101,7 +96,8 @@ scoreboard-teams:
 This method sorts players alphabetically according to the output of a placeholder.
 
 To configure this sorting type, write the placeholder that you want to use. That's it.  
-For example, if you want to sort players using the output of the `%displayname%` placeholder, you would do that using a configuration such as `PLACEHOLDER_A_TO_Z:%displayname%`. This should look something like this:  
+For example, if you want to sort players using the output of the `%displayname%` placeholder, you would do that using a configuration such as `PLACEHOLDER_A_TO_Z:%displayname%`.  
+Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
@@ -113,7 +109,8 @@ This method sorts players reverse alphabetically according to the output of a pl
 This is identical to the above A to Z sorting, except that the alphabet is backwards, so Z comes first, and A comes last.
 
 To configure this sorting type, write the placeholder that you want to use. That's it.  
-For example, if you want to sort players using the output of the `%displayname%` placeholder, you would do that using a configuration such as `PLACEHOLDER_Z_TO_A:%displayname%`. This should look something like this:  
+For example, if you want to sort players using the output of the `%displayname%` placeholder, you would do that using a configuration such as `PLACEHOLDER_Z_TO_A:%displayname%`.  
+Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
@@ -125,7 +122,8 @@ This method sorts players numerically according to their natural sorting order (
 **Only placeholders that output number values will work with this sorting type!**
 
 To configure this sorting type, write the placeholder that you want to use. That's it.  
-For example, if you want to sort players using the output of the `%health%` placeholder, you would do that using a configuration such as `PLACEHOLDER_HIGH_TO_LOW:%health%`. This should look something like this:  
+For example, if you want to sort players using the output of the `%health%` placeholder, you would do that using a configuration such as `PLACEHOLDER_HIGH_TO_LOW:%health%`.  
+Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
@@ -137,7 +135,8 @@ This method sorts players numerically according to the reverse of their natural 
 **Only placeholders that output number values will work with this sorting type!**
 
 To configure this sorting type, write the placeholder that you want to use. That's it.  
-For example, if you want to sort players using the output of the `%health%` placeholder, you would do that using a configuration such as `PLACEHOLDER_LOW_TO_HIGH:%health%`. This should look something like this:  
+For example, if you want to sort players using the output of the `%health%` placeholder, you would do that using a configuration such as `PLACEHOLDER_LOW_TO_HIGH:%health%`.  
+Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
