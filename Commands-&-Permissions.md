@@ -2,21 +2,34 @@ All of the commands that are available with TAB. Some of these commands have req
 If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Permissions are identical on BungeeCord.
 
 # Content
-* [/tab reload](#tab-reload)
-* [/tab \<player/group/playeruuid\> \<name\> \<property\> [value]](#tab-playergroupplayeruuid-name-property-value)
-* [/tab \<player/group/playeruuid\> \<name\> remove](#tab-playergroupplayeruuid-name-remove)
-* [/tab debug [player]](#tab-debug-player)
-* [/tab cpu](#tab-cpu)
-* [/tab announce bar \<name\> \<length\>](#tab-announce-bar-name-length)
-* [/tab scoreboard show \<name\> \[player\]](#tab-scoreboard-show-name-player)
-* [/tab nametag preview](#tab-nametag-preview)
-* [/tab parse \<text\>](#tab-parse-text)
+* [Configuration](#configuration-commands)
+  * [/tab \<player/group/playeruuid\> \<name\> \<property\> [value]](#tab-playergroupplayeruuid-name-property-value)
+  * [/tab \<player/group/playeruuid\> \<name\> remove](#tab-playergroupplayeruuid-name-remove)
+  * [/tab reload](#tab-reload)
+  * [/tab debug [player]](#tab-debug-player)
+  * [/tab group \<group\>](#tab-group-group)
+  * [/tab groups](#tab-groups)
+* [Bossbar](#bossbar)
+  * [/tab bossbar](#tab-bossbar)
+  * [/tab announce bar \<name\> \<length\>](#tab-announce-bar-name-length)
+  * [/tab send bar \<player\> \<bar name\> \<length\>](#tab-send-bar-player-name-duration)
+* [Scoreboard](#scoreboard)
+  * [/tab scoreboard show \<name\> \[player\]](#tab-scoreboard-show-name-player)
+  * [/tab scoreboard [on/off/toggle] [player] [options]](#tab-scoreboard-onofftoggle-player-options)
+  * [/tab announce scoreboard \<name\> \<length\>](#tab-announce-scoreboard-name-duration)
+* [Nametags / Teams](#nametags--teams)
+  * [/tab nametag preview](#tab-nametag-preview)
+  * [/tab nametag toggle](#tab-nametag-toggle)
+  * [/tab setcollision <player> <true/false>]
+* [MySQL](#mysql)
+  * [/tab mysql upload](#tab-mysql-upload)
+  * [/tab mysql download](#tab-mysql-download)
+* [Other]
+  * [/tab cpu](#tab-cpu)
+  * [/tab parse \<player\> \<placeholder\>](#tab-parse-player-text)
 * [Additional permissions](#additional-permissions)
 
-## /tab reload
-* **Permission:** `tab.reload`
-* **Description:** Unloads the plugin, loads configuration files including changes and loads the plugin.
-
+# Configuration commands
 ## /tab \<player/group/playeruuid\> \<name\> \<property\> [value]
 * **Permission:** `tab.change.<property>`
 * **Description:**  Changes a property of a group/player to the given value. No value argument will result in that property being deleted.
@@ -37,6 +50,10 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 #### Notes
 * The `playeruuid` argument requires the name of an **online player** to remove data from.
 
+## /tab reload
+* **Permission:** `tab.reload`
+* **Description:** Unloads the plugin, loads configuration files including changes and loads the plugin.
+
 ## /tab debug [player]
 * **Permission:** `tab.debug`
 * **Description:**  Shows the server version, plugin version, permission group choice logic, and sorting type. If player argument is filled, shows info about that player:
@@ -44,9 +61,14 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
   * Primary group set using [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)
   * List of all configured properties of players, their values and source.
 
-## /tab cpu
-* **Permission:** `tab.cpu`
-* **Description:** Shows approximate CPU usage of the plugin from the 10 seconds. There are parts which are impossible to be measured, so this shows slighty less than the real value is. It also includes usage of placeholders, which can be optimized by [increasing the refresh interval](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin).
+## /tab group \<group\>
+
+## /tab groups
+
+# Bossbar
+## /tab bossbar
+* **Permission:** `tab.bossbar.toggle`
+* **Description:** Toggles bossbar(s) for player who executed the command
 
 ## /tab announce bar \<name\> \<duration\>
 * **Permission:** `tab.announce.bar`
@@ -56,31 +78,47 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * **Permission:** `tab.send.bar`
 * **Description:** Sends the boss bar with the given `name` to the given `player` for the given `duration`, in seconds.
 
-## /tab announce scoreboard \<name\> \<duration\>
-* **Permission:** `tab.announce.scoreboard`
-* **Description:** Shows the scoreboard with the given `name` to every player on the server for the given `duration`, in seconds.
-
+# Scoreboard
 ## /tab scoreboard show \<name\> \[player\]
 * **Permission:** `tab.scoreboard.show` for showing to yourself, `tab.scoreboard.show.other` for showing to others
 * **Description:** Shows the scoreboard with the given `name`, either to yourself if no `player` was given, or to the given `player`.
 
+## /tab scoreboard [on/off/toggle] [player] [options]
+
+## /tab announce scoreboard \<name\> \<duration\>
+* **Permission:** `tab.announce.scoreboard`
+* **Description:** Shows the scoreboard with the given `name` to every player on the server for the given `duration`, in seconds.
+
+# Nametags / Teams
 ## /tab nametag preview
 * **Permission:** `tab.nametag.preview`
 * **Description:**  Since unlimited nametag mode uses armor stands instead of vanilla nametags, clients that allow you to see your own nametag won't work for abovename/belowname lines. For this reason, this command was made so you can see your own armor stands and test if it looks like what you expect it to.
 
-#### Notes
-* There's a delay in armor stand movement. This is caused by ping and movement animations. This delay is not present when looking at other players.
-* This command is a toggle.
-
-## /tab parse \<text\>
-* **Permission:** `tab.parse`
-* **Description:** Replaces all placeholders (both the plugin's internal ones, and those from PlaceholderAPI if it is installed) in the given `text`. Can be used to test if a placeholder works as expected.
+## /tab nametag toggle
 
 ## /tab setcollision \<player\> \<true|false\>
 * **Permission:** `tab.setcollision`
 * **Description:** Sets whether the given `player` will collide with other entities to the given option, either `true` or `false`.
 
-## Additional permissions
+#### Notes
+* There's a delay in armor stand movement. This is caused by ping and movement animations. This delay is not present when looking at other players.
+* This command is a toggle.
+
+# MySQL
+## /tab mysql upload
+
+## /tab mysql download
+
+# Other
+## /tab cpu
+* **Permission:** `tab.cpu`
+* **Description:** Shows approximate CPU usage of the plugin from the 10 seconds. There are parts which are impossible to be measured, so this shows slighty less than the real value is. It also includes usage of placeholders, which can be optimized by [increasing the refresh interval](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin).
+
+## /tab parse \<player\> \<text\>
+* **Permission:** `tab.parse`
+* **Description:** Replaces all placeholders (both the plugin's internal ones, and those from PlaceholderAPI if it is installed) in the given `text`. Can be used to test if a placeholder works as expected.
+
+# Additional permissions
 * `tab.admin` - Allows the player to execute all commands.
 * `tab.bypass` - If per-world player list is enabled as well as this permission, it allows the player to see everyone on the server, regardless of what the per-world player list settings allow. For example, if your per-world player list is set up to isolate worlds A and B, players with this permission will see all players from both A and B on their player list, whereas players that don't will only see either players from world A or players from world B, depending on what world they are in.
 * `tab.staff` - Allows the player to be counted in the `%staffonline%` placeholder.
