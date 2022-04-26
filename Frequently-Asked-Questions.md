@@ -15,6 +15,7 @@
 
 ## How do I make TAB work with LuckyPerms???
 If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
+  
 For sorting, make sure you [configured weights correctly in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities#luckperms) and then correctly configured [sorting by groups](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#sorting-by-primary-group).  
 Sorting by LP weights directly is achievable, but much more complicated and therefore is not recommended.  
 
