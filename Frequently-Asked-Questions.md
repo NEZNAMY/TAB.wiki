@@ -1,4 +1,5 @@
 # Content
+* [How do I make TAB work with LuckyPerms???](#how-do-i-make-tab-work-with-luckyperms)
 * [How can i make belowname not affect NPCs but keep it for players?](#how-can-i-make-belowname-not-affect-npcs-but-keep-it-for-players)
 * [Why does abovename/belowname not work?](#why-do-the-abovenamebelowname-properties-not-work)
 * [Why is player sorting not working?](#why-is-player-sorting-not-working)
@@ -11,6 +12,11 @@
 * [How to use space in prefix/suffix command?](#how-to-use-spaces-in-prefixsuffix-command)
 * [Can I remove the green connection bar in tablist?](#can-i-remove-the-green-connection-bar-in-tablist)
 * [Placeholder is not working, why?](#placeholder-is-not-working-why)
+
+## How do I make TAB work with LuckyPerms???
+If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
+For sorting, make sure you [configured weights correctly in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities#luckperms) and then correctly configured [sorting by groups](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#sorting-by-primary-group).  
+Sorting by LP weights directly is achievable, but much more complicated and therefore is not recommended.  
 
 ## How can I make belowname not affect NPCs but keep it for players?
 Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/config.yml#classic-vanilla-belowname), enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) and run `/tab group _DEFAULT_ belowname &c%health% Health`.
