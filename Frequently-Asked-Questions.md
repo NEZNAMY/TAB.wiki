@@ -1,5 +1,5 @@
 # Content
-* [How do I make TAB work with LuckyPerms???](#how-do-i-make-tab-work-with-luckyperms)
+* [How to make TAB work with LuckyPerms???](#how-to-make-tab-work-with-luckyperms)
 * [How can i make belowname not affect NPCs but keep it for players?](#how-can-i-make-belowname-not-affect-npcs-but-keep-it-for-players)
 * [Why does abovename/belowname not work?](#why-do-the-abovenamebelowname-properties-not-work)
 * [Why is player sorting not working?](#why-is-player-sorting-not-working)
@@ -13,7 +13,7 @@
 * [Can I remove the green connection bar in tablist?](#can-i-remove-the-green-connection-bar-in-tablist)
 * [Placeholder is not working, why?](#placeholder-is-not-working-why)
 
-## How do I make TAB work with LuckyPerms???
+## How to make TAB work with LuckyPerms???
 If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
   
 For sorting, make sure you [configured weights correctly in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities#luckperms) and then correctly configured [sorting by groups](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#sorting-by-primary-group).  
