@@ -7,7 +7,7 @@ In our case, for TAB to work properly, you have to define those weights so the p
 # How to set them up ?
 ## LuckPerms
 If you're using LuckPerms as permissions plugin, you have to use the command `/lp group <groupName> setweight <number>` 
-The more important the group is, the higher the number must be.
+The more important the group is, the higher the number must be. To verify your configuration, use `/lp listgroups`.  
 ## PermissionsEx
 If you're using PEX as permissions plugin, you have to use the command `/pex group <group> weight <number>` 
 In this case, compared to LuckPerms, the more important the group is, the lower the number must be.
