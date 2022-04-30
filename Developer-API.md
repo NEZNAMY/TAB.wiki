@@ -284,7 +284,7 @@ This placeholder will show version of players, but only to those, who have `tab.
 Currently, the plugin provides three events:
 * `TabLoadEvent` - Called when the plugin has finished its load, either on startup or plugin reload.
 * `PlayerLoadEvent` - Called when the plugin has finished loading a player.
-* `PlaceholderRegisterEvent` - Called when the plugin is about to register used PlaceholderAPI placeholder, allowing to overrie it.
+* `PlaceholderRegisterEvent` - Called when the plugin is about to register a parser for used PlaceholderAPI placeholder, allowing to override it.
 
 With the introduction of an event bus in the API the way of working with these events has changed.  
 Take a look at the example below making use of the `PlayerLoadEvent`.
