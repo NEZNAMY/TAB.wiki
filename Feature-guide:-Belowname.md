@@ -8,8 +8,7 @@
 * [Additional info](#additional-info)
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1](#tip-1---heart-symbol)
-  * [Tip 2](#tip-2---displaying-health-as-0-10)
-  * [Tip 3](#tip-3---display-health-in-)
+  * [Tip 2](#tip-2---displaying-health-as-0-10-or-in-%)
 * [Limitations](#limitations)
 
 # About
@@ -76,16 +75,13 @@ belowname-objective:
   text: "&4❤"
 ```
 
-## Tip 2 - Displaying health as 0-10
-If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
+## Tip 2 - Displaying health as 0-10 or in %
+If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI and its [Math](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) expansion:
 * Install [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
 * Run `/papi ecloud download math`
 * Run `/papi ecloud download player`
 * Run `/papi reload`
-* Set `number` to `"%math_0_{player_health}/2%"`
-
-## Tip 3 - Display health in %
-Follow [Tip 2](#tip-2---displaying-health-as-0-10), except set the placeholder to `%math_0_{player_health}*5%`. Health with now display from 0 to 100(%).
+* Use a math expression on %player_health%. Information can be found [here](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) or contact PAPI support.
 
 # Limitations
 * The format is a **white number + space + shared text**.  
