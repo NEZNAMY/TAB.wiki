@@ -3,7 +3,9 @@ By default, groups and users are stored in separate files (groups.yml and users.
 
 Enabling MySQL will use it as storage of groups and users instead of the files.  
 
-playerdata.yml file (for toggling scoreboard/bossbar and remembering decision) is not affected and will still be used instead of MySQL. It may be added in the future.
+playerdata.yml file (for toggling scoreboard/bossbar and remembering decision) is not affected and will still be used instead of MySQL. It may be added in the future.  
+  
+All tables from TAB are prefixed with `tab_`, currently `tab_groups` for groups and `tab_users` for users.  
 
 # Configuration
 Find this section in **config.yml**:
