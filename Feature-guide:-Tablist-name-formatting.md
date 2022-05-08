@@ -92,7 +92,10 @@ Full list of priorities looks like this:
 8. value applied to group `_DEFAULT_`
 
 This list is browsed through until the first match is found. If no match is found, empty value is used (except `customtabname`, which defaults to player's name).  
+  
 Values are taken independently from each other. This means you can set per-world tabprefix, but only keep one global tabsuffix for example.  
+  
+You can see source of a value displayed on player by using `/tab debug <player>` and checking "source" part of the value you are looking for.
 
 ## Placeholder support
 All values fully support [TAB's internal placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#internal-placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) including relational placeholders. Amount of placeholders is not limited and they can be used in combination with static text as well.  
