@@ -7,7 +7,6 @@
   * [Hybrid servers](#hybrid-servers)
   * [Proxies](#proxies)
 * [Supported java versions](#supported-java-versions)  
-* [Reloading the plugin](#reloading-the-plugin)  
 * [Compatibility issues with other plugins](#compatibility-issues-with-other-plugins)  
 
 # Requirements
@@ -36,12 +35,6 @@ The plugin supports all versions from **1.5.x** to **1.18.2**.
 
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it. It was tested and worked fine on **Java 17** as well.
-
-# Reloading the plugin
-TAB supports all possible ways of reloading it. This includes:  
-* /tab reload ✔
-* /plugman reload tab ✔ (For if you want to update the plugin while server is running. Bukkit only)
-* /reload ✔ (Not recommended due to other plugins not supporting it. Bukkit only)
 
 # Compatibility issues with other plugins
 * **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
