@@ -5,7 +5,6 @@
   * [Classic servers](#classic-servers)
   * [Modded servers](#modded-servers)
   * [Hybrid servers](#hybrid-servers)
-  * [Other servers](#other-servers)
   * [Proxies](#proxies)
 * [Supported java versions](#supported-java-versions)  
 * [Reloading the plugin](#reloading-the-plugin)  
@@ -30,9 +29,6 @@ The plugin supports all versions from **1.5.x** to **1.18.2**.
 * [Mohist](https://mohist.red/) ✔
 * [Magma](https://magmafoundation.org/) ✔
 * [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks ✔
-
-## Other servers
-* [Krypton](https://kryptonmc.org) ❌
 
 ## Proxies
 * [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔
