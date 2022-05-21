@@ -12,7 +12,8 @@
 * [How can I split players into multiple columns?](#how-can-i-split-players-into-multiple-columns)
 * [How to use space in prefix/suffix command?](#how-to-use-spaces-in-prefixsuffix-command)
 * [Can I remove the green connection bar in tablist?](#can-i-remove-the-green-connection-bar-in-tablist)
-* [Placeholder is not working, why?](#placeholder-is-not-working-why)
+* [Placeholder is not working](#placeholder-is-not-working)
+* [Nametags are white / Unlimited nametag mode duplicates nametags](#nametags-are-white--unlimited-nametag-mode-duplicates-nametags)
 
 ## How to make TAB work with LuckyPerms???
 If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
@@ -59,7 +60,7 @@ Use "", for example `/tab group owner tabprefix "&2&lOwner&r "`
 ## Can I remove the green connection bar in tablist?
 This is not possible to control from server side. The only way is to modify the minecraft client.
 
-## Placeholder is not working, why?
+## Placeholder is not working
 Most common reasons for a placeholder to not work include:  
 * Using % symbol by itself, which breaks placeholder starts and ends and therefore breaks all placeholders after it (use %% to display the symbol)
 * Trying to use a PlaceholderAPI placeholder without downloading it's expansion (`/papi ecloud download <expansion name>` - name is what placeholder starts with)
@@ -67,3 +68,10 @@ Most common reasons for a placeholder to not work include:
 * Trying to use [PlaceholderAPI placeholders on BungeeCord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) without installing [bridge plugin](https://www.mc-market.org/resources/20631/)
   
 Full list of reasons can be found on the [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#placeholder-is-not-working) page.
+
+## Nametags are white / Unlimited nametag mode duplicates nametags
+Assuming you did configure at least something (the feature is enabled and /tab debug shows any non-empty value as tagprefix), this means TAB failed to apply teams correctly. This is most likely a compatibility issue. Here are the most common ones:
+* Bug in outdated eGlow versions
+* Using ProtocolLib 5.0.0 dev builds, which are broken
+* Installing the plugin on both bukkit and bungeecord, which causes conflict (you'll need to pick one and remove it from the other one)
+* Disabling anti-override for teams and another plugin creating teams.
