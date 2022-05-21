@@ -63,7 +63,7 @@ This is not possible to control from server side. The only way is to modify the 
 ## Placeholder is not working
 Most common reasons for a placeholder to not work include:  
 * Using % symbol by itself, which breaks placeholder starts and ends and therefore breaks all placeholders after it (use %% to display the symbol)
-* Trying to use a PlaceholderAPI placeholder without downloading it's expansion (`/papi ecloud download <expansion name>` - name is what placeholder starts with)
+* Trying to use a PlaceholderAPI placeholder without downloading it's expansion (`/papi ecloud download <expansion name>` - name is what placeholder starts with) or not having PlaceholderAPI installed at all
 * Trying to use [TAB's internal bukkit-only placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#bukkit-only) on BungeeCord
 * Trying to use [PlaceholderAPI placeholders on BungeeCord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) without installing [bridge plugin](https://www.mc-market.org/resources/20631/)
   
