@@ -27,6 +27,7 @@
 ## Functions
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
 * [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders)
+* [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)  
 * [MySQL](https://github.com/NEZNAMY/TAB/wiki/MySQL)
 * [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
@@ -40,10 +41,6 @@
 * [How to configure weights in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities)
 * [How to save config in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding)
 * [Mini guides collection](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection)
-
-## Files
-* [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml)  
-* [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)  
 
 ## Advanced
 * [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
