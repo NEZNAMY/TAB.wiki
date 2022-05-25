@@ -6,6 +6,9 @@
     * [Adding even more lines](#adding-even-more-lines)  
   * [Additional settings](#additional-settings)  
 * [Additional info](#additional-info)  
+  * [Additional note 1 - Belowname incompatibility](#additional-note-1---belowname-incompatibility)
+  * [Additional note 2 - Seeing own armor stands](#additional-note-2---seeing-own-armor-stands)
+  * [Additional note 3 - Position desync](#additional-note-3---position-desync)
 
 # About
 Minecraft's name tags have a lot of limitations, which are listed at [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) page. This feature makes the nametag invisible and places invisible armor stands there instead, bypassing all limits and allowing more lines as well. These are teleported every time players move, making it nearly impossible to notice. They are fully packet based (meaning they don't exist server side) and are processed asynchronously (has NO impact on your TPS).  
@@ -82,6 +85,11 @@ Due to an internal player location updating issue, player's visible location and
 Distance in blocks between lines. I found this value to be the most optimal.  
 
 # Additional info
-**#1** This feature makes nametag invisible so it can display armor stands instead. Visibility rule also applies to [Vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), making it not display. In that case, you can just disable it as you won't see it anyway. To restore the visual, run `/tab group _DEFAULT_ belowname %health% Health`.  
+## Additional note 1 - Belowname incompatibility
+This feature makes nametag invisible so it can display armor stands instead. Visibility rule also applies to [Vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), making it not display. In that case, you can just disable it as you won't see it anyway. To restore the visual, run `/tab group _DEFAULT_ belowname %health% Health`.  
   
-**#2** As a result of armor stands being spawned on top of you for everyone, using unofficial minecraft modifications won't allow you to see your own armor stands with F5 like with vanilla nametags. If you want to see them, run `/tab nametag preview` (the command is a toggle).
+## Additional note 2 - Seeing own armor stands
+As a result of armor stands being spawned on top of you for everyone, using unofficial minecraft modifications won't allow you to see your own armor stands with F5 like with vanilla nametags. If you want to see them, run `/tab nametag preview` (the command is a toggle).
+
+## Additional note 3 - Position desync
+When flying and sprinting into view distance of another player, position of the flying player will appear in the wrong location. This is a minecraft bug that has been present for years and is still present. Armor stands, however, appear on player's real location. As a result, armor stands will not be synced with player's position for other players. Easy way to confirm this is to crouch down until you hit the ground. You will magically teleport to the correct location for other players.
