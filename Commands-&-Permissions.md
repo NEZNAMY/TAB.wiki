@@ -134,5 +134,5 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * `tab.spectatorbypass` - If enabling bypass permission in [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix), this is the permission.
 * `tab.scoreboard.toggle` - Allows the player to toggle their own scoreboard.
 * `tab.scoreboard.toggle.other` - Allows the player to toggle scoreboards of other players.
-* `tab.tabcomplete` - Allows the player to tab-complete the `/tab` command.
-* `tab.seevanished` - Allows the player to see other vanished players on the [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) and [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
+* `tab.tabcomplete` - Allows the player to auto-complete the `/tab` command.
+* `tab.seevanished` - Allows the player to see other vanished players on the [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) and marks the player as able to see vanished players when using [Aligned suffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) feature to properly space out suffixes of players.
