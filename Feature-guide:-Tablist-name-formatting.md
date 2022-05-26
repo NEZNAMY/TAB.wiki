@@ -82,14 +82,15 @@ per-world:
   
 ## Priority system
 Full list of priorities looks like this:  
-1. per-world / per-server applied to username
-2. per-world / per-server applied to uuid
-3. value applied to username
-4. value applied to uuid
-5. per-world / per-server applied to player's group
-6. per-world / per-server applied to group `_DEFAULT_`
-7. value applied to player's group
-8. value applied to group `_DEFAULT_`
+1. value set using the [API](https://github.com/NEZNAMY/TAB/wiki/Developer-API#formatting)
+2. per-world / per-server applied to username
+3. per-world / per-server applied to uuid
+4. value applied to username
+5. value applied to uuid
+6. per-world / per-server applied to player's group
+7. per-world / per-server applied to group `_DEFAULT_`
+8. value applied to player's group
+9. value applied to group `_DEFAULT_`
 
 This list is browsed through until the first match is found. If no match is found, empty value is used (except `customtabname`, which defaults to player's name).  
   
