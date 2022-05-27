@@ -107,7 +107,7 @@ Other:
 TAB is refreshing placeholders in intervals. For internal placeholders it's using values I found the most optimal and set directly in the plugin. Refresh intervals for PlaceholderAPI placeholders can be [configured](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).  
   
 ## Sync refreshing
-By default, all placeholders are refreshed asynchronously so they don't slow down the server. Some placeholders, however, require to be refreshed in the main thread, causing problems or throwing errors. For those, replace them with `%sync:<original placeholder>%` and they will be refreshed in the main thread, for example `%sync:server_total_entities%`.  
+By default, all placeholders are refreshed asynchronously so they don't slow down the server. Some placeholders, however, require to be refreshed in the main thread, causing problems or throwing errors when refreshes asynchronously. For these, replace them with `%sync:<original placeholder>%` and they will be refreshed in the main thread, for example `%sync:server_total_entities%`.  
 Keep in mind that now you should configure reasonable refresh interval for these placeholders to not cause TPS drops (previously it didn't really matter). Configured refresh intervals and CPU usage of placeholders can be checked using `/tab cpu`.
 
 # Placeholder is not working
