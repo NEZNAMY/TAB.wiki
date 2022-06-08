@@ -16,6 +16,6 @@ fix-pet-names:
 ```  
 If you have TAB installed on BungeeCord , you will need to install [TAB-Bridge](https://www.mc-market.org/resources/21641) on all backend servers to make it work.
 
-**Note:** If you have TAB installed on BungeeCord and online mode is enabled, you don't need this feature at all.
+**Note:** If you have TAB installed on BungeeCord and online mode is enabled, you don't need this feature at all and can keep it disabled for better performance.
 # Additional info
 After toggling the feature and running /tab reload, players must reconnect to see the change on entities in their range. Making it update immediately on reload would be very complicated and not worth actually doing.  
