@@ -50,8 +50,6 @@ Title of the scoreboard.
 
 ## lines
 Up to 15 lines of text. You can define more, but client won't display them.  
-  
-**Note:** Empty lines will be hidden. This is intentional to allow dynamic scoreboard size based on placeholder output. If you want an empty line to be displayed, set it to `" "` for example.  
 
 ## display-condition
 A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met to display this scoreboard. If it isn't met for the player, the next scoreboard's condition is checked.  
