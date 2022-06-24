@@ -61,7 +61,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'me.neznamy:tab-api:3.1.1'
+    compileOnly 'me.neznamy:tab-api:3.1.2'
 }
 ```
 
@@ -72,7 +72,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("me.neznamy", "tab-api", "3.1.1")
+    compileOnly("me.neznamy", "tab-api", "3.1.2")
 }
 ```
 
