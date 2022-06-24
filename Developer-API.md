@@ -46,7 +46,7 @@ For Maven users, you can add the API dependency like this:
   <dependency>
     <groupId>me.neznamy</groupId>
     <artifactId>tab-api</artifactId>
-    <version>3.1.1</version>
+    <version>3.1.2</version>
     <scope>provided</scope>
   </dependency>
 </dependencies>
