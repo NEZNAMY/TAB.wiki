@@ -158,9 +158,10 @@ Defining a per-world sorting type is not supported. However, this can be achieve
 As you already know by now, sorting is managed by scoreboard teams (their names to be exact). Player can only be member of one team. In other words, only one plugin can handle teams at a time. Having multiple plugins handle teams is supposed to end in a disaster.  
   
 Fortunately, TAB contains a function that prevents other plugins from assigning players into teams. This can be enabled/disabled by toggling `anti-override` setting under `scoreboard-teams`. This is however highly recommended to keep enabled, unless all of your plugins are configured correctly. When a plugin tries to override TAB's teams, this action is logged into `anti-override.log` file. If your file is empty / does not exist, it means you have no conflicting plugins / settings and can disable this option, slightly boosting performance. If the file exists, most of the time you can guess where the teams come from by their name.  
-Here are a few common teams and their sources:  
-* `collideRule-xxxx` - this comes from Paper. Not going to explain why, but the way you can avoid is by setting collision to true in paper config and false in tab config (yes, collisions will be disabled).
-* `CMIxxxx` - CMI, disable team management in configuration
-* `CIT-xxxx` - Citizens NPC with the same name as online player, make NPC names not match real players and use holograms to display your desired text (/npc name or something)
+Here are a few common teams and their sources (`xxxx` means any, usually random character sequence):  
+* `collideRule-xxxx` - this comes from Paper. Not going to explain why as that qould be quite long, but the way you can avoid is by setting collision to true in paper config and false in tab config (yes, collisions will be disabled).
+* `CMIxxxx` - CMI, disable team management in configuration.
+* `CIT-xxxx` - Citizens NPC with the same name as some online player. Make NPC names not match real players and use holograms to display your desired text (/npc name or something).
+* `PVP-xxxxxxxxxxxx` - Team coming from [PvPManager](https://www.spigotmc.org/resources/pvpmanager-lite.845/) plugin.
 
 This detection, however, is not 100%. Because of that, you may still be experiencing a compatibility issue even with anti-override enabled. To identify such issue, check if /tab reload fixes your sorting issue. If it does, it's a compatibility issue of some sort. If not, it is most likely a misconfiguration issue. The most common cause of a compatibility issue is with plugins that hook into TAB, that might be outdated. Most recent compatibility issue was with outdated eGlow versions.
