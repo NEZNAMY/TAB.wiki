@@ -84,10 +84,14 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 
 # Scoreboard
 ## /tab scoreboard show \<name\> \[player\]
-* **Permission:** `tab.scoreboard.show` for showing to yourself, `tab.scoreboard.show.other` for showing to others
+* **Permission:** `tab.scoreboard.show` for showing to yourself, `tab.scoreboard.show.other` for showing to others.  
 * **Description:** Shows the scoreboard with the given `name`, either to yourself if no `player` was given, or to the given `player`.
 
 ## /tab scoreboard [on/off/toggle] [player] [options]
+* **Permission:** `tab.scoreboard.toggle` for toggling for yourself, `tab.scoreboard.toggle.other` for toggling for others.  
+* **Description:** Shows / hides / toggles scoreboard of specified player. If no player was given, command affects the sender.  
+* **Options:**  
+  * `-s` for silent toggling (no chat message for affected player)
 
 ## /tab announce scoreboard \<name\> \<duration\>
 * **Permission:** `tab.announce.scoreboard`
@@ -132,7 +136,5 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * `tab.bypass` - If per-world player list is enabled as well as this permission, it allows the player to see everyone on the server, regardless of what the per-world player list settings allow. For example, if your per-world player list is set up to isolate worlds A and B, players with this permission will see all players from both A and B on their player list, whereas players that don't will only see either players from world A or players from world B, depending on what world they are in.
 * `tab.staff` - Allows the player to be counted in the `%staffonline%` placeholder.
 * `tab.spectatorbypass` - If enabling bypass permission in [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix), this is the permission.
-* `tab.scoreboard.toggle` - Allows the player to toggle their own scoreboard.
-* `tab.scoreboard.toggle.other` - Allows the player to toggle scoreboards of other players.
 * `tab.tabcomplete` - Allows the player to auto-complete the `/tab` command.
 * `tab.seevanished` - Allows the player to see other vanished players on the [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) and marks the player as able to see vanished players when using [Aligned suffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) feature to properly space out suffixes of players based on what the player can and cannot see.
