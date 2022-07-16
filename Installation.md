@@ -10,7 +10,9 @@ On BungeeCord, you have 2 options: **either** install TAB on the proxy server (B
 Put the plugin into plugins folder of the proxy server and restart it.  
   
 **Recommended**: Install [TAB-Bridge](https://www.mc-market.org/resources/21641) on your backend servers for PlaceholderAPI support and more.  
-
+  
+**Note**: With BungeeCord installation use **/btab** command instead of **/tab**.  
+  
 Advantages of proxy installation compared to installing on all backend servers instead:  
 * Can use the [Global player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) 
 * Can use RGB colors for 1.16 clients even if backend servers are <1.16
