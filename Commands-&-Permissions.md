@@ -63,7 +63,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 
 ## /tab group \<group\>
 * **Permission:** `tab.groupinfo`
-* **Description:** Shows all settings applied to specified groups, both globally and per-world / per-server. Handly when plugin is connected to MySQL, where you have no other way to effectively check group settings.
+* **Description:** Shows all settings applied to the specified group, both global and per-world / per-server. Handly when plugin is connected to MySQL, where you have no other way to effectively check group settings.
 
 ## /tab groups
 * **Permission:** `tab.grouplist`
@@ -112,11 +112,11 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 # MySQL
 ## /tab mysql upload
 * **Permission:** `tab.mysql.upload`
-* **Description:** Uploads all data from users.yml and groups.yml to MySQL. Must be enabled and connected for this command to work.
+* **Description:** Uploads all data from users.yml and groups.yml to MySQL. MySQL must be enabled and connected for this command to work.
 
 ## /tab mysql download
 * **Permission:** `tab.mysql.download`
-* **Description:** Downloads all data to users.yml and groups.yml from MySQL. Must be enabled and connected for this command to work.
+* **Description:** Downloads all data to users.yml and groups.yml from MySQL. MySQL must be enabled and connected for this command to work.
 
 # Other
 ## /tab cpu
@@ -135,4 +135,4 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * `tab.scoreboard.toggle` - Allows the player to toggle their own scoreboard.
 * `tab.scoreboard.toggle.other` - Allows the player to toggle scoreboards of other players.
 * `tab.tabcomplete` - Allows the player to auto-complete the `/tab` command.
-* `tab.seevanished` - Allows the player to see other vanished players on the [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) and marks the player as able to see vanished players when using [Aligned suffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) feature to properly space out suffixes of players.
+* `tab.seevanished` - Allows the player to see other vanished players on the [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) and marks the player as able to see vanished players when using [Aligned suffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) feature to properly space out suffixes of players based on what the player can and cannot see.
