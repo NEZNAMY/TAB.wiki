@@ -107,7 +107,7 @@ Currently, TAB supports 3 skin formats:
 # Additional settings
 `direction: COLUMNS`  
 defines direction of slots. Options are COLUMNS and ROWS.  
-![](https://media.discordapp.net/attachments/659545536533364776/997871014044242030/javaw_pkAlpsU83J.png)
+![image](https://user-images.githubusercontent.com/6338394/179363352-40f815d4-fc37-4ca1-8056-298488e84a60.png)
 ![image](https://user-images.githubusercontent.com/6338394/179355373-3e50b8c5-95d7-4470-b93f-deb162ccc145.png)
 
 ```
