@@ -16,6 +16,7 @@
   * [Additional note 1 - Limitations](#additional-note-1---limitations)
   * [Additional note 2 - per-world sorting](#additional-note-2---per-world-sorting)
   * [Additional note 3 - Compatibility with other plugins](#additional-note-3---compatibility-with-other-plugins)
+* [Common mistakes](#common-mistakes)
 
 # Enabling  
 To enable sorting, you must set  
@@ -165,3 +166,5 @@ Here are a few common teams and their sources (`xxxx` means any, usually random 
 * `PVP-xxxxxxxxxxxx` - Team coming from [PvPManager](https://www.spigotmc.org/resources/pvpmanager-lite.845/) plugin.
 
 This detection, however, is not 100%. Because of that, you may still be experiencing a compatibility issue even with anti-override enabled. To identify such issue, check if /tab reload fixes your sorting issue. If it does, it's a compatibility issue of some sort. If not, it is most likely a misconfiguration issue. The most common cause of a compatibility issue is with plugins that hook into TAB, that might be outdated. Most recent compatibility issue was with outdated eGlow versions.
+
+# Common mistakes
