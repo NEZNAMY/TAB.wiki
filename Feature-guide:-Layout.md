@@ -108,7 +108,7 @@ Currently, TAB supports 3 skin formats:
 `direction: COLUMNS`  
 defines direction of slots. Options are COLUMNS and ROWS.  
 ![](https://media.discordapp.net/attachments/915900718559395890/915900728143388672/unknown.png)
-![](https://media.discordapp.net/attachments/915900718559395890/915900967701073980/unknown.png)
+![image](https://user-images.githubusercontent.com/6338394/179355373-3e50b8c5-95d7-4470-b93f-deb162ccc145.png)
 
 ```
 enable-remaining-players-text: true
