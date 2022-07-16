@@ -14,6 +14,7 @@
 * [Can I remove the green connection bar in tablist?](#can-i-remove-the-green-connection-bar-in-tablist)
 * [Placeholder is not working](#placeholder-is-not-working)
 * [Nametags are white / Unlimited nametag mode duplicates nametags](#nametags-are-white--unlimited-nametag-mode-duplicates-nametags)
+* [How can I display ItemsAdder images?](#how-can-i-display-itemsadder-images)
 
 ## How to make TAB work with LuckyPerms???
 If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
@@ -30,10 +31,10 @@ If you want to upload your configuration to MySQL (or download it back to files)
 After you are done, run `/tab reload` for the changes to take effect.
 
 ## Why do the abovename/belowname properties not work?
-These properties require [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode). By default, you won't see your nametag, you will only see other players' nametags. To see your own, use /tab ntpreview. See the [Unlimited nametag mode wiki page](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) for more information.
+These properties require [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode). By default, you won't see your nametag, you will only see other players' nametags. To see your own, use /tab nametag preview. See the [Unlimited nametag mode wiki page](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) for more information.
 
 ## Why is player sorting not working?
-The most common causes for this include sorting being disabled, weights not being configured correctly in LuckPerms, and enabling sorting by permissions but not configuring it correctly / giving OP to everyone. See [Sorting guide](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist) for more information.
+See [Common mistakes section on sorting page](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#common-mistakes).
 
 ## How to add players to the %staffonline% placeholder?
 Give them the `tab.staff` permission.
@@ -49,16 +50,16 @@ This feature uses fake client-sided armor stands to display text instead of vani
 
 ## How to make player heads visible in tablist?
 Player heads are displayed by the client when connection to the server is an online connection. It cannot be directly controlled by plugins. The most common way to reach this is by setting `online-mode=true` in `server.properties`.  
-If you want to allow pirates on your server, you can still display heads for players who bought the game by changing their connections to online connections. Most commonly used plugins for this are [FastLogin](https://www.spigotmc.org/resources/14153/) and [JPremium](https://www.spigotmc.org/resources/27766/), which change connections of premium players to online connections.
+If you want to allow pirates on your server, you can still display heads for players who bought the game by changing their connections to online connections. Most commonly used plugins for this are [FastLogin](https://www.spigotmc.org/resources/14153/) and [JPremium](https://www.spigotmc.org/resources/27766/), which change connections of premium players who enabled it to online connections.
 
 ## How can I split players into multiple columns?
-Players are put into columns by the client, it is not managed by the server. The only way is to get more players. They automatically split into more columns at 21, 41 and 61 players (due to limit of 20 entries per column). If you don't mind getting all 80 slots filled with fake player slots, check out [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) feature.
+Players are put into columns by the client, it is not managed by the server. The only way is to get more players. They automatically split into more columns at 21, 41 and 61 players (due to limit of 20 entries per column). If you don't mind getting all 80 slots filled with fake player slots, check out the [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) feature.
 
 ## How to use spaces in prefix/suffix command?
 Use "", for example `/tab group owner tabprefix "&2&lOwner&r "`
 
 ## Can I remove the green connection bar in tablist?
-This is not possible to control from server side. The only way is to modify the minecraft client.
+This is not possible to control from server side. The only way is to modify the minecraft client or with a resource pack.  
 
 ## Placeholder is not working
 Most common reasons for a placeholder to not work include:  
@@ -75,3 +76,6 @@ Assuming you did configure at least something (the feature is enabled and /tab d
 * Bug in ProtocolLib 5.0.0 dev builds
 * Installing the plugin on both bukkit and bungeecord, which causes conflict (you'll need to pick one and remove it from the other one)
 * Disabling anti-override for teams and another plugin creating teams.
+
+## How can I display ItemsAdder images?
+ItemsAdder offers placeholders, which return the respective symbol to which your desired image is bound to. You can get them using ItemsAdder's PlaceholderAPI expansion using their `%img_<something>%` placeholder. ItemsAdder's internal placeholders (`:something:`) will not work in TAB.
