@@ -7,6 +7,8 @@
 # About
 Automatically adding spaces between name and suffix for pixel-perfect tabsuffix alignment for all players.  
 ![](https://media.discordapp.net/attachments/737032854923640933/812839735143825448/8b70c9872b8926fee76c403a1deefad5ce39e476.png)  
+![image](https://user-images.githubusercontent.com/6338394/179423327-06b6e410-8580-4c14-b267-ce2f0fb58686.png)  
+
 
 # Enabling
 To enable this feature, open **config.yml** and set  
