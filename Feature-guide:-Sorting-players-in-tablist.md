@@ -171,11 +171,12 @@ This detection, however, is not 100%. Because of that, you may still be experien
 Every possible mistake could be called "not reading this wiki page", but that would make this section pointless. For that reason let's call it list of mistakes made when following this page.  
 
 The most common mistakes include:  
+* Disabling teams, not realizing it disables sorting as well.
 * Mistaking `primary-group-finding-list` for sorting list, despite that list having nothing to do with sorting and by default even having a comment above it saying it has nothing to do with sorting.
 * Not configuring primary groups correctly. This can have multiple reasons, such as
   * Not configuring group weights in luckperms  
   * Accidentally enabling `use-bukkit-permission-manager` option when on bungeecord without knowing what it does  
-  * Installing the plugin on bungeecord without having any permission plugin.  
+  * Installing the plugin on bungeecord without having any permission plugin on bungeecord.  
   
   [Debug command](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-debug-player) will help you identify if this is your case.
 * Using a plugin that causes TAB to fail to apply teams (ProtocolLib 5.0.0 dev builds, outdated eGlow versions, Tablisknu). This includes installing TAB plugin on both bukkit and bungeecord, causing the installations to conflict.
