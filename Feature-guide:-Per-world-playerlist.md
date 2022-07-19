@@ -7,7 +7,9 @@
   * [Additional settings](#additional-settings)  
 
 # About
-To use this feature, you need TAB installed on bukkit server. This option is not available on bungeecord.  
+This feature allows you to limit players you see in tablist to only players in your world, or in a group of worlds.  
+
+To use it, you need TAB installed on bukkit server. This option is not available on bungeecord.  
   
 # Enabling
 Open **config.yml** and find this section:
