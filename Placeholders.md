@@ -3,7 +3,7 @@
 * [Internal placeholders](#internal-placeholders)
   * [Universal](#universal)
   * [Bukkit only](#bukkit-only)
-  * [Bungee only](#bungee-only)
+  * [BungeeCord only](#bungeecord-only)
 * [PlaceholderAPI](#placeholderapi)
 * [Refreshing](#refreshing)
   * [Refresh intervals](#refresh-intervals)
@@ -21,44 +21,44 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 **Warning: Trying to use a bukkit-only placeholder on bungeecord because you decided to copypaste config to bungee installation will result in those placeholders to not work!** Use their PlaceholderAPI alternatives with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
 
 ## Universal
-```
-%online%         - total online player count except vanished players
-%world%          - name of world where player is
-%worldonline%    - amount of players in the same world, might be useful with per-world-playerlist enabled
-%ping%           - player's ping (measured by server)
-%player%         - player's real name, result of .getName(), cannot be fooled by plugins that change player name
-%time%           - current real time, output configurable in config.yml
-%date%           - current date, output configurable in config.yml
-%staffonline%    - amount of online players with tab.staff permission
-%nonstaffonline% - amount of online players without tab.staff permission ( online - staffonline )
-%memory-used%    - used RAM of server in MB
-%memory-max%     - total RAM of server in MB
-%memory-used-gb% - used RAM of server in GB
-%memory-max-gb%  - total RAM of server in GB
-%player-version% - version of player, such as "1.14.4"
-%player-version-id% - network ID of player's version
-%luckperms-prefix%  - prefix from LuckPerms from the same instance when TAB is installed
-%luckperms-suffix%  - suffix from LuckPerms from the same instance when TAB is installed
-%displayname%       - display name set by permission plugin, typically prefix + name + suffix
-```
+| Identifier  | Description |
+| ------------- | ------------- |
+| %online%         | total online player count except vanished players |
+| %world%          | name of world where player is |
+| %worldonline%    | amount of players in the same world, might be useful with per-world-playerlist enabled |
+| %ping%           | player's ping (measured by server) |
+| %player%         | player's real name, result of .getName(), cannot be fooled by plugins that change player name |
+| %time%           | current real time, output configurable in config.yml |
+| %date%           | current date, output configurable in config.yml |
+| %staffonline%    | amount of online players with tab.staff permission |
+| %nonstaffonline% | amount of online players without tab.staff permission ( online - staffonline ) |
+| %memory-used%    | used RAM of server in MB |
+| %memory-max%     | total RAM of server in MB |
+| %memory-used-gb% | used RAM of server in GB |
+| %memory-max-gb%  | total RAM of server in GB |
+| %player-version% | version of player, such as "1.14.4" |
+| %player-version-id% | network ID of player's version |
+| %luckperms-prefix%  | prefix from LuckPerms from the same instance when TAB is installed |
+| %luckperms-suffix%  | suffix from LuckPerms from the same instance when TAB is installed |
+| %displayname%       | display name set by permission plugin, typically prefix + name + suffix |
 
 ## Bukkit only
-```
-%health%            - health of player
-%tps%               - TPS of server from the last minute (measured by server)
-%mspt%              - Server's milliseconds per tick
-%vault-prefix%      - prefix of player detected by Vault
-%vault-suffix%      - suffix of player detected by Vault
-%afk%               - afk status of player, detected by Essentials / Purpur
-%mspt%              - server's current MSPT (requires paper core)
-```
+| Identifier  | Description |
+| ------------- | ------------- |
+| %health%            | health of player |
+| %tps%               | TPS of server from the last minute (measured by server) |
+| %mspt%              | Server's milliseconds per tick |
+| %vault-prefix%      | prefix of player detected by Vault |
+| %vault-suffix%      | suffix of player detected by Vault |
+| %afk%               | afk status of player, detected by Essentials / Purpur |
+| %mspt%              | server's current MSPT (requires paper core) |
 
-## Bungee only
-```
-%server%                    - name of server where player is
-%serveronline%              - amount of online players on server where the player is
-%online_<servername>%       - online players on specified server
-```
+## BungeeCord only
+| Identifier  | Description |
+| ------------- | ------------- |
+| %server%                    | name of server where player is |
+| %serveronline%              | amount of online players on server where the player is |
+| %online_\<servername\>%       | online players on specified server |
 
 # PlaceholderAPI
 PlaceholderAPI is supported and relational placeholders are supported too. When parsing relational placeholders, TAB puts viewer as the first player argument and target player as second argument.  
@@ -71,36 +71,30 @@ placeholders:
 in config.yml.  
 
 Full list of placeholders:  
-```
-Current values with replaced placeholders:
-%tab_tabprefix%
-%tab_tabsuffix%
-%tab_tagprefix%
-%tab_tagsuffix%
-%tab_customtabname%
-%tab_customtagname%
-%tab_belowname%
-%tab_abovename%
-
-Raw values without placeholders being replaced:
-%tab_tabprefix_raw%
-%tab_tabsuffix_raw%
-%tab_tagprefix_raw%
-%tab_tagsuffix_raw%
-%tab_customtabname_raw%
-%tab_customtagname_raw%
-%tab_belowname_raw%
-%tab_abovename_raw%
-
-Other:
-%tab_scoreboard_visible% - "Enabled" if visible, "Disabled" if not
-%tab_bossbar_visible% - "Enabled" if visible, "Disabled" if not
-%tab_ntpreview% - "Enabled" if previewing armor stands using /tab ntpreview, "Disabled" if not  
-%tab_replace_<placeholder>% - applies placeholder output replacements to a PAPI placeholder (for example %tab_replace_essentials_vanished%)
-%tab_placeholder_<placeholder>% - returns value of tab's internal placeholder 
-                                  (such as %tab_placeholder_animation:name% for %animation:name%)
-%tab_scoreboard_name% - player's currently displayed scoreboard
-```
+| Identifier  | Description |
+| ------------- | ------------- |
+| %tab_tabprefix% | Current tabprefix with replaced placeholders |
+| %tab_tabsuffix% | Current tabsuffix with replaced placeholders |
+| %tab_tagprefix% | Current tagprefix with replaced placeholders |
+| %tab_tagsuffix% | Current tagsuffix with replaced placeholders |
+| %tab_customtabname% | Current customtabname with replaced placeholders |
+| %tab_customtagname% | Current customtagname with replaced placeholders |
+| %tab_belowname% | Current belowname with replaced placeholders |
+| %tab_abovename% | Current abovename with replaced placeholders |
+| %tab_tabprefix_raw% | Raw tabprefix containing unparsed placeholders |
+| %tab_tabsuffix_raw% | Raw tabsuffix containing unparsed placeholders |
+| %tab_tagprefix_raw% | Raw tagprefix containing unparsed placeholders |
+| %tab_tagsuffix_raw% | Raw tagsuffix containing unparsed placeholders |
+| %tab_customtabname_raw% | Raw customtabname containing unparsed placeholders |
+| %tab_customtagname_raw% | Raw customtagname containing unparsed placeholders |
+| %tab_belowname_raw% | Raw belowname containing unparsed placeholders |
+| %tab_abovename_raw% | Raw abovename containing unparsed placeholders |
+| %tab_scoreboard_visible% | "Enabled" if visible, "Disabled" if not |
+| %tab_bossbar_visible% | "Enabled" if visible, "Disabled" if not |
+| %tab_ntpreview% | "Enabled" if previewing armor stands using /tab ntpreview, "Disabled" if not |
+| %tab_replace_\<placeholder\>% | applies placeholder output replacements to a PAPI placeholder (for example %tab_replace_essentials_vanished%) |
+| %tab_placeholder_\<placeholder\>% | returns value of tab's internal placeholder (such as %tab_placeholder_animation:name% for %animation:name%) |
+| %tab_scoreboard_name% | player's currently displayed scoreboard |
 
 # Refreshing
 ## Refresh intervals
