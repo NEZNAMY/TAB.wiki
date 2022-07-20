@@ -26,7 +26,7 @@ The plugin supports all versions from **1.5.x** to **1.19**.
 
 ## Hybrid servers
 * [Mohist](https://mohist.red/) ✔
-* [Magma](https://magmafoundation.org/) ✔
+* [Magma](https://magmafoundation.org/) 🟠 - 1.18.2 [has some issues](https://github.com/NEZNAMY/TAB/issues/653).
 * [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks ✔
 
 ## Proxies
