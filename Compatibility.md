@@ -21,7 +21,7 @@ The plugin supports all versions from **1.5.x** to **1.19**.
 * [Sponge](https://www.spongepowered.org/) ❌
 
 ## Modded servers
-* [Fabric](https://fabricmc.net) ✔ (as a plugin via [CardBoard](https://cardboardpowered.org/) mod)
+* [Fabric](https://fabricmc.net) ❌
 * [Forge](https://minecraftforge.net) ❌
 
 ## Hybrid servers
