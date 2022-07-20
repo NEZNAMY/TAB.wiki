@@ -172,6 +172,7 @@ Every possible mistake could be called "not reading this wiki page", but that wo
 
 The most common mistakes include:  
 * Disabling teams, not realizing it disables sorting as well.
+* Disabling anti-override without disabling teams in other plugins.
 * Mistaking `primary-group-finding-list` for sorting list, despite that list having nothing to do with sorting and by default even having a comment above it saying it has nothing to do with sorting.
 * Not configuring primary groups correctly. This can have multiple reasons, such as
   * Not configuring group weights in luckperms  
