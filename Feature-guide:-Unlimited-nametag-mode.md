@@ -92,7 +92,8 @@ Distance in blocks between lines. I found this value to be the most optimal.
 This feature makes nametag invisible so it can display armor stands instead. Visibility rule also applies to [Vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), making it not display. In that case, you can just disable it as you won't see it anyway. To restore the visual, run `/tab group _DEFAULT_ belowname %health% Health`.  
   
 ## Additional note 2 - Seeing own armor stands
-As a result of armor stands being spawned on top of you for everyone, using unofficial minecraft modifications won't allow you to see your own armor stands with F5 like with vanilla nametags. If you want to see them, run `/tab nametag preview` (the command is a toggle).
+As a result of armor stands being spawned on top of you for everyone, using unofficial minecraft modifications won't allow you to see your own armor stands with F5 like with vanilla nametags. If you want to see them, run `/tab nametag preview` (the command is a toggle).  
+**Note:** Armor stand movement will be delayed. This is caused by ping and missing movement animation of self when moving. The delay is not present when looking at other players.
 
 ## Additional note 3 - Position desync
 When flying and sprinting into view distance of another player, position of the flying player will appear in the wrong location. This is a minecraft bug that has been present for years and is still present. Armor stands, however, appear on player's real location. As a result, armor stands will not be synced with player's position for other players. Easy way to confirm this is to crouch down until you hit the ground. You will magically teleport to the correct location for other players.
