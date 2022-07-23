@@ -152,7 +152,6 @@ scoreboard:
 ## Example 1 - per-world scoreboards
 We will be using a condition of "equals" (=) type and check for output of `%world%` placeholder. If condition is met, player is in that world and scoreboard is displayed. If not, checking for next scoreboard's condition. If none of the conditions are met, display default scoreboard.  
 ```
-scoreboard:
   scoreboards:
     # start
     scoreboard1:
