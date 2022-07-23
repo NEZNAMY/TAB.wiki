@@ -4,6 +4,8 @@
 * [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Additional notes](#additional-notes)  
 * [Limitations](#limitations)  
+* [Additional info](#additional-info)
+  * [Additional note 1 - Bedrock client incompatibility](#additional-note-1---bedrock-client-incompatibility)
 
 # About
 ![](https://images-ext-1.discordapp.net/external/ioDTFWFe9qUGg8ZgNFCPIoXN6B-EnbqHb0WXE9200a8/https/image.prntscr.com/image/w8sjR4y9QhuaEcnU5tGTmw.png)  
@@ -49,3 +51,7 @@ yellow-number-in-tablist:
 # Limitations
 Only 2 display types are supported - number and hearts. As the name implies, number's color is yellow and cannot be changed.  
 This can be bypassed with [Aligned Tabsuffix feature](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix).
+
+# Additional info
+## Additional note 1 - Bedrock client incompatibility
+This minecraft function has a completely different implementation on Bedrock. One of the problems is that it still displays players who were supposed to be removed (left the game / vanished). There is no known fix for this other than disabling this feature.
