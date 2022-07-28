@@ -164,7 +164,6 @@ bossbar:
 # Limitations on <1.9
 * **Will not display at all if TAB is installed on bungeecord** (bungeecord is missing entity packets needed to make it work)
 * Doesn't offer color and style features.  
-* Has a visual bug if you set the progress to 50% or less (client sided bug).  
 * Only one line can be displayed at a time.  
 * You can see the fog if you don't disable particles in options.  
 * Text length is limited to 64 characters on <1.7  
