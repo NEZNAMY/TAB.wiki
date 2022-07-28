@@ -91,7 +91,8 @@ Full list of placeholders:
 | %tab_abovename_raw% | Raw abovename containing unparsed placeholders |
 | %tab_scoreboard_visible% | "Enabled" if visible, "Disabled" if not |
 | %tab_bossbar_visible% | "Enabled" if visible, "Disabled" if not |
-| %tab_ntpreview% | "Enabled" if previewing armor stands using /tab ntpreview, "Disabled" if not |
+| %tab_nametag_preview% | "Enabled" if previewing armor stands using /tab nametag preview, "Disabled" if not |
+| %tab_nametag_visibility% | "Enabled" if player can see nametags, "Disabled" if disabled using /tab nametag toggle |
 | %tab_replace_\<placeholder\>% | applies placeholder output replacements to a PAPI placeholder (for example %tab_replace_essentials_vanished%) |
 | %tab_placeholder_\<placeholder\>% | returns value of tab's internal placeholder (such as %tab_placeholder_animation:name% for %animation:name%) |
 | %tab_scoreboard_name% | player's currently displayed scoreboard |
@@ -101,7 +102,7 @@ Full list of placeholders:
 TAB is refreshing placeholders in intervals. For internal placeholders it's using values I found the most optimal and set directly in the plugin. Refresh intervals for PlaceholderAPI placeholders can be [configured](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).  
   
 ## Sync refreshing
-By default, all placeholders are refreshed asynchronously so they don't slow down the server. Some placeholders, however, require to be refreshed in the main thread, causing problems or throwing errors when refreshes asynchronously. For these, replace them with `%sync:<original placeholder>%` and they will be refreshed in the main thread, for example `%sync:server_total_entities%`.  
+By default, all placeholders are refreshed asynchronously, so they don't slow down the server. Some placeholders, however, require to be refreshed in the main thread, causing problems or throwing errors when refreshes asynchronously. For these, replace them with `%sync:<original placeholder>%` and they will be refreshed in the main thread, for example `%sync:server_total_entities%`.  
 Keep in mind that now you should configure reasonable refresh interval for these placeholders to not cause TPS drops (previously it didn't really matter). Configured refresh intervals and CPU usage of placeholders can be checked using `/tab cpu`.
 
 # Placeholder is not working
