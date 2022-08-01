@@ -135,4 +135,4 @@ When disabling this feature, nametag prefix/suffix will be displayed in tablist 
 
 ## Additional note 2 - Entry overlap
 When having enough online players for 3-4 columns and their name formats are too long, they might overlap. This is caused by attempting to display text wider than the monitor can handle.  
-There isn't any idel solution for this. One option is to decrease GUI scale in client options to make text smaller. Another option is to make tablist entries shorter, such as avoiding using bold text (&l) or using short aliases for ranks instead of their full names (such as `A` instead of `Admin`).
+There isn't really any ideal solution for this. One option is to decrease GUI scale in client options to make text smaller. Another option is to make tablist entries shorter, such as avoiding using bold text (&l) or using short aliases for ranks instead of their full names (such as `A` instead of `Admin`).
