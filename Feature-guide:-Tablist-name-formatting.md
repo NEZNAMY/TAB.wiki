@@ -9,6 +9,8 @@
   * [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Tips & Tricks](#tips--tricks)
 * [Additional info](#additional-info)
+  * [Additional note 1 - Nametag format in tablist](#additional-note-1---nametag-format-in-tablist)
+  * [Additional note 2 - Entry overlap](#additional-note-2---entry-overlap)
 
 # Enabling
 To enable the feature, set
@@ -128,4 +130,9 @@ _DEFAULT_:
 This uses vault hook to get values from permission plugin. If you're using LuckPerms, you can use `%luckperms-prefix%` and `%luckperms-suffix%` instead and you don't need vault (for more info about these placeholders see [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page).  
 
 # Additional info
+## Additional note 1 - Nametag format in tablist
 When disabling this feature, nametag prefix/suffix will be displayed in tablist instead. This is a minecraft mechanic. If you don't want any prefixes in tablist, keep the feature enabled but don't set any prefixes. Disabling this option is only useful to allow other plugins to use the feature.
+
+## Additional note 2 - Entry overlap
+When having enough online players for 3-4 columns and their name formats are too long, they might overlap. This is caused by attempting to display text wider than the monitor can handle.  
+There isn't any idel solution for this. One option is to decrease GUI scale in client options to make text smaller. Another option is to make tablist entries shorter, such as avoiding using bold text (&l) or using short aliases for ranks instead of their full names (such as `A` instead of `Admin`).
