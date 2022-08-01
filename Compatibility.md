@@ -8,6 +8,7 @@
   * [Proxies](#proxies)
 * [Supported java versions](#supported-java-versions)  
 * [Compatibility issues with other plugins](#compatibility-issues-with-other-plugins)  
+* [Custom clients / resource packs](#custom-clients--resource-packs)
 
 # Requirements
 The only requirement to run the plugin is Java 8. TAB does not have any direct dependencies on other plugins, however it can be enhanced by other plugins. More information can be found in the section below.
@@ -49,3 +50,8 @@ TAB is compiled with **Java 8** and should support all versions above it. It was
   
   The more versions between client and server version, the more of these you will experience.  
   Solution is to install viaversion on backend servers instead of bungeecord.  
+
+# Custom clients / resource packs
+Unofficially modified minecraft clients often tend to break things. Just Lunar client has 3 bugs that can be reproduced with TAB.  
+Resource packs may also contain modifications you were not aware of, making things not look the way you want them to.  
+If you are experiencing any visual issue and are using a custom client or resource pack, try it with clean vanilla client. If it works there, it's an issue with the client / resource pack and TAB cannot do anything about it.
