@@ -7,6 +7,7 @@
   * [Priority system](#priority-system)
   * [Placeholder support](#placeholder-support)
   * [Disabling in worlds / servers](#disabling-in-worlds--servers)
+* [Additional settings](#additional-settings)
 * [Tips & Tricks](#tips--tricks)
 * [Additional info](#additional-info)
   * [Additional note 1 - Nametag format in tablist](#additional-note-1---nametag-format-in-tablist)
@@ -119,6 +120,11 @@ tablist-name-formatting:
     - enabledworld
 ```
 **Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
+
+# Additional settings
+`anti-override: true`  
+When enabled, prevents other plugins from overriding TAB. This results in slightly higher CPU usage, but will make sure the function works as expected.  
+Unlike with teams, attempts to override TAB are not logged into anti-override.log file. This is due to high amount of false positives from TAB's own features, as well as bungeecord server switch, higher CPU usage and more. Whether you need this or not depends on how properly your plugins are configured. Some of them attempt to format tablist even if you'd not expect it from such plugin. If you are rather new to server ownership and don't know what every plugin does in detail, the best thing you can do is to "yolo" it and see if the plugin breaks or not. Or just keep the option enabled.
 
 # Tips & Tricks
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups from **groups.yml** and only keep this:  
