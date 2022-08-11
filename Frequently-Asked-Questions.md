@@ -1,5 +1,5 @@
 # Content
-* [How to make TAB work with LuckyPerms???](#how-to-make-tab-work-with-luckyperms)
+* [How to make TAB work with LuckPerms?](#how-to-make-tab-work-with-luckperms)
 * [How can i make belowname not affect NPCs but keep it for players?](#how-can-i-make-belowname-not-affect-npcs-but-keep-it-for-players)
 * [I enabled MySQL and my prefix is now gone!](#i-enabled-mysql-and-my-prefix-is-now-gone)
 * [Why does abovename/belowname not work?](#why-do-the-abovenamebelowname-properties-not-work)
@@ -16,7 +16,7 @@
 * [Nametags are white / Unlimited nametag mode duplicates nametags](#nametags-are-white--unlimited-nametag-mode-duplicates-nametags)
 * [How can I display ItemsAdder images?](#how-can-i-display-itemsadder-images)
 
-## How to make TAB work with LuckyPerms???
+## How to make TAB work with LuckPerms?
 If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
   
 For sorting, make sure you [configured weights correctly in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities#luckperms) and then correctly configured [sorting by groups](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#sorting-by-primary-group).  
