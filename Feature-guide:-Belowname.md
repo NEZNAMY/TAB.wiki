@@ -2,8 +2,6 @@
 * [About](#about)
 * [Enabling](#enabling)
 * [Configuration](#configuration)
-  * [Number](#number)
-  * [Text](#text)
   * [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Additional info](#additional-info)
   * [Additional note 1 - Unlimited nametag mode incompatibility](#additional-note-1---unlimited-nametag-mode-incompatibility)
@@ -22,32 +20,13 @@ However, if you want to only display it on real players, you can disable this fe
   
 The line is formatted as **white number + space + text**, where the text must be same on all players. Therefore, text doesn't support placeholders with player-specific output such as a faction. Only the number can be per-player.  
 
-# Enabling
-To enable this feature, open **config.yml** and set  
-```
-belowname-objective:
-  enabled: true
-```
-To disable this feature, set it to `false`.  
-
 # Configuration
 
-## Number
-```
-belowname-objective:
-  number: "%health%"
-```
-  
-An integer from -2147483648 to 2147483647, doesn't support decimal values. The number is always white. Supports placeholders with player-specific output, such as player health.  
-  
-## Text
-```
-belowname-objective:
-  text: "Health"
-```
-Text displayed after number. It is formally called scoreboard title, which is displayed on all player entities and value is shared on all players and therefore not bound to specific players, which makes it unable to display the value per-player.  
-It should only contain static text or placeholders which return same value for all players.  
-All inserted placeholders are parsed for the player viewing the text. This is intentional to allow advanced configuration with conditions for per-world values for example.  
+| Option name | Default value | Description |
+| ------------- | ------------- | ------------- |
+| enabled | true | Enables / Disables the feature |
+| number | "%health%" | An integer from -2147483648 to 2147483647, doesn't support decimal values. The number is always white. Supports placeholders with player-specific output, such as player health.
+| text | Health | Text displayed after number. It is formally called scoreboard title, which is displayed on all player entities and value is shared on all players and therefore not bound to specific players, which makes it unable to display the value per-player. It should only contain static text or placeholders which return same value for all players. All inserted placeholders are parsed for the player viewing the text. This is intentional to allow advanced configuration with conditions for per-world values for example.
 
 ## Disabling in worlds / servers
 ```
