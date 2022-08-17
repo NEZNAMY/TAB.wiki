@@ -24,7 +24,6 @@ scoreboard-teams:
     enabled: false
     use-marker-tag-for-1-8-x-clients: false
     disable-on-boats: true
-    space-between-lines: 0.22
     disable-in-worlds:
       - disabledworld
     dynamic-lines:
@@ -76,20 +75,14 @@ test:
 ```
 
 ## Additional settings
-`  use-marker-tag-for-1-8-x-clients: false`  
-Taking advantage of a feature introduced in 1.8.1 allowing armor stands to have zero hitbox, making the risk of hitting an armor stand instead of player none. The problem is that all 1.8.x versions have the same protocol version, so it's not possible to know if a player is using 1.8.0 because their killaura wasn't updated for later versions. This is automatically enabled for 1.9+ clients.  
-When this is enabled, 1.8.0 players will see armor stands 2 blocks higher than they're supposed to.  
-When this is disabled, accidental hits of armor stands are redirected to armor stand owner, which should be impossible to notice, but some killaura-oriented servers complained they were able to notice.  
-  
-`  disable-on-boats: true`  
-Due to an internal player location updating issue, player's visible location and server-side location do not match, causing armor stands to be out of sync when riding boats. Enabling this option will disable the feature for players riding boats to avoid this.  
-  
-`  space-between-lines: 0.22`  
-Distance in blocks between lines. I found this value to be the most optimal.  
+| Option name | Default value | Description |
+| ------------- | ------------- | ------------- |
+| use-marker-tag-for-1-8-x-clients | false | Taking advantage of a feature introduced in 1.8.1 allowing armor stands to have zero hitbox, making the risk of hitting an armor stand instead of player none. The problem is that all 1.8.x versions have the same protocol version, so it's not possible to know if a player is using 1.8.0 because their killaura wasn't updated for later versions. This is automatically enabled for 1.9+ clients. When this is enabled, 1.8.0 players will see armor stands 2 blocks higher than they're supposed to. When this is disabled, accidental hits of armor stands are redirected to armor stand owner, which should be impossible to notice, but some killaura-oriented servers complained they were able to notice. |
+| disable-on-boats | true | Due to an internal player location updating issue, player's visible location and server-side location do not match, causing armor stands to be out of sync when riding boats. Enabling this option will disable the feature for players riding boats to avoid this. |
 
 # Additional info
 ## Additional note 1 - Belowname incompatibility
-This feature makes nametag invisible so it can display armor stands instead. Visibility rule also applies to [Vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), making it not display. In that case, you can just disable it as you won't see it anyway. To restore the visual, run `/tab group _DEFAULT_ belowname %health% Health`.  
+This feature makes nametag invisible so it can display armor stands instead. Visibility rule also applies to [Vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), making it not display. You can just disable it as you won't see it anyway. To restore the visual, run `/tab group _DEFAULT_ belowname %health% Health`.  
   
 ## Additional note 2 - Seeing own armor stands
 As a result of armor stands being spawned on top of you for everyone, using unofficial minecraft modifications won't allow you to see your own armor stands with F5 like with vanilla nametags. If you want to see them, run `/tab nametag preview` (the command is a toggle).  
