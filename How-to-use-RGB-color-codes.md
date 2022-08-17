@@ -44,16 +44,16 @@ Since <1.16 clients do not understand these color codes, something else must be 
 ## Manually defining legacy color
 If you want to specify a legacy color to use instead of plugin finding the closest one, you can define it by adding `|L` after RGB code, where `L` is a legacy color to use (0-9 a-f).  
 Usage for classic codes:  
-`#RRGGBB|L`  
-`&#RRGGBB|L`  
-`{#RRGGBB|L}`  
-`#<RRGGBB|L>`  
-`<#RRGGBB|L>`  
-`&x&R&R&G&G&B&B|L`  
+* `#RRGGBB|L`  
+* `&#RRGGBB|L`  
+* `{#RRGGBB|L}`  
+* `#<RRGGBB|L>`  
+* `<#RRGGBB|L>`  
+* `&x&R&R&G&G&B&B|L`  
 
 For gradients, defining color will result in the whole text having the same color instead of each character converting to closest colors, resulting in color groups. To define it, put `|L` after the begin color of gradient.  
 Usage:  
-`<#RRGGBB|L>Text</#RRGGBB>`  
-`{#RRGGBB|L>}Text{#RRGGBB<}`  
-`<$#RRGGBB|L>Text<$#RRGGBB>`  
-`<gradient:#RRGGBB|L:#RRGGBB>Text</gradient>`
+* `<#RRGGBB|L>Text</#RRGGBB>`  
+* `{#RRGGBB|L>}Text{#RRGGBB<}`  
+* `<$#RRGGBB|L>Text<$#RRGGBB>`  
+* `<gradient:#RRGGBB|L:#RRGGBB>Text</gradient>`
