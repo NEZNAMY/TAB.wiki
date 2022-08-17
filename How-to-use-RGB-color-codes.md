@@ -11,17 +11,17 @@ As of 1.16 mojang introduced RGB color support. This allows us to use 256^3 diff
   
 # Usage
 Supported RGB formats:  
-`#RRGGBB`  
-`&#RRGGBB`  
-`{#RRGGBB}`  
-`#<RRGGBB>`  
-`&x&R&R&G&G&B&B`  
+* `#RRGGBB`  
+* `&#RRGGBB`  
+* `{#RRGGBB}`  
+* `#<RRGGBB>`  
+* `&x&R&R&G&G&B&B`  
 
 Gradients:  
-`<#RRGGBB>Text</#RRGGBB>`  
-`{#RRGGBB>}Text{#RRGGBB<}`  
-`<$#RRGGBB>Text<$#RRGGBB>`  
-`<gradient:#RRGGBB:#RRGGBB>Text</gradient>`  
+* `<#RRGGBB>Text</#RRGGBB>`  
+* `{#RRGGBB>}Text{#RRGGBB<}`  
+* `<$#RRGGBB>Text<$#RRGGBB>`  
+* `<gradient:#RRGGBB:#RRGGBB>Text</gradient>`  
 
 TAB uses the first by default, but is able to accept the other types as well without leaving any characters (such as `{}`) behind.  
 
