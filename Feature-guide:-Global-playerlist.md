@@ -1,46 +1,24 @@
 # Content
 * [About](#about)
-* [Enabling](#enabling)
 * [Configuration](#configuration)
   * [Grouping players only from certain servers](#grouping-players-only-from-certain-servers)
   * [Configuring isolated servers](#configuring-isolated-servers)
   * [Seeing all players on the network from some server](#seeing-all-players-on-the-network-from-some-server)
-  * [Additional settings](#additional-settings)
 * [Compatibility with vanish plugins](#compatibility-with-vanish-plugins)
-
-
 
 # About
 This feature allows you to see players from other servers under a bungeecord network, instead of only seeing players on the same server.  
 To use this feature, you need [TAB installed on bungeecord](https://github.com/NEZNAMY/TAB/wiki/Installation#bungeecord). This option is not available on bukkit and will not be added.  
 
-# Enabling
-Open **config.yml** and find this section:
-```
-global-playerlist:
-  enabled: false
-  display-others-as-spectators: false
-  display-vanished-players-as-spectators: true
-  isolate-unlisted-servers: false
-  spy-servers:
-    - spyserver1
-    - spyserver2
-  server-groups:
-    lobbies:
-      - lobby1
-      - lobby2
-    group2:
-      - server1
-      - server2
-```
-To enable the feature, set
-```
-global-playerlist:
-  enabled: true
-```
-
 # Configuration
-
+| Option name | Default value | Description |
+| ------------- | ------------- | ------------- |
+| enabled | false | Enables / Disables the feature
+| server-groups | *Map* | See [Grouping players only from certain servers](#grouping-players-only-from-certain-servers)
+| spy-servers | *List* | See [Seeing all players on the network from some server](#seeing-all-players-on-the-network-from-some-server)
+| display-others-as-spectators | false | When enabled, players on different servers will appear as having spectator gamemode in tablist.
+| display-vanished-players-as-spectators | true | When enabled, vanished players will show as in spectator gamemode for those, who have permission to see vanished players (tab.seevanished) (others will obviously not see them at all). Vanished players will still see themselves in the gamemode they are actually in, since changing that would cause problems (client would think it's in spectator gamemode while it isn't).  
+| isolate-unlisted-servers | false | When enabled, servers not listed in any group will not share playerlist with any other server, instead of sharing it with other unlisted servers.
 ## Grouping players only from certain servers
 In case you want multiple servers to share playerlist, but not with every server, simply create a server group and put servers there. The default example
 ```
@@ -82,16 +60,6 @@ global-playerlist:
     - spyserver2
 ```
 Now, players connected to "spyserver1" or "spyserver2" will see everyone on the network in tablist, but no one else (unless on another spy server / in the same server group) will see them.  
-
-## Additional settings
-`  display-others-as-spectators: false`  
-If enabled, players on different servers will appear as having spectator gamemode in tablist.  
-
-`  display-vanished-players-as-spectators: true`  
-If enabled, vanished players will show as in spectator gamemode for those, who have permission to see vanished players (tab.seevanished) (others will obviously not see them at all). Vanished players will still see themselves in the gamemode they are actually in, since changing that would cause problems (client would think it's in spectator gamemode while it isn't).  
-  
-`  isolate-unlisted-servers: false`  
-When enabled, servers not listed in any group will not share playerlist with any other server, instead of sharing it with other unlisted servers.
 
 # Compatibility with vanish plugins
 Since this feature takes over the tablist, it will result in compatibility issue with vanish plugins. To make it work correctly, you either need PremiumVanish on bungeecord, or a vanish plugin on backend servers with [TAB-Bridge](https://www.mc-market.org/resources/21641/) plugin installed.
