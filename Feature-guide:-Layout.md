@@ -104,31 +104,6 @@ Currently, TAB supports 3 skin formats:
 `texture:<texture>` - uses literal skin texture. This lets you use heads from [Minecraft-Heads](https://minecraft-heads.com/custom-heads) by taking the texture in the `Minecraft-URL` field.    
 ![](https://cdn.discordapp.com/attachments/817789229479624728/916373892237512715/unknown.png)  
 
-# Additional settings
-`direction: COLUMNS`  
-defines direction of slots. Options are COLUMNS and ROWS.  
-![image](https://user-images.githubusercontent.com/6338394/179363352-40f815d4-fc37-4ca1-8056-298488e84a60.png)
-![image](https://user-images.githubusercontent.com/6338394/179355373-3e50b8c5-95d7-4470-b93f-deb162ccc145.png)
-
-```
-enable-remaining-players-text: true
-remaining-players-text: "... and %s more"
-```
-If enabled, the last slot of player group will show how many more players there are, instead of using the last slot for one more player.  
-
-`default-skin: "mineskin:1753261242"`  
-Default skin to display for fixed slots that do not define a skin, empty slots and fixed slots with invalid skin.  
- 
-`empty-slot-ping-value: 1000`  
-Ping value to use for fixed slots and empty slots. The ping intervals for bars are client sided and are as following:
-* Negative value: ✖
-* 0 - 149: 5 bars
-* 150 - 299: 4 bars
-* 300 - 599: 3 bars
-* 600 - 999: 2 bars
-* 1000+: 1 bar
-  
-  
 Some pre-uploaded Mineskin skins:
 ```yml
 BTLP's balance.png: 510604280
@@ -154,6 +129,19 @@ Red: 1160568696
 White: 1105851698
 Yellow: 1307755006
 ```
+
+# Additional settings
+| Option name | Default value | Description |
+| ------------- | ------------- | ------------- |
+| direction | COLUMNS | Defines direction of slots. Options are COLUMNS (top to bottom, left to right) and ROWS (left to right, top to bottom).
+| enable-remaining-players-text | true | When enabled, the last slot of player group will show how many more players there are, instead of using the last slot for one more player.
+| remaining-players-text | "... and %s more" | Text to show if option above is enabled.
+| default-skin | "mineskin:1753261242" | Default skin to display for fixed slots that do not define a skin, empty slots and fixed slots with invalid skin.
+| empty-slot-ping-value | 1000 | Ping value to use for fixed slots and empty slots. The ping intervals for bars are client sided and are as following: <br />- Negative value: ✖ <br />- 0 - 149: 5 bars <br />- 150 - 299: 4 bars <br />- 300 - 599: 3 bars <br />- 600 - 999: 2 bars <br />- 1000+: 1 bar
+
+
+![image](https://user-images.githubusercontent.com/6338394/179363352-40f815d4-fc37-4ca1-8056-298488e84a60.png)
+![image](https://user-images.githubusercontent.com/6338394/179355373-3e50b8c5-95d7-4470-b93f-deb162ccc145.png)
 
 # Additional info
 ## Additional note 1 - YellowNumber incompatibility
