@@ -280,14 +280,7 @@ TabAPI.getInstance().getPlaceholderManager().registerRelationalPlaceholder("%rel
 This placeholder will show version of players, but only to those, who have `tab.staff` permission. First player in the method is viewer, second player is target. Same order is applied when hooking into PlaceholderAPI as well.
 
 # Events
-Currently, the plugin provides three events:
-* `TabLoadEvent` - Called when the plugin has finished its load, either on startup or plugin reload.
-* `PlayerLoadEvent` - Called when the plugin has finished loading a player.
-* `PlaceholderRegisterEvent` - Called when the plugin is about to register a parser for used PlaceholderAPI placeholder, allowing to override it.
-
-With the introduction of an event bus in the API the way of working with these events has changed.  
-Take a look at the example below making use of the `PlayerLoadEvent`.
-
+TAB is using a custom platform-independent event API. As such, the same event listener code will work on all supported platforms. Usage is also different, let's take a look at an example:  
 ```
 TabAPI.getInstance().getEventBus().register(PlayerLoadEvent.class, event -> {
    TabPlayer tabPlayer = event.getPlayer();
@@ -299,8 +292,11 @@ TabAPI.getInstance().getEventBus().register(PlayerLoadEvent.class, event -> {
    }
 });
 ```
-
+Currently, the plugin provides three events:
+* `TabLoadEvent` - Called when the plugin has finished its load, either on startup or plugin reload.
+* `PlayerLoadEvent` - Called when the plugin has finished loading a player (either join or plugin reload).
+* `PlaceholderRegisterEvent` - Called when the plugin is about to register a parser for used PlaceholderAPI placeholder, allowing to override it.
 # Other information
 The `TabPlayer` interface contains many other methods that may provide you with useful information, or that are not designed for usage, and so have not been documented here.
 
-You should view it's source code and read the documentation for this information.
+You should view its source code and read the documentation for this information.
