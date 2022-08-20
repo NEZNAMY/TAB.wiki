@@ -62,7 +62,7 @@ Tablist formatting is tricker, as override attempts are not logged, because it w
 ```
 tablist-name-formatting:
   anti-override: false
-
+```
 
 ## #5 - Disabling ByteBuf deserialization (BungeeCord only)
 In order for anti-override to work properly, some packets must be manually deserialized due to BungeeCord not doing it. If you don't need it, you can disable those functions, which will also disable the deserialization completely. To do so, disable:  
