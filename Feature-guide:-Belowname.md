@@ -1,6 +1,5 @@
 # Content
 * [About](#about)
-* [Enabling](#enabling)
 * [Configuration](#configuration)
 * [Additional info](#additional-info)
   * [Additional note 1 - Unlimited nametag mode incompatibility](#additional-note-1---unlimited-nametag-mode-incompatibility)
