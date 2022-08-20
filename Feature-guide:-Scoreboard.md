@@ -1,6 +1,5 @@
 # Content
 * [About](#about)  
-* [Enabling](#enabling)  
 * [Creating a scoreboard](#creating-a-scoreboard)  
   * [title](#title)  
   * [lines](#lines)  
@@ -8,34 +7,14 @@
 * [Chaining scoreboards](#chaining-scoreboards)
 * [Announce command](#announce-command)  
 * [Additional settings](#additional-settings)  
-* [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Limitations](#limitations)
 * [Examples](#examples)
   * [Example 1 - per-world scoreboards](#example-1---per-world-scoreboards)
 
 # About
 Scoreboard objective with SIDEBAR display slot.  
-
-# Enabling
-Open **config.yml** and find this section  
-```
-scoreboard:
-  enabled: false
-  toggle-command: /sb
-  remember-toggle-choice: false
-  hidden-by-default: false
-  use-numbers: false
-  static-number: 0
-  delay-on-join-milliseconds: 0
-  respect-other-plugins: true
-  disable-in-worlds: 
-    - disabledworld
-```
-To enable the feature, set
-```
-scoreboard:
-  enabled: true
-```
+  
+This feature can be configured in **config.yml** under **scoreboard** section.  
 
 # Creating a scoreboard
 Scoreboards can be created in `scoreboards` section. You can define as many scoreboards as you want. Each scoreboard can have a condition requirement, which must be met to display the scoreboard. If it's not met, the next defined scoreboard is checked and so on. If the last defined scoreboard has a condition requirement which isn't met, player won't see anything.
@@ -99,6 +78,7 @@ time - amount of seconds to display the scoreboard for
 # Additional settings
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
+| enabled | false | Enables / Disables the feature |
 | toggle-command | /sb | Command that can be used to toggle scoreboard for the player running the command. Players need `tab.scoreboard.toggle` permission to use it. <br />**Note:** This command will not appear in command auto-complete, because it's not a real registered command. Registered commands must be defined in plugin jar directly and cannot be dynamic. If you want to solve this, you can try getting a dummy private plugin made which registers that command. |
 | remember-toggle-choice | false | When enabled, toggling decision is saved into a file to remember it even after reloads/restarts/reconnects |
 | hidden-by-default | false | If enabled, scoreboard will automatically be hidden on join until toggle command is used to show it. |
@@ -106,23 +86,8 @@ time - amount of seconds to display the scoreboard for
 | static-number | 0 | If `use-numbers` is disabled, this is number to be in all lines. |
 | delay-on-join-milliseconds | 0 | Delay in milliseconds to send scoreboard after joining. |
 | respect-other-plugins | true | When enabled, TAB will hide its scoreboard if another plugin sent one and send it back once the other plugin's scoreboard is hidden. | 
-
-# Disabling in worlds / servers
-```
-scoreboard:
-  disable-in-worlds:
-    - disabledworld
-  disable-in-servers:
-    - disabledserver
-```
-To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
-```
-scoreboard:
-  disable-in-worlds:
-    - WHITELIST
-    - enabledworld
-```
-**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
+| disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
+| disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
 
 # Limitations
 * Title is limited to 32 characters (including color codes) on <1.13.  
