@@ -1,25 +1,21 @@
 # Content
-* [Enabling](#enabling)
+* [About](#about)
 * [Configuration](#configuration)
   * [Introduction](#introduction)
   * [Groups and users](#groups-and-users)
   * [Per-world / per-server](#per-world--per-server)
   * [Priority system](#priority-system)
   * [Placeholder support](#placeholder-support)
-  * [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Additional settings](#additional-settings)
 * [Tips & Tricks](#tips--tricks)
 * [Additional info](#additional-info)
   * [Additional note 1 - Nametag format in tablist](#additional-note-1---nametag-format-in-tablist)
   * [Additional note 2 - Entry overlap](#additional-note-2---entry-overlap)
 
-# Enabling
-To enable the feature, set
-```
-tablist-name-formatting:
-  enabled: true
-```
-in **config.yml**. Setting it to `false` will disable the feature.  
+# About
+This feature allows you to configure player name formats in the tablist.  
+  
+This feature can be configure in **config.yml** under **tablist-name-formatting** section.  
 
 # Configuration
 ## Introduction
@@ -104,27 +100,13 @@ You can see source of a value displayed on player by using `/tab debug <player>`
 ## Placeholder support
 All values fully support [TAB's internal placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#internal-placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) including relational placeholders. Amount of placeholders is not limited and they can be used in combination with static text as well.  
 
-## Disabling in worlds / servers
-```
-tablist-name-formatting:
-  disable-in-worlds:
-    - disabledworld
-  disable-in-servers:
-    - disabledserver
-```
-To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
-```
-tablist-name-formatting:
-  disable-in-worlds:
-    - WHITELIST
-    - enabledworld
-```
-**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
-
 # Additional settings
-`anti-override: true`  
-When enabled, prevents other plugins from overriding TAB. This results in slightly higher CPU usage, but will make sure the function works as expected.  
-Unlike with teams, attempts to override TAB are not logged into anti-override.log file. This is due to high amount of false positives from TAB's own features, as well as bungeecord server switch, higher CPU usage and more. Whether you need this or not depends on how properly your plugins are configured. Some of them attempt to format tablist even if you'd not expect it from such plugin. If you are rather new to server ownership and don't know what every plugin does in detail, the best thing you can do is to "yolo" it and see if the plugin breaks or not. Or just keep the option enabled.
+| Option name | Default value | Description |
+| ------------- | ------------- | ------------- |
+| enabled | true | Enables / Disables the feature |
+| anti-override | true | When enabled, prevents other plugins from overriding TAB. This results in slightly higher CPU usage, but will make sure the function works as expected. Unlike with teams, attempts to override TAB are not logged into anti-override.log file. This is due to high amount of false positives from TAB's own features, as well as bungeecord server switch, higher CPU usage and more. Whether you need this or not depends on how properly your plugins are configured. Some of them attempt to format tablist even if you'd not expect it from such plugin. If you are rather new to server ownership and don't know what every plugin does in detail, the best thing you can do is to "yolo" it and see if the plugin breaks or not. Or just keep the option enabled.
+| disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
+| disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
 
 # Tips & Tricks
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups from **groups.yml** and only keep this:  
