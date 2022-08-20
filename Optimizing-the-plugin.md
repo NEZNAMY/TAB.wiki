@@ -5,9 +5,8 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#1 - Static text instead of placeholders](#1---static-text-instead-of-placeholders)  
 * [#2 - Placeholder refresh intervals](#2---placeholder-refresh-intervals)  
 * [#3 - Don't use RGB](#3---dont-use-rgb)  
-* [#4 - unregister-before-register option](#4---unregister-before-register-option)  
-* [#5 - Disable anti-override](#5---disable-anti-override)  
-* [#6 - Disabling ByteBuf deserialization (BungeeCord only)](#6---disabling-bytebuf-deserialization-bungeecord-only)
+* [#4 - Disable anti-override](#5---disable-anti-override)  
+* [#5 - Disabling ByteBuf deserialization (BungeeCord only)](#6---disabling-bytebuf-deserialization-bungeecord-only)
 
 ## #1 - Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, such as placeholder for max player counts, since that value doesn't change at runtime. Another option is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
@@ -52,12 +51,7 @@ When using a placeholder you should know whether it's server or player placehold
 ## #3 - Don't use RGB
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time. Sticking to legacy colors results in better performance.  
 
-## #4 - unregister-before-register option
-A hidden config option enabled by default that attempts to bypass a bungeecord bug kicking players with "Team already exists in this scoreboard" message by sending unregister packets before every register packet. This results in an error in the client, but much better than getting kicked from bungeecord.  
-  
-If you have TAB installed on a bukkit server which is NOT under a bungeecord network, you can disable this by adding `unregister-before-register: false` into your config.yml. Now the plugin won't be sending additional unnecessary packets resulting in better performance and no more errors in the client.  
-
-## #5 - Disable anti-override
+## #4 - Disable anti-override
 By default, TAB prevents other plugins from overriding it. This is because many server owners are not competent enough to configure their plugins correctly, such as disabling CMI collision handling which breaks nametags or even disabling team handling in paper. This obviously causes higher CPU usage. TAB logs all override attemps into [anti-override.log](https://github.com/NEZNAMY/TAB/wiki/Action-logging#anti-overridelog) file. If you didn't get the file, it looks like you configured your plugins correctly. In that case, you can disable anti-override in TAB.  
 
 ```
@@ -68,7 +62,7 @@ scoreboard-teams:
   anti-override: false
 ```
 
-## #6 - Disabling ByteBuf deserialization (BungeeCord only)
+## #5 - Disabling ByteBuf deserialization (BungeeCord only)
 In order for anti-override to work properly, some packets must be manually deserialized due to BungeeCord not doing it. If you don't need it, you can disable those functions, which will also disable the deserialization completely. To do so, disable:  
 ```
 scoreboard-teams:
