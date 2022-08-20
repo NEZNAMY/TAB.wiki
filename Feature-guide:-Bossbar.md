@@ -1,6 +1,5 @@
 # Content
 * [About](#about)
-* [Enabling](#enabling)
 * [Configuration](#configuration)
   * [Defining bossbars](#defining-bossbars)
     * [style](#style)
@@ -22,14 +21,9 @@
 # About
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)  
 Bars with text on top of the screen originally designed to display health of ender dragon & wither, but plugins found another use for it. In 1.9 mojang added a packet dedicated to displaying text without requiring an entity and allowing customizable color and style as well.  
-
-# Enabling  
-To enable this feature, open **config.yml** and set  
-```
-bossbar:
-  enabled: true
-```
   
+This feature can be configured in **config.yml** under **bossbar** section.  
+
 # Configuration
 ## Defining bossbars
 ```
@@ -135,6 +129,7 @@ When using a bossbar announcement, you have a new placeholder available: `%count
 ## Additional settings
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
+| enabled | false | Enables / Disables the feature |
 | toggle-command | /bossbar | A command to toggle bossbar visibility for player running the command. This command requires `tab.bossbar.toggle` permission. <br />**Note:** This command will not appear in command auto-complete, because it's not a real registered command. Registered commands must be defined in plugin jar directly and cannot be dynamic. If you want to solve this, you can try getting a dummy private plugin made which registers that command. |
 | remember-toggle-choice | false | When enabled, disabling bossbar using `bossbar-toggle-command` is remembered between reloads and restarts. |
 | hidden-by-default | false | When enabled, bossbar will automatically be hidden until toggle command is used. |
