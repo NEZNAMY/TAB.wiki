@@ -11,7 +11,6 @@
     * [display-condition](#display-condition)
   * [Announce command](#announce-command)
   * [Additional settings](#additional-settings)
-* [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Limitations on <1.9](#limitations-on-19)
 * [Additional info](#additional-info)
   * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
@@ -136,25 +135,11 @@ When using a bossbar announcement, you have a new placeholder available: `%count
 ## Additional settings
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
-| toggle-command | /bossbar | A command to toggle bossbar visibility for player running the command. This command requires `tab.bossbar.toggle` permission. **Note:** This command will not appear in command auto-complete, because it's not a real registered command. Registered commands must be defined in plugin jar directly and cannot be dynamic. If you want to solve this, you can try getting a dummy private plugin made which registers that command.
-| remember-toggle-choice | false | When enabled, disabling bossbar using `bossbar-toggle-command` is remembered between reloads and restarts.
-| hidden-by-default | false | When enabled, bossbar will automatically be hidden until toggle command is used.
-# Disabling in worlds / servers
-```
-bossbar:
-  disable-in-worlds:
-    - disabledworld
-  disable-in-servers:
-    - disabledserver
-```
-To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
-```
-bossbar:
-  disable-in-worlds:
-    - WHITELIST
-    - enabledworld
-```
-**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
+| toggle-command | /bossbar | A command to toggle bossbar visibility for player running the command. This command requires `tab.bossbar.toggle` permission. **Note:** This command will not appear in command auto-complete, because it's not a real registered command. Registered commands must be defined in plugin jar directly and cannot be dynamic. If you want to solve this, you can try getting a dummy private plugin made which registers that command. |
+| remember-toggle-choice | false | When enabled, disabling bossbar using `bossbar-toggle-command` is remembered between reloads and restarts. |
+| hidden-by-default | false | When enabled, bossbar will automatically be hidden until toggle command is used. |
+| disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
+| disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
 
 # Limitations on <1.9
 * **Will not display at all if TAB is installed on bungeecord** (bungeecord is missing entity packets needed to make it work)
