@@ -1,4 +1,4 @@
-This guide will explain all the ways you can reduce plugin's CPU usage.  
+This guide will explain all primary ways you can reduce plugin's CPU usage.  
 The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-cpu) command. If the numbers appear to be higher than they should be, check this guide for various ways to optimize the plugin.  
 
 # Content
@@ -8,13 +8,13 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#4 - Disable anti-override](#4---disable-anti-override)  
 * [#5 - Disabling ByteBuf deserialization (BungeeCord only)](#5---disabling-bytebuf-deserialization-bungeecord-only)
 
-## #1 - Static text instead of placeholders
+# #1 - Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, such as placeholder for max player counts, since that value doesn't change at runtime. Another option is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
 
-## #2 - Placeholder refresh intervals
+# #2 - Placeholder refresh intervals
 Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders.  
   
-This only works for PlaceholderAPI placeholders, internal ones have an interval hardcoded already with values I found the most optimal.  
+This only works for PlaceholderAPI placeholders. Internal ones have an interval hardcoded already with values I found the most appropriate.  
 
 To begin, find this part in your config  
 ```yml
@@ -30,17 +30,20 @@ placeholderapi-refresh-intervals:
   relational:
     "%rel_factionsuuid_relation_color%": 500
 ```
-Refresh interval is in milliseconds. It must be divisible by 50, which is refresh interval of the repeating task refreshing placeholders.  
+Refresh interval is in milliseconds. It must be divisible by 50.  
 
 **Placeholders are separated into 3 categories:**  
 
-**#1 - Server placeholders**: Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, many expansions offer both server and player placeholders.  
+### #1 - Server placeholders
+Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, many expansions offer both server and player placeholders.  
 Placeholders put into this category will use `<amount of online players>` times less CPU than if put into `player` category.  
 **Warning: If TAB is on bungeecord, this section does not apply for placeholderapi placeholders anymore, because players are on different servers with different values of placeholders such as TPS. Use player category for bungee installation.**  
 
-**#2 - Player placeholders**: Placeholders that (may) return different output each player, for example %vault_prefix% - every player can have a different prefix.  
+### #2 - Player placeholders
+Placeholders that (may) return different output each player, for example %vault_prefix% - every player can have a different prefix.  
 
-**#3 - Relational placeholders**: Placeholder that (may) return different value for each player duo. Typically all placeholders that start with `%rel_`.  
+### #3 - Relational placeholders
+Placeholder that (may) return different value for each player duo, such as factions relation. Typically all placeholders that start with `%rel_`.  
   
 `default-refresh-interval` is refresh interval for all unlisted PlaceholderAPI placeholders. They are automatically treated as `player` placeholders, except those starting with `%rel_`, which are put into `relational`.  
   
@@ -48,10 +51,10 @@ When using a placeholder you should know whether it's server or player placehold
 
 **Warning!** Some placeholders return the same value for all players and could be put into `server` category, however they contain a null check for player argument copypasted from placeholderapi's tutorial which will prevent them from working. In that case you will need to put them into `player` category.  
 
-## #3 - Don't use RGB
+# #3 - Don't use RGB
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time. Sticking to legacy colors results in better performance.  
 
-## #4 - Disable anti-override
+# #4 - Disable anti-override
 By default, TAB prevents other plugins from overriding it. This is because many server owners are not competent enough to configure their plugins correctly, such as disabling CMI collision handling which breaks nametags or even disabling team handling in paper. This obviously causes higher CPU usage. TAB logs all override attemps of teams into [anti-override.log](https://github.com/NEZNAMY/TAB/wiki/Action-logging#anti-overridelog) file. If you didn't get the file, it looks like you configured your plugins correctly. In that case, you can disable anti-override for teams in TAB.  
 ```
 scoreboard-teams:
@@ -64,7 +67,7 @@ tablist-name-formatting:
   anti-override: false
 ```
 
-## #5 - Disabling ByteBuf deserialization (BungeeCord only)
+# #5 - Disabling ByteBuf deserialization (BungeeCord only)
 In order for anti-override to work properly, some packets must be manually deserialized due to BungeeCord not doing it. If you don't need it, you can disable those functions, which will also disable the deserialization completely. To do so, disable:  
 ```
 scoreboard-teams:
