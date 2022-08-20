@@ -1,11 +1,9 @@
 # Content
 * [About](#about)
-* [Enabling](#enabling)
 * [Configuration](#configuration)
   * [Global settings](#global-settings)
   * [Per-world / per-server](#per-world--per-server)
   * [Per-group / per-player](#per-group--per-player)
-* [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Examples](#examples)
   * [Example 1](#example-1)
   * [Example 2](#example-2)
@@ -85,23 +83,6 @@ per-world:
         - "Header for group TestGroup in world MyWorld"
 ```
 Same for users, which can be configured in **users.yml**.
-
-# Disabling in worlds / servers
-```
-header-footer:
-  disable-in-worlds:
-    - disabledworld
-  disable-in-servers:
-    - disabledserver
-```
-To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
-```
-header-footer:
-  disable-in-worlds:
-    - WHITELIST
-    - enabledworld
-```
-**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Examples
 ## Example 1
