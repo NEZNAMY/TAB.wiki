@@ -19,6 +19,8 @@ This line automatically appears on all player entities when enabled. **Therefore
 However, if you want to only display it on real players, you can disable this feature, enable [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) and run `/tab group _DEFAULT_ belowname %health% Health` (or any other text you want). That way an armor stand will be used to display text instead, not being on NPCs.
   
 The line is formatted as **white number + space + text**, where the text must be same on all players. Therefore, text doesn't support placeholders with player-specific output such as a faction. Only the number can be per-player.  
+  
+The feature can be configured in **config.yml** under **belowname-objective** section.  
 
 # Configuration
 
