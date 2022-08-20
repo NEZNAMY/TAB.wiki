@@ -47,9 +47,9 @@ Placeholder that (may) return different value for each player duo, such as facti
   
 `default-refresh-interval` is refresh interval for all unlisted PlaceholderAPI placeholders. They are automatically treated as `player` placeholders, except those starting with `%rel_`, which are put into `relational`.  
   
-When using a placeholder you should know whether it's server or player placeholder. If you don't, put it to `player` category.  
+When using a placeholder, you should know whether it's server or player placeholder. If you are new to MC, put it to `player` category.  
 
-**Warning!** Some placeholders return the same value for all players and could be put into `server` category, however they contain a null check for player argument copypasted from placeholderapi's tutorial which will prevent them from working. In that case you will need to put them into `player` category.  
+**Warning!** Some placeholders return the same value for all players and could be put into `server` category, however they contain a null check for player argument copypasted from placeholderapi's tutorial, which will prevent them from working. In that case you will need to put them into `player` category.  
 
 # #3 - Don't use RGB
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time. Sticking to legacy colors results in better performance.  
