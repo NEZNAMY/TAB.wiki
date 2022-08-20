@@ -7,7 +7,6 @@
   * [Priority system](#priority-system)
   * [Placeholder support](#placeholder-support)
   * [Additional settings](#additional-settings)
-* [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Tips & Tricks](#tips--tricks)
 * [Limitations](#limitations)
 * [Additional info](#additional-info)
@@ -119,23 +118,6 @@ All values fully support [TAB's internal placeholders](https://github.com/NEZNAM
 | anti-override | true | While enabled, prevents other plugins from assigning online players into teams and making TAB not work correctly. They should be configured to not use teams, however many users fail to disable features in other plugins that they don't want, making this option required. Some plugins don't even say they use teams to achieve their goals. Did you know even Paper uses teams? |
 | disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
 | disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
-
-## Disabling in worlds / servers
-```
-scoreboard-teams:
-  disable-in-worlds:
-    - disabledworld
-  disable-in-servers:
-    - disabledserver
-```
-To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
-```
-scoreboard-teams:
-  disable-in-worlds:
-    - WHITELIST
-    - enabledworld
-```
-**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
 
 # Tips & Tricks
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups from **grous.yml** and only keep this:  
