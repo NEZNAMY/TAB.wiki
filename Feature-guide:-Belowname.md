@@ -22,7 +22,6 @@ The line is formatted as **white number + space + text**, where the text must be
 The feature can be configured in **config.yml** under **belowname-objective** section.  
 
 # Configuration
-
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
 | enabled | true | Enables / Disables the feature |
