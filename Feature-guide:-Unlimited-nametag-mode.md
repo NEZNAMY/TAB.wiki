@@ -1,6 +1,5 @@
 # Content
 * [About](#about)  
-* [Enabling](#enabling)  
 * [Configuration](#configuration)  
   * [Adding more lines](#adding-more-lines)  
     * [Adding even more lines](#adding-even-more-lines)  
@@ -15,36 +14,10 @@ Minecraft's name tags have a lot of limitations, which are listed at [Limitation
 
 ![image](https://user-images.githubusercontent.com/6338394/179712783-95d6cf50-d95f-406f-ba01-08d2e284e425.png)
 
+This feature can be configured in **config.yml** under **unlimited-nametag-mode** section.  
+  
+If you have TAB installed on BungeeCord, you will need to install [TAB-Bridge](https://www.mc-market.org/resources/21641) on all backend servers to make it work.
 
-# Enabling
-Open config.yml and find this section  
-```yml
-scoreboard-teams:
-  unlimited-nametag-mode:
-    enabled: false
-    use-marker-tag-for-1-8-x-clients: false
-    disable-on-boats: true
-    disable-in-worlds:
-      - disabledworld
-    dynamic-lines:
-      - abovename
-      - nametag #the original one, combination of tagprefix + customtagname + tagsuffix
-      - belowname
-      - another
-    static-lines:
-      myCustomLine: 0.66
-```
-To enable the feature, set
-```yml
-  unlimited-nametag-mode:
-    enabled: true
-```
-To make this work, you must have the original nametag function enabled as well. This can be done by setting  
-```yml
-scoreboard-teams: 
-  enabled: true
-```
-If you have TAB installed on bungeecord, you will need to install [TAB-Bridge](https://www.mc-market.org/resources/21641) on all backend servers to make it work.
 # Configuration
 By default, only 1 line of text is displayed, which represents the original nametag (combination of tagprefix + customtagname + tagsuffix).  
 
@@ -58,7 +31,7 @@ _DEFAULT_:
 
 ## Defining new lines
 ### Dynamic lines
-Lines with dynamic height based on presence of other lines. Starting at 0, adding 0.22 blocks for every visible non-empty line to build lines. To add more, simply add your own lines with any name you want into the list in position where you want it to be compared to other lines.  
+Lines with dynamic height based on presence of other lines. Starting at 0, adding 0.26 blocks for every visible non-empty line to build lines. To add more, simply add your own lines with any name you want into the list in position where you want it to be compared to other lines.  
 **Note:** `nametag` keyword represents the original line - combination of tagprefix + customtagname + tagsuffix
 
 ### Static lines
@@ -77,8 +50,11 @@ test:
 ## Additional settings
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
+| enabled | false | Enables / Disables the feature. Keep in mind this is an upgrade for nametag feature, so `scoreboard-teams` must be enabled as well. |
 | use-marker-tag-for-1-8-x-clients | false | Taking advantage of a feature introduced in 1.8.1 allowing armor stands to have zero hitbox, making the risk of hitting an armor stand instead of player none. The problem is that all 1.8.x versions have the same protocol version, so it's not possible to know if a player is using 1.8.0 because their killaura wasn't updated for later versions. This is automatically enabled for 1.9+ clients. When this is enabled, 1.8.0 players will see armor stands 2 blocks higher than they're supposed to. When this is disabled, accidental hits of armor stands are redirected to armor stand owner, which should be impossible to notice, but some killaura-oriented servers complained they were able to notice. |
 | disable-on-boats | true | Due to an internal player location updating issue, player's visible location and server-side location do not match, causing armor stands to be out of sync when riding boats. Enabling this option will disable the feature for players riding boats to avoid this. |
+| disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
+| disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
 
 # Additional info
 ## Additional note 1 - Belowname incompatibility
