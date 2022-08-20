@@ -7,23 +7,21 @@
   * [Additional note 2 - Spectator gamemode](#additional-note-2---spectator-gamemode)
 
 # About
-![](https://images-ext-1.discordapp.net/external/ioDTFWFe9qUGg8ZgNFCPIoXN6B-EnbqHb0WXE9200a8/https/image.prntscr.com/image/w8sjR4y9QhuaEcnU5tGTmw.png)  
 The scoreboard objective with PLAYER_LIST display slot. It supports 2 display types:  
 * yellow number  
+![](https://images-ext-1.discordapp.net/external/ioDTFWFe9qUGg8ZgNFCPIoXN6B-EnbqHb0WXE9200a8/https/image.prntscr.com/image/w8sjR4y9QhuaEcnU5tGTmw.png)  
 * hearts  
-  
+![](https://images-ext-2.discordapp.net/external/RxWu_5hBSLUWqS7vCvSPY9PnNxkYfAMQQXwkbi6GEyU/https/image.prntscr.com/image/edpM4XpOT1q3SsQ5vYNjzQ.png)  
+
 This feature can be configured in **config.yml** under **yellow-number-in-tablist** section.  
 
 # Configuration
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
 | enabled | true | Enables / Disables the feature |
-| value | "%ping%" | Defines value displayed. You can set this to any placeholder that outputs a number. Setting value to [`%health%`, `%player_health%` or `%player_health_rounded%`](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/features/YellowNumber.java#L35-L36) will result in the display type being changed to hearts instead of number.
+| value | "%ping%" | Defines value displayed. You can set this to any placeholder that outputs a number. Setting value to [`%health%`, `%player_health%` or `%player_health_rounded%`](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/features/YellowNumber.java#L35-L36) will result in the display type being changed to hearts instead of number. If you want to display health but as a number and not hearts, set value to `0%health%` for example. |
 | disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
 | disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
-
-![](https://images-ext-2.discordapp.net/external/RxWu_5hBSLUWqS7vCvSPY9PnNxkYfAMQQXwkbi6GEyU/https/image.prntscr.com/image/edpM4XpOT1q3SsQ5vYNjzQ.png)  
-If you want to display health but as a number not hearts, set value to `0%health%` for example.  
 
 # Limitations
 Only 2 display types are supported - number and hearts. As the name implies, number's color is yellow and cannot be changed.  
