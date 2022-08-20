@@ -22,7 +22,7 @@ _DEFAULT_:
   customtagname: '%essentials_nickname%'
 ```
 Another way is to use commands (`/tab group _DEFAULT_ customtabname %essentials_nickname%`).  
-You only need to find correct PlaceholderAPI placeholder from your plugin and use it. You may need to download it's expansion (`/papi ecloud download <expansion name>` and `/papi reload`).  
+You only need to find correct PlaceholderAPI placeholder from your plugin and use it. You may need to download its expansion (`/papi ecloud download <expansion name>` and `/papi reload`).  
   
 `customtagname` doesn't work by default. It is a property introduced by [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode), which you need to enable to make it work. Even then, keep in mind that [you cannot see your own armor stands by default](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#additional-info), so you will still see your original name, just others won't.  
 
