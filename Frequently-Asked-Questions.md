@@ -15,6 +15,7 @@
 * [Placeholder is not working](#placeholder-is-not-working)
 * [Nametags are white / Unlimited nametag mode duplicates nametags](#nametags-are-white--unlimited-nametag-mode-duplicates-nametags)
 * [How can I display ItemsAdder images?](#how-can-i-display-itemsadder-images)
+* [Why is the plugin not on Spigot anymore?](#why-is-the-plugin-not-on-spigot-anymore)
 
 ## How to make TAB work with LuckPerms?
 If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
@@ -79,3 +80,6 @@ Assuming you did configure at least something (the feature is enabled and /tab d
 
 ## How can I display ItemsAdder images?
 ItemsAdder offers placeholders, which return the respective symbol to which your desired image is bound to. You can get them using ItemsAdder's PlaceholderAPI expansion using their `%img_<something>%` placeholder. ItemsAdder's internal placeholders (`:something:`) will not work in TAB.
+
+## Why is the plugin not on Spigot anymore?
+I got banned for adding a line saying "Looking for scoreboard feature? Check out the [premium version]" on the bottom of features section in plugin description where [premium version] was a hyperlink to the premium version.
