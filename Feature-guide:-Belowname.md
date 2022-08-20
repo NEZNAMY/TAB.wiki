@@ -2,7 +2,6 @@
 * [About](#about)
 * [Enabling](#enabling)
 * [Configuration](#configuration)
-  * [Disabling in worlds / servers](#disabling-in-worlds--servers)
 * [Additional info](#additional-info)
   * [Additional note 1 - Unlimited nametag mode incompatibility](#additional-note-1---unlimited-nametag-mode-incompatibility)
   * [Additional note 2 - Hidden on sneak on 1.8](#additional-note-2---hidden-on-sneak-on-18)
@@ -27,25 +26,10 @@ The feature can be configured in **config.yml** under **belowname-objective** se
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
 | enabled | true | Enables / Disables the feature |
-| number | "%health%" | An integer from -2147483648 to 2147483647, doesn't support decimal values. The number is always white. Supports placeholders with player-specific output, such as player health.
-| text | Health | Text displayed after number. It is formally called scoreboard title, which is displayed on all player entities and value is shared on all players and therefore not bound to specific players, which makes it unable to display the value per-player. It should only contain static text or placeholders which return same value for all players. All inserted placeholders are parsed for the player viewing the text. This is intentional to allow advanced configuration with conditions for per-world values for example.
-
-## Disabling in worlds / servers
-```
-belowname-objective:
-  disable-in-worlds:
-    - disabledworld
-  disable-in-servers:
-    - disabledserver
-```
-To disable the feature in all worlds except listed ones, add `WHITELIST` keyword to the list, which will make it a list of enabled worlds / servers instead. Example:  
-```
-belowname-objective:
-  disable-in-worlds:
-    - WHITELIST
-    - enabledworld
-```
-**Note**: Disabling in servers is BungeeCord only. To make disabling in worlds work on BungeeCord, install [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on backend servers.
+| number | "%health%" | An integer from -2147483648 to 2147483647, doesn't support decimal values. The number is always white. Supports placeholders with player-specific output, such as player health. |
+| text | Health | Text displayed after number. It is formally called scoreboard title, which is displayed on all player entities and value is shared on all players and therefore not bound to specific players, which makes it unable to display the value per-player. It should only contain static text or placeholders which return same value for all players. All inserted placeholders are parsed for the player viewing the text. This is intentional to allow advanced configuration with conditions for per-world values for example. |
+| disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
+| disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
 
 # Additional Info
 ## Additional note 1 - Unlimited nametag mode incompatibility
