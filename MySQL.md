@@ -28,5 +28,5 @@ Existing data in files will not intentionally be deleted, but may get overwritte
 
 ## Uploading from files to MySQL
 This can be done using `/tab mysql upload` command (permission is `tab.mysql.upload`). It will upload all content from groups.yml and users.yml into MySQL.  
-This command requires the MySQL function enabled.
+This command requires the MySQL function enabled.  
 Existing data in database will not intentionally be deleted, but may get overwritten.  
