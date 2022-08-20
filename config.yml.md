@@ -29,7 +29,6 @@ The main configuration file to modify the main features of the plugin.
 These are not in config by default to not confuse people, they are only used by the person who requested them at the moment anyway. They need to be added manually into config.
 
 List:
-* [unregister-before-register](#unregister-before-register)
 * [remove-ghost-players](#remove-ghost-players)
 * [unlimited-nametag-mode.always-visible](#unlimited-nametag-prefix-suffix-modealways-visible)
 ***
@@ -56,11 +55,6 @@ You can get help from [this website](https://docs.oracle.com/javase/7/docs/api/j
 **Description:** Take permissions from Bukkit's permissions manager instead of taking it from Bungee's. This requires the [TAB-Bridge](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) to be installed on each sub server.
 
 # Hidden config options
-
-### unregister-before-register  
-**Data Type:** Boolean  
-**Default value:** `unregister-before-register: true`  
-**Description:** Send unregister team packet before sending register packet to avoid the critical bungeecord bug kicking all players. Despite performing this action the kick sometimes happens anyway, which proves it must be a bug. This action causes errors in client (visible when enabling client console) as it's trying to unregister non-existing teams. Disabling it will result in no more client errors, but a high chance for massive kicking from bungeecord if plugin is installed on bukkit.  
 
 ### remove-ghost-players  
 **Data Type:** Boolean  
