@@ -10,7 +10,7 @@
   * [Additional note 3 - Position desync](#additional-note-3---position-desync)
 
 # About
-Minecraft's name tags have a lot of limitations, which are listed at [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) page. This feature makes the nametag invisible and places invisible armor stands there instead, bypassing all limits and allowing more lines as well. These are teleported every time players move, making it nearly impossible to notice. They are fully packet based (meaning they don't exist server side) and are processed asynchronously (has NO impact on your TPS).  
+Minecraft's name tags have a lot of limitations, which are listed at [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) page. This feature makes the nametag invisible and places invisible armor stands there instead (if you're wondering why not area effect clouds, [here's why](https://www.youtube.com/watch?v=6Gxm-bTE8L4)), bypassing all limits and allowing more lines as well. These are teleported every time players move, making it nearly impossible to notice. They are fully packet based (meaning they don't exist server side) and are processed asynchronously (has NO impact on your TPS).  
 
 ![image](https://user-images.githubusercontent.com/6338394/179712783-95d6cf50-d95f-406f-ba01-08d2e284e425.png)
 
