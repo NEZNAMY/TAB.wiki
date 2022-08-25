@@ -40,7 +40,7 @@ Example: `%world%=world` will pass if player is in world `world`.
 Example: `%world%!=world` will pass if player is in any world except `world`.  
 
 `<-`: contains (left side for full text, right side text to contain)  
-Example: `%world%<-lobby-` will pass if player is in any world that starts with `lobby-` (such as `lobby-1` etc).  
+Example: `%world%<-lobby-` will pass if player is in any world that contains `lobby-` (such as `lobby-1` etc).  
 
 ## Permission
 `permission:<value>`: permission requirement  
