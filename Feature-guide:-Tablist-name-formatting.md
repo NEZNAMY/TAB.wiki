@@ -6,7 +6,7 @@
   * [Per-world / per-server](#per-world--per-server)
   * [Priority system](#priority-system)
   * [Placeholder support](#placeholder-support)
-* [Additional settings](#additional-settings)
+  * [Additional settings](#additional-settings)
 * [Tips & Tricks](#tips--tricks)
 * [Additional info](#additional-info)
   * [Additional note 1 - Nametag format in tablist](#additional-note-1---nametag-format-in-tablist)
@@ -100,7 +100,7 @@ You can see source of a value displayed on player by using `/tab debug <player>`
 ## Placeholder support
 All values fully support [TAB's internal placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#internal-placeholders) and [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) including relational placeholders. Amount of placeholders is not limited and they can be used in combination with static text as well.  
 
-# Additional settings
+## Additional settings
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
 | enabled | true | Enables / Disables the feature |
