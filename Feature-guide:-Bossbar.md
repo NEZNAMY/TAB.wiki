@@ -41,7 +41,7 @@ Every bossbar line has 4 properties:
 Type of bossbar division. Only visible on 1.9+ clients.  
 You can choose from 5 styles: **PROGRESS**, **NOTCHED_6**, **NOTCHED_10**, **NOTCHED_12** and **NOTCHED_20**  
 ![](https://images-ext-1.discordapp.net/external/yMuJNksnulOd_ZtI3yGw6CaQhon-ewVHsqaMzT8RcGk/https/image.prntscr.com/image/FzWSvsalTW6YVRPPK3oa9g.png)  
-These were defined by mojang, no other options are available. Other plugins using bukkit API to send bossbars may be using different names, but it's the same afterall.  
+These were defined by mojang, no other options are available. Other plugins may be using different names, but it's the same result in the end.  
   
   
 ### color
