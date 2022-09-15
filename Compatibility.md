@@ -39,7 +39,7 @@ TAB is compiled with **Java 8** and should support all versions above it. It was
 
 # Compatibility issues with other plugins / forks
 * **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
-* **[Tablisknu](https://forums.skunity.com/resources/tablisknu.727/)** (skript addon) prevents TAB from working (sorting & nametags).
+* **[Tablisknu](https://forums.skunity.com/resources/tablisknu.727/)** (skript addon) prevents TAB from assigning teams (sorting & nametags).
 * **SkBee** (skript addon) sends empty scoreboard, causing TAB's to not show sometimes.
 * **Waterfall**'s `disable_tab_list_rewrite: true` will cause tablist to use offline UUIDs while TAB expects online uuids, causing various problems. Checking for this option is not an option either, because tablist rewrite might still be enabled despite being disabled (don't ask how, I have no idea). Set the option to `false` to avoid issues.
 * **ViaVersion on BungeeCord** - This results in losing all advantages coming from TAB knowing client's real version. When TAB is on your backend server, there's no ViaVersion to hook into, and when on BungeeCord, ViaVersion changes the version field to match the backend server's. These new issues include, but are not limited to:
