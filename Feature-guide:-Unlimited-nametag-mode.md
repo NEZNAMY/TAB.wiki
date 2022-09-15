@@ -19,26 +19,30 @@ This feature can be configured in **config.yml** under **unlimited-nametag-mode*
 If you have TAB installed on BungeeCord, you will need to install [TAB-Bridge](https://www.mc-market.org/resources/21641) on all backend servers to make it work.
 
 # Configuration
-By default, only 1 line of text is displayed, which represents the original nametag (combination of tagprefix + customtagname + tagsuffix).  
-
-To affect all groups that do not define that property, use `_DEFAULT_` group keyword instead. Example:  
-**groups.yml**  
-```yml
-_DEFAULT_:
-  abovename: "%group%"
-  belowname: "&cHealth: %health%"
-```
-
-## Defining new lines
+## Defining lines
 ### Dynamic lines
-Lines with dynamic height based on presence of other lines. Starting at 0, adding 0.26 blocks for every visible non-empty line to build lines. To add more, simply add your own lines with any name you want into the list in position where you want it to be compared to other lines.  
-**Note:** `nametag` keyword represents the original line - combination of tagprefix + customtagname + tagsuffix
+Lines with dynamic height based on presence of other lines. Starting at usual height of nametag, adding 0.26 blocks for every visible non-empty line to build lines. To add more, simply add your own lines with any name you want into the list in position where you want it to be compared to other lines.  
+Default configuration
+```    
+dynamic-lines:
+      - abovename
+      - nametag
+      - belowname
+      - another
+```
+**Note:** `nametag` keyword represents the original line - combination of tagprefix + customtagname + tagsuffix  
+With the default configuration, `abovename` line will be on top and `another` on the bottom (with the same height as vanilla nametag). If `another` is not used, `belowname` will be on the bottom instead (if configured) and so on.
 
 ### Static lines
-Lines with fixed height. Higher number = higher position. 0 is equal to height of the first dynamic line, 1 would be 1 block higher. Accepts decimal values. To add more, simply define more with their fixed height.
+Lines with fixed height. Higher number = higher position. 0 is equal to height of vanilla nametag, 1 would be 1 block higher. Accepts decimal values. To add more, simply define more with their fixed height.  
+Default configuration
+```
+    static-lines:
+      myCustomLine: 0.66
+```
 
-## Using new lines
-You can use these lines in config like the tagprefix, tagsuffix and other properties, for example:
+## Using lines
+You can use these lines in configuration like the tagprefix, tagsuffix and other properties, for example:
 **groups.yml**
 ```yml
 test:
