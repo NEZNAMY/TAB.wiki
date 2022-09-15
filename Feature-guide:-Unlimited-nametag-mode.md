@@ -1,8 +1,10 @@
 # Content
 * [About](#about)  
 * [Configuration](#configuration)  
-  * [Adding more lines](#adding-more-lines)  
-    * [Adding even more lines](#adding-even-more-lines)  
+  * [Defining lines](#defining-lines)  
+    * [Dynamic lines](#dynamic-lines)  
+    * [Static lines](#static-lines)
+  * [Using lines](#using-lines)
   * [Additional settings](#additional-settings)  
 * [Additional info](#additional-info)  
   * [Additional note 1 - Belowname incompatibility](#additional-note-1---belowname-incompatibility)
