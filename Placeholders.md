@@ -89,13 +89,13 @@ Full list of placeholders:
 | %tab_customtagname_raw% | Raw customtagname containing unparsed placeholders |
 | %tab_belowname_raw% | Raw belowname containing unparsed placeholders |
 | %tab_abovename_raw% | Raw abovename containing unparsed placeholders |
+| %tab_scoreboard_name% | Returns name of player's currently displayed scoreboard or empty string if none is displayed due to no display condition being met |
 | %tab_scoreboard_visible% | "Enabled" if visible, "Disabled" if not |
 | %tab_bossbar_visible% | "Enabled" if visible, "Disabled" if not |
 | %tab_nametag_preview% | "Enabled" if previewing armor stands using /tab nametag preview, "Disabled" if not |
 | %tab_nametag_visibility% | "Enabled" if player can see nametags, "Disabled" if disabled using /tab nametag toggle |
 | %tab_replace_\<placeholder\>% | Applies [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) to a PAPI placeholder (for example %tab_replace_essentials_vanished%) |
 | %tab_placeholder_\<placeholder\>% | returns value of tab's internal placeholder (such as %tab_placeholder_animation:name% for %animation:name%) |
-| %tab_scoreboard_name% | player's currently displayed scoreboard |
 
 # Refreshing
 ## Refresh intervals
