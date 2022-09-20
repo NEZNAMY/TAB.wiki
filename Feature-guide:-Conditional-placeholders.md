@@ -42,6 +42,12 @@ Example: `%world%!=world` will pass if player is in any world except `world`.
 `<-`: contains (left side for full text, right side text to contain)  
 Example: `%world%<-lobby-` will pass if player is in any world that contains `lobby-` (such as `lobby-1` etc).  
 
+`|-`: starts with (left side for full text, right side text to start with)  
+Example: `%world%|-lobby-` will pass if player is in any world that starts with `lobby-` (such as `lobby-1` etc).  
+
+`-|`: ends with (left side for full text, right side text to end with)  
+Example: `%world%-|nether` will pass if player is in any world that ends with `nether` (such as `world_nether` etc).  
+
 ## Permission
 `permission:<value>`: permission requirement  
 Example: `permission:my.permission` will pass if player has `my.permission` permission.  
