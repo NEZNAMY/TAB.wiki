@@ -24,7 +24,9 @@ For sorting, make sure you [configured weights correctly in LuckPerms](https://g
 Sorting by LP weights directly is achievable, but much more complicated and therefore is not recommended.  
 
 ## How can I make belowname not affect NPCs but keep it for players?
-Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) and enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) in config.yml, then run `/tab group _DEFAULT_ belowname &c%health% Health`.
+You have 2 options:  
+#1 - Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) and enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) in config.yml, then run `/tab group _DEFAULT_ belowname &c%health% Health`.  
+#2 - Make NPC plugin hide their original names (using teams) and place holograms for displaying text.  
 
 ## I enabled MySQL and my prefix is now gone!
 When enabling [MySQL](https://github.com/NEZNAMY/TAB/wiki/MySQL), it will be used as a data storage and groups.yml / users.yml files will no longer be used.  
