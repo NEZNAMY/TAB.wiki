@@ -16,6 +16,7 @@
 * [Nametags are white / Unlimited nametag mode duplicates nametags](#nametags-are-white--unlimited-nametag-mode-duplicates-nametags)
 * [How can I display ItemsAdder images?](#how-can-i-display-itemsadder-images)
 * [Why is the plugin not on Spigot anymore?](#why-is-the-plugin-not-on-spigot-anymore)
+* [How can I use UTF characters in configuration?](#how-can-i-use-utf-characters-in-configuration)
 
 ## How to make TAB work with LuckPerms?
 If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
@@ -24,9 +25,9 @@ For sorting, make sure you [configured weights correctly in LuckPerms](https://g
 Sorting by LP weights directly is achievable, but much more complicated and therefore is not recommended.  
 
 ## How can I make belowname not affect NPCs but keep it for players?
-You have 2 options:  
-#1 - Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) and enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) in config.yml, then run `/tab group _DEFAULT_ belowname &c%health% Health`.  
-#2 - Make NPC plugin hide their original names (using teams) and place holograms for displaying text.  
+**Option 1**: Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) and enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) in config.yml, then run `/tab group _DEFAULT_ belowname &c%health% Health`.  
+  
+**Option 2**: Make NPC plugin hide their original names (using teams) and place holograms for displaying text.  
 
 ## I enabled MySQL and my prefix is now gone!
 When enabling [MySQL](https://github.com/NEZNAMY/TAB/wiki/MySQL), it will be used as a data storage and groups.yml / users.yml files will no longer be used.  
@@ -85,3 +86,8 @@ ItemsAdder offers placeholders, which return the respective symbol to which your
 
 ## Why is the plugin not on Spigot anymore?
 I got banned for adding a line saying "Looking for scoreboard feature? Check out the [premium version]" on the bottom of features section in plugin description where [premium version] was a hyperlink to the premium version.
+
+## How can I use UTF characters in configuration?
+**Option 1**: [Save the file in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) and use your desired symbol directly.  
+  
+**Option 2**:  Find hex code of your symbol (4 hexadecimal numbers) and use `\uxxxx` format, where `xxxx` is hexcode of the symbol. Make sure to also wrap the text into `""` for the text to properly take `\` as an escape symbol. Using `''` will result in text being display literally, not as a code.
