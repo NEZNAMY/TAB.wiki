@@ -17,6 +17,9 @@
   * [Background](#background)
   * [Execution by plugins](#execution-by-plugins)
   * [Execution by TAB](#execution-by-tab)
+* [Tips & Tricks](#tips--tricks)
+  * [Tip 1 - Animated bossbar color](#tip-1---animated-bossbar-color)
+  * [Tip 2 - Switching between bossbars with condition](#tip-2---switching-between-bossbars-with-condition)
 
 # About
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)  
@@ -119,7 +122,6 @@ bossbar:
       text: "This bossbar is only visible in world 'world'"
       display-condition: "%world%=world"
 ```
-If you want the plugin to switch between bossbars based on a condition, first consider using condition for text itself (or some other property). If this is not an option (you want text, color, style and progress to be different, which would result in 4 conditions), create 2 bars and give them the same condition, except negate it. If your original condition uses `=`, make second condition use `!=`. For number comparisons, negate `<` using `>=` and so on...
 
 ## Announce command
 `/tab announce bar <name> <time>`  
@@ -160,3 +162,45 @@ With introduction of 1.9 bossbar which is much easier to use, plugins have switc
 
 ## Execution by TAB
 TAB will attempt to display 1.9 bossbar whenever possible, entity otherwise. 1.9+ clients will always see 1.9 bossbar (even on a 1.8 server thanks to viaversion api). <1.9 clients will see an invisible entity. On bungeecord, however, <1.9 clients won't see anything as bungeecord did not implement entity packets required to make it work.
+
+# Tips & Tricks
+## Tip 1 - Animated bossbar color
+You can animate color of a bossbar using [animations](https://github.com/NEZNAMY/TAB/wiki/Animations).  
+First, create an animation in **animations.yml**, such as
+```
+BossColor:
+  change-interval: 1000
+  texts:
+    - "BLUE"
+    - "YELLOW"
+```
+Then, use the animation in bossbar configuration  
+```
+  bars:
+    ServerInfo:
+      style: "PROGRESS"
+      color: "%animation:BossColor%"
+      progress: "100"
+      text: "&fWebsite: &bwww.domain.com"
+```
+This bossbar will change color every second between blue and yellow colors.  
+You can do the same with progress, style and text as well.
+
+## Tip 2 - Switching between bossbars with condition
+If you want the plugin to switch between bossbars based on a condition, first consider using condition for text itself (or some other property). If this is not an option (you want text, color, style and progress to be different, which would result in 4 conditions), create 2 bars and give them the same condition, except negate it. If your original condition uses `=`, make second condition use `!=`. For number comparisons, negate `<` using `>=` and so on.  
+**Example**:  
+```
+  bars:
+    full:
+      style: "PROGRESS"
+      color: "YELLOW"
+      progress: "100"
+      text: "&aYour health is full"
+      display-condition: "%health%=20"
+    notfull:
+      style: "PROGRESS"
+      color: "RED"
+      progress: "0"
+      text: "&cYou took damage"
+      display-condition: "%health%!=20"
+```
