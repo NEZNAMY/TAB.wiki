@@ -2,15 +2,14 @@
 * [Enabling](#enabling)
 * [Sorting types](#sorting-types)
 * [Methods of sorting](#methods-of-sorting)
-  * [Sorting by primary group](#sorting-by-primary-group)
-    * [Step 1 - Configure primary groups](#step-1---configure-primary-groups)
-    * [Step 2 - Configure sorting](#step-2---configure-sorting)
-  * [Sorting by permission nodes](#sorting-by-permission-nodes)
-  * [Sorting by placeholder - pre-defined values](#sorting-by-placeholder---pre-defined-values)
-  * [Sorting by placeholder - A to Z](#sorting-by-placeholder---a-to-z)
-  * [Sorting by placeholder - Z to A](#sorting-by-placeholder---z-to-a)
-  * [Sorting by placeholder - high to low](#sorting-by-placeholder---high-to-low)
-  * [Sorting by placeholder - low to high](#sorting-by-placeholder---low-to-high)
+  * [GROUPS](#groups)
+  * [PERMISSIONS](#permissions)
+  * [PLACEHOLDER](#placeholder)
+  * [PLACEHOLDER_A_TO_Z](#placeholder_a_to_z)
+  * [PLACEHOLDER_Z_TO_A](#placeholder_z_to_a)
+  * [PLACEHOLDER_LOW_TO_HIGH](#placeholder_low_to_high)
+  * [PLACEHOLDER_HIGH_TO_LOW](#placeholder_high_to_low)
+* [Combining multiple sorting types](#combining-multiple-sorting-types)
 * [Additional settings](#additional-settings)
 * [Additional info](#additional-info)
   * [Additional note 1 - Limitations](#additional-note-1---limitations)
@@ -24,36 +23,25 @@ To enable sorting, you must set
 scoreboard-teams:
   enabled: true
 ```
-Why this is required is explained in the Nametags feature's [Introduction](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#introduction)  
+Why this is required is explained in the Nametags feature's [Introduction](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#introduction).  
 To **verify** you enabled sorting, run `/tab debug`. It will say `Sorting type:` followed by anything except `DISABLED`.
 
-You can then choose your sorting types by setting them in `sorting-types` under `scoreboard-teams`. Each sorting type takes arguments for how it should be applied to a user. For example, to configure the `GROUPS` sorting type with the groups `owner`, `admin`, `mod`, and `default`, you would write something like `GROUPS:owner,admin,mod,default`.
-
+You can then choose your sorting types by setting them in `sorting-types` under `scoreboard-teams`. Each sorting type takes arguments for how it should be applied to a user.  
+  
 In addition, if you require that your sorting be done case sensitive, you can enable `case-sensitive-sorting`.  
 If this option is set to true, the case of the sorting options entered in to each sorting type is important. For example, when sorting is case sensitive, `Joe` will be considered different from `joe`, and depending on the sorting type, may appear in a different place.
 
-## Sorting types
-Plugin allows you to sort players in many ways. Here is the list of all supported sorting types:  
-* `GROUPS` - Sorting by primary permission group
-* `PERMISSIONS` - Sorting by custom permission nodes
-* `PLACEHOLDER` - sorting by predefined placeholder values.
-* `PLACEHOLDER_A_TO_Z` - sorting alphabetically by sorting placeholder. Every character used in placeholder has it's ID, which is used. That means it properly supports non-alphanumeric characters as well.
-* `PLACEHOLDER_Z_TO_A` - sorting alphabetically by sorting placeholder from Z to A. This only reverts letters, other character are unaffected.
-* `PLACEHOLDER_LOW_TO_HIGH` - sorting by value of a numeric placeholder from lowest to highest. This requires a placeholder that returns a number.
-* `PLACEHOLDER_HIGH_TO_LOW` - sorting by value of a numeric placeholder from highest to lowest. This requires a placeholder that returns a number.
-
 # Methods of sorting
-Below are all of the different methods that you can use to sort players in TAB.
+Below are all of the different methods that you can use to sort players in TAB.  
 
-## Sorting by primary group
-This is the default and recommended method. Players will be sorted by their primary group, according to the configured group list.
+## GROUPS
+This is the default and recommended method. Players will be sorted by their primary permission group, according to the configured group list.  
 
-### Step 1 - Configure primary groups
-Put your players into groups in your permission plugin. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).  
-**Verify** player group using `/tab debug <player>`. It should say `Primary permission group:` followed by group you configured. If not, you did not assign players into groups correctly.  
+First, put your players into groups in your permission plugin. All ways to do it can be found at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).  
+**Verify** player's group using `/tab debug <player>`. It should say `Primary permission group:` followed by group you configured. If not, you did not assign players into groups correctly.  
 
-### Step 2 - Configure sorting
-Place all of your groups in to a comma separated list **in order of priority**. For example, if you have the groups `owner`, `admin`, `mod`, and `default`, and want to have groups assigned in that order, you would end up with a configuration like `GROUPS:owner,admin,mod,default`.  
+Second, place all of your groups in to a comma separated list **in order of priority**.  
+For example, if you have the groups `owner`, `admin`, `mod`, and `default`, and want to have groups assigned in that order, you would end up with a configuration like `GROUPS:owner,admin,mod,default`.  
 This line should then be placed under `sorting-types`, which is under `scoreboard-teams`. This should look something like this:  
 ```yaml
 scoreboard-teams:
@@ -66,77 +54,61 @@ scoreboard-teams:
   sorting-types:
     - "GROUPS:owner,admin,vip1|vip2,default"
 ```
-Where `vip1` and `vip2` will be sorted with the same priority (3).  
+Where `vip1` and `vip2` will be sorted with the same priority (3rd).  
   
-## Sorting by permission nodes
-This is not recommended, as many low quality servers give OP to every staff member and don't know how to negate permissions, making this option not function as intended. If you think you can pull it off, and sorting by primary group is not an option, you can give this a try.  
-This method is, however, handy when trying to sort specific players **without** assigning them into a group.
+## PERMISSIONS
+**This method is not recommended, as many low quality servers give OP to every staff member and don't know how to negate permissions, making this option not function as intended. If you think you can pull it off, and sorting by primary group is not an option, you can give this a try.  
+This method is, however, handy when trying to sort specific players **without** assigning them into a group.**  
 
+This method will sort players based on permission nodes they have.  
 Place all of your permissions in to a comma separated list **in order of priority**.  
-For example, if you have the permissions `my.permission.1`, `my.permission.2`, `my.permission.3`, and `my.permission.4`, and want to have players sorted in that order, you would end up with a configuration like `PERMISSIONS:my.permission.1,my.permission.2,my.permission.3,my.permission.4`.  
+For example, if you have the permissions `my.permission.1`, `my.permission.2`, `my.permission.3`, and want to have players sorted in that order, you would end up with a configuration like `PERMISSIONS:my.permission.1,my.permission.2,my.permission.3`.  
 Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
-    - "PERMISSIONS:my.permission.1,my.permission.2,my.permission.3,my.permission.4"
+    - "PERMISSIONS:my.permission.1,my.permission.2,my.permission.3"
 ```
 
-## Sorting by placeholder - pre-defined values
-This method sorts players using the output of a placeholder and comparing that to pre-defined values.
-
+## PLACEHOLDER
+This method sorts players using the output of a placeholder and comparing that to pre-defined values.  
 To configure this sorting type, write the placeholder that you want to use, followed by a colon (`:`), followed by a comma separated list of outputs to check against.  
-For example, if you want to sort players using the output of the `%afk%` placeholder, depending on whether it is `yes` or `no`, you would do that using a configuration such as `PLACEHOLDER:%afk%:yes,no`, where players who the placeholder outputs `yes` for will be sorted above players who the placeholder outputs `no` for in this case.  
+For example, if you want to sort players using the output of the `%afk%` placeholder, depending on whether it is `yes` or `no`, you would do that using a configuration such as `PLACEHOLDER:%afk%:no,yes`, where players who the placeholder outputs `no` for will be sorted above players who the placeholder outputs `yes` for in this case, putting AFK players on the bottom.  
 Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
-    - "PLACEHOLDER:%afk%:yes,no"
+    - "PLACEHOLDER:%afk%:no,yes"
 ```
 
-## Sorting by placeholder - A to Z
-This method sorts players alphabetically according to the output of a placeholder.
-
+## PLACEHOLDER_A_TO_Z
+This method sorts players alphabetically according to the output of a placeholder.  
 To configure this sorting type, write the placeholder that you want to use. That's it.  
-For example, if you want to sort players using the output of the `%displayname%` placeholder, you would do that using a configuration such as `PLACEHOLDER_A_TO_Z:%displayname%`.  
+For example, if you want to sort players by their name alphabetically, you would do that using a configuration such as `PLACEHOLDER_A_TO_Z:%player%`.  
 Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
-    - "PLACEHOLDER_A_TO_Z:%displayname%"
+    - "PLACEHOLDER_A_TO_Z:%player%"
 ```
 
-## Sorting by placeholder - Z to A
+## PLACEHOLDER_Z_TO_A
 This method sorts players reverse alphabetically according to the output of a placeholder.  
-This is identical to the above A to Z sorting, except that the alphabet is backwards, so Z comes first, and A comes last.
-
+This is identical to the above A to Z sorting, except that the alphabet is backwards, so Z comes first, and A comes last.  
 To configure this sorting type, write the placeholder that you want to use. That's it.  
-For example, if you want to sort players using the output of the `%displayname%` placeholder, you would do that using a configuration such as `PLACEHOLDER_Z_TO_A:%displayname%`.  
+For example, if you want to sort players by their name reverse alphabetiically, you would do that using a configuration such as `PLACEHOLDER_Z_TO_A:%player%`.  
 Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
-    - "PLACEHOLDER_Z_TO_A:%displayname%"
+    - "PLACEHOLDER_Z_TO_A:%player%"
 ```
 
-## Sorting by placeholder - high to low
-This method sorts players numerically according to their natural sorting order (i.e. 10 comes before 1), depending on the output of a **numeric** placeholder.  
-**Only placeholders that output number values will work with this sorting type!**
-
+## PLACEHOLDER_LOW_TO_HIGH
+This method sorts players numerically depending on the output of a **numeric** placeholder from lowest value to highest value.  
+**Only placeholders that output number values will work with this sorting type!**  
 To configure this sorting type, write the placeholder that you want to use. That's it.  
-For example, if you want to sort players using the output of the `%health%` placeholder, you would do that using a configuration such as `PLACEHOLDER_HIGH_TO_LOW:%health%`.  
-Example:  
-```yaml
-scoreboard-teams:
-  sorting-types:
-    - "PLACEHOLDER_HIGH_TO_LOW:%health%"
-```
-
-## Sorting by placeholder - low to high
-This method sorts players numerically according to the reverse of their natural sorting order (i.e. 1 comes before 10), depending on the output of a **numeric** placeholder.  
-**Only placeholders that output number values will work with this sorting type!**
-
-To configure this sorting type, write the placeholder that you want to use. That's it.  
-For example, if you want to sort players using the output of the `%health%` placeholder, you would do that using a configuration such as `PLACEHOLDER_LOW_TO_HIGH:%health%`.  
+For example, if you want to sort players using the output of the `%health%` placeholder from lowest health to highest, you would do that using a configuration such as `PLACEHOLDER_LOW_TO_HIGH:%health%`.  
 Example:  
 ```yaml
 scoreboard-teams:
@@ -144,9 +116,42 @@ scoreboard-teams:
     - "PLACEHOLDER_LOW_TO_HIGH:%health%"
 ```
 
+## PLACEHOLDER_HIGH_TO_LOW
+This method sorts players numerically depending on the output of a **numeric** placeholder fro highest value to lowest value.  
+**Only placeholders that output number values will work with this sorting type!**  
+To configure this sorting type, write the placeholder that you want to use. That's it.  
+For example, if you want to sort players using the output of the `%health%` placeholder from highest health to lowest, you would do that using a configuration such as `PLACEHOLDER_HIGH_TO_LOW:%health%`.  
+Example:  
+```yaml
+scoreboard-teams:
+  sorting-types:
+    - "PLACEHOLDER_HIGH_TO_LOW:%health%"
+```
+
+# Combining multiple sorting types
+Since `sorting-types` is a list, you are able to use more than one sorting type. Sorting type priorities go in the same order as defined in the config. Let's take a look at the default config:  
+```
+  sorting-types:
+    - "GROUPS:owner,admin,mod,helper,builder,vip,default"
+    - "PLACEHOLDER_A_TO_Z:%player%"
+```
+Here, players are sorted by their group first. Owner goes above admin etc. However, if 2 people have the same group (such as admin), next sorting type decides final order. In this case, admin with alphabetically lower username will be higher in the tablist.  
+  
+A common request is putting AFK players on the bottom of tablist. This can be achieved with the following configuration:  
+```
+  sorting-types:
+    - "PLACEHOLDER:%afk%:no,yes"
+    - "GROUPS:owner,admin,mod,helper,builder,vip,default"
+    - "PLACEHOLDER_A_TO_Z:%player%"
+```
+With AFK status taking the highest priority, AFK players will be always sorted below players which are not AFK. Both player groups (afk and non-afk) then follow the rest of the logic explained above to define the final order. If trying to copypaste this example, keep in mind [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) work here as well, so if you are using a fancier output for %afk%, you will need to use outputs respectively when defining sorting as well.  
+  
+Although you can theoretically use as many sorting types as you want, there are still strict limits set by mojang. See more about these limits and how to avoid them as much as possible at [Additional note 1 - Limitations](#additional-note-1---limitations).  
+
 # Additional settings
-`case-sensitive-sorting: true`  
-When enabled, players will be sorted as A-Z a-z. When disabled, Aa-Zz.
+| Option name | Default value | Description |
+| ------------- | ------------- | ------------- |
+| case-sensitive-sorting | true | When enabled, players will be sorted as A-Z a-z. When disabled, Aa-Zz. |
 
 # Additional info
 ## Additional note 1 - Limitations
@@ -177,7 +182,7 @@ The most common mistakes include:
 * Not configuring primary groups correctly. This can have multiple reasons, such as
   * Not configuring group weights in luckperms  
   * Accidentally enabling `use-bukkit-permission-manager` option when on bungeecord without knowing what it does  
-  * Installing the plugin on bungeecord without having any permission plugin on bungeecord.  
+  * Installing TAB on bungeecord without having any permission plugin on bungeecord.  
   
   [Debug command](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-debug-player) will help you identify if this is your case.
 * Using a plugin that causes TAB to fail to apply teams (ProtocolLib 5.0.0 dev builds, outdated eGlow versions, Tablisknu). This includes installing TAB plugin on both bukkit and bungeecord, causing the installations to conflict.
