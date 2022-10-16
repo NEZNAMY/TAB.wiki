@@ -8,7 +8,6 @@
   * [Proxies](#proxies)
 * [Supported java versions](#supported-java-versions)  
 * [Compatibility issues](#compatibility-issues)  
-* [Custom clients / resource packs](#custom-clients--resource-packs)
 
 # Requirements
 The only requirement to run the plugin is Java 8. TAB does not have any direct dependencies on other plugins, however, it can be enhanced by other plugins.
