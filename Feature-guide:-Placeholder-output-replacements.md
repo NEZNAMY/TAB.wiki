@@ -65,16 +65,15 @@ placeholder-output-replacements:
     "else": "Terrible" #0-5 in this case
 ```
 ## Supported content in values  
-You can use other placeholders inside outputs, however you can't use the same one as you'd cause an infinite loop.  
-To avoid this, you can use `%value%` to display original output of the placeholder.  
+You can use placeholders inside outputs, including the original placeholder you are altering. It will return original output of the placeholder.  
 Example:  
 ```
 placeholder-output-replacements:
   "%tps%":
     "20": "Running at perfect 20 TPS!"
-    "15-20": "%value% (Solid)"
-    "5-15": "%value% (Bad)"
-    "else": "%value% (Terrible)"
+    "15-20": "%tps% (Solid)"
+    "5-15": "%tps% (Bad)"
+    "else": "%tps% (Terrible)"
 ```
 With this example, if TPS reaches for example 17.5, the output would be `17.5 (Solid)`.  
   
