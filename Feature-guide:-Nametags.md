@@ -114,7 +114,7 @@ All values fully support [TAB's internal placeholders](https://github.com/NEZNAM
 | ------------- | ------------- | ------------- |
 | enabled | true | Enables / Disables the feature |
 | enable-collision | true | Controls collision rule. Setting value to false disables collision. |
-| invisible-nametags | false| When enabled, everyone will have invisible nametag all the time. |
+| invisible-nametags | false| When enabled, everyone will have invisible nametag all the time. This option was added into minecraft in **1.8**, therefore it will not work on 1.7 and lower. |
 | anti-override | true | While enabled, prevents other plugins from assigning online players into teams and making TAB not work correctly. They should be configured to not use teams, however many users fail to disable features in other plugins that they don't want, making this option required. Some plugins don't even say they use teams to achieve their goals. Did you know even Paper uses teams? |
 | can-see-friendly-invisibles | false | Controlling value of the team flag. It allows you to see invisible players in the same team as transparent instead of completely invisible. Since TAB places each player into an individual team, this option will only take effect in combination with plugins that spawn a dummy clone of the player (sit or disguise plugins). |
 | disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
