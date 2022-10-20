@@ -3,7 +3,7 @@
 * [Configuration](#configuration)  
 * [Limitations](#limitations)  
 * [Additional info](#additional-info)
-  * [Additional note 1 - Bedrock client incompatibility](#additional-note-1---bedrock-client-incompatibility)
+  * [Additional note 1 - Appearance on Bedrock edition](#additional-note-1---appearance-on-bedrock-edition)
   * [Additional note 2 - Spectator gamemode](#additional-note-2---spectator-gamemode)
 
 # About
@@ -28,8 +28,11 @@ Only 2 display types are supported - number and hearts. As the name implies, num
 This can be bypassed with [Aligned Tabsuffix feature](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix).
 
 # Additional info
-## Additional note 1 - Bedrock client incompatibility
-This minecraft function has a completely different implementation on Bedrock. One of the problems is that it still displays players who were supposed to be removed (left the game / vanished). There is no known fix for this other than disabling this feature.
+## Additional note 1 - Appearance on Bedrock edition
+This minecraft function has a completely different implementation on Bedrock.  
+First problem is that it still displays players who were supposed to be removed (left the game / vanished). There is no known fix for this.  
+Second, the title, which is completely unused in java version, is displayed on bedrock.  
+Disabling this feature is the only way to avoid these problems.  
 
 ## Additional note 2 - Spectator gamemode
 The feature will not be visible on players with spectator gamemode. To resolve this, check out [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) feature.  
