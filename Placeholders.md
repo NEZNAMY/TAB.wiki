@@ -29,7 +29,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 | %online%         | total online player count except vanished players |
 | %world%          | name of world where player is |
 | %worldonline%    | amount of players in the same world, might be useful with per-world-playerlist enabled |
-| %ping%           | Player's ping. <br />**Note**: This value is measured by the server, therefore if the value is wrong, TAB cannot do anything about it. |
+| %ping%           | Player's ping. <br />**Note**: This value is measured by the server. If the value is wrong, TAB cannot do anything about it. |
 | %player%         | player's real name, result of .getName(), cannot be fooled by plugins that change player name |
 | %time%           | current real time, output configurable in config.yml |
 | %date%           | current date, output configurable in config.yml |
