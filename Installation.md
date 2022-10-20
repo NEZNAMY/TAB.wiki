@@ -1,5 +1,6 @@
 # Bukkit/Spigot
-Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plugin into plugins folder and restart the server. Dynamic (re)loads at runtime such as `/plugman load tab` to load the plugin are fully supported.  
+Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plugin into plugins folder and restart the server.  
+Dynamic (re)loads at runtime such as `/plugman load tab` to load the plugin are fully supported. However, plugins hooking into TAB may break when you use plugman to reload it.
 
 # BungeeCord
 On BungeeCord, you have 2 options: **either** install TAB on the proxy server (BungeeCord), **or** all of your backend servers. As the backend server installation is explained above, we're going to focus on proxy installation here.  
