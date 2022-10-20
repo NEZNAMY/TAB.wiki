@@ -48,7 +48,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 ## Bukkit only
 | Identifier  | Description |
 | ------------- | ------------- |
-| %health%            | health of player |
+| %health%            | Player's health, rounded up to match Minecraft's heart display. |
 | %tps%               | TPS of server from the last minute (measured by server) |
 | %mspt%              | Server's milliseconds per tick |
 | %vault-prefix%      | prefix of player detected by Vault |
