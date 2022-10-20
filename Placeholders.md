@@ -5,6 +5,9 @@
   * [Bukkit only](#bukkit-only)
   * [BungeeCord only](#bungeecord-only)
 * [PlaceholderAPI](#placeholderapi)
+* [Relational placeholders](#relational-placeholders)
+  * [About](#about-1)
+  * [Usage](#usage)
 * [Refreshing](#refreshing)
   * [Refresh intervals](#refresh-intervals)
   * [Sync refreshing](#sync-refreshing)
@@ -96,6 +99,16 @@ Full list of placeholders:
 | %tab_nametag_visibility% | "Enabled" if player can see nametags, "Disabled" if disabled using /tab nametag toggle |
 | %tab_replace_\<placeholder\>% | Applies [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) to a PAPI placeholder (for example %tab_replace_essentials_vanished%) |
 | %tab_placeholder_\<placeholder\>% | returns value of tab's internal placeholder (such as %tab_placeholder_animation:name% for %animation:name%) |
+
+# Relational placeholders
+## About
+Unlike classic placeholders which take either 0 (placeholders with same output for all players) or 1 (per-player placeholders) players, relational placeholders take in 2 players. The first usage was to display relation between two players, specifically enemies / allies (red / green) for factions, allowing players to see faction names of other players colored based on relation.  
+
+## Usage
+TAB does not offer any internal relational placeholders. However, it has full support for PlaceholderAPI placeholders. You can also register your own relational placeholders using the [API](https://github.com/NEZNAMY/TAB/wiki/Developer-API#relational). In PlaceholderAPI, all relational placeholder identifiers must start with `%rel_`. Same rule is used for placeholders registered with the API as well.  
+When passing players into the function, first player is the player viewing the text, second player is the one text is being displayed on.  
+  
+When trying to use placeholders from other plugins, you will need to check their documentation and search for relational placeholders. If your plugin does not appear to offer any, you ran out of luck and TAB cannot do anything about it.  
 
 # Refreshing
 ## Refresh intervals
