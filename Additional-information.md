@@ -18,4 +18,4 @@ Updating the plugin is always as simple as replacing old jar with the new one.
 
 If any changes to configuration are made (changed / removed / added), TAB will automatically convert your existing configuration files to the latest format (most notably 2.9.2 -> 3.0.0, but any other changes as well).  
 
-Downgrading is completely unsupported, as old plugin version cannot know what the future config format is / will be.
+Downgrading is completely unsupported, as old plugin version cannot know what the future config format is / will be. There is no reason for downgrading anyway.
