@@ -46,3 +46,4 @@
 ## Advanced
 * [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
 * [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
+* [Additional information](https://github.com/NEZNAMY/TAB/wiki/Additional-information)
