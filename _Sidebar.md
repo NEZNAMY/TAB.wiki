@@ -36,14 +36,12 @@
 * [RedisBungee support](https://github.com/NEZNAMY/TAB/wiki/Feature-info:-RedisBungee-support)
 * [RGB usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
 
-## Other guides
+## Other
 * [How to setup compatibility with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins)
 * [How to display name from nickname plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-display-name-from-nickname-plugins)
 * [How to configure weights in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities)
 * [How to save config in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding)
 * [Mini guides collection](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection)
-
-## Advanced
+* [Additional information](https://github.com/NEZNAMY/TAB/wiki/Additional-information)
 * [Optimizing plugin's CPU usage](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin)
 * [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)  
-* [Additional information](https://github.com/NEZNAMY/TAB/wiki/Additional-information)
