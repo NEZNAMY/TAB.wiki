@@ -3,7 +3,6 @@ This is a collection of random information about the plugin not bound to any spe
 
 # Content
 * [Bedrock compatibility](#bedrock-compatibility)
-* [Updating the plugin](#updating-the-plugin)
 * [Vanish detection](#vanish-detection)
 
 # Bedrock compatibility
@@ -13,13 +12,6 @@ Currently, TAB does check for bedrock clients only for 1 function:
 * Displaying scoreboard numbers as 1-15 instead of all 0 even if it's set to all 0, because lines would not be ordered correctly.  
   
 For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance.
-
-# Updating the plugin
-Updating the plugin is always as simple as replacing old jar with the new one.  
-
-If any changes to configuration are made (changed / removed / added), TAB will automatically convert your existing configuration files to the latest format (most notably 2.9.2 -> 3.0.0, but any other changes as well).  
-
-Downgrading is completely unsupported, as old plugin version cannot know what the future config format is / will be. There is no reason for downgrading anyway.  
 
 # Vanish detection
 Although TAB does not manage player vanishing in any way, it checks for vanish status for features to be properly compatible. At the moment, vanishing detection is used for:  
