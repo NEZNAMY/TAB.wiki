@@ -63,4 +63,4 @@ global-playerlist:
 Now, players connected to "spyserver1" or "spyserver2" will see everyone on the network in tablist, but no one else (unless on another spy server / in the same server group) will see them.  
 
 # Compatibility with vanish plugins
-Since this feature takes over the tablist, it will result in compatibility issue with vanish plugins. To make it work correctly, you either need PremiumVanish on bungeecord, or a vanish plugin on backend servers with [TAB-Bridge](https://www.mc-market.org/resources/21641/) plugin installed.
+For compatibility with vanish plugins, vanish status must be detected correctly. See [Additional information - Vanish detection](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection) for more info.
