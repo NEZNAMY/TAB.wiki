@@ -23,7 +23,7 @@ Downgrading is completely unsupported, as old plugin version cannot know what th
 
 # Vanish detection
 Although TAB does not manage player vanishing in any way, it checks for vanish status for features to be properly compatible. At the moment, vanishing detection is used for:  
-* %vanished% placeholder (used for internal functionality, but can be used to display vanish statuc if one wants to)
+* %vanished% placeholder (used for internal functionality, but can be used to display vanish status if one wants to)
 * %online%, %serveronline% and %worldonline% will not count vanished players
 * [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) uses it to make sure it doesn't add extra spaces due to vanished players people cannot see (unless player can see vanished players, see below)
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) takes over the tablist, causing vanish plugins to fail to remove player from tablist, vanish check will make TAB remove vanished players
