@@ -8,6 +8,7 @@
 * [Announce command](#announce-command)  
 * [Additional settings](#additional-settings)  
 * [Limitations](#limitations)
+* [Longer lines](#longer-lines)
 * [Examples](#examples)
   * [Example 1 - per-world scoreboards](#example-1---per-world-scoreboards)
 
@@ -91,9 +92,20 @@ time - amount of seconds to display the scoreboard for
 
 # Limitations
 * Title is limited to 32 characters (including color codes) on <1.13.  
-* Line length is limited to 26 characters (including color codes) on <1.13 (64 on lines with static text).  
+* Line length is limited to 26 characters (including color codes) on <1.13 (64 on lines with static text). See [Longer lines](#longer-lines) for a possible bypass.
 * Only displays up to 15 lines.  
-* No, the red numbers on the right really cannot be removed from the plugin side (a client modification is needed).  
+* No, the red numbers on the right really cannot be removed from the plugin side (a client modification / resource pack is needed).  
+
+# Longer lines
+In order to make sure the scoreboard never flickers, it's only using prefix/suffix components to display text. These can easily be changed without any visual issues. The player name part, however, cannot be changed. A line has to be completely removed and a new one added. There's a chance a frame is rendered between these 2 packets are sent, causing the scoreboard to have 1 line missing for 1 frame, causing visual issue known as "flickering".  
+  
+However, if your scoreboard only has placeholders that don't change value often (pretty much any placeholder except animations, really), you can make TAB use player name part, allowing you to use additional up to 40 characters. To do so, add `Long|` prefix to all lines which should use this bypass.  
+```
+      lines:
+        - "Classic line with shorter limit"
+        - "Long|Long line with much higher character limit"
+```
+This bypass is automatically enabled for all lines which only use static text (since there's nothing to refresh and cause flickering), therefore doing it for such lines (like in the example above) has no effect.
 
 # Examples
 ## Example 1 - per-world scoreboards
