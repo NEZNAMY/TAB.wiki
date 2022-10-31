@@ -10,6 +10,7 @@
   * [Additional note 1 - Belowname incompatibility](#additional-note-1---belowname-incompatibility)
   * [Additional note 2 - Seeing own armor stands](#additional-note-2---seeing-own-armor-stands)
   * [Additional note 3 - Position desync](#additional-note-3---position-desync)
+  * [Additional note 4 - Hiding empty lines](#additional-note-4---hiding-empty-lines)
 
 # About
 Minecraft's name tags have a lot of limitations, which are listed at [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) page. This feature makes the nametag invisible and places invisible armor stands there instead (if you're wondering why not area effect clouds, [here's why](https://www.youtube.com/watch?v=6Gxm-bTE8L4)), bypassing all limits and allowing more lines as well. These are teleported every time players move, making it nearly impossible to notice. They are fully packet based (meaning they don't exist server side and will not stay in the map if anything goes wrong) and are processed asynchronously (has NO impact on your TPS).  
@@ -72,3 +73,6 @@ As a result of armor stands being spawned on top of you for everyone, using unof
 
 ## Additional note 3 - Position desync
 When flying (and sprinting?) into view distance of another player, position of the flying player will appear in the wrong location. This is a minecraft bug that has been present for years and is still present. Armor stands, however, appear on player's real location. As a result, armor stands will not be synced with player's position for other players. Easy way to confirm this is to crouch down until you hit the ground. You will magically teleport to the correct location for other players.
+
+## Additional note 4 - Hiding empty lines
+When a line is effectively empty, it is not displayed at all. This means if a line is not configured at all, it is hidden. If a line contains a placeholder and that placeholder returned empty value and there's nothing else in the line (or only color codes), the line will also be hidden and shown again if placeholder changes value.
