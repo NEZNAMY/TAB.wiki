@@ -1,19 +1,26 @@
 # Content
 Combine the knowledge gathered by reading the wiki to get interesting results, most frequently asked ones listed here.  
-* [Displaying death counter in tablist](#displaying-death-counter-in-tablist)
+* [Displaying kill / death counter in tablist](#displaying-kill--death-counter-in-tablist)
 * [Taking prefixes/suffixes from permission plugin](#taking-prefixessuffixes-from-permission-plugin)
 * [Showing player version in tablist](#showing-player-version-in-tablist)
 * [Replicating Purpur's TPSBar](#replicating-purpurs-tpsbar)
 * [BedWars1058 compatibility](#bedwars1058-compatibility)
 
-# Displaying death counter in tablist
+# Displaying kill / death counter in tablist
+Kills:  
+```
+yellow-number-in-tablist: 
+  enabled: true
+  value: "%statistic_player_kills%"
+```  
+Deaths:  
 ```
 yellow-number-in-tablist: 
   enabled: true
   value: "%statistic_deaths%"
 ```  
-Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) installed with statistic expansion (`/papi ecloud download statistic`).  
-**Note:** This is taken from server stats. You can modify / reset this for each player in `<main world>/stats/<player uuid>.json` file.  
+Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) installed with statistic expansion downloaded (`/papi ecloud download statistic` & `/papi reload`).  
+**Note:** These values are taken from server stats. You can modify / reset them for each player in `<main world>/stats/<player uuid>.json` file.  
 
 # Taking prefixes/suffixes from permission plugin
 Delete all groups from **groups.yml** and only keep this:
