@@ -85,7 +85,7 @@ conditions:
     yes: "<#FFFF55>%ping%</#FFAA00>"
     no: "<#FF5555>%ping%</#AA0000>"
 ```
-To use them, we will use `%condition:mspt%` and `%condition:ping`. Purpur's TPSBar is using mspt as bossbar progress with range from 0 to 50. This can be achieved with PlaceholderAPI's math expansion: `%math_0_{tab_placeholder_mspt}*2%`. It always uses `GREEN` color and `NOTCHED_20` style. Let's put all of this together in bossbar.yml:  
+To use them, we will use `%condition:mspt%` and `%condition:ping%`. Purpur's TPSBar is using mspt as bossbar progress with range from 0 to 50. This can be achieved with PlaceholderAPI's math expansion: `%math_0_{tab_placeholder_mspt}*2%`. It always uses `GREEN` color and `NOTCHED_20` style. Let's put all of this together:  
 ```
   bars:
     tpsbar:
@@ -95,7 +95,7 @@ To use them, we will use `%condition:mspt%` and `%condition:ping`. Purpur's TPSB
       text: "&7TPS&e: %condition:tps% &7MSPT&e: %condition:mspt% &7Ping&e: %condition:ping%&7ms"
 ```
 
-The last step is to configure when should this bossbar be displayed. One way is to use bossbar announce/send command. Another is to use display conditions. An example can look like `display-condition: "%permission:tab.tpsbar%`. Now, only players with the permission will see the bossbar.
+The last step is to configure when should this bossbar be displayed. One way is to use bossbar announce/send command. Another is to use display conditions. An example can look like `display-condition: "permission:tab.tpsbar`. Now, only players with the permission will see the bossbar.
 
 # BedWars1058 compatibility
 ## Sorting
