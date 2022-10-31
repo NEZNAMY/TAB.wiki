@@ -6,6 +6,7 @@
 * [Compatibility](https://github.com/NEZNAMY/TAB/wiki/Compatibility)
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 * [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
+* [Known issues](https://github.com/NEZNAMY/TAB/wiki/Known-issues)
 
 ## Core features
 * [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix)
