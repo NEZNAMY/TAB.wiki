@@ -66,6 +66,8 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 # PlaceholderAPI
 PlaceholderAPI is supported and relational placeholders are supported too. When parsing relational placeholders, TAB puts viewer as the first player argument and target player as second argument.  
   
+You can find most of placeholders that PlaceholderAPI offers on [PlaceholderAPI wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). Some plugins are not listed there, for those you'll need to check their own wiki for placeholders.  
+  
 TAB also offers its own placeholders into PlaceholderAPI. To enable the expansion, set
 ```
 placeholders:
