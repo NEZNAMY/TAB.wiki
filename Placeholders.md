@@ -66,7 +66,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 # PlaceholderAPI
 PlaceholderAPI is supported and relational placeholders are supported too. When parsing relational placeholders, TAB puts viewer as the first player argument and target player as second argument.  
   
-TAB also offers it's own placeholders into PlaceholderAPI. To enable the expansion, set
+TAB also offers its own placeholders into PlaceholderAPI. To enable the expansion, set
 ```
 placeholders:
   register-tab-expansion: true
