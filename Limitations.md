@@ -13,7 +13,7 @@ The part we don't like, but must accept. Knowing these in advance can help preve
 * Name cannot be effectively changed and plugin doesn't offer it.  
 * Since 1.13 the name can only have one code. That is either color or magic code (such as &4 or &l), but not both.  
 * Name does not support RGB codes.
-* Glow color and name color are both determined by the team color, they can't be different.
+* Name color and glow color are managed by the same variable, which means they cannot be different.
 
 **Bypass**: enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)  
 
