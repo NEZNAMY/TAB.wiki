@@ -134,7 +134,8 @@ This uses vault hook to get values from permission plugin. If you're using LuckP
 * Prefix/suffix length is limited to 16 characters (including color codes) on <1.13.  
 * Name cannot be effectively changed and plugin doesn't offer it.  
 * Since 1.13 the name can only have one code. That is either color or magic code (such as &4 or &l), but not both.  
-* Name does not support RGB codes
+* Name does not support RGB codes.
+* Name color and glow color are managed by the same variable, which means they cannot be different.
 
 **Bypass**: Enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)  
 
