@@ -65,37 +65,8 @@ You cannot use the `%placeholder%` format inside the math placeholder.
 
 Example for showing a player's health: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
   
-  
 ### text
 Text of the bossbar. Length is not limited, supports RGB codes on 1.16+. Does not support newlines.
-  
-  
-**All 4 properties support placeholders. This includes animations, which can be used to create changing text using a slow animation for example.**
-
-In the next example, the bossbar text will switch between the four texts we added in our animation:
-**animations.yml**
-``` 
-bossbarText:
-  change-interval: 10000
-  texts:
-    - "&avote.domain.com"
-    - "&a&nvote.domain.com"
-    - "&5vote.domain.com"
-    - "&5&nvote.domain.com"
-``` 
-**config.yml**
-```
-bossbar:
-  bars:
-    MyBossbar:
-      style: "PROGRESS"
-      color: "BLUE"
-      progress: "100"
-      text: "%animation:bossbarText%"
-      announcement-bar: false
-``` 
-
-You can also use some level progress placeholder in bossbar progress to make it look even better.   
 
 ### announcement-bar
 When set to true, the bossbar will not appear by default, only when used in announce command.
