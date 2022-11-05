@@ -1,5 +1,5 @@
 All of the commands that are available with TAB. Some of these commands have required permissions associated with them.
-If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Permissions are identical on BungeeCord.
+If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Permissions are same on BungeeCord.
 
 # Content
 * [Configuration](#configuration-commands)
