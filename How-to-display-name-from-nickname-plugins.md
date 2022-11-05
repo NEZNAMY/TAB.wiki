@@ -26,6 +26,8 @@ You only need to find correct PlaceholderAPI placeholder from your plugin and us
   
 `customtagname` doesn't work by default. It is a property introduced by [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode), which you need to enable to make it work. Even then, keep in mind that [you cannot see your own armor stands by default](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#additional-info), so you will still see your original name, just others won't.  
 
+**WARNING: Do NOT put nickname placeholder into tabprefix/tagprefix! You will end up with double names!**  
+
 # Plugins that actually change player's name
 **Example plugins: EazyNick**  
 
