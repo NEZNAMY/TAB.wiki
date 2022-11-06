@@ -18,18 +18,9 @@
 * [Common mistakes](#common-mistakes)
 
 # Enabling  
-To enable sorting, you must set  
-```
-scoreboard-teams:
-  enabled: true
-```
-Why this is required is explained in the Nametags feature's [Introduction](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#introduction).  
-To **verify** you enabled sorting, run `/tab debug`. It will say `Sorting type:` followed by anything except `DISABLED`.
+To enable sorting, you must have either [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) or [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) (or both) enabled.  
 
-You can then choose your sorting types by setting them in `sorting-types` under `scoreboard-teams`. Each sorting type takes arguments for how it should be applied to a user.  
-  
-In addition, if you require that your sorting be done case sensitive, you can enable `case-sensitive-sorting`.  
-If this option is set to true, the case of the sorting options entered in to each sorting type is important. For example, when sorting is case sensitive, `Joe` will be considered different from `joe`, and depending on the sorting type, may appear in a different place.
+To **verify** you enabled sorting, run `/tab debug`. It will say `Sorting type:` followed by anything except `DISABLED`.  
 
 # Methods of sorting
 Below are all of the different methods that you can use to sort players in TAB.  
