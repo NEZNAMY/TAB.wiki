@@ -4,6 +4,7 @@
   * [Proxy installation](#proxy-installation)
   * [Backend installation](#backend-installation)
   * [Mixed installation](#mixed-installation)
+* [Updating the plugin](#updating-the-plugin)
 
 # Bukkit/Spigot
 Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plugin into plugins folder and restart the server.  
