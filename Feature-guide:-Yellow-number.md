@@ -5,6 +5,8 @@
 * [Additional info](#additional-info)
   * [Additional note 1 - Appearance on Bedrock edition](#additional-note-1---appearance-on-bedrock-edition)
   * [Additional note 2 - Spectator gamemode](#additional-note-2---spectator-gamemode)
+* [Tips & Tricks](#tips--tricks)
+  * [Tip 1 - Displaying both ping and hearts](#tip-1---displaying-both-ping-and-hearts)
 
 # About
 The scoreboard objective with PLAYER_LIST display slot. It supports 2 display types:  
@@ -36,3 +38,9 @@ Disabling this feature is the only way to avoid these problems.
 
 ## Additional note 2 - Spectator gamemode
 The feature will not be visible on players with spectator gamemode. To resolve this, check out [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) feature.  
+
+# Tips & Tricks
+## Tip 1 - Displaying both ping and hearts
+The feature does not allow you to display both hearts and ping at the same time.  
+However, you can put ping into tabsuffix (`/tab group _DEFAULT_ tabsuffix " &e%ping%"`). Alternatively, you can use healthbar expansion from PlaceholderAPI and use `%healthbar_default%` in tabsuffix (but it won't look as good).  
+You can also enable [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) for alignment.
