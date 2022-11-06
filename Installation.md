@@ -1,17 +1,18 @@
+# Content
+* [Bukkit/Spigot](#bukkitspigot)
+* [BungeeCord](#bungeecord)
+  * [Proxy installation](#proxy-installation)
+  * [Backend installation](#backend-installation)
+  * [Mixed installation](#mixed-installation)
+
 # Bukkit/Spigot
 Installation on Bukkit/Spigot/Paper is as simple as it can be. Just put the plugin into plugins folder and restart the server.  
 Dynamic (re)loads at runtime such as `/plugman load tab` to load the plugin are fully supported. However, plugins hooking into TAB may break when you use plugman to reload it.
 
 # BungeeCord
-On BungeeCord, you have 2 options: **either** install TAB on the proxy server (BungeeCord), **or** all of your backend servers. As the backend server installation is explained above, we're going to focus on proxy installation here.  
-  
-**Warning! DO NOT install the plugin on both proxy and backend! Features will conflict!**
-
 ## Proxy installation
-Put the plugin into plugins folder of the proxy server and restart it.  
-  
+This is the recommended setup. Put the plugin into plugins folder of the proxy server and restart it.  
 **Recommended**: Install [TAB-Bridge](https://www.mc-market.org/resources/21641) on your backend servers for PlaceholderAPI support and more.  
-  
 **Note**: With BungeeCord installation use **/btab** command instead of **/tab**.  
   
 Advantages of proxy installation compared to installing on all backend servers instead:  
@@ -22,6 +23,12 @@ Advantages of proxy installation compared to installing on all backend servers i
   
 Disadvantages compared to installing on all backend servers instead:  
 * No [per-world player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) (can be achieved by installing the plugin on backend servers and disabling all features except the per-world player list)
+
+## Backend installation
+Just like when not using BungeeCord, install the plugin on all servers where you want the plugin. However, this setup is not recommended (see advantages of proxy installation).    
+
+## Mixed installation
+Mixed installation is absolutely not recommended and should be avoided. It requires you to disable features to make only 1 instance handle a single feature at a time, which most people fail miserably to do, resulting in issues such as header/footer flashing between proxy and backend configuration. With bridge you are able to achieve almost anything with proxy installation.  
 
 # Updating the plugin
 Updating the plugin is always as simple as replacing old jar with the new one.  
