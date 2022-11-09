@@ -11,7 +11,7 @@
 * [Where can i find current default config files?](https://github.com/NEZNAMY/TAB/tree/master/shared/src/main/resources)
 * [How can I split players into multiple columns?](#how-can-i-split-players-into-multiple-columns)
 * [How to use space in prefix/suffix command?](#how-to-use-spaces-in-prefixsuffix-command)
-* [Can I remove the green connection bar in tablist?](#can-i-remove-the-green-connection-bar-in-tablist)
+* [Can I change/remove the green connection bar in tablist?](#can-i-changeremove-the-green-connection-bar-in-tablist)
 * [Placeholder is not working](#placeholder-is-not-working)
 * [Nametags are white / Unlimited nametag mode duplicates nametags](#nametags-are-white--unlimited-nametag-mode-duplicates-nametags)
 * [How can I display ItemsAdder images?](#how-can-i-display-itemsadder-images)
@@ -63,7 +63,7 @@ Players are put into columns by the client, it is not managed by the server. The
 ## How to use spaces in prefix/suffix command?
 Use "", for example `/tab group owner tabprefix "&2&lOwner&r "`
 
-## Can I remove the green connection bar in tablist?
+## Can I change/remove the green connection bar in tablist?
 Connection bar is client sided and cannot be retextured or removed by TAB. You will need a custom minecraft client or a resource pack.  
 
 ## Placeholder is not working
