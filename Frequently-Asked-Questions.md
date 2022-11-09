@@ -64,7 +64,7 @@ Players are put into columns by the client, it is not managed by the server. The
 Use "", for example `/tab group owner tabprefix "&2&lOwner&r "`
 
 ## Can I remove the green connection bar in tablist?
-This is not possible to control from server side. The only way is to modify the minecraft client or with a resource pack.  
+Connection bar is client sided and cannot be retextured or removed by TAB. You will need a custom minecraft client or a resource pack.  
 
 ## Placeholder is not working
 Most common reasons for a placeholder to not work include:  
