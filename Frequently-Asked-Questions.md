@@ -86,7 +86,9 @@ Assuming you did configure at least something (the feature is enabled and /tab d
 ItemsAdder offers placeholders, which return the respective symbol to which your desired image is bound to. You can get them using ItemsAdder's PlaceholderAPI expansion using their `%img_<something>%` placeholder. ItemsAdder's internal placeholders (`:something:`) will not work in TAB.
 
 ## Why is the plugin not on Spigot anymore?
-I got banned for adding a line saying "Looking for scoreboard feature? Check out the [premium version]" on the bottom of features section in plugin description where [premium version] was a hyperlink to the premium version.
+I got banned for adding a line saying "Looking for scoreboard feature? Check out the [premium version]" on the bottom of features section in plugin description where [premium version] was a hyperlink to the premium version.  
+![image](https://user-images.githubusercontent.com/6338394/201393604-3bf7c453-da54-45d5-a16e-f6838550d8f7.png)
+
 
 ## How can I use UTF characters in configuration?
 **Option 1**: [Save the file in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) and use your desired symbol directly.  
