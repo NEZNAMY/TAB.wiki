@@ -127,6 +127,8 @@ When having enough online players for 3-4 columns and their name formats are too
 There isn't really any ideal solution for this. One option is to decrease GUI scale in client options to make text smaller. Another option is to make tablist entries shorter, such as avoiding using bold text (&l) or using short aliases for ranks instead of their full names (such as `A` instead of `Admin`).
 
 # API
+*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
+  
 To access this feature, you'll need to obtain `TablistFormatManager` instance. Get it using `TabAPI.getInstance().getTablistFormatManager()`. If this feature is disabled, the method will return null.  
   
 To get the values for the respective formatting, use the following:
