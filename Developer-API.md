@@ -3,7 +3,7 @@
 * [Getting started](#getting-started)
 * [The tab list](#the-tab-list)
   * [Formatting](#formatting)
-  * [Header and footer](#header-and-footer)
+  * [Header and footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
 * [Scoreboard teams](#scoreboard-teams)
   * [Changing prefix and suffix](#changing-prefix-and-suffix)
   * [Unlimited nametags](#unlimited-nametags)
@@ -110,20 +110,6 @@ To reset the values for the respective formatting back to their original values,
 * For prefixes, use `TablistFormatManager#resetPrefix(TabPlayer)`.
 * For names, use `TablistFormatManager#resetName(TabPlayer)`.
 * For suffixes, use `TablistFormatManager#resetSuffix(TabPlayer)`.
-
-## Header and footer
-To view or update the formatting for a player, you first need access to a `TabPlayer` instance. See above for how to get one of those.  
-You can then use the `HeaderFooterManager` to do this. Get its instance using `TabAPI.getInstance().getHeaderFooterManager()`.
-
-To set the header and/or footer for a player, use the following:
-* For just the header, use `HeaderFooterManager#setHeader(TabPlayer, String)`.
-* For just the footer, use `HeaderFooterManager#setFooter(TabPlayer, String)`.
-* For both the header and the footer, use `HeaderFooterManager#setHeaderAndFooter(TabPlayer, String, String)`.
-
-To reset the header and/or footer for a player back to their original values, use the following:
-* For just the header, use `HeaderFooterManager#resetHeader(TabPlayer, String)`.
-* For just the footer, use `HeaderFooterManager#resetFooter(TabPlayer, String)`.
-* For both the header and the footer, use `HeaderFooterManager#resetHeaderAndFooter(TabPlayer, String, String)`.
 
 # Scoreboard teams
 
