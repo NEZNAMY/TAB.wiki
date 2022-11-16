@@ -14,6 +14,10 @@
 * [Placeholder is not working](#placeholder-is-not-working)
   * [Internal placeholder is not working](#internal-placeholder-is-not-working)
   * [PlaceholderAPI placeholder is not working](#placeholderapi-placeholder-is-not-working)
+* [API](#api)
+  * [Server](#server-placeholders)
+  * [Player](#player-placeholders)
+  * [Relational](#relational-placeholders-1)
 
 # About
 TAB offers various placeholders to display the most common information. It also supports [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).
@@ -134,3 +138,47 @@ For example you can use %vault_prefix% instead of %vault-prefix%, %essentials_af
 If you have TAB installed on bungeecord, make sure you [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) as there is no other way to retrieve data from technically a different server.  
   
 If you have TAB on bukkit or the previous step did not work, make sure it works when using `/papi parse me <placeholder>`. If it does not work, the issue is not on TAB's end.
+
+# API
+*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
+  
+For working with placeholders, you will need the `PlaceholderManager`. Get it using `TabAPI.getInstance().getPlaceholderManager()`.
+
+Placeholders have two attributes:
+* An identifier, which is used to uniquely identify the placeholder. This is also what's usually used for replacement. For example, in `%uptime%`, the identifier is `%uptime%`.
+* A refresh rate in milliseconds, which is how often the placeholder's refresh function will be called, to get a new value to display.
+
+## Server placeholders
+Server placeholders are global to the entire plugin. Their values are not dependent on player.  
+Examples of server placeholders would be uptime and TPS placeholders.  
+  
+To register a new server placeholder, use `PlaceholderManager#registerServerPlaceholder(String, int, Supplier<Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
+```
+TabAPI.getInstance().getPlaceholderManager().registerServerPlaceholder("%system-time%", 50, () -> System.currentTimeMillis());
+```
+This placeholder will show current system time and update every 50 milliseconds.
+
+## Player placeholders
+Player placeholders are calculated on a per-player basis. These depend on the player that we want to get the value for.  
+Examples of player placeholders would be nickname and prefix.  
+  
+To register a new player placeholder, use `PlaceholderManager#registerPlayerPlaceholder(String, int, Function<TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
+```
+TabAPI.getInstance().getPlaceholderManager().registerPlayerPlaceholder("%player-uuid%", -1, player -> player.getUniqueId());
+```
+This placeholder will show player's UUID and never refreshes, since UUID doesn't change at runtime.  
+
+## Relational placeholders
+Relational placeholders are calculated using a pair of players, instead of a single one. These depend on the player pair that we want to get the value for. Their identifier must start with `rel_`.  
+  
+To register a new relational placeholder, use `PlaceholderManager#registerRelationalPlaceholder(String, int, BiFunction<TabPlayer, TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
+```
+TabAPI.getInstance().getPlaceholderManager().registerRelationalPlaceholder("%rel_staff_version%", 1000, (viewer, target) -> {
+    if (viewer.hasPermission("tab.staff")) {
+        return target.getVersion().getFriendlyName();
+    } else {
+        return "";
+    }
+});
+```
+This placeholder will show version of players, but only to those, who have `tab.staff` permission. First player in the method is viewer, second player is target. Same order is applied when hooking into PlaceholderAPI as well.
