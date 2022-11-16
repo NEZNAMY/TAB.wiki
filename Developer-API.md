@@ -1,8 +1,8 @@
 # Content
 * [Adding the dependency](#adding-the-dependency)
 * [Getting started](#getting-started)
-* [The tab list](#the-tab-list)
-  * [Formatting](#formatting)
+* The tab list
+  * [Player formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
   * [Header and footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
 * [Scoreboard teams](#scoreboard-teams)
   * [Changing prefix and suffix](#changing-prefix-and-suffix)
@@ -89,27 +89,6 @@ Now you have the instance, you can get a `TabPlayer` with the methods `getPlayer
 If no player was found with the UUID or the name that you gave, these methods will return `null`. It is important that you catch this, to avoid running in to a `NullPointerException`. You should **NOT** assume that just because a player has logged in that TAB will already have a player for them, as players are processed asynchronously. This will be especially true for join events like `PlayerJoinEvent`, as TAB's join handler may not fire before yours if it is at a lower priority to yours.
 
 If you want to be 100% sure that the player you want is loaded when you want to process them, use `PlayerLoadEvent`. This will give you the `TabPlayer` that has been loaded, so that you can process that `TabPlayer`. See below for more details how to use the event.  
-
-# The tab list
-
-## Formatting
-To view or update the formatting for a player, you first need access to a `TabPlayer` instance. See above for how to get one of those.  
-You can then use the `TablistFormatManager` to do this. Get its instance using `TabAPI.getInstance().getTablistFormatManager()`.
-
-To get the values for the respective formatting, use the following:
-* For prefixes, use `TablistFormatManager#getCustomPrefix(TabPlayer)` to get the current custom prefix, or `TablistFormatManager#getOriginalPrefix(TabPlayer)` to get the original prefix.
-* For names, use `TablistFormatManager#getCustomName(TabPlayer)` to get the current custom name, or `TablistFormatManager#getOriginalName(TabPlayer)` to get the original name.
-* For suffixes, use `TablistFormatManager#getCustomSuffix(TabPlayer)` to get the current custom suffix, or `TablistFormatManager#getOriginalSuffix(TabPlayer)` to get the original suffix.
-  
-To set the values for the respective formatting, use the following:
-* For prefixes, use `TablistFormatManager#setPrefix(TabPlayer, String)`.
-* For names, use `TablistFormatManager#setName(TabPlayer, String)`.
-* For suffixes, use `TablistFormatManager#setSuffix(TabPlayer, String)`.
-
-To reset the values for the respective formatting back to their original values, use the following:
-* For prefixes, use `TablistFormatManager#resetPrefix(TabPlayer)`.
-* For names, use `TablistFormatManager#resetName(TabPlayer)`.
-* For suffixes, use `TablistFormatManager#resetSuffix(TabPlayer)`.
 
 # Scoreboard teams
 
