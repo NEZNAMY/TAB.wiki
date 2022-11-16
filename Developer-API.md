@@ -1,9 +1,6 @@
-# Content
+# Page content
 * [Adding the dependency](#adding-the-dependency)
 * [Getting started](#getting-started)
-* The tab list
-  * [Player formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
-  * [Header and footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
 * [Scoreboard teams](#scoreboard-teams)
   * [Changing prefix and suffix](#changing-prefix-and-suffix)
   * [Unlimited nametags](#unlimited-nametags)
@@ -28,6 +25,11 @@
     * [Relational](#relational)
 * [Events](#Events)
 * [Other information](#other-information)
+
+# External Content
+* The tab list
+  * [Player formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
+  * [Header and footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
 
 # Adding the dependency
 
