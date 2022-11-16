@@ -15,9 +15,9 @@
   * [Internal placeholder is not working](#internal-placeholder-is-not-working)
   * [PlaceholderAPI placeholder is not working](#placeholderapi-placeholder-is-not-working)
 * [API](#api)
-  * [Server](#server-placeholders)
-  * [Player](#player-placeholders)
-  * [Relational](#relational-placeholders-1)
+  * [Server placeholders](#server-placeholders)
+  * [Player placeholders](#player-placeholders)
+  * [Relational placeholders](#relational-placeholders-1)
 
 # About
 TAB offers various placeholders to display the most common information. It also supports [PlaceholderAPI placeholders](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).
