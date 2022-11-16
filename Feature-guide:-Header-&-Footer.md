@@ -4,6 +4,7 @@
   * [Global settings](#global-settings)
   * [Per-world / per-server](#per-world--per-server)
   * [Per-group / per-player](#per-group--per-player)
+* [API](#api)
 * [Examples](#examples)
   * [Example 1](#example-1)
   * [Example 2](#example-2)
@@ -83,6 +84,21 @@ per-world:
         - "Header for group TestGroup in world MyWorld"
 ```
 Same for users, which can be configured in **users.yml**.
+
+# API
+*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
+  
+To access this feature, you'll need to obtain `HeaderFooterManager` instance. Get it using `TabAPI.getInstance().getHeaderFooterManager()`. If this feature is diabled, the method will return `null`.  
+  
+To set the header and/or footer for a player, use the following:
+* For just the header, use `HeaderFooterManager#setHeader(TabPlayer, String)`.
+* For just the footer, use `HeaderFooterManager#setFooter(TabPlayer, String)`.
+* For both the header and the footer, use `HeaderFooterManager#setHeaderAndFooter(TabPlayer, String, String)`.
+
+To reset the header and/or footer for a player back to their original values, use the following:
+* For just the header, use `HeaderFooterManager#resetHeader(TabPlayer, String)`.
+* For just the footer, use `HeaderFooterManager#resetFooter(TabPlayer, String)`.
+* For both the header and the footer, use `HeaderFooterManager#resetHeaderAndFooter(TabPlayer, String, String)`.
 
 # Examples
 ## Example 1
