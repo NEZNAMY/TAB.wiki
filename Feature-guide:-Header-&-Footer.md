@@ -88,7 +88,7 @@ Same for users, which can be configured in **users.yml**.
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
   
-To access this feature, you'll need to obtain `HeaderFooterManager` instance. Get it using `TabAPI.getInstance().getHeaderFooterManager()`. If this feature is diabled, the method will return `null`.  
+To access this feature, you'll need to obtain `HeaderFooterManager` instance. Get it using `TabAPI.getInstance().getHeaderFooterManager()`. If this feature is disabled, the method will return `null`.  
   
 To set the header and/or footer for a player, use the following:
 * For just the header, use `HeaderFooterManager#setHeader(TabPlayer, String)`.
