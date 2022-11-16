@@ -18,11 +18,6 @@
   * [Retrieving existing boss bars](#retrieving-existing-boss-bars)
   * [Players and boss bars](#players-and-boss-bars)
   * [Announcing boss bars](#announcing-boss-bars)
-* [Placeholders](#placeholders)
-  * [Types of placeholders](#types-of-placeholders)
-    * [Server](#server)
-    * [Player](#player)
-    * [Relational](#relational)
 * [Events](#Events)
 * [Other information](#other-information)
 
@@ -30,6 +25,7 @@
 * The tab list
   * [Player formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
   * [Header and footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
+* [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#api)
 
 # Adding the dependency
 
@@ -201,50 +197,6 @@ To determine whether a given player can see their boss bar, use `BossBarManager#
 To send a boss bar to all players on the server using `BossBarManager#announceBossBar`, which accepts a `String`, the name of the boss bar, and an `int`, the duration that the boss bar will be displayed for before it disappears.
 
 To retrieve the list of currently announced boss bars with `BossBarManager#getAnnouncedBossBars`.
-
-# Placeholders
-For working with placeholders, you will need the `PlaceholderManager`. Get it using `TabAPI.getInstance().getPlaceholderManager()`.
-
-Placeholders have two attributes:
-* An identifier, which is used to uniquely identify the placeholder. This is also what's usually used for replacement. For example, in `%uptime%`, the identifier is `%uptime%`.
-* A refresh rate, which is how often the placeholder's refresh function will be called, to get a new value to display.
-
-## Types of placeholders
-
-### Server
-Server placeholders are global to the entire plugin. Their values are not dependent on player.  
-Examples of server placeholders would be uptime and TPS placeholders.  
-  
-To register a new server placeholder, use `PlaceholderManager#registerServerPlaceholder(String, int, Supplier<Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
-```
-TabAPI.getInstance().getPlaceholderManager().registerServerPlaceholder("%system-time%", 50, () -> System.currentTimeMillis());
-```
-This placeholder will show current system time and update every 50 milliseconds.
-
-### Player
-Player placeholders are calculated on a per-player basis. These depend on the player that we want to get the value for.  
-Examples of player placeholders would be nickname and prefix.  
-  
-To register a new player placeholder, use `PlaceholderManager#registerPlayerPlaceholder(String, int, Function<TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
-```
-TabAPI.getInstance().getPlaceholderManager().registerPlayerPlaceholder("%player-uuid%", -1, player -> player.getUniqueId());
-```
-This placeholder will show player's UUID and never refreshes, since UUID doesn't change at runtime.  
-
-### Relational
-Relational placeholders are calculated using a pair of players, instead of a single one. These depend on the player pair that we want to get the value for. Their identifier must start with `rel_`.  
-  
-To register a new relational placeholder, use `PlaceholderManager#registerRelationalPlaceholder(String, int, BiFunction<TabPlayer, TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
-```
-TabAPI.getInstance().getPlaceholderManager().registerRelationalPlaceholder("%rel_staff_version%", 1000, (viewer, target) -> {
-    if (viewer.hasPermission("tab.staff")) {
-        return target.getVersion().getFriendlyName();
-    } else {
-        return "";
-    }
-});
-```
-This placeholder will show version of players, but only to those, who have `tab.staff` permission. First player in the method is viewer, second player is target. Same order is applied when hooking into PlaceholderAPI as well.
 
 # Events
 TAB is using a custom platform-independent event API. As such, the same event listener code will work on all supported platforms. Usage is also different, let's take a look at an example:  
