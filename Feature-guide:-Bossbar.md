@@ -136,8 +136,8 @@ A boss bar is made up of a few things:
 * The style. This determines how many segments, if any, the boss bar will be split in to.
 
 To create a boss bar, you can use `BossBarManager#createBossBar`.  
-The first variant of this (`BossBarManager#createBossBar(String, floar, BarColor, BarStyle`) accepts direct values.  
-The second variant accepts all of the previous as strings, to allow for placeholders, though the given placeholders must adhere to the following requirements:
+The first variant of this (`BossBarManager#createBossBar(String, float, BarColor, BarStyle`) accepts direct values.  
+The second variant (`BossBarManager#createBossBar(String, String, String, String`) accepts all of the previous as strings, to allow for placeholders, though the given placeholders must adhere to the following requirements:
 * Progress placeholders MUST return something that can be converted to a float with `Float.valueOf(String)`.
 * Colour and style placeholders MUST return something that can be converted to a `BarColor` or `BarStyle` respectively, using `Enum#valueOf(String)`.  
   
