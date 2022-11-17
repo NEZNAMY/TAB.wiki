@@ -129,7 +129,7 @@ There isn't really any ideal solution for this. One option is to decrease GUI sc
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
   
-To access this feature, you'll need to obtain `TablistFormatManager` instance. Get it using `TabAPI.getInstance().getTablistFormatManager()`. If this feature is disabled, the method will return null.  
+To access this feature, you'll need to obtain `TablistFormatManager` instance. Get it using `TabAPI.getInstance().getTablistFormatManager()`. If this feature is disabled, the method will return `null`.  
   
 To get the values for the respective formatting, use the following:
 * For prefixes, use `TablistFormatManager#getCustomPrefix(TabPlayer)` to get the current custom prefix, or `TablistFormatManager#getOriginalPrefix(TabPlayer)` to get the original prefix.
