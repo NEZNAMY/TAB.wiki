@@ -13,6 +13,7 @@
 * [Limitations on <1.9](#limitations-on-19)
 * [Additional info](#additional-info)
   * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
+* [API](#api)
 * [1.8 vs 1.9 bossbar](#18-vs-19-bossbar)
   * [Background](#background)
   * [Execution by plugins](#execution-by-plugins)
@@ -122,6 +123,45 @@ When using a bossbar announcement, you have a new placeholder available: `%count
 ## Additional note 1 - Hiding bar itself
 If you want to hide the bossbar itself and only show text, this is possible, but not from the plugin's side. You'll need to create a custom resource pack where the bar doesn't show up and only text does. Then, you need to force your players to get the resource pack.
   
+# API
+*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
+  
+To access this feature, you'll need to obtain `BossBarManager` instance. Get it using `TabAPI.getInstance().getBossBarManager()`. If this feature is disabled, the method will return `null`.  
+  
+A boss bar is made up of a few things:
+* A name. This is either the name given in the config, if the bar was loaded from the config, or the string form of the unique identifier described below.
+* A unique identifier. This is randomly generated, and is designed for use internally on older versions, where dedicated boss bars did not exist, and so an entity had to be used to create a boss bar.
+* A title. This is the display message of the boss bar. If placeholders are used, this will contain their raw identifiers, **without replacement**.
+* The progress. This is used to determine how many bars on the boss bar should be full.
+* The colour. This determines what colour the boss bar will appear when it is shown to clients.
+* The style. This determines how many segments, if any, the boss bar will be split in to.
+* The viewers. This is a list of all the players that can currently see the boss bar.
+
+## Creating a boss bar
+
+To create a boss bar, you can use `BossBarManager#createBossBar`. The first variant of this accepts a title string, the progress as a float, and the colour and style as enum constants.  
+The second variant accepts all of the previous as strings, to allow for placeholders, though the given placeholders must adhere to the following requirements:
+* Progress placeholders MUST return something that can be converted to a float with `Float.valueOf(String)`.
+* Colour and style placeholders MUST return something that can be converted to a `BarColor` or `BarStyle` respectively, using `Enum#valueOf(String)`. Note that `valueOf` is **case sensitive**.
+
+## Retrieving existing boss bars
+
+To retrieve a boss bar, you can either get by name (for boss bars defined in the configuration), or by unique ID (for boss bars defined by the API), using `BossBarManager#getBossBar`.
+
+## Players and boss bars
+
+To temporarily send a boss bar to a player, use `BossBarManager#sendBossBarTemporarily`, which accepts a `TabPlayer`, the target player to send the boss bar to, a `String`, the name of the boss bar to send, and an `int`, the duration that the boss bar will be shown for.
+
+To toggle a player's boss bar, you can use `BossBarManager#toggleBossBar`, which accepts a `TabPlayer`, the target player to toggle the boss bar for, and a `boolean`, whether to send a message to the player indicating that their boss bar has been toggled.
+
+To determine whether a given player can see their boss bar, use `BossBarManager#hasBossBarVisible`, and to set whether they have their boss bar visible, use `BossBarManager#setBossBarVisible`.
+
+## Announcing boss bars
+
+To send a boss bar to all players on the server using `BossBarManager#announceBossBar`, which accepts a `String`, the name of the boss bar, and an `int`, the duration that the boss bar will be displayed for before it disappears.
+
+To retrieve the list of currently announced boss bars with `BossBarManager#getAnnouncedBossBars`.
+
 # 1.8 vs 1.9 bossbar
 The way of displaying information in bossbar is completely different on 1.8 and 1.9+. Here you can find out why.  
 
