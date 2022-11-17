@@ -17,11 +17,10 @@
 * [Other information](#other-information)
 
 # External Content
-* The tab list
-  * [Player formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
-  * [Header and footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
 * [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar#api)
+* [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#api)
+* [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
 
 # Adding the dependency
 
