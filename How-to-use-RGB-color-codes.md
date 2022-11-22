@@ -24,7 +24,7 @@ Gradients:
 * `<gradient:#RRGGBB:#RRGGBB>Text</gradient>`  
 
 TAB uses the first by default, but is able to accept the other types as well without leaving any characters (such as `{}`) behind.  
-
+**Gradients only support 2 colors, using more will result in an invalid syntax and won't work.**
 **Don't forget to replace `RRGGBB` with actual hexadecimal numbers, for example `FFAA00`** (yes, some people straight up copy "RRGGBB" and ask why is it not working):  
 This color code has 256 red, 170 green and 0 blue. It is equal to the legacy color `6` (gold/orange).  
 
