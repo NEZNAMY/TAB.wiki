@@ -29,7 +29,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 
 ## Universal
 | Identifier  | Refresh interval | Description |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | %online%         | 1000 | total online player count (excluding vanished players) |
 | %world%          | -1 | name of world where player is |
 | %worldonline%    | 1000 | amount of players in the same world (excluding vanished players) |
@@ -54,7 +54,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 
 ## Bukkit only
 | Identifier  | Refresh interval | Description |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | %health%            | 100 | Player's health, rounded up to match Minecraft's heart display. |
 | %tps%               | 1000 | TPS of server from the last minute (measured by server) |
 | %vault-prefix%      | 1000 | prefix of player detected by Vault |
@@ -65,7 +65,7 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 
 ## BungeeCord only
 | Identifier  | Refresh interval | Description |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | %server%                    | -1 | name of server where player is |
 | %serveronline%              | 1000 | amount of online players on server where the player is (excluding vanished players) |
 | %online_\<servername\>%       | 1000 | amount of online players on specified server (excluding vanished players) |
