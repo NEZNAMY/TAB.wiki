@@ -10,7 +10,7 @@ It is job of plugin allowing bedrock clients to connect (probably Geyser) to cor
   
 Currently, TAB does check for bedrock clients for:  
 * Displaying scoreboard numbers as 1-15 instead of all 0 even if it's set to all 0, because lines would not be ordered correctly.  
-* Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout)
+* Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout#additional-note-3---bedrock-compatibility) for bedrock players.
   
 For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance.
 
