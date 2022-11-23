@@ -159,8 +159,9 @@ Layout feature is capable of working with all online players connected to the se
 The way this feature works is by filling up the tablist with fake players (obviously). However, on bedrock, these fake players can be seen even on places where it's unwanted. For that reason, this feature is automatically disabled for bedrock players.
 
 ## Additional note 4 - (In)compatibility with other plugins
-Plugins using teams and assigning empty player name into them for any purpose they need will break this feature. Since teamless players appear above players with team, TAB is not assigning these fake players into any team to easily solve this. Unfortunately, if another plugin assigns them and team name is alphabetically after team names used by TAB for players, it will break this feature (see [#533](https://github.com/NEZNAMY/TAB/issues/533)).  
-If you have this issue, you'll need to find out which plugin causes it and disable the function in it. Your best bet is to use /teams list and going through teams finding out which one was it. Another option is to use NBT editor and open scoreboard.dat file from your main world's folder. So far I only heard about LibsDisguises doing this (the team is called `LD_NoName`), though I was not able to reproduce this issue (perhaps it only affects old versions?).
+~~Plugins using teams and assigning empty player name into them for any purpose they need will break this feature. Since teamless players appear above players with team, TAB is not assigning these fake players into any team to easily solve this. Unfortunately, if another plugin assigns them and team name is alphabetically after team names used by TAB for players, it will break this feature (see [#533](https://github.com/NEZNAMY/TAB/issues/533)).  
+If you have this issue, you'll need to find out which plugin causes it and disable the function in it. Your best bet is to use /teams list and going through teams finding out which one was it. Another option is to use NBT editor and open scoreboard.dat file from your main world's folder. So far I only heard about LibsDisguises doing this (the team is called `LD_NoName`), though I was not able to reproduce this issue (perhaps it only affects old versions?).~~  
+Will be resolved in 3.1.6.
 
 # Examples
 ## Example 1
