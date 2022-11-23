@@ -28,44 +28,47 @@ Basic placeholders provided by the plugin. Most of these placeholders were added
 **Warning: Trying to use a bukkit-only placeholder on bungeecord because you decided to copypaste config to bungee installation will result in those placeholders to not work!** Use their PlaceholderAPI alternatives with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
 
 ## Universal
-| Identifier  | Description |
+| Identifier  | Refresh interval | Description |
 | ------------- | ------------- |
-| %online%         | total online player count except vanished players |
-| %world%          | name of world where player is |
-| %worldonline%    | amount of players in the same world, might be useful with per-world-playerlist enabled |
-| %ping%           | Player's ping to the server where TAB is installed. <br />**Note**: This value is measured by the server and TAB is only retrieving that value. If it's wrong, it's not a TAB issue. |
-| %player%         | player's real name, result of .getName(), cannot be fooled by plugins that change player name |
-| %time%           | current real time, output configurable in config.yml |
-| %date%           | current date, output configurable in config.yml |
-| %staffonline%    | amount of online players with tab.staff permission |
-| %nonstaffonline% | amount of online players without tab.staff permission ( online - staffonline ) |
-| %memory-used%    | used RAM of server in MB |
-| %memory-max%     | total RAM of server in MB |
-| %memory-used-gb% | used RAM of server in GB |
-| %memory-max-gb%  | total RAM of server in GB |
-| %player-version% | version of player, such as "1.14.4" |
-| %player-version-id% | network ID of player's version |
-| %luckperms-prefix%  | prefix from LuckPerms from the same instance when TAB is installed |
-| %luckperms-suffix%  | suffix from LuckPerms from the same instance when TAB is installed |
-| %displayname%       | display name set by permission plugin, typically prefix + name + suffix |
+| %online%         | 1000 | total online player count (excluding vanished players) |
+| %world%          | -1 | name of world where player is |
+| %worldonline%    | 1000 | amount of players in the same world (excluding vanished players) |
+| %ping%           | 500 | Player's ping to the server where TAB is installed. <br />**Note**: This value is measured by the server and TAB is only retrieving that value. If it's wrong, it's not a TAB issue. |
+| %player%         | -1 | player's real name, result of .getName(), cannot be fooled by plugins that change player name |
+| %time%           | 500 | current real time, output configurable in config.yml |
+| %date%           | 60000 | current date, output configurable in config.yml |
+| %staffonline%    | 2000 | amount of online players with tab.staff permission |
+| %nonstaffonline% | 2000 | amount of online players without tab.staff permission ( online - staffonline ) |
+| %memory-used%    | 200 | used RAM of server in MB |
+| %memory-max%     | -1 | total RAM of server in MB |
+| %memory-used-gb% | 200 | used RAM of server in GB |
+| %memory-max-gb%  | -1 | total RAM of server in GB |
+| %player-version% | -1 | version of player, such as "1.14.4" |
+| %player-version-id% | -1 | network ID of player's version |
+| %luckperms-prefix%  | 1000 | prefix from LuckPerms from the same instance when TAB is installed |
+| %luckperms-suffix%  | 1000 | suffix from LuckPerms from the same instance when TAB is installed |
+| %displayname%       | 500 | display name set by permission plugin, typically prefix + name + suffix |
+| %group% | 1000 | Returns player's primary group name. Used for internal functionality, but can be used as a display placeholder as well. |
+| %vanished% | 1000 | Returns true/false based on player's vanish status. Used for internal functionality, but can be used as a display placeholder as well. |
+| %% | -1 | Returns the `%` symbol. Useful to display `%` symbol without breaking all placeholders after it |
 
 ## Bukkit only
-| Identifier  | Description |
+| Identifier  | Refresh interval | Description |
 | ------------- | ------------- |
-| %health%            | Player's health, rounded up to match Minecraft's heart display. |
-| %tps%               | TPS of server from the last minute (measured by server) |
-| %mspt%              | Server's milliseconds per tick |
-| %vault-prefix%      | prefix of player detected by Vault |
-| %vault-suffix%      | suffix of player detected by Vault |
-| %afk%               | afk status of player, detected by Essentials / Purpur |
-| %mspt%              | server's current MSPT (requires paper core) |
+| %health%            | 100 | Player's health, rounded up to match Minecraft's heart display. |
+| %tps%               | 1000 | TPS of server from the last minute (measured by server) |
+| %vault-prefix%      | 1000 | prefix of player detected by Vault |
+| %vault-suffix%      | 1000 | suffix of player detected by Vault |
+| %afk%               | 500 | afk status of player, detected by Essentials / Purpur |
+| %mspt%              | 1000 | server's current milliseconds per tick (requires paper core) |
+| %essentialsnick% | -1 | Nickname from Essentials, otherwise player's name |
 
 ## BungeeCord only
-| Identifier  | Description |
+| Identifier  | Refresh interval | Description |
 | ------------- | ------------- |
-| %server%                    | name of server where player is |
-| %serveronline%              | amount of online players on server where the player is |
-| %online_\<servername\>%       | online players on specified server |
+| %server%                    | -1 | name of server where player is |
+| %serveronline%              | 1000 | amount of online players on server where the player is (excluding vanished players) |
+| %online_\<servername\>%       | 1000 | amount of online players on specified server (excluding vanished players) |
 
 # PlaceholderAPI
 PlaceholderAPI is supported and relational placeholders are supported too. When parsing relational placeholders, TAB puts viewer as the first player argument and target player as second argument.  
