@@ -1,5 +1,5 @@
 # About
-This is a collection of random information about the plugin not bound to any specific feature or function.
+This is a collection of random information about the plugin not necessarily limited to a single feature or function.
 
 # Content
 * [Bedrock compatibility](#bedrock-compatibility)
