@@ -176,4 +176,4 @@ The most common mistakes include:
   * Installing TAB on bungeecord without having any permission plugin on bungeecord.  
   
   [Debug command](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-debug-player) will help you identify if this is your case.
-* Using a plugin that causes TAB to fail to apply teams (ProtocolLib 5.0.0 dev builds, outdated eGlow versions, Tablisknu). This includes installing TAB plugin on both bukkit and bungeecord, causing the installations to conflict.
+* Using a plugin that causes TAB to fail to apply teams (such as Tablisknu). This includes installing TAB plugin on both bukkit and bungeecord, causing the installations to conflict.
