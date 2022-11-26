@@ -79,6 +79,7 @@ Full list of reasons can be found on the [Placeholders](https://github.com/NEZNA
 Assuming you did configure at least something (the feature is enabled and /tab debug shows any non-empty value as tagprefix), this means TAB failed to apply teams correctly. This is most likely a compatibility issue. Here are the most common ones:
 * Bug in outdated eGlow versions
 * Bug in ProtocolLib 5.0.0 dev builds
+* Bug in Tablisknu (skript addon)
 * Installing the plugin on both bukkit and bungeecord, which causes conflict (you'll need to pick one and remove it from the other one)
 * Disabling anti-override for teams and another plugin creating teams.
 
