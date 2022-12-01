@@ -79,7 +79,7 @@ scoreboard:
 ```
 
 # #6 - Disable tablist name formatting
-As you already know from both [tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#additional-note-1---nametag-format-in-tablist) and [nametag](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#additional-note-1---nametag-format-in-tablist) pages, nametag format appears in tablist if tablist name is not defined. You can take advantage of this to effectively disable one entire feature. However, you can only do this if:  
+As you already know from both [tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#additional-note-1---nametag-format-in-tablist) and [nametag](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#additional-note-1---nametag-format-in-tablist) pages, nametag format appears in tablist if tablist name is not defined. You can take advantage of this to effectively disable one entire feature and its cpu usage, while not losing on anything. However, you can only do this if:  
 * You are fine with nametag and tablist formats being identical, which also means all [nametag limitations](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#limitations) will transfer to tablist as well
 * You don't have any plugin formatting the tablist names
   
