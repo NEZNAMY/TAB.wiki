@@ -3,6 +3,8 @@
 * [Using an animation](#using-an-animation)
 * [Tips & Tricks](#tips--tricks)
 * [External tools](#external-tools)
+* [Additional info](#additional-info)
+  * [Additional note 1 - Frame synchronization](#additional-note-1---frame-synchronization)
 * [Examples](#examples)
   * [Example 1](#example-1)
 
@@ -47,6 +49,10 @@ If you want an animation that's too complicated to be done manually, you can che
 https://rgb.birdflop.com/  
 https://www.simplymc.art/AnimTAB/  
 https://starve-l.github.io/tab-animation.html
+
+# Additional info
+## Additional note 1 - Frame synchronization
+All animations start at the same time, which is time of plugin being (re)loaded. Thanks to this, all animations with the same amount of frames and same change interval will be synchronized.
 
 # Examples
 ## Example 1
