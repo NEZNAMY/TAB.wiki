@@ -7,6 +7,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#3 - Don't use RGB](#3---dont-use-rgb)  
 * [#4 - Disable anti-override](#4---disable-anti-override)  
 * [#5 - Disabling ByteBuf deserialization (BungeeCord only)](#5---disabling-bytebuf-deserialization-bungeecord-only)
+* [#6 - Disable tablist name formatting](#6---disable-tablist-name-formatting)
 
 # #1 - Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, such as placeholder for max player counts, since that value doesn't change at runtime. Another option is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
@@ -76,3 +77,10 @@ scoreboard-teams:
 scoreboard:
   respect-other-plugins: false
 ```
+
+# #6 - Disable tablist name formatting
+As you already know from both [tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#additional-note-1---nametag-format-in-tablist) and [nametag](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#additional-note-1---nametag-format-in-tablist) pages, nametag format appears in tablist if tablist name is not defined. You can take advantage of this to effectively disable one entire feature. However, you can only do this if:  
+* You are fine with nametag and tablist formats being identical, which also means all [nametag limitations](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#limitations) will transfer to tablist as well
+* You don't have any plugin formatting the tablist names
+  
+Whether you have another plugin attempting to handle them or not may not be easy to identify with a lot of plugins and not enough time spent configuring them. In that case, your best choice is to try it and see. If tablist names break, it means you have another plugin and cannot take advantage of this optimization option.  
