@@ -18,6 +18,7 @@
 * [Why is the plugin not on Spigot anymore?](#why-is-the-plugin-not-on-spigot-anymore)
 * [How can I use UTF characters in configuration?](#how-can-i-use-utf-characters-in-configuration)
 * [Is there a way to remove all players from tablist?](#is-there-a-way-to-remove-all-players-from-tablist)
+* [How to add images to tablist?](#how-to-add-images-to-tablist)
 
 ## How to make TAB work with LuckPerms?
 If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
@@ -99,3 +100,6 @@ I got banned for adding a line saying "Looking for scoreboard feature? Check out
 
 ## Is there a way to remove all players from tablist?
 For a player to be visible in game, they must be in the tablist as well. Remember the NPC in tablist issue? If you don't mind players not appearing in game, get a plugin that hides all players. If you want to see them in game however, your only choice is to put a lot of empty lines into header, which will push all players out of the screen.
+
+## How to add images to tablist?
+You can check out [this reddit post](https://www.reddit.com/r/admincraft/comments/llrgty/comment/gnswdcz/?utm_source=share&utm_medium=web2x&context=3). When using the symbol in configuration using \u format, don't forget to use `""` in config instead of `''`.
