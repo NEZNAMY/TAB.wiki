@@ -34,7 +34,7 @@
 
 ## I enabled MySQL and my prefix is now gone!
 When enabling [MySQL](https://github.com/NEZNAMY/TAB/wiki/MySQL), it will be used as a data storage and groups.yml / users.yml files will no longer be used.  
-If you want to upload your configuration to MySQL (or download it back to files), use [MySQL conversion commands](https://github.com/NEZNAMY/TAB/wiki/MySQL#data-conversion) - [`/tab mysql upload`](https://github.com/NEZNAMY/TAB/wiki/MySQL#uploading-from-files-to-mysql) and [`/tab mysql download`](https://github.com/NEZNAMY/TAB/wiki/MySQL#downloading-from-mysql-to-files) respectively.  
+If you want to upload your configuration to MySQL (or download it back to files), use [MySQL conversion commands](https://github.com/NEZNAMY/TAB/wiki/MySQL#data-conversion) - [`/tab mysql upload`](https://github.com/NEZNAMY/TAB/wiki/MySQL#uploading-from-files-to-mysql) and [`/tab mysql download`](https://github.com/NEZNAMY/TAB/wiki/MySQL#downloading-from-mysql-to-files), respectively.  
 After you are done, run `/tab reload` for the changes to take effect.
 
 ## Why do the abovename/belowname properties not work?
@@ -72,7 +72,7 @@ Connection bar is client sided and cannot be retextured or removed by TAB. You w
 ## Placeholder is not working
 Most common reasons for a placeholder to not work include:  
 * Using % symbol by itself, which breaks placeholder starts and ends and therefore breaks all placeholders after it (use %% to display the symbol)
-* Trying to use a PlaceholderAPI placeholder without downloading it's expansion (`/papi ecloud download <expansion name>` - name is what placeholder starts with) or not having PlaceholderAPI installed at all
+* Trying to use a PlaceholderAPI placeholder without downloading its expansion (`/papi ecloud download <expansion name>` - name is what placeholder starts with) or not having PlaceholderAPI installed at all
 * Trying to use [TAB's internal bukkit-only placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#bukkit-only) on BungeeCord
 * Trying to use [PlaceholderAPI placeholders on BungeeCord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) without installing [bridge plugin](https://www.mc-market.org/resources/20631/)
   
@@ -80,8 +80,6 @@ Full list of reasons can be found on the [Placeholders](https://github.com/NEZNA
 
 ## Nametags are white / Unlimited nametag mode duplicates nametags
 Assuming you did configure at least something (the feature is enabled and /tab debug shows any non-empty value as tagprefix), this means TAB failed to apply teams correctly. This is most likely a compatibility issue. Here are the most common ones:
-* Bug in outdated eGlow versions
-* Bug in ProtocolLib 5.0.0 dev builds
 * Bug in Tablisknu (skript addon)
 * Installing the plugin on both bukkit and bungeecord, which causes conflict (you'll need to pick one and remove it from the other one)
 * Disabling anti-override for teams and another plugin creating teams.
@@ -90,9 +88,8 @@ Assuming you did configure at least something (the feature is enabled and /tab d
 ItemsAdder offers placeholders, which return the respective symbol to which your desired image is bound to. You can get them using ItemsAdder's PlaceholderAPI expansion using their `%img_<something>%` placeholder. ItemsAdder's internal placeholders (`:something:`) will not work in TAB.
 
 ## Why is the plugin not on Spigot anymore?
-I got banned for adding a line saying "Looking for scoreboard feature? Check out the [premium version]" on the bottom of features section in plugin description where [premium version] was a hyperlink to the premium version.  
+I got banned for adding a line saying "Looking for scoreboard feature? Check out the [premium version]" on the bottom of features section in plugin description, where [premium version] was a hyperlink to the premium version.  
 ![image](https://user-images.githubusercontent.com/6338394/201393604-3bf7c453-da54-45d5-a16e-f6838550d8f7.png)
-
 
 ## How can I use UTF characters in configuration?
 **Option 1**: [Save the file in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) and use your desired symbol directly.  
