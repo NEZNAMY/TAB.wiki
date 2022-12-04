@@ -167,7 +167,7 @@ This detection, however, is not 100%. Because of that, you may still be experien
 Every possible mistake could be called "not reading this wiki page", but that would make this section pointless. For that reason let's call it list of mistakes made when following this page.  
 
 The most common mistakes include:  
-* Disabling teams, not realizing it disables sorting as well.
+* Disabling both teams and layout, not realizing it disables sorting as well.
 * Disabling anti-override without disabling teams in other plugins.
 * Mistaking `primary-group-finding-list` for sorting list, despite that list having nothing to do with sorting and by default even having a comment above it saying it has nothing to do with sorting.
 * Not configuring primary groups correctly. This can have multiple reasons, such as
