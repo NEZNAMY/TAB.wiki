@@ -25,7 +25,7 @@
 * For sorting, you have 2 options:
   * [Configure weights correctly in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities#luckperms) and then configure [sorting by groups](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#groups).  
   * If you want to sort by LuckPerms weights directly, use `PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%` for sorting.  
-Please note that this placeholder was added recently, so you may need to update your LP expansion (`/papi ecloud download luckperms` & `/papi reload`).
+**Note:** This placeholder was added recently, so you may need to update your LP expansion (`/papi ecloud download luckperms` & `/papi reload`).
 
 ## How can I make belowname not affect NPCs but keep it for players?
 **Option 1**: Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) and enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) in config.yml, then run `/tab group _DEFAULT_ belowname &c%health% Health`.  
