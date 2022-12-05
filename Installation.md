@@ -19,7 +19,7 @@ This is the recommended setup. Put the plugin into plugins folder of the proxy s
 Advantages of proxy installation compared to installing on all backend servers instead:  
 * Can use the [Global player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) 
 * Can use RGB colors for 1.16 clients even if backend servers are <1.16
-* Ability to limit what servers see the header/footer and bossbar (explained further at [Behind the scenes: Why you can still see visuals on a BungeeCord sub-server where TAB isn't installed](https://github.com/NEZNAMY/TAB/wiki/Behind-the-scenes:--Why-you-can-still-see-visuals-on-a-bungeecord-subserver-where-TAB-isn't-installed))
+* Avoid [header/footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#additional-note-1---not-resetting-on-server-switch) and [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar#additional-note-2---not-hiding-on-server-switch) not disappearing on server switch  
 * Configuration files in a single place for easier editing / no need to use MySQL for syncing data
   
 Disadvantages compared to installing on all backend servers instead:  
