@@ -13,6 +13,7 @@
 * [Limitations on <1.9](#limitations-on-19)
 * [Additional info](#additional-info)
   * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
+  * [Additional note 2 - Not hiding on server switch](#additional-note-2---not-hiding-on-server-switch)
 * [API](#api)
 * [1.8 vs 1.9 bossbar](#18-vs-19-bossbar)
   * [Background](#background)
@@ -123,6 +124,9 @@ When using a bossbar announcement, you have a new placeholder available: `%count
 ## Additional note 1 - Hiding bar itself
 If you want to hide the bossbar itself and only show text, this is possible, but not from the plugin's side. You'll need to create a custom resource pack where the bar doesn't show up and only text does. Then, you need to force your players to get the resource pack.
   
+## Additional note 2 - Not hiding on server switch
+When under a BungeeCord network and having TAB installed on backend server and switching to another server, the bossbar will not hide. This is because BungeeCord makes it look like a world switch to the client. To avoid thisthe only option is to install TAB on BungeeCord and [disable bossbar on the server](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers).  
+
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
   
