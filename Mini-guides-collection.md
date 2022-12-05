@@ -214,7 +214,7 @@ _DEFAULT_:
   nametagHat: "%condition:nametagHat%"
   abovenameNormal: "%condition:abovenameNormal%"
   abovenameHat: "%condition:abovenameHat%"
-  belownameNormal: "%belownameNormal%"
-  belownameHat: "%belownameHat%"
+  belownameNormal: "%condition:belownameNormal%"
+  belownameHat: "%condition:belownameHat%"
 ```
 If you are not using all 3 lines, you can also remove them from static lines. You may also need to adjust static height, since you may want different height of the prefix+name+suffix line based on if you have belowname or not, to avoid the line being too high.
