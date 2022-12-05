@@ -173,7 +173,7 @@ _DEFAULT_:
   nametagNormal: "%condition:nametagNormal%"
   nametagHat: "%condition:nametagHat%"
 ```
-Obviously don't forget to add your tabprefix and stuff. If you are using abovename and/or belowname as well, do the same for those lines as well. We already created static lines for them, let's use them.  
+Obviously don't forget to add your tabprefix and stuff. If you are using abovename and/or belowname as well, do the same for those lines as well. We already created static lines for them, let's create conditions for them.  
 ```
 conditions:
   nametagNormal:
