@@ -15,6 +15,7 @@
 
 # About
 This feature allows you to configure player name formats in the tablist.  
+![image](https://user-images.githubusercontent.com/6338394/205877929-4df82c78-9773-4614-b4a3-93e1673d6046.png)
   
 This feature can be configure in **config.yml** under **tablist-name-formatting** section.  
 
@@ -24,6 +25,9 @@ The display name is split into 3 parts for convenience:
 `tabprefix` - first part of the text, this is where prefix is usually configured  
 `customtabname` - second part of the text, it will be used as player name. If customtabname is not defined at all (not just setting empty value!), player's original name will be used instead  
 `tabsuffix` - last part of the text, this is where suffix is usually configured  
+  
+These values are then merged together and displayed in the tablist.  
+![image](https://user-images.githubusercontent.com/6338394/205877510-e40f93ce-80df-46f2-84f0-c113e0e813e8.png)
   
 ## Groups and users
 Properties can be applied in 2 ways: groups and users. Users can be defined by both username and their UUID. Values applied to users take priority over groups.  
