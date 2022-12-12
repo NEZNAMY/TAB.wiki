@@ -146,7 +146,12 @@ Although you can theoretically use as many sorting types as you want, there are 
 
 # Additional info
 ## Additional note 1 - Limitations
-All sorting elements and player names must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for all sorting types - values are internally replaced with numbers 1-9 (01-99 if 10+ results are defined etc) to avoid this limit as much as possible, however the rest is completely up to user. When trying to sort by a custom placeholder that returns multiple independent values or just using multiple sorting types, this might result in a second placeholder being entirely cut off. To avoid this, cut the placeholders yourself. For example, by only taking the first 4 characters from each one. If possible, use the `PLACEHOLDER` sorting type, which sorts by pre-defined values, to avoid this issue.  
+All sorting elements must together build a team name up to 16 characters long. Because of that, cuts in placeholder outputs may be required. TAB is already using the shortest possible values for all sorting types:  
+* `GROUPS`, `PERMISSIONS` and `PLACEHOLDER` - 1 character
+* `PLACEHOLDER_LOW_TO_HIGH` and `PLACEHOLDER_HIGH_TO_LOW` - 10 characters
+* `PLACEHOLDER_A_TO_Z` and `PLACEHOLDER_Z_TO_A` - as many as used
+
+All your sorting types must be within a 15 character limit. Any characters above that will be cut off (TAB reserves 1 character to ensure each player is in a unique team). To get the most out of it, use the 1-character sorting types where possible.
 
 ## Additional note 2 - per-world sorting
 Defining a per-world sorting type is not supported. However, this can be achieved with [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). Simply check for %world% and return one placeholder if it matches, another one if not. This will work with anything, not just worlds (server, regions, etc).
