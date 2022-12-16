@@ -1,2 +1,2 @@
-The wiki explains functionality of the plugin as of version **3.2.0**. If your config looks different or is missing some features, you are using an old version of the plugin. To get the latest version, check [releases](https://github.com/NEZNAMY/TAB/releases/).  
+The wiki explains functionality of the plugin as of version **3.2.1**. If your config looks different or is missing some features, you are using an old version of the plugin. To get the latest version, check [releases](https://github.com/NEZNAMY/TAB/releases/).  
 If TAB is installed on bungeecord, use **/btab** instead of **/tab**. The wiki will refer to /tab everywhere.
