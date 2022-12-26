@@ -3,7 +3,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 
 # Content
 * [Configuration](#configuration-commands)
-  * [/tab \<player/group/playeruuid\> \<name\> \<property\> [value]](#tab-playergroupplayeruuid-name-property-value)
+  * [/tab \<player/group/playeruuid\> \<name\> \<property\> [value] [options]](#tab-playergroupplayeruuid-name-property-value-options)
   * [/tab \<player/group/playeruuid\> \<name\> remove](#tab-playergroupplayeruuid-name-remove)
   * [/tab reload](#tab-reload)
   * [/tab debug [player]](#tab-debug-player)
@@ -30,7 +30,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * [Additional permissions](#additional-permissions)
 
 # Configuration commands
-## /tab \<player/group/playeruuid\> \<name\> \<property\> [value]
+## /tab \<player/group/playeruuid\> \<name\> \<property\> [value] [options]
 * **Permission:** `tab.change.<property>`
 * **Description:**  Changes a property of a group/player to the given value. No value argument will result in that property being deleted.
 
@@ -38,6 +38,10 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * For tablist: `tabprefix`, `customtabname`, and `tabsuffix`.
 * For nametag: `tagprefix` and `tagsuffix`.
 * Additional properties available when [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) is enabled: `abovename`, `belowname`, and `customtagname`.
+
+#### Options
+* `-s <server>` - Applying value only for a specific server
+* `-w <world>` - Applying value only for a specific world
 
 #### Notes
 * The `playeruuid` argument requires the name of an **online player** to apply the property change.
