@@ -25,8 +25,8 @@ The plugin supports all versions from **1.5.1** to **1.19.3**.
 * [Forge](https://minecraftforge.net) ❌
 
 ## Hybrid servers
-* [Mohist](https://mohist.red/) ✔
-* [Magma](https://magmafoundation.org/) 🟠 - 1.18.2 [has some issues](https://github.com/NEZNAMY/TAB/issues/653).
+* [Mohist](https://mohistmc.com/) ✔
+* [Magma](https://magmafoundation.org/) ✔
 * [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks ✔
 
 ## Proxies
