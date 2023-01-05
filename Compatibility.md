@@ -25,9 +25,11 @@ The plugin supports all versions from **1.5.1** to **1.19.3**.
 * [Forge](https://minecraftforge.net) ❌
 
 ## Hybrid servers
+* [Thermos](https://cyberdynecc.github.io/Thermos/index) ✔
 * [Mohist](https://mohistmc.com/) ✔
 * [Magma](https://magmafoundation.org/) ✔
-* [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks ✔
+
+*Please note that Mohist and Magma take long to update to new MC versions and release builds that do not support plugins, so those are obviously not supported. Read their release notes to confirm plugin support.*  
 
 ## Proxies
 * [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔
