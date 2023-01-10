@@ -28,8 +28,9 @@ The plugin supports all versions from **1.5.1** to **1.19.3**.
 * [Thermos](https://cyberdynecc.github.io/Thermos/index) ✔
 * [Mohist](https://mohistmc.com/) ✔
 * [Magma](https://magmafoundation.org/) ✔
+* [CatServer](https://catmc.org/) ✔
 
-*Please note that Mohist and Magma take long to update to new MC versions and release builds that do not support plugins, so those are obviously not supported. Read their release notes to confirm plugin support.*  
+*Please note that these take a long time to update to new MC versions and release builds that do not support plugins, so those are obviously not supported. Read their release notes to confirm plugin support.*  
 
 ## Proxies
 * [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔
