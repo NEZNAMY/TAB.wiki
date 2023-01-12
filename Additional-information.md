@@ -5,6 +5,7 @@ This is a collection of random information about the plugin not necessarily limi
 * [Bedrock compatibility](#bedrock-compatibility)
 * [Vanish detection](#vanish-detection)
 * [Async player loading](#async-player-loading)
+* [Scoreboard objective and team naming](#scoreboard-objective-and-team-naming)
 
 # Bedrock compatibility
 It is job of plugin allowing bedrock clients to connect (probably Geyser) to correctly translate all packets. If you are experiencing an issue on bedrock but not java, it is not an issue in TAB code.  
@@ -12,6 +13,8 @@ It is job of plugin allowing bedrock clients to connect (probably Geyser) to cor
 Currently, TAB does check for bedrock clients for:  
 * Displaying scoreboard numbers as 1-15 instead of all 0 even if it's set to all 0, because lines would not be ordered correctly.  
 * Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout#additional-note-3---bedrock-compatibility) for bedrock players.
+  
+These are the only 2 known changes that are required on TAB side. If you are experiencing an issue on bedrock only, before requesting a fix, make sure it's not a Geyser bug (such as [#3323](https://github.com/GeyserMC/Geyser/issues/3323)).  
   
 For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance.
 
@@ -37,3 +40,14 @@ For a player to be detected, at least one condition must be met:
 In order to not slow down the server, TAB loads players asynchronously on join. As a casual user this does not impact you, but there are some cases where you'll feel it:  
 * Players will not be accessible in the [API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) during PlayerJoinEvent
 * [TAB's PlaceholderAPI expansion](https://github.com/NEZNAMY/TAB/wiki/Placeholders#placeholderapi) will not be accessible during join process, such as when trying to use it in plugins editing join messages (the exception is `replace_` placeholder, which doesn't directly use any TAB code).
+
+# Scoreboard objective and team naming
+There's a well known BungeeCord bug that kicks players if a duplicate team or objective is registered. This message also shows the name of the objective/team. Before reporting this, make sure it actually comes from TAB.  
+TAB's objective and team naming:  
+* Objectives ("Objective ... already exists in this scoreboard")
+  * `TAB-BelowName` for [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
+  * `TAB-Scoreboard` for [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard)
+  * `TAB-YellowNumber` for [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
+* Teams ("Team ... already exists in this scoreboard")
+  * For sidebar scoreboard: `TAB-SB-TM-x` where `x` is a number from 1 to 15+ (for each line)
+  * For players: This is more complicated to use the 16 character limit to the max and heavily depends on configuration. If you are sorting by player names, part of player name will be there. The most reliable way is the team name (almost) always ending with `A` (or `B`, `C` etc if you tried to sort several players into the same slot).
