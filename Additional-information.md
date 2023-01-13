@@ -43,6 +43,7 @@ In order to not slow down the server, TAB loads players asynchronously on join. 
 
 # Scoreboard objective and team naming
 There's a well known BungeeCord bug that kicks players if a duplicate team or objective is registered. This message also shows the name of the objective/team. Before reporting this, make sure it actually comes from TAB.  
+  
 TAB's objective and team naming:  
 * Objectives ("Objective ... already exists in this scoreboard")
   * `TAB-BelowName` for [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
