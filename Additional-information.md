@@ -16,7 +16,7 @@ Currently, TAB does check for bedrock clients for:
   
 These are the only 2 known changes that are required on TAB side. If you are experiencing an issue on bedrock only, before requesting a fix, make sure it's not a Geyser bug (such as [#3323](https://github.com/GeyserMC/Geyser/issues/3323)).  
   
-For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance.
+For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance (if floodgate is on both bungeecord and bukkit, make sure [they are connected](https://wiki.geysermc.org/floodgate/setup/)).
 
 # Vanish detection
 Although TAB does not manage player vanishing in any way, it checks for vanish status for features to be properly compatible. At the moment, vanishing detection is used for:  
