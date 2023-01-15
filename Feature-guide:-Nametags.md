@@ -50,7 +50,7 @@ _NEZNAMY_:
 237d8b55-3f97-4749-aa60-e9fe97b45062:
   tagprefix: "&6&lTAB &r"
 ```
-This can also be achieved with commands, in this case `/tab player _NEZNAMY_ tabprefix "&4&lAdmin &r"` or `/tab playeruuid _NEZNAMY_ tabprefix "&4&lAdmin &r"`.  
+This can also be achieved with commands, in this case `/tab player _NEZNAMY_ tagprefix "&4&lAdmin &r"` or `/tab playeruuid _NEZNAMY_ tagprefix "&4&lAdmin &r"`.  
   
 Properties can also be set as "default" for everyone who does not have them defined. For that purpose, a group keyword `_DEFAULT_` was made.  
 **groups.yml**  
