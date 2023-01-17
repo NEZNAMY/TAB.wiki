@@ -12,9 +12,10 @@ It is job of plugin allowing bedrock clients to connect (probably Geyser) to cor
   
 Currently, TAB does check for bedrock clients for:  
 * Displaying scoreboard numbers as 1-15 instead of all 0 even if it's set to all 0, because lines would not be ordered correctly.  
-* Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout#additional-note-3---bedrock-compatibility) for bedrock players.
+* Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) for bedrock players.
+* Disabling [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) for bedrock players due to many issues with the feature on bedrock.
   
-These are the only 2 known changes that are required on TAB side. If you are experiencing an issue on bedrock only, before requesting a fix, make sure it's not a Geyser bug (such as [#3323](https://github.com/GeyserMC/Geyser/issues/3323)).  
+These are the only 3 known changes that are required on TAB side. If you are experiencing an issue on bedrock only, before requesting a fix, make sure it's not a Geyser bug (such as [#3323](https://github.com/GeyserMC/Geyser/issues/3323)).  
   
 For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance (if TAB is on bukkit and floodgate is on both bungeecord and bukkit, make sure [they are connected](https://wiki.geysermc.org/floodgate/setup/)).
 
