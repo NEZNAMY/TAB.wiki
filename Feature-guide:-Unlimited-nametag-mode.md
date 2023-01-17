@@ -70,6 +70,7 @@ This feature makes nametag invisible so it can display armor stands instead. Vis
   
 ## Additional note 2 - Seeing own armor stands
 As a result of armor stands being spawned on top of you for everyone, using unofficial minecraft modifications won't allow you to see your own armor stands with F5 like with vanilla nametags. If you want to see them, run `/tab nametag preview` (the command is a toggle).  
+When using a modified client, you may end up with double nametags. One of them is the vanilla one and second is using armor stands. Modified clients usually don't respect visibility rule and make nametag visible despite TAB setting it to be invisible.  
 **Note:** Armor stand movement will be delayed. This is caused by ping and missing movement animation of self when moving. The delay is not visible when looking at other players (since other players animate along with armor stands).
 
 ## Additional note 3 - Position desync
