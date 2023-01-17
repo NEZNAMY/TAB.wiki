@@ -11,8 +11,7 @@
 * [Additional info](#additional-info)
   * [Additional note 1 - YellowNumber incompatibility](#additional-note-1---yellownumber-incompatibility)
   * [Additional note 2 - Global playerlist incompatibility](#additional-note-2---global-playerlist-incompatibility)
-  * [Additional note 3 - Bedrock compatibility](#additional-note-3---bedrock-compatibility)
-  * [Additional note 4 - Entries in chat complete](#additional-note-4---entries-in-chat-complete)
+  * [Additional note 3 - Entries in chat complete](#additional-note-3---entries-in-chat-complete)
 * [Examples](#examples)
   * [Example 1](#example-1)
   * [Example 2](#example-2)
@@ -155,10 +154,7 @@ The way this feature works is by pushing all real players out of the tablist and
 As a result, enabling [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) feature won't make any difference, since real players aren't visible in the tablist.  
 Layout feature is capable of working with all online players connected to the server where TAB is installed, meaning it can show players from all servers when installed on BungeeCord. Because of this, if you use layout, you can just disable global playerlist to reduce resource usage.
 
-## Additional note 3 - Bedrock compatibility
-The way this feature works is by filling up the tablist with fake players (obviously). However, on bedrock, these fake players can be seen even on places where it's unwanted. For that reason, this feature is automatically disabled for bedrock players.
-
-## Additional note 4 - Entries in chat complete
+## Additional note 3 - Entries in chat complete
 Since 1.19.3, entries will also appear in chat complete. The mechanic I was using to hide them on older versions was removed in 1.19.3. There is currently no way to avoid this.
 
 # Examples
