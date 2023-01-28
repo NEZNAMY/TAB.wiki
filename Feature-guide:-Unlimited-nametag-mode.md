@@ -8,7 +8,7 @@
   * [Additional settings](#additional-settings)  
 * [Additional info](#additional-info)  
   * [Additional note 1 - Belowname incompatibility](#additional-note-1---belowname-incompatibility)
-  * [Additional note 2 - Seeing own armor stands](#additional-note-2---seeing-own-armor-stands)
+  * [Additional note 2 - F5 view](#additional-note-2---f5-view)
   * [Additional note 3 - Position desync](#additional-note-3---position-desync)
   * [Additional note 4 - Hiding empty lines](#additional-note-4---hiding-empty-lines)
 
@@ -68,7 +68,7 @@ test:
 This feature makes nametag invisible so it can display armor stands instead. Visibility rule also applies to [Vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname), making it not display. You can just disable it as you won't see it anyway. To restore the visual, run `/tab group _DEFAULT_ belowname %health% Health`.  
 **Tip:** If you want to show hearts like in the tablist instead of a number, download the HealthBar expansion for PlaceholderAPI and use `%healthbar_default%` in the command instead.  
   
-## Additional note 2 - Seeing own armor stands
+## Additional note 2 - F5 view
 As a result of armor stands being spawned on top of you for everyone, using unofficial minecraft modifications won't allow you to see your own armor stands with F5 like with vanilla nametags. If you want to see them, run `/tab nametag preview` (the command is a toggle).  
 When using a modified client, you may end up with double nametags. One of them is the vanilla one and second is using armor stands. Modified clients usually don't respect visibility rule and make nametag visible despite TAB setting it to be invisible.  
 **Note:** Armor stand movement will be delayed. This is caused by ping and missing movement animation of self when moving. The delay is not visible when looking at other players (since other players animate along with armor stands).
