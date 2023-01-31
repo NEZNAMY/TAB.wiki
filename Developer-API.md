@@ -8,16 +8,12 @@
   * [Collision](#collision)
   * [Altering team names](#altering-team-names)
   * [Disabling team handling](#disabling-team-handling)
-* [Scoreboards](#scoreboards)
-  * [Creating custom scoreboards](#creating-custom-scoreboards)
-  * [Showing custom scoreboards](#showing-custom-scoreboards)
-  * [Toggling scoreboard visibility](#toggling-scoreboard-visibility)
-  * [Announcing a scoreboard](#announcing-a-scoreboard)
 * [Events](#Events)
 
 # External Content
 * [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar#api)
 * [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
+* [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard#api)
 * [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#api)
 
@@ -131,28 +127,6 @@ To disable team handling, you need to use the `TeamManager`. Get it using `TabAP
 To pause team handling for a specific player, use `TeamManager#pauseTeamHandling(TabPlayer)`. This will unregister the player's team and disable anti-override for teams. If team handling was already paused for the player, this simply returns.  
 To resume team handling for a specific player, use `TeamManager#resumeTeamHandling(TabPlayer)`. This will register the player's team and enable anti-override for teams. If team handling was not already paused for the player, this simply returns.  
 To determine whether a player has their team handling paused, use `TeamManager#hasTeamHandlingPaused(TabPlayer)`.
-
-# Scoreboards
-For scoreboard management, you should use the `ScoreboardManager`. Get it using `TabAPI.getInstance().getScoreboardManager()`.
-
-## Creating custom scoreboards
-
-You can create and register new scoreboards using `ScoreboardManager#createScoreboard(String, String, List<String>)`, where the first `String` is the name, the second `String` is the title that will be displayed, and the `List<String>` is the list of lines that the scoreboard will display.
-
-## Showing custom scoreboards
-
-To show your new scoreboard to a player, you can use `ScoreboardManager#showScoreboard(TabPlayer, Scoreboard)`, where the `TabPlayer` is the player you want to show the scoreboard to, and the `Scoreboard` is the scoreboard you want to show. Doing this will also disable automatic scoreboard updating for the player, so that your scoreboard does not get overridden until you unregister it.  
-To reset the scoreboard that a player is using to the default scoreboard that they should be seeing as determined by the config, use `ScoreboardManager#resetScoreboard(TabPlayer)`.  
-To determine whether a player has a custom scoreboard set (one that was shown through the API), use `ScoreboardManager#hasCustomScoreboard(TabPlayer)`.
-
-## Toggling scoreboard visibility
-
-To change whether a player can see scoreboards, use `ScoreboardManager#setScoreboardVisible(TabPlayer, boolean, boolean)`, and to determine whether a player can see scoreboards, use `ScoreboardManager#hasScoreboardVisible(TabPlayer)`.  
-To toggle whether a player can see scoreboards, use `ScoreboardManager#toggleScoreboard(TabPlayer, boolean)`. This will either make scoreboards visible if they are not already, or make them hidden if they are currently visible.
-
-## Announcing a scoreboard
-
-To announce a scoreboard to all players on the server for a given amount of ticks, use `ScoreboardManager#announceScoreboard(String, int)`, which will lookup a scoreboard with the given `String` name, and if one is found, send it to all players for the given `int` ticks.
 
 # Events
 TAB is using a custom platform-independent event API. As such, the same event listener code will work on all supported platforms. Usage is also different, let's take a look at an example:  
