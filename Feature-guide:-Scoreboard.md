@@ -9,6 +9,11 @@
 * [Additional settings](#additional-settings)  
 * [Limitations](#limitations)
 * [Longer lines](#longer-lines)
+* [API](#api)
+  * [Creating custom scoreboards](#creating-custom-scoreboards)
+  * [Showing custom scoreboards](#showing-custom-scoreboards)
+  * [Toggling scoreboard visibility](#toggling-scoreboard-visibility)
+  * [Announcing a scoreboard](#announcing-a-scoreboard)
 * [Examples](#examples)
   * [Example 1 - per-world scoreboards](#example-1---per-world-scoreboards)
 
@@ -106,6 +111,26 @@ However, if your scoreboard only has placeholders that don't change value often 
         - "Long|Long line with much higher character limit"
 ```
 This bypass is automatically enabled for all lines which only use static text (since there's nothing to refresh and cause flickering), therefore doing it for such lines (like in the example above) has no effect.
+
+# API
+*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
+  
+To access this feature, you'll need to obtain `ScoreboardManager` instance. Get it using `TabAPI.getInstance().getScoreboardManager()`. If this feature is disabled, the method will return `null`. 
+
+## Creating custom scoreboards
+You can create and register new scoreboards using `ScoreboardManager#createScoreboard(String, String, List<String>)`, where the first `String` is the name, the second `String` is the title that will be displayed, and the `List<String>` is the list of lines that the scoreboard will display.
+
+## Showing custom scoreboards
+To show your new scoreboard to a player, you can use `ScoreboardManager#showScoreboard(TabPlayer, Scoreboard)`, where the `TabPlayer` is the player you want to show the scoreboard to, and the `Scoreboard` is the scoreboard you want to show. Doing this will also disable automatic scoreboard updating for the player, so that your scoreboard does not get overridden until you unregister it.  
+To reset the scoreboard that a player is using to the default scoreboard that they should be seeing as determined by the config, use `ScoreboardManager#resetScoreboard(TabPlayer)`.  
+To determine whether a player has a custom scoreboard set (one that was shown through the API), use `ScoreboardManager#hasCustomScoreboard(TabPlayer)`.
+
+## Toggling scoreboard visibility
+To change whether a player can see scoreboards, use `ScoreboardManager#setScoreboardVisible(TabPlayer, boolean, boolean)`, and to determine whether a player can see scoreboards, use `ScoreboardManager#hasScoreboardVisible(TabPlayer)`.  
+To toggle whether a player can see scoreboards, use `ScoreboardManager#toggleScoreboard(TabPlayer, boolean)`. This will either make scoreboards visible if they are not already, or make them hidden if they are currently visible.
+
+## Announcing a scoreboard
+To announce a scoreboard to all players on the server for a given amount of ticks, use `ScoreboardManager#announceScoreboard(String, int)`, which will lookup a scoreboard with the given `String` name, and if one is found, send it to all players for the given `int` ticks.
 
 # Examples
 ## Example 1 - per-world scoreboards
