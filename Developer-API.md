@@ -19,8 +19,8 @@
 # External Content
 * [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar#api)
 * [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
-* [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#api)
 * [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
+* [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#api)
 
 # Adding the dependency
 
