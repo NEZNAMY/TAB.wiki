@@ -2,17 +2,14 @@
 * [Adding the dependency](#adding-the-dependency)
 * [Getting started](#getting-started)
 * [Scoreboard teams](#scoreboard-teams)
-  * [Changing prefix and suffix](#changing-prefix-and-suffix)
   * [Unlimited nametags](#unlimited-nametags)
-  * [Manipulating visibility](#manipulating-visibility)
-  * [Collision](#collision)
   * [Altering team names](#altering-team-names)
-  * [Disabling team handling](#disabling-team-handling)
 * [Events](#Events)
 
 # External Content
 * [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar#api)
 * [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#api)
+* [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#api)
 * [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard#api)
 * [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#api)
@@ -79,18 +76,12 @@ If no player was found with the UUID or the name that you gave, these methods wi
 If you want to be 100% sure that the player you want is loaded when you want to process them, use `PlayerLoadEvent`. This will give you the `TabPlayer` that has been loaded, so that you can process that `TabPlayer`. See below for more details how to use the event.  
 
 # Scoreboard teams
-
-## Changing prefix and suffix
-To change these, you first need access to a `TabPlayer` instance. See above for how to get one of those.  
-You can then use the `TeamManager` to do this.
-
-First, get an instance of the `TeamManager` with `TabAPI.getInstance().getTeamManager()`, then set the prefix of a player with `TeamManager#setPrefix(TabPlayer, String)`, or if you want to set the suffix, use `TeamManager#setSuffix(TabPlayer, String)`.
-
-For properties that require the unlimited nametag feature, you can get the team manager with `TabAPI.getInstance().getTeamManager()`, and check if it is an instance of the `UnlimitedNametagManager` with `TabAPI.getInstance().getTeamManager() instanceof UnlimitedNametagManager`.
+*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
+  
+To access this feature, you'll need to obtain `TeamManager` instance. Get it using `TabAPI.getInstance().getTeamManager()`. If this feature is disabled, the method will return `null`.  
 
 ## Unlimited nametags
-Unlimited nametags is a feature that uses armour stands instead of scoreboard teams to allow much greater freedom and customisation for nametags.  
-This is an optional, opt-in feature, meaning not all servers will have it enabled. To check if the server has this enabled, check if the `TeamManager` is an `UnlimitedNametagManager`.
+To check if the server has this enabled, check if `TabAPI.getInstance().getTeamManager() instanceof UnlimitedNametagManager`.
 
 To set a custom nametag name for a player, use `UnlimitedNametagManager#setName(TabPlayer, String)`.  
 To reset a player's nametag back to it's original value, use `UnlimitedNametagManager#resetName(TabPlayer)`.
@@ -100,33 +91,11 @@ To reset a specific line, either above or below the player's nametag, use `Unlim
 
 You can retrieve the values through their respective `get` methods. For example, to get a player's custom (the one set in the API) nametag name, use `UnlimitedNametagManager#getCustomName(TabPlayer)`, or to get the original value, use `UnlimitedNametagManager#getOriginalName(TabPlayer)`.
 
-## Manipulating visibility
-To change whether a player's nametag is visible, you first need a `TabPlayer`. Then, you can do so using the `TeamManager`.
-
-To hide a player's nametag from everyone, you can use `TeamManager#hideNametag(TabPlayer)`, or to hide it from a specific player, you can use `TeamManager#hideNametag(TabPlayer, TabPlayer)`, where the first `TabPlayer` is the player who's nametag you want to hide, and the second `TabPlayer` is the player who you want to hide the first player's nametag from.
-
-To show a player's nametag to everyone, you can use `TeamManager#showNametag(TabPlayer)`, or to show it to a specific player, you can use `TeamManager#showNametag(TabPlayer, TabPlayer)`, where the first `TabPlayer` is the player who's nametag you want to show, and the second `TabPlayer` is the player who you want to show the first player's nametag to.
-
-To see if a player's nametag is hidden from everyone, you can use `TeamManager#hasHiddenNametag(TabPlayer)`, or to see if a player's nametag is hidden from a specific player, you can use `TeamManager#hasHiddenNametag(TabPlayer, TabPlayer)`, where the first `TabPlayer` is the player who's nametag you want to check is hidden, and the second `TabPlayer` is the player who you want to check if they can see the first player's nametag.
-
-## Collision
-To access collision rules for players, you need to use the `TeamManager`. Get it using `TabAPI.getInstance().getTeamManager()`.
-
-To get the collision rule for a player, use `TeamManager#getCollisionRule(TabPlayer)`.  
-To set the collision rule for a player, use `TeamManager#setCollisionRule(TabPlayer, Boolean)`, where the `Boolean` is whether the collision rule is enabled or not.
-
 ## Altering team names
 To alter team names for players, you need to use the `TeamManager`.  Get it using `TabAPI.getInstance().getTeamManager()`.
 
 To get the forced team name, use `TeamManager#getForcedTeamName(TabPlayer)`.  
 To force the player to have a specific team name, use `TeamManager#forceTeamName(TabPlayer, String)`, where the `String` is the forced name of the team.
-
-## Disabling team handling
-To disable team handling, you need to use the `TeamManager`. Get it using `TabAPI.getInstance().getTeamManager()`.
-
-To pause team handling for a specific player, use `TeamManager#pauseTeamHandling(TabPlayer)`. This will unregister the player's team and disable anti-override for teams. If team handling was already paused for the player, this simply returns.  
-To resume team handling for a specific player, use `TeamManager#resumeTeamHandling(TabPlayer)`. This will register the player's team and enable anti-override for teams. If team handling was not already paused for the player, this simply returns.  
-To determine whether a player has their team handling paused, use `TeamManager#hasTeamHandlingPaused(TabPlayer)`.
 
 # Events
 TAB is using a custom platform-independent event API. As such, the same event listener code will work on all supported platforms. Usage is also different, let's take a look at an example:  
