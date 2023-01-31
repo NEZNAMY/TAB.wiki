@@ -37,7 +37,7 @@ The plugin supports all versions from **1.5** to **1.19.3**.
 * [Velocity](https://www.velocitypowered.com/) ❌ [(here's why)](https://gist.github.com/NEZNAMY/21c1aabe57a0a462ee175386c510fdf8)  
 
 # Supported Java versions
-TAB is compiled with **Java 8** and should support all versions above it. It was tested and worked fine on **Java 17** as well.
+TAB is compiled with **Java 8** and should support all versions above it, since Java is backwards compatible. It was tested and worked fine on **Java 17** as well and should support any and all future versions.
 
 # Compatibility issues
 * **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
