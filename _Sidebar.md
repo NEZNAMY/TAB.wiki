@@ -9,7 +9,6 @@
 * [Known issues](https://github.com/NEZNAMY/TAB/wiki/Known-issues)
 
 ## Core features
-* [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix)
 * [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
 * [Bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar)
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist)
