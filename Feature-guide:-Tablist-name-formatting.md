@@ -155,14 +155,14 @@ There isn't really any ideal solution for this. Here are a few that might help:
 To access this feature, you'll need to obtain `TablistFormatManager` instance. Get it using `TabAPI.getInstance().getTablistFormatManager()`. If this feature is disabled, the method will return `null`.  
   
 To set the values for the respective formatting, use the following:
-* `TablistFormatManager#setPrefix(TabPlayer, String)`.
-* `TablistFormatManager#setName(TabPlayer, String)`.
-* `TablistFormatManager#setSuffix(TabPlayer, String)`.
+* `TablistFormatManager#setPrefix(TabPlayer, String)`
+* `TablistFormatManager#setName(TabPlayer, String)`
+* `TablistFormatManager#setSuffix(TabPlayer, String)`
   
 To reset the values for the respective formatting back to their original values, use the following:
-* `TablistFormatManager#resetPrefix(TabPlayer)`.
-* `TablistFormatManager#resetName(TabPlayer)`.
-* `TablistFormatManager#resetSuffix(TabPlayer)`.
+* `TablistFormatManager#resetPrefix(TabPlayer)`
+* `TablistFormatManager#resetName(TabPlayer)`
+* `TablistFormatManager#resetSuffix(TabPlayer)`
   
 To get custom values previously set using the API (they will return `null` if no custom value is set):
 * `TablistFormatManager#getCustomPrefix(TabPlayer)`
