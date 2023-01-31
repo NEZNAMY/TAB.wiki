@@ -155,21 +155,21 @@ There isn't really any ideal solution for this. Here are a few that might help:
 To access this feature, you'll need to obtain `TablistFormatManager` instance. Get it using `TabAPI.getInstance().getTablistFormatManager()`. If this feature is disabled, the method will return `null`.  
   
 To set the values for the respective formatting, use the following:
-* `void TablistFormatManager#setPrefix(TabPlayer, String)`.
-* `void TablistFormatManager#setName(TabPlayer, String)`.
-* `void TablistFormatManager#setSuffix(TabPlayer, String)`.
+* `TablistFormatManager#setPrefix(TabPlayer, String)`.
+* `TablistFormatManager#setName(TabPlayer, String)`.
+* `TablistFormatManager#setSuffix(TabPlayer, String)`.
   
 To reset the values for the respective formatting back to their original values, use the following:
-* `void TablistFormatManager#resetPrefix(TabPlayer)`.
-* `void TablistFormatManager#resetName(TabPlayer)`.
-* `void TablistFormatManager#resetSuffix(TabPlayer)`.
+* `TablistFormatManager#resetPrefix(TabPlayer)`.
+* `TablistFormatManager#resetName(TabPlayer)`.
+* `TablistFormatManager#resetSuffix(TabPlayer)`.
   
 To get custom values previously set using the API (they will return `null` if no custom value is set):
-* `String TablistFormatManager#getCustomPrefix(TabPlayer)`
-* `String TablistFormatManager#getCustomName(TabPlayer)`
-* `String TablistFormatManager#getCustomSuffix(TabPlayer)`
+* `TablistFormatManager#getCustomPrefix(TabPlayer)`
+* `TablistFormatManager#getCustomName(TabPlayer)`
+* `TablistFormatManager#getCustomSuffix(TabPlayer)`
   
 To get original value set by the plugin based on configuration:
-* `String TablistFormatManager#getOriginalPrefix(TabPlayer)`
-* `String TablistFormatManager#getOriginalName(TabPlayer)`
-* `String TablistFormatManager#getOriginalSuffix(TabPlayer)`
+* `TablistFormatManager#getOriginalPrefix(TabPlayer)`
+* `TablistFormatManager#getOriginalName(TabPlayer)`
+* `TablistFormatManager#getOriginalSuffix(TabPlayer)`
