@@ -18,7 +18,7 @@ No one likes having their console spammed with errors. Fixing errors is the most
 This file is used to track errors thrown by PlaceholderAPI expansions when trying to retrieve value of a placeholder. These should be reported to the expansion author. First line(s) of error should give you a good idea which expansion it is, as well as the actual placeholder which threw the error (displayed on top of the error).  
 
 # anti-override.log
-This file logs all attempts of other plugins to override TAB's visuals. This is checking for all features that only 1 plugin can be displaying info in at once (such as nametag prefix/suffix, tablist prefix/suffix, header/footer etc). This means that (at least) one of your plugins is not configured correctly and you didn't disable functions you don't want. If you want TAB to use a feature, disable it in other plugins. If you want a different plugin to display it, disable it in TAB (disabled features do not log this).  
+This file logs all attempts of other plugins to override TAB's visuals. This is checking for features that only 1 plugin can be displaying info in at once (such as nametag prefix/suffix, tablist prefix/suffix). This means that (at least) one of your plugins is not configured correctly and you didn't disable functions you don't want. If you want TAB to use a feature, disable it in other plugins. If you want a different plugin to display it, disable it in TAB (disabled features do not log this).  
   
 It is unfortunately not possible to easily figure out which plugin is causing it, you can only guess from the message.  
   
