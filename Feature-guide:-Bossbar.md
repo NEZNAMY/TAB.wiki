@@ -134,28 +134,41 @@ To access this feature, you'll need to obtain `BossBarManager` instance. Get it 
   
 A boss bar is made up of a few things:
 * A name. This is either the name given in the config, if the bar was loaded from the config, or a random UUID string when created with API.  
-* A title. This is the display message of the boss bar. If placeholders are used, this will contain their raw identifiers, **without replacement**.
+* A title. This is the display message of the boss bar.
 * The progress from 0 to 100.
-* The color. This determines what colour the boss bar will appear when it is shown to clients.
+* The color. This determines what color the boss bar will appear when it is shown to clients.
 * The style. This determines how many segments, if any, the boss bar will be split in to.
 
-To create a boss bar, you can use `BossBarManager#createBossBar`.  
-The first variant of this (`BossBarManager#createBossBar(String, float, BarColor, BarStyle`) accepts direct values.  
-The second variant (`BossBarManager#createBossBar(String, String, String, String`) accepts all of the previous as strings, to allow for placeholders, though the given placeholders must adhere to the following requirements:
-* Progress placeholders MUST return something that can be converted to a float with `Float.valueOf(String)`.
-* Colour and style placeholders MUST return something that can be converted to a `BarColor` or `BarStyle` respectively, using `Enum#valueOf(String)`.  
+Let's start with methods in `BossBarManager`:  
+* `BossBarManager#createBossBar(String, float, BarColor, BarStyle` - Creates new bossbar using direct values.  
+* `BossBarManager#createBossBar(String, String, String, String` - Creates new bossbar. Accepts all of the previous as strings, to allow for placeholders, though the given placeholders must match the requirements (progress will be a number, color and style matching enum names).
+* `BossBarManager#getBossBar(String)` - Returns bossbar by name defined in config.
+* `BossBarManager#toggleBossBar(TabPlayer, boolean)` - Toggles all bossbars for specified player. The boolean flags whether toggle message defined in messages.yml should be sent to the player or not.
+* `BossBarManager#hasBossBarVisible(TabPlayer)` - Returns `true` if player has bossbars visible, `false` if disabled using toggling.
+* `BossBarManager#setBossBarVisible(TabPlayer, boolean, boolean)` - Sets bossbar visibility status for specified player to specified value (first boolean). Second boolean determines whether toggle message configured in messages.yml should be sent or not.
+* `BossBarManager#sendBossBarTemporarily(TabPlayer, String, int)` - Temporarily sends bossbar to player. String defines name of the bossbar defined in config. Int defines length in milliseconds.
+* `BossBarManager#announceBossBar(String, int)` - Sends bossbar with specified name in config to all players for `int` milliseconds.
+* `BossBarManager#getAnnouncedBossBars()` - Returns all bossbars, which are currently being announced.
+* `BossBarManager#getRegisteredBossBars()` - Returns map of all registered bossbars using configuration or the API.
   
-To retrieve a boss bar, you can either get by name (for boss bars defined in the configuration), or by unique ID (for boss bars defined by the API and you lost the reference), using `BossBarManager#getBossBar`.
-  
-To toggle a player's boss bar, you can use `BossBarManager#toggleBossBar`, which accepts a `TabPlayer`, the target player to toggle the boss bar for, and a `boolean`, whether to send a message to the player indicating that their boss bar has been toggled.  
-  
-To determine whether a given player can see their boss bar, use `BossBarManager#hasBossBarVisible`, and to set whether they have their boss bar visible, use `BossBarManager#setBossBarVisible`.  
-  
-To send a boss bar to a player, use `BossBarManager#sendBossBarTemporarily`, which accepts a `TabPlayer`, the target player to send the boss bar to, a `String`, the name of the boss bar to send, and an `int`, the duration that the boss bar will be shown for in milliseconds.  
-  
-To send a boss bar to all players on the server using `BossBarManager#announceBossBar`, which accepts a `String`, the name of the boss bar, and an `int`, the duration that the boss bar will be displayed for before it disappears.
-  
-To retrieve the list of currently announced boss bars, use `BossBarManager#getAnnouncedBossBars`.  
+Methods in `BossBar`:  
+* `BossBar#getName()` - Returns name of the bossbar defined in config, or randomly generated UUID string when generated using API.
+* `BossBar#setTitle(String)` - Sets title. Accepts placeholders, which will be replaced and periodically updated.
+* `BossBar#setProgress(String)` - Sets progress. Accepts placeholders, which will be replaced and periodically updated.
+* `BossBar#setProgress(float)` - Sets progress.
+* `BossBar#setColor(String)` - Sets color. Accepts placeholders, which will be replaced and periodically updated.
+* `BossBar#setColor(BarColor)` - Sets color.
+* `BossBar#setStyle(String)` - Sets style. Accepts placeholders, which will be replaced and periodically updated.
+* `BossBar#setStyle(BarStyle)` - Sets style.
+* `BossBar#getTitle()` - Returns raw title.
+* `BossBar#getProgress()` - Returns raw progress as string.
+* `BossBar#getColor()` - Returns raw color as string.
+* `BossBar#getStyle()` - Returns raw style as string.
+* `BossBar#addPlayer(TabPlayer)` - Sends the bossbar to specified player.
+* `BossBar#removePlayer(TabPlayer)` - Removes the bossbar from specified player.
+* `BossBar#getPlayers()` - Returns all players that can currently see this bossbar.
+* `BossBar#containsPlayer(TabPlayer)` - Returns `true` if player can see this bossbar, `false` if not.
+* `BossBar#isAnnouncementBar()` - Returns `true` if this bossbar is defined as announcement bar in config, `false` if visible permanently.
 
 # 1.8 vs 1.9 bossbar
 The way of displaying information in bossbar is completely different on 1.8 and 1.9+. Here you can find out why.  
