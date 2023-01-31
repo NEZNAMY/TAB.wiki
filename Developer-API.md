@@ -14,7 +14,6 @@
   * [Toggling scoreboard visibility](#toggling-scoreboard-visibility)
   * [Announcing a scoreboard](#announcing-a-scoreboard)
 * [Events](#Events)
-* [Other information](#other-information)
 
 # External Content
 * [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar#api)
@@ -172,7 +171,3 @@ Currently, the plugin provides three events:
 * `TabLoadEvent` - Called when the plugin has finished its load, either on startup or plugin reload.
 * `PlayerLoadEvent` - Called when the plugin has finished loading a player (either join or plugin reload).
 * `PlaceholderRegisterEvent` - Called when the plugin is about to register a parser for used PlaceholderAPI placeholder, allowing to override it.
-# Other information
-The `TabPlayer` interface contains many other methods that may provide you with useful information, or that are not designed for usage, and so have not been documented here.
-
-You should view its source code and read the documentation for this information.
