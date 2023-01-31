@@ -7,9 +7,9 @@
 As of Minecraft 1.9, Mojang introduced a feature where tamed pets named using nametag item copy nametag properties of their owner. This includes prefix, suffix and nametag visibility rule. As a result, 1.9+ clients on 1.9+ servers will see prefixes of players on their pets as well. They will be completely invisible when unlimited nametag mode is enabled (since it sets nametags to be invisible so it can display armor stands instead).  
 Enabling this feature will make tamed animals no longer copy nametag properties from their owner.  
 **Before:**  
-![image](https://user-images.githubusercontent.com/6338394/215774720-737b7474-681c-42b4-84fd-de9409bba84e.png) 
+![image](https://user-images.githubusercontent.com/6338394/215774720-737b7474-681c-42b4-84fd-de9409bba84e.png)  
 **After:**  
-![image](https://user-images.githubusercontent.com/6338394/215774817-2f981eb8-6827-4456-91c2-6a31ed07c1a7.png)
+![image](https://user-images.githubusercontent.com/6338394/215774817-2f981eb8-6827-4456-91c2-6a31ed07c1a7.png)  
 
 # Enabling
 To enable this feature, open **config.yml** and set  
