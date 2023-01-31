@@ -22,9 +22,10 @@
 
 ## How to make TAB work with LuckPerms?
 * If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
-* For sorting, you have 2 options:
-  * [Configure weights correctly in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities#luckperms) and then configure [sorting by groups](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#groups).  
-  * If you want to sort by LuckPerms weights directly, use `PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%` for sorting.  
+* Sorting:
+  First, [Configure weights correctly in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities#luckperms). Then, you have 2 options:  
+  * Configure [sorting by groups](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#groups).  
+  * Sorting by weights directly: `PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%`.  
 **Note:** This placeholder was added recently, so you may need to update your LP expansion (`/papi ecloud download luckperms` & `/papi reload`).
 
 ## How can I make belowname not affect NPCs but keep it for players?
