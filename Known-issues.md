@@ -3,6 +3,7 @@ This is collection if minecraft issues/bugs you may experience when using TAB, w
 
 # 1.? - 1.19.2 - NPCs in tablist
 Citizens NPCs will appear in tablist for a short period of time each time you get near them. This is not caused by TAB and cannot be avoided on older versions. This is because player entities must be in tablist to be properly spawned in game, as it contains information such as player name and skin. You will get this issue with any NPC plugin and even without TAB installed. More info at [Citizens FAQ](https://wiki.citizensnpcs.co/Frequently_Asked_Questions#Why_are_NPCs_showing_up_in_the_tablist.3F).  
+They may also be permanently in the tablist instead of just flashing in, depending on configuration of your NPC plugin.  
 Please note that while this limit was removed in 1.19.3, NPC plugins must correctly take advantage of it.  
 
 # 1.5.x - 1.12.x - Unwanted space
