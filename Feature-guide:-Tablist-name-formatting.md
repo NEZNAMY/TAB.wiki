@@ -7,6 +7,7 @@
   * [Priority system](#priority-system)
   * [Placeholder support](#placeholder-support)
   * [Additional settings](#additional-settings)
+* [Aligned suffix](#aligned-suffix)
 * [Tips & Tricks](#tips--tricks)
 * [Additional info](#additional-info)
   * [Additional note 1 - Nametag format in tablist](#additional-note-1---nametag-format-in-tablist)
@@ -109,9 +110,25 @@ All values fully support [TAB's internal placeholders](https://github.com/NEZNAM
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
 | enabled | true | Enables / Disables the feature |
+| align-tabsuffix-on-the-right | false | Enables [Aligned suffix](#aligned-suffix) |
+| character-width-overrides | {} | Map for overriding default character widths for aligned suffix. Should be configured using commands |
 | anti-override | true | When enabled, prevents other plugins from overriding TAB. This results in slightly higher CPU usage, but will make sure the function works as expected. <br />Unlike with teams, attempts to override TAB are not logged into anti-override.log file. This is due to high amount of false positives from TAB's own features, as well as bungeecord server switch, higher CPU usage and more. Whether you need this or not depends on how properly your plugins are configured. Some of them attempt to format tablist even if you'd not expect it from such plugin. Keep this enabled to stay safe. |
 | disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
 | disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
+
+# Aligned suffix
+This option automatically adds spaces between name and suffix for pixel-perfect tabsuffix alignment for all players.
+![image](https://user-images.githubusercontent.com/6338394/215758832-769c6f5b-6fe4-4607-a0d3-03c7490b6d62.png)  
+  
+All you need to do now is configure tabsuffix the same way you did before.  
+If you want to have some suffix but not have it aligned, use `customtabname` for that. Just don't forget to include player name placeholder as well. Example:  
+```
+_DEFAULT_:
+  customtabname: "%player% suffix right after name"
+  tabsuffix: "this suffix will be aligned"
+```
+  
+This feature does not support custom fonts (such as from resource packs or enabling unicode in client settings). There is no way to detect what is client using, therefore support will never be added. An exception to this would be a custom resource pack enforced by the server, in which case you can manually configure character widths using `/tab width` command when I finally document it.  
 
 # Tips & Tricks
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups from **groups.yml** and only keep this:  
