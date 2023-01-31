@@ -1,8 +1,6 @@
 # Content
 * [About](#about)  
 * [errors.log](#errorslog)  
-  * [User errors](#user-errors)  
-  * [Internal errors](#internal-errors)  
 * [placeholder-errors.log](#placeholder-errorslog)  
 * [anti-override.log](#anti-overridelog)  
 
@@ -14,12 +12,6 @@ Files are only created when something is about to get logged. This means if you 
 All files have their sizes limited to 1MB to avoid giant files consisting of the same error repeating over and over. Don't forget these files are **logs**, therefore, after solving the problems you must delete them. These files will not delete themselves.  
 
 # errors.log
-This file contains 2 types of content
-
-## User errors
-This typically includes miconfiguration, such as sorting by permissions but not giving any permissions, missing groups in sorting list, trying to use text in number-only fields and so on to quickly show what went wrong without spending a ton of time on it.  
-
-## Internal errors
 No one likes having their console spammed with errors. Fixing errors is the most reliable solution, however that takes time and you usually don't get an update fixing an error the second you report it. Because of that, all plugin errors are moved to this file instead.
 
 # placeholder-errors.log
