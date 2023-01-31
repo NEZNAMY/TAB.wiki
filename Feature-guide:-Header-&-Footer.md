@@ -98,14 +98,14 @@ When under a BungeeCord network and having TAB installed on backend server and s
 To access this feature, you'll need to obtain `HeaderFooterManager` instance. Get it using `TabAPI.getInstance().getHeaderFooterManager()`. If this feature is disabled, the method will return `null`.  
   
 To set the header and/or footer for a player, use the following:
-* For just the header, use `HeaderFooterManager#setHeader(TabPlayer, String)`.
-* For just the footer, use `HeaderFooterManager#setFooter(TabPlayer, String)`.
-* For both the header and the footer, use `HeaderFooterManager#setHeaderAndFooter(TabPlayer, String, String)`.
+* `HeaderFooterManager#setHeader(TabPlayer, String)`
+* `HeaderFooterManager#setFooter(TabPlayer, String)`
+* `HeaderFooterManager#setHeaderAndFooter(TabPlayer, String, String)`
 
 To reset the header and/or footer for a player back to their original values, use the following:
-* For just the header, use `HeaderFooterManager#resetHeader(TabPlayer, String)`.
-* For just the footer, use `HeaderFooterManager#resetFooter(TabPlayer, String)`.
-* For both the header and the footer, use `HeaderFooterManager#resetHeaderAndFooter(TabPlayer, String, String)`.
+* `HeaderFooterManager#resetHeader(TabPlayer, String)`
+* `HeaderFooterManager#resetFooter(TabPlayer, String)`
+* `HeaderFooterManager#resetHeaderAndFooter(TabPlayer, String, String)`
 
 # Examples
 ## Example 1
