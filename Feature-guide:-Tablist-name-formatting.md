@@ -87,7 +87,7 @@ per-world:
   
 ## Priority system
 Full list of priorities looks like this:  
-1. value set using the [API](https://github.com/NEZNAMY/TAB/wiki/Developer-API#formatting)
+1. value set using the [API](#api)
 2. per-world / per-server applied to username
 3. per-world / per-server applied to uuid
 4. value applied to username
@@ -154,17 +154,22 @@ There isn't really any ideal solution for this. Here are a few that might help:
   
 To access this feature, you'll need to obtain `TablistFormatManager` instance. Get it using `TabAPI.getInstance().getTablistFormatManager()`. If this feature is disabled, the method will return `null`.  
   
-To get the values for the respective formatting, use the following:
-* For prefixes, use `TablistFormatManager#getCustomPrefix(TabPlayer)` to get the current custom prefix, or `TablistFormatManager#getOriginalPrefix(TabPlayer)` to get the original prefix.
-* For names, use `TablistFormatManager#getCustomName(TabPlayer)` to get the current custom name, or `TablistFormatManager#getOriginalName(TabPlayer)` to get the original name.
-* For suffixes, use `TablistFormatManager#getCustomSuffix(TabPlayer)` to get the current custom suffix, or `TablistFormatManager#getOriginalSuffix(TabPlayer)` to get the original suffix.
-  
 To set the values for the respective formatting, use the following:
-* For prefixes, use `TablistFormatManager#setPrefix(TabPlayer, String)`.
-* For names, use `TablistFormatManager#setName(TabPlayer, String)`.
-* For suffixes, use `TablistFormatManager#setSuffix(TabPlayer, String)`.
-
+* `void TablistFormatManager#setPrefix(TabPlayer, String)`.
+* `void TablistFormatManager#setName(TabPlayer, String)`.
+* `void TablistFormatManager#setSuffix(TabPlayer, String)`.
+  
 To reset the values for the respective formatting back to their original values, use the following:
-* For prefixes, use `TablistFormatManager#resetPrefix(TabPlayer)`.
-* For names, use `TablistFormatManager#resetName(TabPlayer)`.
-* For suffixes, use `TablistFormatManager#resetSuffix(TabPlayer)`.
+* `void TablistFormatManager#resetPrefix(TabPlayer)`.
+* `void TablistFormatManager#resetName(TabPlayer)`.
+* `void TablistFormatManager#resetSuffix(TabPlayer)`.
+  
+To get custom values previously set using the API (they will return `null` if no custom value is set):
+* `String TablistFormatManager#getCustomPrefix(TabPlayer)`
+* `String TablistFormatManager#getCustomName(TabPlayer)`
+* `String TablistFormatManager#getCustomSuffix(TabPlayer)`
+  
+To get original value set by the plugin based on configuration:
+* `String TablistFormatManager#getOriginalPrefix(TabPlayer)`
+* `String TablistFormatManager#getOriginalName(TabPlayer)`
+* `String TablistFormatManager#getOriginalSuffix(TabPlayer)`
