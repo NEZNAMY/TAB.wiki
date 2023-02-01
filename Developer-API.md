@@ -3,7 +3,6 @@
 * [Getting started](#getting-started)
 * [Scoreboard teams](#scoreboard-teams)
   * [Unlimited nametags](#unlimited-nametags)
-  * [Altering team names](#altering-team-names)
 * [Events](#Events)
 
 # External Content
