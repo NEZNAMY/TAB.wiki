@@ -11,7 +11,9 @@ All of the most requested features in a single plugin. No need to install many p
 Mojang decided to put some kind of limitation on almost every feature TAB offers. Other developers simply say "Mojang limit, nothing we can do about it, goodbye". This is not the case here. With every limitation I find, I look for ways to bypass it, and I've found most of them. As you can see on the [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations) page, most of them explain how the limits can be bypassed, so you can have your server configured how you really want. These bypasses require a ton of work involved, and it's much easier to say "not possible" than actually doing it.
 
 ## Reliable customer support
-Customers who have purchased the plugin are able to [join our Discord](https://discord.gg/EaSvdk6) and get help very quickly, up to instantly, depending on the timezone you are in. We use a ticket system for providing support that allows us to keep track of unresolved questions, guaranteeing that your question will not be lost in the sea of new messages.
+Customers who have purchased the plugin are able to [join our Discord](https://discord.gg/EaSvdk6) and get help very quickly, up to instantly, depending on the timezone you are in.  
+We use a ticket system for providing support that allows us to keep track of unresolved questions, guaranteeing that your question will not be lost in the sea of new messages.  
+We do not leave anyone at the mercy of the community, which naturally takes time due to people having their own servers and not waiting for you to ask a question, also it usually isn't able to answer non-trivial questions. We have an experienced staff team who really knows what they're doing.  
 
 ## Up to date
 The plugin is not abandoned. It is constantly getting updated to fix reported bugs and get new optimizations that can help it run as smoothly as possible, whilst still working the way you want it to.
