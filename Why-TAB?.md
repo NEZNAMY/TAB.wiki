@@ -10,11 +10,11 @@ All of the most requested features in a single plugin. No need to install many p
 ## Beyond the limits
 Mojang decided to put some kind of limitation on almost every feature TAB offers. Other developers simply say "Mojang limit, nothing we can do about it, goodbye". This is not the case here. With every limitation I find, I look for ways to bypass it, and I've found most of them. As you can see on the [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations) page, most of them explain how the limits can be bypassed, so you can have your server configured how you really want. These bypasses require a ton of work involved, and it's much easier to say "not possible" than actually doing it.
 
-## Quality support
-You're able to [join our Discord](https://discord.gg/EaSvdk6) and get help very quickly, up to instantly, depending on who is online when you join, and the timezone you are in. Support is **only officially provided to buyers**. Using the free version **will not entitle you to receive support**. We use a ticket system for providing support that allows us to keep track of unresolved questions, guaranteeing that your question will not be overlooked.
+## Reliable customer support
+Customers who have purchased the plugin are able to [join our Discord](https://discord.gg/EaSvdk6) and get help very quickly, up to instantly, depending on the timezone you are in. We use a ticket system for providing support that allows us to keep track of unresolved questions, guaranteeing that your question will not be lost in the sea of new messages.
 
 ## Up to date
-The plugin is not abandoned. It is constantly getting updated to fix reported bugs and get new optimizations that can help it run as smoothly as possible, whilst still doing what you want it to do.
+The plugin is not abandoned. It is constantly getting updated to fix reported bugs and get new optimizations that can help it run as smoothly as possible, whilst still working the way you want it to.
 
 ## High performance
 Unlike with other plugins where "high performance" often means your CPU usage will be high, TAB has a relatively low CPU footprint. There is a [command](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-cpu) available that shows the entire plugin's CPU usage. Here you can see which part of TAB is occupying the most of your CPU, and there are [many ways to optimize TAB](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin) to get the most out of it, the most common being increasing refresh rates for individual placeholders if they're inefficient. This is done on a per-placeholder basis, instead of slowing down the refresh rate of an entire feature, which may break animations. Performance is also actively monitored on large servers, and observations show that it performs very well, meaning it will almost certainly perform even better on smaller servers.
