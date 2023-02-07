@@ -10,7 +10,7 @@
 * [Compatibility issues](#compatibility-issues)  
 
 # Requirements
-The only requirement to run the plugin is Java 8. TAB does not have any direct dependencies on other plugins, however, it can be enhanced by other plugins.
+TAB requires no other plugins to work.
 
 # Supported server versions
 The plugin supports all versions from **1.5** to **1.19.3**.
