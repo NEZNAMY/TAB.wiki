@@ -7,7 +7,7 @@ They may also be permanently in the tablist instead of just flashing in, dependi
 Please note that while this limit was removed in 1.19.3, NPC plugins must correctly take advantage of it.  
 
 # 1.5.x - 1.12.x - Unwanted space
-You may see unwanted space at the end of a line of text even if you didn't configure any. This is a client sided bug. To avoid it, add &r after ending bold segment (for example prefix &4&lAdmin **&r**).
+You may see unwanted space at the end of a line of text even if you didn't configure any. This is a client sided bug. To avoid it, add &r after ending bold segment (for example prefix &4&lAdmin&r&6).
 
 # 1.14.x - Sneaking armor stands
 Sneaking nametag effect on armor stands does not display correctly. If [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) is enabled, it will despawn armor stands completely when someone sneaks instead of failing to apply sneak effect.
