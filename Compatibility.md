@@ -10,7 +10,7 @@
 * [Compatibility issues](#compatibility-issues)  
 
 # Requirements
-TAB requires no other plugins to work.
+TAB does not depend on any other plugins.
 
 # Supported server versions
 The plugin supports all versions from **1.5** to **1.19.3**.
