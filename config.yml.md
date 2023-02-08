@@ -3,7 +3,6 @@ The main configuration file to modify the main features of the plugin.
 # Content
 * [header-footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer)
 * [tablist-name-formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting)
-   * [align-tabsuffix-on-the-right](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix)
 * [scoreboard-teams](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags)
    * [sorting-types](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)
    * [unlimited-nametag-mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)
