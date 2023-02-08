@@ -90,7 +90,7 @@ ItemsAdder offers placeholders, which return the respective symbol to which your
 
 ## Why is the plugin not on Spigot anymore?
 I got banned for adding a line of text like this into plugin description:  
-![image](https://user-images.githubusercontent.com/6338394/217673874-c0188a04-b3dc-4772-88c6-582a81ad6d12.png)  
+![image](https://user-images.githubusercontent.com/6338394/217673936-1d5d9f27-c047-467d-8b71-f2cae640f424.png)  
 ![image](https://user-images.githubusercontent.com/6338394/201393604-3bf7c453-da54-45d5-a16e-f6838550d8f7.png)
 
 ## How can I use UTF characters in configuration?
