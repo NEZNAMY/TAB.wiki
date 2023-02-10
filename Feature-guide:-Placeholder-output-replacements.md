@@ -38,6 +38,8 @@ placeholder-output-replacements:
 **Note 1:** If you want to replace empty output, use `""` or `''` on the left side.  
 
 **Note 2:** The text must match exactly, including color codes. To check color codes a placeholder returns use [`/tab parse <player> <placeholder>`](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-parse-text) and check "Without colors" part.  
+  
+**Note 3:** To ensure text is taken correctly, use "" (or ''), just like in the example. Using values like `yes` or `Yes` will result in yaml parser taking it as a boolean with `true` value, which will not work correctly. Same with `no`.  
 
 ### Pattern 2: Number intervals
 Output will be replaced if it's numeric and belongs in configured interval.  
