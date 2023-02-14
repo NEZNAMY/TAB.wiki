@@ -1,11 +1,7 @@
 # Content
 * [Requirements](#requirements)
 * [Supported server versions](#supported-server-versions)  
-* [Supported platforms](#supported-platforms)  
-  * [Classic servers](#classic-servers)
-  * [Modded servers](#modded-servers)
-  * [Hybrid servers](#hybrid-servers)
-  * [Proxies](#proxies)
+* [Supported server software and versions](#supported-server-software-and-versions)  
 * [Supported java versions](#supported-java-versions)  
 * [Compatibility issues](#compatibility-issues)  
 
