@@ -18,7 +18,7 @@ The plugin supports all versions from **1.5** to **1.19.3**.
 # Supported platforms
 ## Classic servers
 * [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔
-* [Sponge](https://www.spongepowered.org/) ❌
+* [Sponge](https://www.spongepowered.org/) ❌ (will be added in next version - check githubu issues for a build for sponge 8)
 
 ## Modded servers
 * [Fabric](https://fabricmc.net) ❌
