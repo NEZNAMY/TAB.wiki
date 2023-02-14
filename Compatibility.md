@@ -12,29 +12,17 @@
 # Requirements
 TAB does not depend on any other plugins.
 
-# Supported server versions
-The plugin supports all versions from **1.5** to **1.19.3**.
-
-# Supported platforms
-## Classic servers
-* [Bukkit](https://getbukkit.org/) / [Spigot](https://hub.spigotmc.org/jenkins/job/BuildTools) ✔
-* [Sponge](https://www.spongepowered.org/) ❌ (will be added in next version - check githubu issues for a build for sponge 8)
-
-## Modded servers
-* [Fabric](https://fabricmc.net) ❌
-* [Forge](https://minecraftforge.net) ❌
-
-## Hybrid servers
-* [Thermos](https://cyberdynecc.github.io/Thermos/index) ✔
-* [Mohist](https://mohistmc.com/) ✔
-* [Magma](https://magmafoundation.org/) ✔
-* [CatServer](https://catmc.org/) ✔
-
-*Please note that these take a long time to update to new MC versions and release builds that do not support plugins, so those are obviously not supported. Read their release notes to confirm plugin support.*  
-
-## Proxies
-* [BungeeCord](https://ci.md-5.net/job/BungeeCord/) ✔
-* [Velocity](https://www.velocitypowered.com/) ❌ [(here's why)](https://gist.github.com/NEZNAMY/21c1aabe57a0a462ee175386c510fdf8)  
+# Supported server software and versions
+| Server software                                    | Supported versions |
+| -------------                                      | -------------      |
+| [Bukkit](https://getbukkit.org/)                   | 1.5 - 1.19.3 ✔     |
+| [Sponge](https://www.spongepowered.org/)           | 1.12.2 ❌ <br /> 1.16.5 ✔ (since next version, check github actions for build)|
+| [Fabric](https://fabricmc.net)                     | ❌ |
+| [Forge](https://minecraftforge.net)                | ❌ |
+| [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks  | 1.7.10 ✔ |
+| [BungeeCord](https://ci.md-5.net/job/BungeeCord/)  | #1670 and lower ❌ <br /> #1671 and up ✔ |
+| [Velocity](https://www.velocitypowered.com/)       | ❌ [(here's why)](https://gist.github.com/NEZNAMY/21c1aabe57a0a462ee175386c510fdf8) |
+| [Mohist](https://mohistmc.com/) / [Magma](https://magmafoundation.org/) / [CatServer](https://catmc.org/) | 1.12.2 ✔ <br /> 1.16.5 ✔ <br /> 1.18.2 ❌|
 
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it, since Java is backwards compatible.   Plugin was tested and worked fine on **Java 17** as well and should support any and all future versions.
