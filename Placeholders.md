@@ -64,7 +64,6 @@ Placeholders must be refreshed. All internal placeholders have manually defined 
 | %vault-suffix%      | 1000 | suffix of player detected by Vault |
 | %afk%               | 500 | afk status of player, detected by Essentials / Purpur |
 | %mspt%              | 1000 | server's current milliseconds per tick (requires paper core) |
-| %essentialsnick% | -1 | Nickname from Essentials, otherwise player's name |
 
 ## BungeeCord only
 | Identifier  | Refresh interval | Description |
