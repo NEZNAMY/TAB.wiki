@@ -51,7 +51,7 @@ header-footer:
 ```
 
 For multiple worlds/servers to share the same settings, separate them with a`;`.  
-For worlds/server starting with a specified text, use `*` after or before the shared part.  
+For worlds/server starting with a specified text, use `*` after the shared part. For ending with a shared part, use `*` at the beginning.  
 Example:  
 ```
 per-world:
