@@ -13,9 +13,6 @@
 TAB does not depend on any other plugins.
 
 # Supported server software and versions
-<details>
-  <summary>HTML table</summary>
-  
 <table>
     <thead>
         <tr>
@@ -26,7 +23,7 @@ TAB does not depend on any other plugins.
     </thead>
     <tbody>
         <tr>
-            <td rowspan=4>Vanilla</td>
+            <td rowspan=5>Vanilla</td>
             <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> & forks</td>
             <td>1.5 - 1.19.3 ✔</td>
         </tr>
@@ -36,6 +33,10 @@ TAB does not depend on any other plugins.
         </tr>
         <tr>
             <td>1.16.5 ✔ (since next version)</td>
+        </tr>
+        <tr>
+            <td rowspan=1><a href="https://kryptonmc.org/">Krypton</a></td>
+            <td>✔</td>
         </tr>
     </tbody>
     <tbody>
@@ -78,20 +79,6 @@ TAB does not depend on any other plugins.
         </tr>
     </tbody>
 </table>
-
-</details>
-
-
-| Server software                                    | Supported versions |
-| -------------                                      | -------------      |
-| [Bukkit](https://getbukkit.org/) & forks           | 1.5 - 1.19.3 ✔     |
-| [Sponge](https://www.spongepowered.org/)           | 1.12.2 ✔ (since next version) <br /> 1.16.5 ✔ (since next version)|
-| [Fabric](https://fabricmc.net)                     | ❌ |
-| [Forge](https://minecraftforge.net)                | ❌ |
-| [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks  | 1.7.10 ✔ |
-| [Mohist](https://mohistmc.com/) / [Magma](https://magmafoundation.org/) / [CatServer](https://catmc.org/) | 1.12.2 ✔ <br /> 1.16.5 ✔ <br /> 1.18.2 ❌ (they didn't add plugin support yet) |
-| [BungeeCord](https://ci.md-5.net/job/BungeeCord/) & forks  | ✔ (build #1671 and up)  |
-| [Velocity](https://www.velocitypowered.com/)       | ❌ [(here's why)](https://gist.github.com/NEZNAMY/21c1aabe57a0a462ee175386c510fdf8) |
 
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it, since Java is backwards compatible.   Plugin was tested and worked fine on **Java 17** as well and should support any and all future versions.
