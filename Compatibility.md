@@ -15,12 +15,12 @@ TAB does not depend on any other plugins.
 # Supported server software and versions
 | Server software                                    | Supported versions |
 | -------------                                      | -------------      |
-| [Bukkit](https://getbukkit.org/)                   | 1.5 - 1.19.3 ✔     |
+| [Bukkit](https://getbukkit.org/) & forks           | 1.5 - 1.19.3 ✔     |
 | [Sponge](https://www.spongepowered.org/)           | 1.12.2 ✔ (since next version) <br /> 1.16.5 ✔ (since next version)|
 | [Fabric](https://fabricmc.net)                     | ❌ |
 | [Forge](https://minecraftforge.net)                | ❌ |
 | [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks  | 1.7.10 ✔ |
-| [BungeeCord](https://ci.md-5.net/job/BungeeCord/)  | ✔ (build #1671 and up)  |
+| [BungeeCord](https://ci.md-5.net/job/BungeeCord/) & forks  | ✔ (build #1671 and up)  |
 | [Velocity](https://www.velocitypowered.com/)       | ❌ [(here's why)](https://gist.github.com/NEZNAMY/21c1aabe57a0a462ee175386c510fdf8) |
 | [Mohist](https://mohistmc.com/) / [Magma](https://magmafoundation.org/) / [CatServer](https://catmc.org/) | 1.12.2 ✔ <br /> 1.16.5 ✔ <br /> 1.18.2 ❌ (they didn't add plugin support yet) |
 
