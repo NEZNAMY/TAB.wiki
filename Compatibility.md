@@ -13,6 +13,75 @@
 TAB does not depend on any other plugins.
 
 # Supported server software and versions
+<details>
+  <summary>HTML table</summary>
+  
+<table>
+    <thead>
+        <tr>
+            <th>Software type</th>
+            <th>Software name</th>
+            <th>Supported versions</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=4>Vanilla</td>
+            <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> & forks</td>
+            <td>1.5 - 1.19.3 ✔</td>
+        </tr>
+        <tr>
+            <td rowspan=2><a href="https://www.spongepowered.org/">Sponge</a></td>
+            <td>1.12.2 ✔ (since next version)</td>
+        </tr>
+        <tr>
+            <td>1.16.5 ✔ (since next version)</td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td rowspan=2>Modded</td>
+            <td rowspan=1><a href="https://fabricmc.net">Fabric</a></td>
+            <td>❌</td>
+        </tr>
+        <tr>
+            <td rowspan=1><a href="https://minecraftforge.net">Forge</a></td>
+            <td>❌</td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td rowspan=4>Hybrid</td>
+            <td rowspan=1><a href="https://cyberdynecc.github.io/Thermos/index">Thermos</a> & forks</td>
+            <td>1.7.10 ✔</td>
+        </tr>
+        <tr>
+            <td rowspan=3><a href="https://mohistmc.com/">Mohist</a> / <a href="https://magmafoundation.org/">Magma</a> / <a href="https://catmc.org/">CatServer</a></td>
+            <td>1.12.2 ✔</td>
+        </tr>
+        <tr>
+            <td>1.16.5 ✔</td>
+        </tr>
+        <tr>
+            <td>1.18.2 ❌ (they didn't add plugin support yet)</td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td rowspan=2>Proxies</td>
+            <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a> & forks</td>
+            <td>✔ (build #1671 and up)</td>
+        </tr>
+        <tr>
+            <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
+            <td>❌ <a href="https://gist.github.com/NEZNAMY/21c1aabe57a0a462ee175386c510fdf8">(here's why)</a></td>
+        </tr>
+    </tbody>
+</table>
+
+</details>
+
+
 | Server software                                    | Supported versions |
 | -------------                                      | -------------      |
 | [Bukkit](https://getbukkit.org/) & forks           | 1.5 - 1.19.3 ✔     |
