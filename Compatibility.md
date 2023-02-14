@@ -22,7 +22,7 @@ TAB does not depend on any other plugins.
 | [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks  | 1.7.10 ✔ |
 | [BungeeCord](https://ci.md-5.net/job/BungeeCord/)  | #1670 and lower ❌ <br /> #1671 and up ✔ |
 | [Velocity](https://www.velocitypowered.com/)       | ❌ [(here's why)](https://gist.github.com/NEZNAMY/21c1aabe57a0a462ee175386c510fdf8) |
-| [Mohist](https://mohistmc.com/) / [Magma](https://magmafoundation.org/) / [CatServer](https://catmc.org/) | 1.12.2 ✔ <br /> 1.16.5 ✔ <br /> 1.18.2 ❌|
+| [Mohist](https://mohistmc.com/) / [Magma](https://magmafoundation.org/) / [CatServer](https://catmc.org/) | 1.12.2 ✔ <br /> 1.16.5 ✔ <br /> 1.18.2 ❌ (they didn't add plugin support yet) |
 
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it, since Java is backwards compatible.   Plugin was tested and worked fine on **Java 17** as well and should support any and all future versions.
