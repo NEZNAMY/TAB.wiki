@@ -50,6 +50,7 @@ TAB is compiled with **Java 8** and should support all versions above it, since 
   * Scoreboard lines limited to 14 characters, even for < 1.13 clients  
   * Scoreboard lines might be out of order
   * RGB colors displaying as legacy colors for 1.16+ clients 
+  * Layout being out of order for 1.19.3+ clients
   
   The more versions between client and server version, the more of these you will experience.  
   Solution is to install viaversion on backend servers instead of bungeecord.  
