@@ -16,7 +16,7 @@ TAB does not depend on any other plugins.
 | Server software                                    | Supported versions |
 | -------------                                      | -------------      |
 | [Bukkit](https://getbukkit.org/)                   | 1.5 - 1.19.3 ✔     |
-| [Sponge](https://www.spongepowered.org/)           | 1.12.2 ❌ <br /> 1.16.5 ✔ (since next version, check github actions for build)|
+| [Sponge](https://www.spongepowered.org/)           | 1.12.2 ✔ (since next version <br /> 1.16.5 ✔ (since next version)|
 | [Fabric](https://fabricmc.net)                     | ❌ |
 | [Forge](https://minecraftforge.net)                | ❌ |
 | [Thermos](https://cyberdynecc.github.io/Thermos/index) & forks  | 1.7.10 ✔ |
