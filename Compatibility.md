@@ -76,16 +76,20 @@ TAB does not depend on any other plugins.
 # Supported features per platform
 | Feature \ Platform | Bukkit / Hybrid | Sponge 7 | Sponge 8 | BungeeCord | Velocity |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) | ✔ | ✔ | ✔ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)
+| [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) | ✔ | ✔ | ✔ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
 | [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) | ✔ | ✔ | ✔ | 1.9+ | 1.9+ |
 | [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) | ❌ | ❌ | ❌ | ✔ | ✔ |
 | [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) | ✔ | ✔ | ✔ | ✔ | ✔ |
 | [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
-https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags
+| [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) & [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist) | ✔ | ✔ | ✔ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
+| [Per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) | ✔ | ❌ | ❌ | ❌ | ❌ |
+| [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix) | ✔ | ❌ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
+| [Ping Spoof](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Ping-Spoof) | ✔ | ❌ | ✔ | ✔ | ❌ |
+| [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard) | ✔ | ✔ | ✔ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
+| [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) | ✔ | ❌ | ✔ | ✔ | ❌ |
+| [Tablist names](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) | ✔ | ✔ | ✔ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
+| [Unlimited Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) | ✔ | ❌ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
 
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it, since Java is backwards compatible.   Plugin was tested and worked fine on **Java 17** as well and should support any and all future versions.
