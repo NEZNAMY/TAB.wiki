@@ -90,8 +90,9 @@ TAB does not depend on any other plugins.
 | [Tablist names](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) | ✔ | ✔ | ✔ | ✔ |  ❗ |
 | [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) | ✔ | ✔ | ✔ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
 | [Unlimited Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) | ✔ | ❌ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
+  
 ✔ = Fully funcional
-❗ = Anti-override missing
+ ❗ = Anti-override missing
 ❌ = Completely missing
 
 # Supported Java versions
