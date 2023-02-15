@@ -1,6 +1,7 @@
 # Content
 * [Requirements](#requirements)
 * [Supported server software and versions](#supported-server-software-and-versions)  
+* [Supported features per platform](#supported-features-per-platform)  
 * [Supported java versions](#supported-java-versions)  
 * [Compatibility issues](#compatibility-issues)  
 
@@ -71,6 +72,20 @@ TAB does not depend on any other plugins.
         </tr>
     </tbody>
 </table>
+
+# Supported features per platform
+| Feature \ Platform | Bukkit / Hybrid | Sponge 7 | Sponge 8 | BungeeCord | Velocity |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) | ✔ | ✔ | ✔ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)
+| [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) | ✔ | ✔ | ✔ | 1.9+ | 1.9+ |
+| [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) | ❌ | ❌ | ❌ | ✔ | ✔ |
+| [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
+https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags
 
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it, since Java is backwards compatible.   Plugin was tested and worked fine on **Java 17** as well and should support any and all future versions.
