@@ -91,10 +91,10 @@ TAB does not depend on any other plugins.
 | [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) | ✔ | ✔ | ✔ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
 | [Unlimited Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) | ✔ | ❌ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
   
-✔ = Fully funcional
- ❗ = Anti-override missing
-❌ = Completely missing
-
+✔ = Fully funcional  
+ ❗ = Anti-override missing  
+❌ = Completely missing  
+  
 # Supported Java versions
 TAB is compiled with **Java 8** and should support all versions above it, since Java is backwards compatible.   Plugin was tested and worked fine on **Java 17** as well and should support any and all future versions.
 
