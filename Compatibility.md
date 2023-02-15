@@ -32,7 +32,7 @@ TAB does not depend on any other plugins.
         </tr>
         <tr>
             <td rowspan=1><a href="https://kryptonmc.org/">Krypton</a></td>
-            <td>✔ (compilation must be enabled)</td>
+            <td>✔</td>
         </tr>
     </tbody>
     <tbody>
