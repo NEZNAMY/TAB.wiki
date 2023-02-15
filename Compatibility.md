@@ -74,7 +74,7 @@ TAB does not depend on any other plugins.
 </table>
 
 # Supported features per platform
-| Feature \ Platform | Bukkit / Hybrid | Sponge 7 | Sponge 8 | BungeeCord | Velocity------------------------------------------------------ |
+| Feature \ Platform | Bukkit / Hybrid | Sponge 7 | Sponge 8 | BungeeCord | Velocity |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) | ✔ | ✔ | ✔ | ✔ | via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/) |
 | [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) | ✔ | ✔ | ✔ | 1.9+ | 1.9+ |
