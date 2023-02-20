@@ -78,16 +78,11 @@ If you want to be 100% sure that the player you want is loaded when you want to 
 TAB is using a custom platform-independent event API. As such, the same event listener code will work on all supported platforms. Usage is also different, let's take a look at an example:  
 ```
 TabAPI.getInstance().getEventBus().register(PlayerLoadEvent.class, event -> {
-   TabPlayer tabPlayer = event.getPlayer();
-
-   if (event.isJoin()) {
-      //Code
-   } else {
-      //Code
-   }
+    TabPlayer tabPlayer = event.getPlayer();
+    //do something
 });
 ```
-Currently, the plugin provides three events:
+Currently, the plugin provides 3 events:
 * `TabLoadEvent` - Called when the plugin has finished its load, either on startup or plugin reload.
 * `PlayerLoadEvent` - Called when the plugin has finished loading a player (either join or plugin reload).
 * `PlaceholderRegisterEvent` - Called when the plugin is about to register a parser for used PlaceholderAPI placeholder, allowing to override it.
