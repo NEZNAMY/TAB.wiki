@@ -1,8 +1,6 @@
 # Page content
 * [Adding the dependency](#adding-the-dependency)
 * [Getting started](#getting-started)
-* [Scoreboard teams](#scoreboard-teams)
-  * [Unlimited nametags](#unlimited-nametags)
 * [Events](#Events)
 
 # External Content
@@ -13,6 +11,7 @@
 * [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#api)
 * [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#api)
+* [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#api)
 
 # Adding the dependency
 
@@ -74,22 +73,6 @@ Now you have the instance, you can get a `TabPlayer` with the methods `getPlayer
 If no player was found with the UUID or the name that you gave, these methods will return `null`. It is important that you catch this, to avoid running in to a `NullPointerException`. You should **NOT** assume that just because a player has logged in that TAB will already have a player for them, as players are processed asynchronously. This will be especially true for join events like `PlayerJoinEvent`.  
   
 If you want to be 100% sure that the player you want is loaded when you want to process them, use `PlayerLoadEvent`. This will give you the `TabPlayer` that has been loaded, so that you can process that `TabPlayer`. See below for more details how to use the event.  
-
-# Scoreboard teams
-*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
-  
-To access this feature, you'll need to obtain `TeamManager` instance. Get it using `TabAPI.getInstance().getTeamManager()`. If this feature is disabled, the method will return `null`.  
-
-## Unlimited nametags
-To check if the server has this enabled, check if `TabAPI.getInstance().getTeamManager() instanceof UnlimitedNametagManager`.
-
-To set a custom nametag name for a player, use `UnlimitedNametagManager#setName(TabPlayer, String)`.  
-To reset a player's nametag back to it's original value, use `UnlimitedNametagManager#resetName(TabPlayer)`.
-
-To set the above/below name lines, use `UnlimitedNametagManager#setLine(TabPlayer, String, String)`. The `line` parameter must be defined in static or dynamic lines in configuration, by default `abovename` and `belowname`.  
-To reset a specific line, either above or below the player's nametag, use `UnlimtedNametagManager#resetLine(TabPlayer, String)`.
-
-You can retrieve the values through their respective `get` methods. For example, to get a player's custom (the one set in the API) nametag name, use `UnlimitedNametagManager#getCustomName(TabPlayer)`, or to get the original value, use `UnlimitedNametagManager#getOriginalName(TabPlayer)`.
 
 # Events
 TAB is using a custom platform-independent event API. As such, the same event listener code will work on all supported platforms. Usage is also different, let's take a look at an example:  
