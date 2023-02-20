@@ -11,6 +11,7 @@
   * [Additional note 2 - F5 view](#additional-note-2---f5-view)
   * [Additional note 3 - Position desync](#additional-note-3---position-desync)
   * [Additional note 4 - Hiding empty lines](#additional-note-4---hiding-empty-lines)
+* [API](#api)
 
 # About
 Minecraft's name tags have a lot of limitations, which are listed at [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) page. This feature makes the nametag invisible and places invisible armor stands there instead (if you're wondering why not area effect clouds, [here's why](https://www.youtube.com/watch?v=6Gxm-bTE8L4)), bypassing all limits and allowing more lines as well. These are teleported every time players move, making it nearly impossible to notice. They are fully packet based (meaning they don't exist server side and will not stay in the map if anything goes wrong) and are processed asynchronously (has NO impact on your TPS).  
@@ -78,3 +79,32 @@ When flying (and sprinting?) into view distance of another player, position of t
 
 ## Additional note 4 - Hiding empty lines
 When a line is effectively empty, it is not displayed at all. This means if a line is not configured at all, it is hidden. If a line contains a placeholder and that placeholder returned empty value and there's nothing else in the line (or only color codes), the line will also be hidden and shown again if placeholder changes value.
+
+# API
+*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
+  
+To access this feature, you'll need to obtain `UnlimitedNametagManager` instance. Get it using `TabAPI.getInstance().getTeamManager()`. If scoreboard teams feature is disabled, the method will return `null`.  
+If unlimited nametag mode is disabled, the returned object will **not** be an instance of `UnlimitedNametagManager`.  
+You can merge both checks using  
+```
+if (TabAPI.getInstance().getTeamManager() instanceof UnlimitedNametagManager) {
+    UnlimitedNametagManager unm = (UnlimitedNametagManager) TabAPI.getInstance().getTeamManager();
+    //do stuff
+}
+```
+Just like with prefix and suffix, you have now access to the name itself:  
+* `UnlimitedNametagManager#setName(TabPlayer, String)`
+* `UnlimitedNametagManager#resetName(TabPlayer)`
+* `UnlimitedNametagManager#getCustomName(TabPlayer)`
+* `UnlimitedNametagManager#getOriginalName(TabPlayer)`
+  
+You can do this for any defined line. Find out which lines are defined using `UnlimitedNametagManager#getDefinedLines()` and then you can use  
+* `UnlimitedNametagManager#setLine(TabPlayer, String line, String value)`
+* `UnlimitedNametagManager#resetLine(TabPlayer, String line)`
+* `UnlimitedNametagManager#getCustomLine(TabPlayer, String line)`
+* `UnlimitedNametagManager#getOriginalLine(TabPlayer, String line)`
+  
+You can disable this feature for specific players using
+* `UnlimitedNametagManager#disableArmorStands(TabPlayer)` for disabling
+* `UnlimitedNametagManager#enableArmorStands(TabPlayer)` for enabling back
+* `UnlimitedNametagManager#hasDisabledArmorStands(TabPlayer)` for checking if player has disabled armor stands or not
