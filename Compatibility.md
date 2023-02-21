@@ -25,10 +25,10 @@ TAB does not depend on any other plugins.
         </tr>
         <tr>
             <td rowspan=2><a href="https://www.spongepowered.org/">Sponge</a></td>
-            <td>1.12.2 ✔ (since next version)</td>
+            <td>1.12.2 ✔</td>
         </tr>
         <tr>
-            <td>1.16.5 ✔ (since next version)</td>
+            <td>1.16.5 ✔</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://kryptonmc.org/">Krypton</a></td>
