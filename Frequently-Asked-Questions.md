@@ -1,4 +1,5 @@
 # Content
+* [Why are NPCs showing up in the tablist?](#why-are-npcs-showing-up-in-the-tablist)
 * [How to make TAB work with LuckPerms?](#how-to-make-tab-work-with-luckperms)
 * [How can i make belowname not affect NPCs but keep it for players?](#how-can-i-make-belowname-not-affect-npcs-but-keep-it-for-players)
 * [I enabled MySQL and my prefix is now gone!](#i-enabled-mysql-and-my-prefix-is-now-gone)
@@ -19,6 +20,9 @@
 * [How can I use UTF characters in configuration?](#how-can-i-use-utf-characters-in-configuration)
 * [Is there a way to remove all players from tablist?](#is-there-a-way-to-remove-all-players-from-tablist)
 * [How to add images to tablist?](#how-to-add-images-to-tablist)
+
+## Why are NPCs showing up in the tablist?
+See [Citizens FAQ](https://wiki.citizensnpcs.co/Frequently_Asked_Questions#Why_are_NPCs_showing_up_in_the_tablist.3F).
 
 ## How to make TAB work with LuckPerms?
 * If you want to take prefixes/suffixes, check [this guide](https://github.com/NEZNAMY/TAB/wiki/Mini-guides-collection#taking-prefixessuffixes-from-permission-plugin) and use `%luckperms-prefix%` & `%luckperms-suffix%`.  
