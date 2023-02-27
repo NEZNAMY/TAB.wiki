@@ -8,6 +8,7 @@ Combine the knowledge gathered by reading the wiki to get interesting results, m
 * [Moving nametag when player wears a hat](#moving-nametag-when-player-wears-a-hat)
 
 # Displaying kill / death counter in tablist
+This example uses PlaceholderAPI placeholders.  
 Kills:  
 ```
 yellow-number-in-tablist: 
@@ -20,7 +21,6 @@ yellow-number-in-tablist:
   enabled: true
   value: "%statistic_deaths%"
 ```  
-Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) installed with statistic expansion downloaded (`/papi ecloud download statistic` & `/papi reload`).  
 **Note:** These values are taken from server stats. You can modify / reset them for each player in `<main world>/stats/<player uuid>.json` file.  
 
 # Taking prefixes/suffixes from permission plugin
