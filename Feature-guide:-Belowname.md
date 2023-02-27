@@ -45,12 +45,9 @@ belowname-objective:
 ```
 
 ## Tip 2 - Displaying health as 0-10 or in %
-If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI and its [Math](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) expansion:
-* Install [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
-* Run `/papi ecloud download math`
-* Run `/papi ecloud download player`
-* Run `/papi reload`
-* Use a math expression on %player_health%. Information can be found [here](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) or contact PAPI support.
+If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
+* `%math_0_{player_health}/2%` for 0-10
+* `%math_0_{player_health}*5%` for 0-100
 
 # Limitations
 * The format is a **white number + space + shared text**.  
