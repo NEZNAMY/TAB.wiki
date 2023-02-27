@@ -30,7 +30,6 @@ See [Citizens FAQ](https://wiki.citizensnpcs.co/Frequently_Asked_Questions#Why_a
   First, [Configure weights correctly in LuckPerms](https://github.com/NEZNAMY/TAB/wiki/How-to-setup-weights-priorities#luckperms). Then, you have 2 options:  
   * Configure [sorting by groups](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#groups).  
   * Sorting by weights directly: `PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%`.  
-**Note:** This placeholder was added recently, so you may need to update your LP expansion (`/papi ecloud download luckperms` & `/papi reload`).
 
 ## How can I make belowname not affect NPCs but keep it for players?
 **Option 1**: Disable [vanilla belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) and enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) in config.yml, then run `/tab group _DEFAULT_ belowname &c%health% Health`.  
@@ -77,7 +76,7 @@ Connection bar is client sided and cannot be retextured or removed by TAB. You w
 ## Placeholder is not working
 Most common reasons for a placeholder to not work include:  
 * Using % symbol by itself, which breaks placeholder starts and ends and therefore breaks all placeholders after it (use %% to display the symbol)
-* Trying to use a PlaceholderAPI placeholder without downloading its expansion (`/papi ecloud download <expansion name>` - name is what placeholder starts with) or not having PlaceholderAPI installed at all
+* Trying to use a PlaceholderAPI placeholder without downloading its expansion or not having PlaceholderAPI installed at all
 * Trying to use [TAB's internal bukkit-only placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#bukkit-only) on BungeeCord
 * Trying to use [PlaceholderAPI placeholders on BungeeCord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) without installing [bridge plugin](https://www.mc-market.org/resources/20631/)
   
