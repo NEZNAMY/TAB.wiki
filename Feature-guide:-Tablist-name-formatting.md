@@ -18,7 +18,7 @@
 This feature allows you to configure player name formats in the tablist.  
 ![image](https://user-images.githubusercontent.com/6338394/205877929-4df82c78-9773-4614-b4a3-93e1673d6046.png)
   
-This feature can be configure in **config.yml** under **tablist-name-formatting** section.  
+Settings of this feature can be configured in **config.yml** under **tablist-name-formatting** section.  
 
 # Configuration
 ## Introduction
