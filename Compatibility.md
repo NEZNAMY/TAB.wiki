@@ -21,7 +21,7 @@ TAB does not depend on any other plugins.
         <tr>
             <td rowspan=5>Vanilla</td>
             <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> & forks</td>
-            <td>1.5 - 1.19.3 ✔</td>
+            <td>1.5 - 1.19.4 ✔</td>
         </tr>
         <tr>
             <td rowspan=2><a href="https://www.spongepowered.org/">Sponge</a></td>
