@@ -9,7 +9,6 @@
 # About
 This feature allows you to see players from other servers under a bungeecord network, instead of only seeing players on the same server.  
 To use this feature, you need [TAB installed on bungeecord](https://github.com/NEZNAMY/TAB/wiki/Installation#bungeecord). This option is not available on bukkit and will not be added.  
-This feature only supports 1.8+ players due to massive changes in tablist.  
 
 # Configuration
 | Option name | Default value | Description |
