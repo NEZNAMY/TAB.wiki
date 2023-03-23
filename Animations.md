@@ -47,7 +47,7 @@ To use an animation, use `%animation:<name>%` format. In the example above it's 
 # External tools
 If you want an animation that's too complicated to be done manually, you can check out these websites:  
 https://rgb.birdflop.com/  
-https://www.simplymc.art/AnimTAB/  
+https://www.simplymc.art/AnimTab/
 https://starve-l.github.io/tab-animation.html
 
 # Additional info
