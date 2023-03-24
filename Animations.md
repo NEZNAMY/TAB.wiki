@@ -53,7 +53,7 @@ https://starve-l.github.io/tab-animation.html
 # Additional info
 ## Additional note 1 - Frame synchronization
 All animations start at the same time, which is time of plugin being (re)loaded. Thanks to this, all animations with the same amount of frames and same change interval will be synchronized.  
-If you want to synchronize 2 animations with different change interval and different amount of frames, you need to make sure `frame count`*`change interval` is same for both animations for example animation with 10 frames and 1000ms and second animation with 2 frames and 5000ms.
+If you want to synchronize 2 animations with different change interval and different amount of frames, you need to make sure `frame count`*`change interval` is same for both animations, for example one animation with 10 frames and 1000ms and second animation with 2 frames and 5000ms.
 
 # Examples
 ## Example 1
