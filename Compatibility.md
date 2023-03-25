@@ -19,20 +19,35 @@ TAB does not depend on any other plugins.
     </thead>
     <tbody>
         <tr>
-            <td rowspan=5>Vanilla</td>
+            <td rowspan=9>Vanilla</td>
             <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> & forks</td>
             <td>1.5 - 1.19.4 ✔</td>
         </tr>
         <tr>
-            <td rowspan=2><a href="https://www.spongepowered.org/">Sponge</a></td>
-            <td>1.12.2 ✔</td>
+            <td rowspan=7><a href="https://www.spongepowered.org/">Sponge</a></td>
+            <td>API 4 (1.8) ❌</td>
         </tr>
         <tr>
-            <td>1.16.5 ✔</td>
+            <td>API 5 (1.9-1.10) ✔</td>
+        </tr>
+        <tr>
+            <td>API 6 (1.11) ✔</td>
+        </tr>
+        <tr>
+            <td>API 7 (1.12) ✔</td>
+        </tr>
+        <tr>
+            <td>API 8 (1.16) ✔</td>
+        </tr>
+        <tr>
+            <td>API 9 (1.17-1.18) ❌</td>
+        </tr>
+        <tr>
+            <td>API 10 (1.19) ❌</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://kryptonmc.org/">Krypton</a></td>
-            <td>✔</td>
+            <td>✔ (only latest)</td>
         </tr>
     </tbody>
     <tbody>
