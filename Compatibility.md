@@ -79,7 +79,7 @@ TAB does not depend on any other plugins.
         <tr>
             <td rowspan=2>Proxies</td>
             <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a> & forks</td>
-            <td>✔ (build #1671 and up)</td>
+            <td>✔ (build #1671 (for 1.19) and up)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
