@@ -19,22 +19,16 @@ TAB does not depend on any other plugins.
     </thead>
     <tbody>
         <tr>
-            <td rowspan=6>Vanilla</td>
+            <td rowspan=4>Vanilla</td>
             <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> & forks</td>
             <td>1.5 - 1.19.4 ✔</td>
         </tr>
         <tr>
-            <td rowspan=4><a href="https://www.spongepowered.org/">Sponge</a></td>
-            <td>API 4 (1.8) ❌</td>
+            <td rowspan=2><a href="https://www.spongepowered.org/">Sponge</a></td>
+            <td>1.12.2 (Sponge 7) ✔</td>
         </tr>
         <tr>
-            <td>API 5-8 (1.9-1.16) ✔</td>
-        </tr>
-        <tr>
-            <td>API 9 (1.17-1.18) ❌</td>
-        </tr>
-        <tr>
-            <td>API 10 (1.19) ❌</td>
+            <td>1.16.5 (Sponge 8) ✔</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://kryptonmc.org/">Krypton</a></td>
@@ -70,7 +64,7 @@ TAB does not depend on any other plugins.
         <tr>
             <td rowspan=2>Proxies</td>
             <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a> & forks</td>
-            <td>✔ (build #1671 (for 1.19) and up)</td>
+            <td>✔ (build #1671 (for 1.19.3) and up)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
