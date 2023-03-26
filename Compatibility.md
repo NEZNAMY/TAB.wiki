@@ -25,7 +25,7 @@ TAB does not depend on any other plugins.
         </tr>
         <tr>
             <td rowspan=2><a href="https://www.spongepowered.org/">Sponge</a></td>
-            <td>1.12.2 (Sponge 7) ✔ (supports all the way down to 1.9 (Sponge 5)</td>
+            <td>1.12.2 (Sponge 7) ✔</td>
         </tr>
         <tr>
             <td>1.16.5 (Sponge 8) ✔</td>
@@ -74,7 +74,7 @@ TAB does not depend on any other plugins.
 </table>
 
 # Supported features per platform
-| Feature \ Platform | Bukkit / Hybrid | Sponge 5-7 | Sponge 8 | BungeeCord | Velocity | Krypton |
+| Feature \ Platform | Bukkit / Hybrid | Sponge 7 | Sponge 8 | BungeeCord | Velocity | Krypton |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) | ✔ | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) | ✔ |
 | [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) | ✔ | ✔ | ✔ | ✔ (1.9+) | ✔ (1.9+) | ✔ |
