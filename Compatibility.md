@@ -68,7 +68,7 @@ TAB does not depend on any other plugins.
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
-            <td>❌ (testing it requires manual compilation)</a></td>
+            <td>❌ (testing broken plugin requires manual compilation)</a></td>
         </tr>
     </tbody>
 </table>
