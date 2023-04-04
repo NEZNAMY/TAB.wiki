@@ -6,14 +6,12 @@
 * [Why does customtagname not work?](#why-does-customtagname-not-work)
 * [Why is player sorting not working?](#why-is-player-sorting-not-working)
 * [How to add players to %staffonline% placeholder?](#how-to-add-players-to-the-staffonline-placeholder)
-* [How do i disable ping in tablist?](#how-do-i-disable-the-ping-in-tablist)
 * [How to make player heads visible in tablist?](#how-to-make-player-heads-visible-in-tablist)
 * [Where can i find current default config files?](https://github.com/NEZNAMY/TAB/tree/master/shared/src/main/resources)
 * [How can I split players into multiple columns?](#how-can-i-split-players-into-multiple-columns)
 * [How to use space in prefix/suffix command?](#how-to-use-spaces-in-prefixsuffix-command)
 * [Can I change/remove the green connection bar in tablist?](#can-i-changeremove-the-green-connection-bar-in-tablist)
 * [Placeholder is not working](#placeholder-is-not-working)
-* [Nametags are white / Unlimited nametag mode duplicates nametags](#nametags-are-white--unlimited-nametag-mode-duplicates-nametags)
 * [How can I display ItemsAdder images?](#how-can-i-display-itemsadder-images)
 * [Why is the plugin not on Spigot anymore?](#why-is-the-plugin-not-on-spigot-anymore)
 * [How can I use UTF characters in configuration?](#how-can-i-use-utf-characters-in-configuration)
@@ -49,12 +47,6 @@ See [Common mistakes section on sorting page](https://github.com/NEZNAMY/TAB/wik
 ## How to add players to the %staffonline% placeholder?
 Give them the `tab.staff` permission.
 
-## How do i disable the ping in tablist?
-```yml
-yellow-number-in-tablist:
-  enabled: false
-```
-
 ## How to make player heads visible in tablist?
 Player heads are displayed by the client when connection to the server is an online connection. It cannot be directly controlled by plugins. The most common way to reach this is by setting `online-mode=true` in `server.properties`.  
 If you want to allow pirates on your server, you can still display heads for players who bought the game by changing their connections to online connections. Most commonly used plugins for this are [FastLogin](https://www.spigotmc.org/resources/14153/) and [JPremium](https://www.spigotmc.org/resources/27766/), which change connections of premium players who enabled it to online connections.  
@@ -77,12 +69,6 @@ Most common reasons for a placeholder to not work include:
 * Trying to use [PlaceholderAPI placeholders on BungeeCord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) without installing [bridge plugin](https://www.mc-market.org/resources/20631/)
   
 Full list of reasons can be found on the [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#placeholder-is-not-working) page.
-
-## Nametags are white / Unlimited nametag mode duplicates nametags
-Assuming you did configure at least something (the feature is enabled and /tab debug shows any non-empty value as tagprefix), this means TAB failed to apply teams correctly. This is most likely a compatibility issue. Here are the most common ones:
-* Bug in Tablisknu (skript addon)
-* Installing the plugin on both bukkit and bungeecord, which causes conflict (you'll need to pick one and remove it from the other one)
-* Disabling anti-override for teams and another plugin creating teams.
 
 ## How can I display ItemsAdder images?
 ItemsAdder offers placeholders, which return the respective symbol to which your desired image is bound to. You can get them using ItemsAdder's PlaceholderAPI expansion using their `%img_<something>%` placeholder. ItemsAdder's internal placeholders (`:something:`) will not work in TAB.
