@@ -39,7 +39,7 @@ If you want to upload your configuration to MySQL (or download it back to files)
 After you are done, run `/tab reload` for the changes to take effect.
 
 ## Why does customtagname not work?
-This property requires [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode). By default, you won't see your nametag, you will only see other players' nametags. To see your own, use /tab nametag preview. Keep in mind that unofficially modified clients designed to give user an unfair advantage over others that allow you to see your own nametag will not force TAB to send your own armor stands to you without running the command.
+This property requires [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode), which uses armor stands to display text. By default, you won't see your own armor stands, you will only see other players' armor stands. Unofficially modified clients designed to give user an unfair advantage over others that allow you to see your own nametag will not force TAB to send your own armor stands to you. To see your own, use /tab nametag preview.
 
 ## Why is player sorting not working?
 See [Common mistakes section on sorting page](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#common-mistakes).
