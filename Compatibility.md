@@ -19,16 +19,13 @@ TAB does not depend on any other plugins.
     </thead>
     <tbody>
         <tr>
-            <td rowspan=4>Vanilla</td>
+            <td rowspan=3>Vanilla</td>
             <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> & forks</td>
-            <td>1.5 - 1.19.4 ✔</td>
+            <td>✔ (1.5 - 1.19.4)</td>
         </tr>
         <tr>
-            <td rowspan=2><a href="https://www.spongepowered.org/">Sponge</a></td>
-            <td>1.12.2 (Sponge 7) ✔</td>
-        </tr>
-        <tr>
-            <td>1.16.5 (Sponge 8) ✔</td>
+            <td rowspan=1><a href="https://www.spongepowered.org/">Sponge</a></td>
+            <td>✔ (1.9 - 1.16.5)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://kryptonmc.org/">Krypton</a></td>
@@ -50,7 +47,7 @@ TAB does not depend on any other plugins.
         <tr>
             <td rowspan=4>Hybrid</td>
             <td rowspan=1><a href="https://cyberdynecc.github.io/Thermos/index">Thermos</a> & forks</td>
-            <td>1.7.10 ✔</td>
+            <td>✔ (1.7.10)</td>
         </tr>
         <tr>
             <td rowspan=2><a href="https://mohistmc.com/">Mohist</a> / <a href="https://magmafoundation.org/">Magma</a> / <a href="https://catmc.org/">CatServer</a></td>
@@ -64,7 +61,7 @@ TAB does not depend on any other plugins.
         <tr>
             <td rowspan=2>Proxies</td>
             <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a> & forks</td>
-            <td>✔ (build #1671 (for 1.19.3) and up)</td>
+            <td>✔ (only latest)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
