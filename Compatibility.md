@@ -36,7 +36,7 @@ TAB does not depend on any other plugins.
         <tr>
             <td rowspan=2>Modded</td>
             <td rowspan=1><a href="https://fabricmc.net">Fabric</a></td>
-            <td>❌</td>
+            <td>❌ (will be added in 4.0.0)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://minecraftforge.net">Forge</a></td>
