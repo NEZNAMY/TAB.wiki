@@ -161,3 +161,4 @@ We will be using a condition of "equals" (=) type and check for output of `%worl
       lines:
       - 'You are not in any of the worlds listed above'
 ```
+*Note: This is just an example, the plugin is not limited to displaying scoreboard only per world. If you want per server scoreboards on BungeeCord, use %server% with server names. If you want worldguard regions, use %worldguard_region_name% with region names. This works for any placeholder offered by PlaceholderAPI.*  
