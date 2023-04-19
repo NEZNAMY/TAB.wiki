@@ -43,9 +43,10 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * `-s <server>` - Applying value only for a specific server
 * `-w <world>` - Applying value only for a specific world
 
-#### Notes
-* The `playeruuid` argument requires the name of an **online player** to apply the property change.
-* If no value is set, that property will be removed instead.
+#### Names for each command type
+* player: Supports both player name and raw uuid. Player doesn't need to be online.
+* playeruuid: Requires name of an online player. Equal to using `player` with player's uuid.
+* group: Uses group names from permission plugin. `_DEFAULT_` is used for default settings for all groups.
 
 ## /tab \<player/group/playeruuid\> \<name\> remove
 * **Permission:** `tab.remove`
