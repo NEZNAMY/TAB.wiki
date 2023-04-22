@@ -105,7 +105,7 @@ TAB is compiled with **Java 8** and should support all versions above it, since 
 * **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
 * **[Tablisknu](https://forums.skunity.com/resources/tablisknu.727/)** (skript addon) prevents TAB from assigning teams (sorting & nametags).
 * **SkBee** (skript addon) sends empty scoreboard, causing TAB's to not show sometimes.
-* **Waterfall**'s `disable_tab_list_rewrite: true` will cause tablist to use offline UUIDs while TAB expects online uuids, causing various problems. Checking for this option is not an option either, because tablist rewrite might still be enabled despite being disabled (don't ask how, I have no idea). Set the option to `false` to avoid issues.
+* **Waterfall**'s `disable_tab_list_rewrite: true` **may** cause tablist to use offline UUIDs while TAB expects online uuids, causing various problems (most notably tablist formatting not working). Checking for this option is not an option either, because tablist rewrite might still be enabled despite being disabled (don't ask how, I have no idea). Set the option to `false` if you are experiencing issues.
 * **ViaVersion on BungeeCord** acts like a client-sided protocol hack, making it impossible for TAB to know player's real version and causing issues related to it. These new issues include, but are not limited to:
   * Nametag prefix/suffix being cut to 16 characters, even for 1.13+ clients  
   * Scoreboard lines limited to ~26 characters, even for 1.13+ clients  
