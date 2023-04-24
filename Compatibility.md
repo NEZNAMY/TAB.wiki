@@ -87,7 +87,6 @@ TAB does not depend on any other plugins.
 | [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ |
 | [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) & [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist) | ✔ |  ❗ | ✔ |  ❗ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
 | [Per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) | ✔ | ❌ | ❌ | ❌ |
-| [Pet name fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Pet-name-fix) | ✔ | ❌ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
 | [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard) | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
 | [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) | ✔ | ❌ | ✔ | ❌ |
 | [Tablist names](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) | ✔ |  ❗ | ✔ |  ❗ |
