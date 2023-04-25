@@ -1,3 +1,9 @@
-When [RedisBungee](https://www.spigotmc.org/resources/redisbungee.87700/) plugin is detected, TAB automatically enables its hook to add support for it. This includes nametags, tablist formatting, global playerlist and more. This feature has no configuration and is enabled automatically when the plugin is detected. This requires TAB to be installed on the BungeeCord server to properly detect the plugin and hook into it.  
+When [RedisBungee](https://github.com/ProxioDev/RedisBungee) plugin is detected, TAB automatically enables its hook to add support for it.  
+Supported features include:  
+* [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
+* [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist)
+* [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) & [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)  
+* [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting)
+* [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
   
-If you get a console message saying `RedisBungee plugin was detected, but it returned null API instance. Disabling hook.`, it means RedisBungee plugin did not start up correctly. Check its startup log for more info, such as errors causing the plugin to not load.
+The hook does not and will never support [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout), which would require drastic changes to the feature itself and wouldn't be worth it, since the amount of visible players is usually even lower due to fixed slots and RedisBungee is used on networks with many players, so there will be enough players to work with anyway.
