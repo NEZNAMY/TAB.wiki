@@ -1,5 +1,8 @@
-When [RedisBungee](https://github.com/ProxioDev/RedisBungee) plugin is detected, TAB automatically enables its hook to add support for it.  
-Supported features include:  
+When a plugin for linking proxies is detected, TAB automatically enables its hook to add support for it. No configuration is needed.  
+Supported redis plugins:
+* [RedisBungee](https://github.com/ProxioDev/RedisBungee)
+  
+Supported features:  
 * [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist)
 * [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) & [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)  
