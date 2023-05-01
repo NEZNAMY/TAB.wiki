@@ -50,11 +50,8 @@ TAB does not depend on any other plugins.
             <td>✔ (1.7.10)</td>
         </tr>
         <tr>
-            <td rowspan=2><a href="https://mohistmc.com/">Mohist</a> / <a href="https://magmafoundation.org/">Magma</a> / <a href="https://catmc.org/">CatServer</a></td>
-            <td>1.12.2 ✔</td>
-        </tr>
-        <tr>
-            <td>1.16.5 ✔</td>
+            <td rowspan=1><a href="https://mohistmc.com/">Mohist</a> / <a href="https://magmafoundation.org/">Magma</a> / <a href="https://catmc.org/">CatServer</a></td>
+            <td>✔ (1.12.2 / 1.16.5)</td>
         </tr>
     </tbody>
     <tbody>
