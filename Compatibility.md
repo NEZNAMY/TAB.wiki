@@ -46,8 +46,8 @@ TAB does not depend on any other plugins.
     <tbody>
         <tr>
             <td rowspan=4>Hybrid</td>
-            <td rowspan=1><a href="https://cyberdynecc.github.io/Thermos/index">Thermos</a> & forks</td>
-            <td>✔ (1.7.10)</td>
+            <td rowspan=1><a href="https://cyberdynecc.github.io/Thermos/index">Thermos</a> & forks (1.7.10)</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://mohistmc.com/">Mohist</a> / <a href="https://magmafoundation.org/">Magma</a> / <a href="https://catmc.org/">CatServer</a></td>
