@@ -29,7 +29,7 @@ TAB does not depend on any other plugins.
         </tr>
         <tr>
             <td rowspan=1><a href="https://kryptonmc.org/">Krypton</a></td>
-            <td>✔ (only latest)**</td>
+            <td>✔</td>
         </tr>
     </tbody>
     <tbody>
@@ -58,7 +58,7 @@ TAB does not depend on any other plugins.
         <tr>
             <td rowspan=2>Proxies</td>
             <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a> & forks</td>
-            <td>✔ (only latest)**</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
@@ -70,9 +70,6 @@ TAB does not depend on any other plugins.
   
 * Compile the plugin yourself and use the jar from `sponge7/build/libs`, which only contains sponge support instead of the universal jar from `jar/build/libs`.
 * Unzip the plugin jar, go to `me/neznamy/tab/platforms/` and delete everything except `sponge7`.
-  
-  
-**Latest does not mean the plugin only supports one version or build, but is made to support the latest. If an update with breaking changes is released, plugin is updated for it and will no longer work on older versions before the break.  
   
 # Supported features per platform
 | Feature \ Platform | Bukkit / Hybrid | Sponge / Krypton | BungeeCord | Velocity |
