@@ -41,7 +41,7 @@ This is an animation called `Welcome` with `change-interval` of `400` millisecon
 To use an animation, use `%animation:<name>%` format. In the example above it's `%animation:Welcome%`. Animations are supported everywhere. That includes header/footer, prefix/suffix, belowname, yellow number, bossbar and more.
 
 # Tips & Tricks
-* Animations don't need to be fast. You can use them as a changing text in general. Take a look at default "ping-tps" animation. It switches it's content entirely every 5 seconds. **This can be used to achieve changing text in bossbar**.  
+* Animations don't need to be fast. You can use them as a changing text in general.  
 * Animations can also be used as a short alias to a long text. Just create an animation with one frame.
 
 # External tools
