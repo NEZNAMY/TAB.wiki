@@ -158,26 +158,39 @@ Placeholders have two attributes:
 Server placeholders are global to the entire plugin. Their values are not dependent on player.  
 Examples of server placeholders would be uptime and TPS placeholders.  
   
-To register a new server placeholder, use `PlaceholderManager#registerServerPlaceholder(String, int, Supplier<Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
+To register a new server placeholder, use `PlaceholderManager#registerServerPlaceholder(String, int, Supplier<Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder.  
+<details>
+  <summary>Example</summary>
+
 ```
 TabAPI.getInstance().getPlaceholderManager().registerServerPlaceholder("%system-time%", 50, () -> System.currentTimeMillis());
 ```
+
 This placeholder will show current system time and update every 50 milliseconds.
+</details>
 
 ## Player placeholders
 Player placeholders are calculated on a per-player basis. These depend on the player that we want to get the value for.  
 Examples of player placeholders would be nickname and prefix.  
   
-To register a new player placeholder, use `PlaceholderManager#registerPlayerPlaceholder(String, int, Function<TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
+To register a new player placeholder, use `PlaceholderManager#registerPlayerPlaceholder(String, int, Function<TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder.  
+<details>
+  <summary>Example</summary>
+
 ```
 TabAPI.getInstance().getPlaceholderManager().registerPlayerPlaceholder("%player-uuid%", -1, player -> player.getUniqueId());
 ```
-This placeholder will show player's UUID and never refreshes, since UUID doesn't change at runtime.  
+
+This placeholder will show player's UUID and never refreshes, since UUID doesn't change at runtime. 
+</details>
 
 ## Relational placeholders
 Relational placeholders are calculated using a pair of players, instead of a single one. These depend on the player pair that we want to get the value for. Their identifier must start with `rel_`.  
   
-To register a new relational placeholder, use `PlaceholderManager#registerRelationalPlaceholder(String, int, BiFunction<TabPlayer, TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder. Example:  
+To register a new relational placeholder, use `PlaceholderManager#registerRelationalPlaceholder(String, int, BiFunction<TabPlayer, TabPlayer, Object>)`. The first two parameters are explained above, and the last parameter is a function that will be called to refresh the value of the placeholder.  
+<details>
+  <summary>Example</summary>
+
 ```
 TabAPI.getInstance().getPlaceholderManager().registerRelationalPlaceholder("%rel_staff_version%", 1000, (viewer, target) -> {
     if (viewer.hasPermission("tab.staff")) {
@@ -187,4 +200,6 @@ TabAPI.getInstance().getPlaceholderManager().registerRelationalPlaceholder("%rel
     }
 });
 ```
+
 This placeholder will show version of players, but only to those, who have `tab.staff` permission. First player in the method is viewer, second player is target. Same order is applied when hooking into PlaceholderAPI as well.
+</details>
