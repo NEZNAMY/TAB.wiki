@@ -26,7 +26,9 @@ placeholder-output-replacements:
 
 ### Pattern 1: Exact text
 If placeholder's output is exact to the text on left side, it will return text on the right side.  
-Example:  
+<details>
+  <summary>Example</summary>
+
 ```
 placeholder-output-replacements:
   "%tps%":
@@ -35,15 +37,17 @@ placeholder-output-replacements:
     "yes": " &7[V]"
     "no": ""
 ```
-**Note 1:** If you want to replace empty output, use `""` or `''` on the left side.  
 
+</details>
+
+**Note 1:** If you want to replace empty output, use `""` or `''` on the left side.  
 **Note 2:** The text must match exactly, including color codes. To check color codes a placeholder returns use [`/tab parse <player> <placeholder>`](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-parse-text) and check "Without colors" part.  
-  
-**Note 3:** To ensure text is taken correctly, use "" (or ''), just like in the example. Using values like `yes` or `Yes` will result in yaml parser taking it as a boolean with `true` value, which will not work correctly. Same with `no`.  
 
 ### Pattern 2: Number intervals
 Output will be replaced if it's numeric and belongs in configured interval.  
-Example:  
+<details>
+  <summary>Example</summary>
+
 ```
 placeholder-output-replacements:
   "%tps%":
@@ -51,20 +55,28 @@ placeholder-output-replacements:
     "5-15": "Bad"
     "0-5": "Terrible"
 ```
+</details>
+
 **Note:** If a number is included in more than 1 interval (just like 5 and 15 from the example above), the one higher is used. In this case, 15 would give `Solid` and 5 would give `Bad`.  
   
-Intervals can be defined using both `-` and `~`. If you need support for negative values, use `~` for interval instead of `-`. Example:  
+Intervals can be defined using both `-` and `~`. If you need support for negative values, use `~` for interval instead of `-`.  
+<details>
+  <summary>Example</summary>
+
 ```
 placeholder-output-replacements:
   "%my_negative_placeholder%":
     "-100~-1": "Negative"
     "0": "Zero"
     "1-100": "Positive"
-```  
-  
+```
+</details>
+
 ### Pattern 3: else
 If none of the configured outputs are used and "else" is set, that value will be used instead.  
-Example:  
+<details>
+  <summary>Example</summary>
+
 ```
 placeholder-output-replacements:
   "%tps%":
@@ -73,9 +85,13 @@ placeholder-output-replacements:
     "5-15": "Bad"
     "else": "Terrible" #0-5 in this case
 ```
+</details>
+
 ## Supported content in values  
 You can use placeholders inside outputs, including the original placeholder you are altering. It will return original output of the placeholder.  
-Example:  
+<details>
+  <summary>Example</summary>
+
 ```
 placeholder-output-replacements:
   "%tps%":
@@ -84,7 +100,9 @@ placeholder-output-replacements:
     "5-15": "%tps% (Bad)"
     "else": "%tps% (Terrible)"
 ```
-With this example, if TPS reaches for example 17.5, the output would be `17.5 (Solid)`.  
+
+With this example, if TPS reaches for example 17.5, the output would be `17.5 (Solid)`.
+</details>
   
 # Using in other plugins
 These replacements are only supported inside TAB. They won't work in other plugins.  
