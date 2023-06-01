@@ -8,7 +8,9 @@
 * [Condition output](#condition-output)
 * [Configuration](#configuration)
 * [Usage](#usage)
-* [Short format](#short-format)
+  * [Displaying text](#displaying-text)
+  * [Display condition of a feature](#display-condition-of-a-feature)
+    * [Short format](#short-format)
 * [Refresh interval](#refresh-interval)
 * [Tips & Tricks](#tips--tricks)
 
@@ -84,45 +86,66 @@ conditions:
 # Usage
 You have 2 ways to use conditions.  
   
-One way is to use `%condition:<name>%`, which will output text defined in `yes` or `no` depending on if condition passes or not.  
-  
-Another way is to use condition's name in places where a condition is accepted. This includes display conditions for bossbar, scoreboard and layout, for example:  
+## Displaying text
+First way is to use conditions to display text. Configure outputs in `yes` and `no` values and then use `%condition:<name>%`, which will output text defined in `yes` or `no` depending on if condition is met or not.  
+<details>
+  <summary>Example</summary>
+
+```
+conditions:
+  serverName:
+    conditions:
+      - "%server%=lobby"
+    yes: "You are in the lobby"
+    no: "You are not in lobby"
+```
+
+Use with `%condition:serverName%`
+</details>
+
+## Display condition of a feature
+The second way is to use condition's name in places where a condition is accepted. This includes display conditions for bossbar, scoreboard and layout. In these cases yes/no texts are unused, therefore, they do not need to be defined.  
+<details>
+  <summary>Example</summary>
+
+```
+conditions:
+  MyCondition:
+    conditions:
+      - "permission:tab.admin"
+```
 ```
 scoreboards:
   MyScoreboard:
     display-condition: MyCondition
 ```
-In these cases yes/no texts are unused, therefore, they do not need to be defined.  
-  
-# Short format
+
+In this example, scoreboard will only be displayed to players with `tab.admin` permission.  
+</details>
+
+### Short format
 If trying to use a condition on place where it's available (bossbar display condition, scoreboard display condition) where you don't need the yes/no values, you can use a short format instead.  
 
 This can be use by simply creating all subconditions and separating them with `;` for `AND` condition type. For `OR` type, use `|`.  
+<details>
+  <summary>Example</summary>
 
-Example:  
-  
-Before:  
+Single condition:  
 ```
-scoreboards:
-  myScoreboard:
-    display-condition: myCondition
-.
-.
-.
-conditions:
-  myCondition:
-    conditions:
-      - "%my_placeholder%=something"
-      - "%money%>1000"
-    type: AND
+display-condition: "%server%=lobby"
 ```
-  
-After:  
+
+Multiple conditions, all of them must be met:  
 ```
-scoreboards:
-  myScoreboard:
-    display-condition: "%my_placeholder%=something;%player_ping%>1000"
+display-condition: "%server%=lobby;%world%=world"
 ```
+
+Multiple conditions, at least one of them must be met:  
+```
+display-condition: "%server%=lobby|%server%=lobby2"
+```
+
+</details>
 
 # Refresh interval
 Conditions are just placeholders afterall, and, as such, they must be refreshed priodically. Refresh intervals of conditions are not directly configurable. They are based on placeholders used inside (subconditions, yes/no values).  
