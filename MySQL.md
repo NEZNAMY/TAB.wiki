@@ -1,7 +1,8 @@
 # About
 By default, groups and users are stored in separate files (groups.yml and users.yml).  
-
 Enabling MySQL will use it as storage of groups and users instead of the files.  
+Once enabled, configured values will not be visible anymore, which is expected, because your database is empty when created. This is not a bug. All you need to do is upload your data to the database, see below.  
+Since groups.yml and users.yml files will no longer be used, making any changes to them will take no effect. If you wish to perform any changes, either use in-game commands, or upload the file to database after every change (will not work for removing though).
 
 playerdata.yml file (for toggling scoreboard/bossbar and remembering decision) is not affected and will still be used instead of MySQL. It may be added in the future.  
   
