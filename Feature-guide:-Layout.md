@@ -23,7 +23,7 @@ This feature allows you to customize all 80 tablist slots. Displaying less than 
 The feature can be configured in **layout.yml** file under `layouts` section. Each layout contains 3 settings: Fixed slots, player groups and display condition (optional).  
 
 ## Display condition
-Condition that must be met for player to see the layout. If player does not meet any condition, next defined layout's condition is checked. If player does not meet any defined display condition, they will see default tablist. Display condition is optional and doesn't need to be set.  
+Condition that must be met for player to see the layout. If player does not meet the condition, next defined layout's condition is checked. If player does not meet any defined display condition, they will see default tablist. Display condition is optional and doesn't need to be set.  
 For list of possible condition types see [Conditions page](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders).  
 Example:  
 ```
