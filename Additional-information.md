@@ -17,7 +17,10 @@ Currently, TAB does check for bedrock clients for:
   
 These are the only 3 known changes that are required on TAB side. For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance (if TAB is on bukkit and floodgate is on both bungeecord and bukkit, make sure [they are connected](https://wiki.geysermc.org/floodgate/setup/)).  
   
-If you configured Geyser to prefix bedrock player names with `.`, it will mess up config loading, because `.` is used to split section path. This means that using `/tab player <playername containing .> ...` will not work. A workaround is to use either player UUID if commands are executed via a plugin (`/tab player <uuid> ...`) or to use `playeruuid` type, which accepts player name and saves the online player's UUID (`/tab playeruuid <player name> ...`).  
+If you configured Geyser to prefix bedrock player names with `.`, it will mess up config loading, because `.` is used to split section path. This means that using `/tab player <playername containing .> ...` will not work.  
+There are 2 workarounds available:  
+* Use player UUID if commands are executed via another plugin (`/tab player <uuid> ...`)
+* Use `playeruuid` type, which accepts player name and saves the online player's UUID (`/tab playeruuid <player name> ...`).  
 
 # Vanish detection
 Although TAB does not manage player vanishing in any way, it checks for vanish status for features to be properly compatible. At the moment, vanishing detection is used for:  
