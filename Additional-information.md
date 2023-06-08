@@ -8,16 +8,16 @@ This is a collection of random information about the plugin not necessarily limi
 * [Scoreboard objective and team naming](#scoreboard-objective-and-team-naming)
 
 # Bedrock compatibility
-It is job of plugin allowing bedrock clients to connect (probably Geyser) to correctly translate all packets. If you are experiencing an issue on bedrock but not java, it is not an issue in TAB code.  
+It is job of plugin allowing bedrock clients to connect (probably Geyser) to correctly translate all packets. If you are experiencing an issue on bedrock but not java, it is most likely not an issue in TAB code.  
   
 Currently, TAB does check for bedrock clients for:  
 * Displaying scoreboard numbers as 1-15 instead of all 0 even if it's set to all 0, because lines would not be ordered correctly.  
 * Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) for bedrock players.
 * Disabling [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) for bedrock players due to many issues with the feature on bedrock.
   
-These are the only 3 known changes that are required on TAB side. If you are experiencing an issue on bedrock only, before requesting a fix, make sure it's not a Geyser bug.  
+These are the only 3 known changes that are required on TAB side. For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance (if TAB is on bukkit and floodgate is on both bungeecord and bukkit, make sure [they are connected](https://wiki.geysermc.org/floodgate/setup/)).  
   
-For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance (if TAB is on bukkit and floodgate is on both bungeecord and bukkit, make sure [they are connected](https://wiki.geysermc.org/floodgate/setup/)).
+If you configured Geyser to prefix bedrock player names with `.`, it will mess up config loading, because `.` is used to split section path. This means that using `/tab player <playername containing .> ...` will not work. A workaround is to use either player UUID if commands are executed via a plugin (`/tab player <uuid> ...`) or to use `playeruuid` type, which accepts player name and saves the online player's UUID (`/tab playeruuid <player name> ...`).  
 
 # Vanish detection
 Although TAB does not manage player vanishing in any way, it checks for vanish status for features to be properly compatible. At the moment, vanishing detection is used for:  
