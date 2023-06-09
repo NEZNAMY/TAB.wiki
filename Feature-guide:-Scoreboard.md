@@ -92,8 +92,6 @@ time - amount of seconds to display the scoreboard for
 | static-number | 0 | If `use-numbers` is disabled, this is number to be in all lines. |
 | delay-on-join-milliseconds | 0 | Delay in milliseconds to send scoreboard after joining. |
 | respect-other-plugins | true | When enabled, TAB will hide its scoreboard if another plugin sent one and send it back once the other plugin's scoreboard is hidden. | 
-| disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
-| disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
 
 # Limitations
 * Title is limited to 32 characters (including color codes) on <1.13.  
