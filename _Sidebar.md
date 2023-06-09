@@ -27,7 +27,6 @@
 ## Functions
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
 * [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders)
-* [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers)
 * [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)  
 * [MySQL](https://github.com/NEZNAMY/TAB/wiki/MySQL)
 * [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements)
