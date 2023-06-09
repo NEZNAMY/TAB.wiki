@@ -60,8 +60,7 @@ test:
 | ------------- | ------------- | ------------- |
 | enabled | false | Enables / Disables the feature. Keep in mind this is an upgrade for nametag feature, so `scoreboard-teams` must be enabled as well. |
 | disable-on-boats | true | Due to an internal player location updating issue, player's visible location and server-side location do not match, causing armor stands to be out of sync when riding boats. Enabling this option will disable the feature for players riding boats to avoid this. |
-| disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
-| disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
+| disable-condition | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players and revert back to vanilla tags. Set to empty for not disabling the feature ever. |
 
 # Additional info
 ## Additional note 1 - Belowname incompatibility
