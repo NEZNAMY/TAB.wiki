@@ -27,10 +27,10 @@ yellow-number-in-tablist:
 Delete all groups from **groups.yml** and only keep this:
 ```
 _DEFAULT_:
-  tabprefix: "%vault-prefix%"
-  tagprefix: "%vault-prefix%"    
-  tabsuffix: "%vault-suffix%"    
-  tagsuffix: "%vault-suffix%"
+  tabprefix: "%vault_prefix%"
+  tagprefix: "%vault_prefix%"    
+  tabsuffix: "%vault_suffix%"    
+  tagsuffix: "%vault_suffix%"
 ```
 This requires Vault and a permission plugin to work.  
 If you have luckperms installed on the same server instance, you can use TAB's internal `%luckperms-prefix%` (and suffix) placeholders instead.  
