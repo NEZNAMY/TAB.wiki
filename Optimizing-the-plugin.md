@@ -20,38 +20,17 @@ This only works for PlaceholderAPI placeholders. Internal ones have an interval 
 To begin, find this part in your config  
 ```yml
 placeholderapi-refresh-intervals:
-  default-refresh-interval: 100
-  server:
-    "%server_uptime%": 1000
-    "%server_tps_1_colored%": 1000
-  player:
-    "%player_health%": 200
-    "%player_ping%": 1000
-    "%vault_prefix%": 1000
-  relational:
-    "%rel_factionsuuid_relation_color%": 500
+  default-refresh-interval: 500
+  "%server_uptime%": 1000
+  "%server_tps_1_colored%": 1000
+  "%player_health%": 200
+  "%player_ping%": 1000
+  "%vault_prefix%": 1000
+  "%rel_factionsuuid_relation_color%": 500
 ```
 Refresh interval is in milliseconds. It must be divisible by 50.  
 
-**Placeholders are separated into 3 categories:**  
-
-### #1 - Server placeholders
-Placeholders that return the same output for all players such as %server_tps%. These aren't just placeholders from the server expansion, many expansions offer both server and player placeholders.  
-Placeholders put into this category will use `<amount of online players>` times less CPU than if put into `player` category.  
-**Warning: If TAB is on bungeecord, this section does not apply for placeholderapi placeholders anymore, because players are on different servers with different values of placeholders such as TPS. Use player category for bungee installation.**  
-
-### #2 - Player placeholders
-Placeholders that (may) return different output each player, for example %vault_prefix% - every player can have a different prefix.  
-
-### #3 - Relational placeholders
-Placeholder that (may) return different value for each player duo, such as factions relation. Typically all placeholders that start with `%rel_`.  
-  
-`default-refresh-interval` is refresh interval for all unlisted PlaceholderAPI placeholders. They are automatically treated as `player` placeholders, except those starting with `%rel_`, which are put into `relational`.  
-  
-When using a placeholder, you should know whether it's server or player placeholder. If you are new to MC, put it to `player` category.  
-
-**Warning!** Some placeholders return the same value for all players and could be put into `server` category, however they contain a null check for player argument copypasted from placeholderapi's tutorial, which will prevent them from working. In that case you will need to put them into `player` category.  
-
+`default-refresh-interval` is refresh interval for all unlisted PlaceholderAPI placeholders.  
 # #3 - Don't use RGB
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time. Sticking to legacy colors results in better performance.  
 
