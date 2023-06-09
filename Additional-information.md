@@ -33,8 +33,7 @@ Although TAB does not manage player vanishing in any way, it checks for vanish s
 Permission `tab.seevanished` allows players to:  
 * See vanished players in [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist).
 * Makes [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) count for vanished players when applying spaces for alignment.  
-  
-At the moment, it does **not** allow players to see vanished players in [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout). This will be added in the future.  
+* See vanished players in [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
   
 For a player to be detected, at least one condition must be met:  
 * When TAB is installed on BungeeCord, PremiumVanish is installed as well and PV says player is vanished, player is considered vanished.
