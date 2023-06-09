@@ -82,7 +82,7 @@ When a line is effectively empty, it is not displayed at all. This means if a li
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
   
-To access this feature, you'll need to obtain `UnlimitedNametagManager` instance. Get it using `TabAPI.getInstance().getTeamManager()`. If scoreboard teams feature is disabled, the method will return `null`.  
+To access this feature, you'll need to obtain `UnlimitedNametagManager` instance. Get it using `TabAPI.getInstance().getNameTagManager()`. If scoreboard teams feature is disabled, the method will return `null`.  
 If unlimited nametag mode is disabled, the returned object will **not** be an instance of `UnlimitedNametagManager`.  
 You can merge both checks using  
 ```
