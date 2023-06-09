@@ -26,9 +26,9 @@ There are 2 workarounds available:
 Although TAB does not manage player vanishing in any way, it checks for vanish status for features to be properly compatible. At the moment, vanishing detection is used for:  
 * `%vanished%` placeholder (used for internal functionality, but can be used to display vanish status if one wants to)
 * `%online%`, `%serveronline%`, `%worldonline%` and `%staffonline` will not count vanished players
-* [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) uses it to make sure it doesn't add extra spaces due to vanished players people cannot see (unless player can see vanished players, see below)
-* [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) takes over the tablist, causing vanish plugins to fail to remove player from tablist, vanish check will make TAB remove vanished players
-* Vanished players do not appear in [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) (unless configured to show them)
+* [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) uses it to make sure it doesn't add extra spaces due to vanished players people cannot see (unless player can see vanished players, see below).
+* [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) makes vanish plugins unable to remove players on other servers from tablist, vanish check will make TAB remove vanished players.
+* Potentiall hide vanished players from [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
   
 Permission `tab.seevanished` allows players to:  
 * See vanished players in [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist).
