@@ -20,7 +20,7 @@
 This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported. This feature can be enabled and configured in **config.yml** file under **layout** section.  
 
 # Creating a layout
-The feature can be configured in **layout.yml** file under `layouts` section. Each layout contains 3 settings: Fixed slots, player groups and display condition (optional).  
+Layouts can be creating in config under `layout.layouts` section. Each layout contains 3 settings: Fixed slots, player groups and display condition (optional).  
 
 ## Display condition
 Condition that must be met for player to see the layout. If player does not meet the condition, next defined layout's condition is checked. If player does not meet any defined display condition, they will see default tablist. Display condition is optional and doesn't need to be set.  
