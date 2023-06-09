@@ -16,7 +16,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * [Scoreboard](#scoreboard)
   * [/tab scoreboard show \<name\> \[player\]](#tab-scoreboard-show-name-player)
   * [/tab scoreboard [on/off/toggle] [player] [options]](#tab-scoreboard-onofftoggle-player-options)
-  * [/tab announce scoreboard \<name\> \<length\>](#tab-announce-scoreboard-name-duration)
+  * [/tab scoreboard announce \<name\> \<length\>](#tab-scoreboard-announce-name-duration)
 * [Nametags / Teams](#nametags--teams)
   * [/tab nametag preview](#tab-nametag-preview)
   * [/tab nametag toggle](#tab-nametag-toggle)
@@ -98,7 +98,7 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * **Options:**  
   * `-s` for silent toggling (no chat message for affected player)
 
-## /tab announce scoreboard \<name\> \<duration\>
+## /tab scoreboard announce \<name\> \<duration\>
 * **Permission:** `tab.announce.scoreboard`
 * **Description:** Shows the scoreboard with the given `name` to every player on the server for the given `duration`, in seconds.
 
