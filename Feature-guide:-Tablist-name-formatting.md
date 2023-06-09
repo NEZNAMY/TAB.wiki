@@ -113,8 +113,7 @@ All values fully support [TAB's internal placeholders](https://github.com/NEZNAM
 | align-tabsuffix-on-the-right | false | Enables [Aligned suffix](#aligned-suffix) |
 | character-width-overrides | {} | Map for overriding default character widths for aligned suffix. Should be configured using commands |
 | anti-override | true | When enabled, prevents other plugins from overriding TAB. This results in slightly higher CPU usage, but will make sure the function works as expected. <br />Unlike with teams, attempts to override TAB are not logged into anti-override.log file. This is due to high amount of false positives from TAB's own features, as well as bungeecord server switch, higher CPU usage and more. Whether you need this or not depends on how properly your plugins are configured. Some of them attempt to format tablist even if you'd not expect it from such plugin. Keep this enabled to stay safe. |
-| disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
-| disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
+| disable-condition | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever. |
 
 # Aligned suffix
 This option automatically adds spaces between name and suffix for pixel-perfect tabsuffix alignment for all players.
@@ -152,24 +151,24 @@ There isn't really any ideal solution for this. Here are a few that might help:
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
   
-To access this feature, you'll need to obtain `TablistFormatManager` instance. Get it using `TabAPI.getInstance().getTablistFormatManager()`. If this feature is disabled, the method will return `null`.  
+To access this feature, you'll need to obtain `TabListFormatManager` instance. Get it using `TabAPI.getInstance().getTabListFormatManager()`. If this feature is disabled, the method will return `null`.  
   
 To set the values for the respective formatting, use the following:
-* `TablistFormatManager#setPrefix(TabPlayer, String)`
-* `TablistFormatManager#setName(TabPlayer, String)`
-* `TablistFormatManager#setSuffix(TabPlayer, String)`
+* `TabListFormatManager#setPrefix(TabPlayer, String)`
+* `TabListFormatManager#setName(TabPlayer, String)`
+* `TabListFormatManager#setSuffix(TabPlayer, String)`
   
 To reset the values for the respective formatting back to their original values, use the following:
-* `TablistFormatManager#resetPrefix(TabPlayer)`
-* `TablistFormatManager#resetName(TabPlayer)`
-* `TablistFormatManager#resetSuffix(TabPlayer)`
+* `TabListFormatManager#resetPrefix(TabPlayer)`
+* `TabListFormatManager#resetName(TabPlayer)`
+* `TabListFormatManager#resetSuffix(TabPlayer)`
   
 To get custom values previously set using the API (they will return `null` if no custom value is set):
-* `TablistFormatManager#getCustomPrefix(TabPlayer)`
-* `TablistFormatManager#getCustomName(TabPlayer)`
-* `TablistFormatManager#getCustomSuffix(TabPlayer)`
+* `TabListFormatManager#getCustomPrefix(TabPlayer)`
+* `TabListFormatManager#getCustomName(TabPlayer)`
+* `TabListFormatManager#getCustomSuffix(TabPlayer)`
   
 To get original value set by the plugin based on configuration:
-* `TablistFormatManager#getOriginalPrefix(TabPlayer)`
-* `TablistFormatManager#getOriginalName(TabPlayer)`
-* `TablistFormatManager#getOriginalSuffix(TabPlayer)`
+* `TabListFormatManager#getOriginalPrefix(TabPlayer)`
+* `TabListFormatManager#getOriginalName(TabPlayer)`
+* `TabListFormatManager#getOriginalSuffix(TabPlayer)`
