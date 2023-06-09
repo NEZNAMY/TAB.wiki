@@ -17,8 +17,7 @@ Minecraft feature **introduced in 1.8** showing text above and below playerlist.
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
 | enabled | true | Enables / Disables the feature |
-| disable-in-worlds | *List* | List of worlds where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
-| disable-in-servers | *List* | List of servers where the feature should be disabled. See [Disabling features in worlds / servers](https://github.com/NEZNAMY/TAB/wiki/Disabling-features-in-worlds-%7C-servers) for more info. |
+| disable-condition | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever. |
 
 ## Global settings  
 The example above is using this configuration:  
