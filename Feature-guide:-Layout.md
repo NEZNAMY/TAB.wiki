@@ -17,7 +17,7 @@
   * [Example 2](#example-2)
 
 # About
-This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported. This feature can be enabled and configured in **layout.yml** file.  
+This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported. This feature can be enabled and configured in **config.yml** file under **layout** section.  
 
 # Creating a layout
 The feature can be configured in **layout.yml** file under `layouts` section. Each layout contains 3 settings: Fixed slots, player groups and display condition (optional).  
