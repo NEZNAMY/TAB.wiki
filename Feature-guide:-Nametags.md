@@ -162,38 +162,38 @@ Using teams causes player nametags to remain visible when using F1 view. This ca
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
   
-To access this feature, you'll need to obtain `TeamManager` instance. Get it using `TabAPI.getInstance().getTeamManager()`. If this feature is disabled, the method will return `null`.  
+To access this feature, you'll need to obtain `NameTagManager` instance. Get it using `TabAPI.getInstance().getNameTagManager()`. If this feature is disabled, the method will return `null`.  
 
 ## Changing prefix and suffix
 To set the values for the respective formatting, use the following:
-* `TeamManager#setPrefix(TabPlayer, String)`
-* `TeamManager#setSuffix(TabPlayer, String)`
+* `NameTagManager#setPrefix(TabPlayer, String)`
+* `NameTagManager#setSuffix(TabPlayer, String)`
   
 To reset the values for the respective formatting back to their original values, use the following:
-* `TeamManager#resetPrefix(TabPlayer)`
-* `TeamManager#resetSuffix(TabPlayer)`
+* `NameTagManager#resetPrefix(TabPlayer)`
+* `NameTagManager#resetSuffix(TabPlayer)`
   
 To get custom values previously set using the API (they will return `null` if no custom value is set):
-* `TeamManager#getCustomPrefix(TabPlayer)`
-* `TeamManager#getCustomSuffix(TabPlayer)`
+* `NameTagManager#getCustomPrefix(TabPlayer)`
+* `NameTagManager#getCustomSuffix(TabPlayer)`
   
 To get original value set by the plugin based on configuration:
-* `TeamManager#getOriginalPrefix(TabPlayer)`
-* `TeamManager#getOriginalSuffix(TabPlayer)`
+* `NameTagManager#getOriginalPrefix(TabPlayer)`
+* `NameTagManager#getOriginalSuffix(TabPlayer)`
 
 ## Collision
-* `TeamManager#getCollisionRule(TabPlayer)` - Returns forced collision rule using the API, `null` if no value was forced and player follows the configuration.  
-* `TeamManager#setCollisionRule(TabPlayer, Boolean)` - Forces collision rule to the player. Use `null` to reset value and make it follow configuration again.
+* `NameTagManager#getCollisionRule(TabPlayer)` - Returns forced collision rule using the API, `null` if no value was forced and player follows the configuration.  
+* `NameTagManager#setCollisionRule(TabPlayer, Boolean)` - Forces collision rule to the player. Use `null` to reset value and make it follow configuration again.
 
 ## Manipulating visibility
-* `TeamManager#hideNametag(TabPlayer)` - Hides player's nametag from all players
-* `TeamManager#hideNametag(TabPlayer, TabPlayer)` - Hides player's nametag from a specific player, where the first `TabPlayer` is the player who's nametag you want to hide, and the second `TabPlayer` is the player who you want to hide the first player's nametag from.
-* `TeamManager#showNametag(TabPlayer)` - Shows player's nametag back again for everyone  
-* `TeamManager#showNametag(TabPlayer, TabPlayer)` - Shows player's nametag back. The first `TabPlayer` is the player who's nametag you want to show, and the second `TabPlayer` is the player who you want to show the first player's nametag to.
-* `TeamManager#hasHiddenNametag(TabPlayer)` - Returns `true` if player has hidden nametag for everyone, `false` if not
-* `TeamManager#hasHiddenNametag(TabPlayer, TabPlayer)` - Returns `true` if player has hidden anmetag for specific player, `false` if not. The first `TabPlayer` is the player who's nametag you want to check is hidden, and the second `TabPlayer` is the player who you want to check if they can see the first player's nametag.
+* `NameTagManager#hideNametag(TabPlayer)` - Hides player's nametag from all players
+* `NameTagManager#hideNametag(TabPlayer, TabPlayer)` - Hides player's nametag from a specific player, where the first `TabPlayer` is the player who's nametag you want to hide, and the second `TabPlayer` is the player who you want to hide the first player's nametag from.
+* `NameTagManager#showNametag(TabPlayer)` - Shows player's nametag back again for everyone  
+* `NameTagManager#showNametag(TabPlayer, TabPlayer)` - Shows player's nametag back. The first `TabPlayer` is the player who's nametag you want to show, and the second `TabPlayer` is the player who you want to show the first player's nametag to.
+* `NameTagManager#hasHiddenNametag(TabPlayer)` - Returns `true` if player has hidden nametag for everyone, `false` if not
+* `NameTagManager#hasHiddenNametag(TabPlayer, TabPlayer)` - Returns `true` if player has hidden anmetag for specific player, `false` if not. The first `TabPlayer` is the player who's nametag you want to check is hidden, and the second `TabPlayer` is the player who you want to check if they can see the first player's nametag.
 
 ## Disabling team handling
-* `TeamManager#pauseTeamHandling(TabPlayer)` - Pauses team handling for a specific player. This will unregister the player's team and disable anti-override for teams.  
-* `TeamManager#resumeTeamHandling(TabPlayer)` - Resumes team handling for a specific player. This will register the player's team and enable anti-override for teams.  
-* `TeamManager#hasTeamHandlingPaused(TabPlayer)` - Returns `true` if handling is disabled using methods above, `false` if not.
+* `NameTagManager#pauseTeamHandling(TabPlayer)` - Pauses team handling for a specific player. This will unregister the player's team and disable anti-override for teams.  
+* `NameTagManager#resumeTeamHandling(TabPlayer)` - Resumes team handling for a specific player. This will register the player's team and enable anti-override for teams.  
+* `NameTagManager#hasTeamHandlingPaused(TabPlayer)` - Returns `true` if handling is disabled using methods above, `false` if not.
