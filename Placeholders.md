@@ -60,9 +60,6 @@ Placeholders must be refreshed. All internal placeholders have manually defined 
 | ------------- | ------------- | ------------- |
 | %health%            | 100 | Player's health, rounded up to match Minecraft's heart display. |
 | %tps%               | 1000 | TPS of server from the last minute (measured by server) |
-| %vault-prefix%      | 1000 | prefix of player detected by Vault |
-| %vault-suffix%      | 1000 | suffix of player detected by Vault |
-| %afk%               | 500 | afk status of player, detected by Essentials / Purpur |
 | %mspt%              | 1000 | server's current milliseconds per tick (requires paper core) |
 
 ## BungeeCord only
