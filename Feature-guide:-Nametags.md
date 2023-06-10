@@ -95,10 +95,10 @@ per-world:
   
 ## Priority system
 Full list of priorities looks like this:  
-1. value set using the [API](https://github.com/NEZNAMY/TAB/wiki/Developer-API#changing-prefix-and-suffix)
+1. value set using the [API](#api)
 2. per-world / per-server applied to username
-3. per-world / per-server applied to uuid
-4. value applied to username
+3. value applied to username
+4. per-world / per-server applied to uuid
 5. value applied to uuid
 6. per-world / per-server applied to player's group
 7. per-world / per-server applied to group `_DEFAULT_`
