@@ -133,10 +133,9 @@ This feature does not support custom fonts (such as from resource packs or enabl
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups from **groups.yml** and only keep this:  
 ```
 _DEFAULT_:
-  tabprefix: "%vault-prefix%"
-  tabsuffix: "%vault-suffix%"
+  tabprefix: "%luckperms-prefix%"
+  tabsuffix: "%luckperms-suffix%"
 ```
-This uses vault hook to get values from permission plugin. If you're using LuckPerms, you can use `%luckperms-prefix%` and `%luckperms-suffix%` instead and you don't need vault (for more info about these placeholders see [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page).  
 
 # Additional info
 ## Additional note 1 - Nametag format in tablist
