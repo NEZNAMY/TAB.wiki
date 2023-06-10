@@ -168,10 +168,7 @@ To access this feature, you'll need to obtain `NameTagManager` instance. Get it 
 To set the values for the respective formatting, use the following:
 * `NameTagManager#setPrefix(TabPlayer, String)`
 * `NameTagManager#setSuffix(TabPlayer, String)`
-  
-To reset the values for the respective formatting back to their original values, use the following:
-* `NameTagManager#resetPrefix(TabPlayer)`
-* `NameTagManager#resetSuffix(TabPlayer)`
+To reset them, set values to `null`.  
   
 To get custom values previously set using the API (they will return `null` if no custom value is set):
 * `NameTagManager#getCustomPrefix(TabPlayer)`
