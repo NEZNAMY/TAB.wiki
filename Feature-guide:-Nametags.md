@@ -128,11 +128,9 @@ All values fully support [TAB's internal placeholders](https://github.com/NEZNAM
 If you want TAB to only take prefixes/suffixes from permission plugin, delete all groups from **grous.yml** and only keep this:  
 ```
 _DEFAULT_:
-  tagprefix: "%vault-prefix%"
-  tagsuffix: "%vault-suffix%"
+  tagprefix: "%luckperms-prefix%"
+  tagsuffix: "%luckperms-suffix%"
 ```
-This uses vault hook to get values from permission plugin. If you're using LuckPerms, you can use `%luckperms-prefix%` and `%luckperms-suffix%` instead and you don't need vault (for more info about these placeholders see [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders) page).  
-
 
 # Limitations
 * Prefix/suffix length is limited to 16 characters (including color codes) on <1.13.  
