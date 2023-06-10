@@ -89,8 +89,8 @@ per-world:
 Full list of priorities looks like this:  
 1. value set using the [API](#api)
 2. per-world / per-server applied to username
-3. per-world / per-server applied to uuid
-4. value applied to username
+3. value applied to username
+4. per-world / per-server applied to uuid
 5. value applied to uuid
 6. per-world / per-server applied to player's group
 7. per-world / per-server applied to group `_DEFAULT_`
@@ -157,11 +157,7 @@ To set the values for the respective formatting, use the following:
 * `TabListFormatManager#setPrefix(TabPlayer, String)`
 * `TabListFormatManager#setName(TabPlayer, String)`
 * `TabListFormatManager#setSuffix(TabPlayer, String)`
-  
-To reset the values for the respective formatting back to their original values, use the following:
-* `TabListFormatManager#resetPrefix(TabPlayer)`
-* `TabListFormatManager#resetName(TabPlayer)`
-* `TabListFormatManager#resetSuffix(TabPlayer)`
+To reset the values, set them to `null`.
   
 To get custom values previously set using the API (they will return `null` if no custom value is set):
 * `TabListFormatManager#getCustomPrefix(TabPlayer)`
