@@ -1,14 +1,19 @@
+* [About](#about)
+* [Enabling](#enabling)
+* [Configuration changes](#configuration-changes)
+* [Data conversion](#data-conversion)
+  * [Downloading from MySQL to files](#downloading-from-mysql-to-files)
+  * [Uploading from files to MySQL](#uploading-from-files-to-mysql)
+
 # About
 By default, groups and users are stored in separate files (groups.yml and users.yml).  
 Enabling MySQL will use it as storage of groups and users instead of the files.  
-Once enabled, configured values will not be visible anymore, which is expected, because your database is empty when created. This is not a bug. All you need to do is upload your data to the database, see below.  
-Since groups.yml and users.yml files will no longer be used, making any changes to them will take no effect. If you wish to perform any changes, either use in-game commands, or upload the file to database after every change (will not work for removing though).
 
 playerdata.yml file (for toggling scoreboard/bossbar and remembering decision) is not affected and will still be used instead of MySQL. It may be added in the future.  
   
 All tables from TAB are prefixed with `tab_`, currently `tab_groups` for groups and `tab_users` for users.  
 
-# Configuration
+# Enabling
 Find this section in **config.yml**:
 ```
 mysql:
@@ -20,6 +25,13 @@ mysql:
   password: password
 ```
 Enabling it will enable MySQL. The other settings are pretty straight forward.
+
+# Configuration changes
+Once enabled, configured values in groups.yml and users.yml will not be visible anymore, which is expected, because your database is empty when created. This is not a bug. All you need to do is [upload your data to the database](#uploading-from-files-to-mysql).  
+  
+Since groups.yml and users.yml files will no longer be used, making any changes to them will take no effect. If you wish to perform any changes, you have 2 options:
+* Use in-game commands, which will upload changes to the database
+* Upload the file to database after every change (will not work for removing though) (useful when enabling for the first time).
 
 # Data conversion
 ## Downloading from MySQL to files
