@@ -7,6 +7,7 @@
 * [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 * [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
 * [Known issues](https://github.com/NEZNAMY/TAB/wiki/Known-issues)
+* [TAB-Bridge plugin](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge)
 
 ## Core features
 * [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
