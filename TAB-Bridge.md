@@ -26,4 +26,4 @@ If it's properly connected, you'll get a message saying this:
 ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3f8dd978-a8bd-4613-9ea1-a56340194859)  
 If it's not properly connected, you'll get this message:  
 ![image](https://github.com/NEZNAMY/TAB/assets/6338394/a90018bc-2c3b-4bf5-b54c-56621178ce80)  
-If this is the case, it means Bridge is either not installed, or versions are not compatible.
+If this is the case, it means Bridge is either not installed, or versions are not compatible. Just update both to the latest version.
