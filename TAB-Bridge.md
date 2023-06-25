@@ -22,8 +22,8 @@ Currently, TAB 4.0.2+ requires Bridge 3.1.0+.
 
 # Confirming it works
 You have many ways to verify TAB and Bridge are properly connected. Besides checking if the features above work, the easiest one is to run `/btab debug <player>`.  
-If it's properly connected, you'll get a message saying this:
-![image](https://github.com/NEZNAMY/TAB/assets/6338394/3f8dd978-a8bd-4613-9ea1-a56340194859)
-If it's not properly connected, you'll get this message:
-![image](https://github.com/NEZNAMY/TAB/assets/6338394/a90018bc-2c3b-4bf5-b54c-56621178ce80)
+If it's properly connected, you'll get a message saying this:  
+![image](https://github.com/NEZNAMY/TAB/assets/6338394/3f8dd978-a8bd-4613-9ea1-a56340194859)  
+If it's not properly connected, you'll get this message:  
+![image](https://github.com/NEZNAMY/TAB/assets/6338394/a90018bc-2c3b-4bf5-b54c-56621178ce80)  
 If this is the case, it means Bridge is either not installed, or versions are not compatible.
