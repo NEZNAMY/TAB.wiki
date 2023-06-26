@@ -176,6 +176,8 @@ To get original value set by the plugin based on configuration:
 * `NameTagManager#getOriginalPrefix(TabPlayer)`
 * `NameTagManager#getOriginalSuffix(TabPlayer)`
 
+**Note**: These values are only temporary, meaning they won't get saved anywhere and will get reset on player quit or plugin reload. If you wish to save these values into file, use [commands](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-playergroupplayeruuid-name-property-value-options).  
+
 ## Collision
 * `NameTagManager#getCollisionRule(TabPlayer)` - Returns forced collision rule using the API, `null` if no value was forced and player follows the configuration.  
 * `NameTagManager#setCollisionRule(TabPlayer, Boolean)` - Forces collision rule to the player. Use `null` to reset value and make it follow configuration again.
