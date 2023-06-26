@@ -167,3 +167,5 @@ To get original value set by the plugin based on configuration:
 * `TabListFormatManager#getOriginalPrefix(TabPlayer)`
 * `TabListFormatManager#getOriginalName(TabPlayer)`
 * `TabListFormatManager#getOriginalSuffix(TabPlayer)`
+  
+**Note**: These values are only temporary, meaning they won't get saved anywhere and will get reset on player quit or plugin reload. If you wish to save these values into file, use [commands](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-playergroupplayeruuid-name-property-value-options).  
