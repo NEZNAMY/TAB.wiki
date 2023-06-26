@@ -11,6 +11,7 @@
   * [Additional note 2 - F5 view](#additional-note-2---f5-view)
   * [Additional note 3 - Position desync](#additional-note-3---position-desync)
   * [Additional note 4 - Hiding empty lines](#additional-note-4---hiding-empty-lines)
+  * [Additional note 5 - Visible armor stands in spectator gamemode](#additional-note-5---visible-armor-stands-in-spectator-gamemode)
 * [API](#api)
 
 # About
@@ -77,6 +78,9 @@ When flying (and sprinting?) into view distance of another player, position of t
 
 ## Additional note 4 - Hiding empty lines
 When a line is effectively empty, it is not displayed at all. This means if a line is not configured at all, it is hidden. If a line contains a placeholder and that placeholder returned empty value and there's nothing else in the line (or only color codes), the line will also be hidden and shown again if placeholder changes value.
+  
+## Additional note 5 - Visible armor stands in spectator gamemode
+When in spectator gamemode, the client renders invisible entities and makes them transparent. Since this feature uses armor stands, you'll see armor stands above everyone. It is not possible for the plugin to modify client code.
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
