@@ -7,7 +7,7 @@
 TAB uses groups to assign properties (such as tabprefix) and sort players in tablist (if sorting by groups). You have 2 ways of configuring primary groups of players in TAB.  
   
 First option hooks into your permission plugin and takes groups from it. Therefore, your permission plugin must be supported.  
-**Supported permission plugins**:  **LuckPerms**.  
+**Supported permission plugins**: **LuckPerms** everywhere, on Bukkit any plugin supporting **Vault**.  
 If your permission plugin is not supported, you can use [Option 2](#option-2-permission-nodes).  
 
 ## Option 1: Primary group from permission plugin
