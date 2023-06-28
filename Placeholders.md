@@ -138,7 +138,7 @@ If you want to use those, [set up PlaceholderAPI support on bungeecord](https://
 For example you can use %vault_prefix% instead of %vault-prefix%, %essentials_afk% instead of %afk% and so on.  
 
 ## PlaceholderAPI placeholder is not working
-If you have TAB installed on bungeecord, make sure you [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord) as there is no other way to retrieve data from technically a different server.  
+If you have TAB installed on bungeecord, make sure you [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) as there is no other way to retrieve data from technically a different server.  
   
 If you have TAB on bukkit or the previous step did not work, make sure it works when using `/papi parse me <placeholder>`. If it does not work, the issue is not on TAB's end.  
 
