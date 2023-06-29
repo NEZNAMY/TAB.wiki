@@ -10,7 +10,9 @@
     * [display-condition](#display-condition)
   * [Announce command](#announce-command)
   * [Additional settings](#additional-settings)
-* [Limitations on <1.9](#limitations-on-19)
+* [Limitations](#limitations)
+  * [on <1.9](#on--19)
+  * [Other](#other)
 * [Additional info](#additional-info)
   * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
   * [Additional note 2 - Not hiding on server switch](#additional-note-2---not-hiding-on-server-switch)
@@ -110,13 +112,17 @@ When using a bossbar announcement, you have a new placeholder available: `%count
 | remember-toggle-choice | false | When enabled, disabling bossbar using `bossbar-toggle-command` is remembered between reloads and restarts. |
 | hidden-by-default | false | When enabled, bossbar will automatically be hidden until toggle command is used. |
 
-# Limitations on <1.9
+# Limitations
+## on < 1.9
 * **Will not display at all if TAB is installed on bungeecord** (bungeecord is missing entity packets needed to make it work)
 * Doesn't offer color and style features.  
 * Only one line can be displayed at a time.  
 * You can see the fog if you don't disable particles in options.  
 * Text length is limited to 64 characters on <1.7  
 * May not be visible when looking at blocks  
+## Other
+* Does not support newlines. If you want to display more lines, you'll need to create multiple bossbars.
+* The bar itself cannot be removed from the server side. However, it can be removed with a resource pack.
 
 # Additional info
 ## Additional note 1 - Hiding bar itself
