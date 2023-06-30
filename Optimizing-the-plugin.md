@@ -31,6 +31,9 @@ placeholderapi-refresh-intervals:
 Refresh interval is in milliseconds. It must be divisible by 50.  
 
 `default-refresh-interval` is refresh interval for all unlisted PlaceholderAPI placeholders.  
+  
+Keep in mind that CPU measurement is reset every 10 seconds. This means that if you configure a higher refresh interval than 10000, there will be intervals when placeholder didn't refresh at all, making it look like the CPU is perfect, while on the next refresh it may be high. For this reason, if you want to cleanly track usage, keep interval at 10000 at most. Using a higher interval will help if needed, but may lead to misleading info in cpu output.  
+
 # #3 - Don't use RGB
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time. Sticking to legacy colors results in better performance.  
 
