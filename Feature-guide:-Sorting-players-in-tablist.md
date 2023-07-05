@@ -14,7 +14,7 @@
 * [Additional info](#additional-info)
   * [Additional note 1 - Limitations](#additional-note-1---limitations)
   * [Additional note 2 - per-world sorting](#additional-note-2---per-world-sorting)
-  * [Additional note 3 - Compatibility with other plugins](#additional-note-3---compatibility-with-other-plugins)
+  * [Additional note 3 - Compatibility issues with other plugins](#additional-note-3---compatibility-issues-with-other-plugins)
 * [Common mistakes](#common-mistakes)
 * [API](#api)
 
@@ -112,12 +112,12 @@ scoreboard-teams:
 This method sorts players numerically depending on the output of a **numeric** placeholder fro highest value to lowest value.  
 **Only placeholders that output number values will work with this sorting type!**  
 To configure this sorting type, write the placeholder that you want to use. That's it.  
-For example, if you want to sort players using the output of the `%health%` placeholder from highest health to lowest, you would do that using a configuration such as `PLACEHOLDER_HIGH_TO_LOW:%health%`.  
+For example, if you want to sort players using LuckPerms weights, you would do that using a configuration such as `PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%`.  
 Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
-    - "PLACEHOLDER_HIGH_TO_LOW:%health%"
+    - "PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%"
 ```
 
 # Combining multiple sorting types
@@ -157,7 +157,7 @@ All your sorting types must be within a 15 character limit. Any characters above
 ## Additional note 2 - per-world sorting
 Defining a per-world sorting type is not supported. However, this can be achieved with [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). Simply check for %world% and return one placeholder if it matches, another one if not. This will work with anything, not just worlds (server, regions, etc).
 
-## Additional note 3 - Compatibility with other plugins
+## Additional note 3 - Compatibility issues with other plugins
 As you already know by now, sorting is managed by scoreboard teams (their names to be exact). Player can only be member of one team. In other words, only one plugin can handle teams at a time. Having multiple plugins handle teams is supposed to end in a disaster.  
   
 Fortunately, TAB contains a function that prevents other plugins from assigning players into teams. This can be enabled/disabled by toggling `anti-override` setting under `scoreboard-teams`. This is however highly recommended to keep enabled, unless all of your plugins are configured correctly. When a plugin tries to override TAB's teams, this action is logged into `anti-override.log` file. If your file is empty / does not exist, it means you have no conflicting plugins / settings and can disable this option, slightly boosting performance. If the file exists, most of the time you can guess where the teams come from by their name.  
