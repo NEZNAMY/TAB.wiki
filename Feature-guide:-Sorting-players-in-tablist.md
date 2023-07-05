@@ -177,9 +177,10 @@ The most common mistakes include:
 * Disabling anti-override without disabling teams in other plugins.
 * Mistaking `primary-group-finding-list` for sorting list, despite that list having nothing to do with sorting and by default even having a comment above it saying it has nothing to do with sorting.
 * Not configuring primary groups correctly. This can have multiple reasons, such as
-  * Not configuring group weights in luckperms  
-  * Accidentally enabling `use-bukkit-permission-manager` option when on bungeecord without knowing what it does  
-  * Installing TAB on bungeecord without having any permission plugin on bungeecord.  
+  * Not configuring group weights in LuckPerms.
+  * Accidentally enabling `use-bukkit-permission-manager` option when on BungeeCord without knowing what it does.
+  * Installing TAB on BungeeCordwithout having any permission plugin on BungeeCord.  
+  * Enabling `assign-groups-by-permissions` without giving those permissions.
   
   [Debug command](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-debug-player) will help you identify if this is your case.
 * Using a plugin that causes TAB to fail to apply teams (such as Tablisknu). This includes installing TAB plugin on both bukkit and bungeecord, causing the installations to conflict.
