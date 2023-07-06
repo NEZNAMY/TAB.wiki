@@ -61,6 +61,7 @@ Each condition has a `conditions` parameter, which a list of conditions. If you 
 This value can be found under `type` field. Types are:
 * `AND` - all sub-conditions must be met for the final condition to pass
 * `OR` - at least one sub-condition must be met for the final condition to pass
+  
 If you only defined one subcondition, you don't need to define type at all, since it's not used for anything.
 
 # Condition output
