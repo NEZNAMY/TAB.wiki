@@ -20,7 +20,7 @@ TAB does not depend on any other plugins.
     <tbody>
         <tr>
             <td rowspan=3>Vanilla</td>
-            <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> & forks</td>
+            <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a></td>
             <td>✔ (1.5 - 1.20.1)</td>
         </tr>
         <tr>
@@ -61,7 +61,7 @@ TAB does not depend on any other plugins.
     <tbody>
         <tr>
             <td rowspan=2>Proxies</td>
-            <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a> & forks</td>
+            <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a></td>
             <td>✔</td>
         </tr>
         <tr>
