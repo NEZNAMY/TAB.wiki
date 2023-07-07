@@ -45,7 +45,7 @@ TAB does not depend on any other plugins.
     </tbody>
     <tbody>
         <tr>
-            <td rowspan=5>Hybrid</td>
+            <td rowspan=6>Hybrid</td>
             <td rowspan=1><a href="https://cyberdynecc.github.io/Thermos/index">Thermos</a> & forks</td>
             <td>✔ (1.7.10)</td>
         </tr>
@@ -54,8 +54,12 @@ TAB does not depend on any other plugins.
             <td>✔ (1.12.2 - 1.19.3)</td>
         </tr>
         <tr>
-            <td rowspan=1><a href="https://mohistmc.com/">Mohist</a> / <a href="https://catmc.org/">CatServer</a></td>
-            <td>✔ (1.12.2 / 1.16.5)</td>
+            <td rowspan=1><a href="https://mohistmc.com/">Mohist</a></td>
+            <td>✔ (1.7.10 - 1.20.1 (except 1.18.2, which is broken))</td>
+        </tr>
+        <tr>
+            <td rowspan=1><a href="https://catmc.org/">CatServer</a></td>
+            <td>✔ (1.12.2 - 1.18.2)</td>
         </tr>
     </tbody>
     <tbody>
