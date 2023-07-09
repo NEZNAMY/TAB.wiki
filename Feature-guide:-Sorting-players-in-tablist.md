@@ -179,7 +179,7 @@ The most common mistakes include:
 * Not configuring primary groups correctly. This can have multiple reasons, such as
   * Not configuring group weights in LuckPerms.
   * Accidentally enabling `use-bukkit-permission-manager` option when on BungeeCord without knowing what it does.
-  * Installing TAB on BungeeCordwithout having any permission plugin on BungeeCord.  
+  * Installing TAB on BungeeCord without having any permission plugin on BungeeCord.  
   * Enabling `assign-groups-by-permissions` without giving those permissions.
   
   [Debug command](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-debug-player) will help you identify if this is your case.
