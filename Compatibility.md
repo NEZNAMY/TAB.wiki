@@ -70,7 +70,7 @@ TAB does not depend on any other plugins.
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
-            <td>❌ (not ready for production)</a></td>
+            <td>❗ (not ready for production)</a></td>
         </tr>
     </tbody>
 </table>
