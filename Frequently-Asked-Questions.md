@@ -13,10 +13,9 @@
 * [#12 - Can I change/remove the green connection bar in tablist?](#12---can-i-changeremove-the-green-connection-bar-in-tablist)
 * [#13 - Placeholder is not working](#13---placeholder-is-not-working)
 * [#14 - How can I display ItemsAdder images?](#14---how-can-i-display-itemsadder-images)
-* [#15 - Why is the plugin not on Spigot anymore?](#15---why-is-the-plugin-not-on-spigot-anymore)
-* [#16 - How can I use UTF characters in configuration?](#16---how-can-i-use-utf-characters-in-configuration)
-* [#17 - Is there a way to remove all players from tablist?](#17---is-there-a-way-to-remove-all-players-from-tablist)
-* [#18 - How to add images to tablist?](#18---how-to-add-images-to-tablist)
+* [#15 - How can I use UTF characters in configuration?](#15---how-can-i-use-utf-characters-in-configuration)
+* [#16 - Is there a way to remove all players from tablist?](#16---is-there-a-way-to-remove-all-players-from-tablist)
+* [#17 - How to add images to tablist?](#17---how-to-add-images-to-tablist)
 
 ## #1 - Why are NPCs showing up in the tablist?
 See [Citizens FAQ](https://wiki.citizensnpcs.co/Frequently_Asked_Questions#Why_are_NPCs_showing_up_in_the_tablist.3F).
@@ -76,13 +75,7 @@ Full list of reasons can be found on the [Placeholders](https://github.com/NEZNA
 ## #14 - How can I display ItemsAdder images?
 ItemsAdder offers placeholders, which return the respective symbol to which your desired image is bound to. You can get them using ItemsAdder's PlaceholderAPI expansion using their `%img_<something>%` placeholder. ItemsAdder's internal placeholders (`:something:`) will not work in TAB.
 
-## #15 - Why is the plugin not on Spigot anymore?
-I got banned for adding this line of text into the plugin description:  
-  
-![image](https://user-images.githubusercontent.com/6338394/224491607-8c214a2a-e338-40fa-89d1-ef3394a5e561.png)
-![image](https://user-images.githubusercontent.com/6338394/201393604-3bf7c453-da54-45d5-a16e-f6838550d8f7.png)
-
-## #16 - How can I use UTF characters in configuration?
+## #15 - How can I use UTF characters in configuration?
 **Option 1**: [Save the file in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) and use your desired symbol directly.  
   
 **Option 2**:  Find hex code of your symbol (4 hexadecimal numbers) and use `\uxxxx` format, where `xxxx` is hexcode of the symbol.  
@@ -90,8 +83,8 @@ Make sure to also wrap the text into `""` for the text to properly take `\` as a
   
 **Note:** Minecraft does not support every single UTF symbol and displays unsupported symbols as a box. You can try sending your symbol into chat and see if it works or not. If not, it's not supported by MC.  
 
-## #17 - Is there a way to remove all players from tablist?
+## #16 - Is there a way to remove all players from tablist?
 For a player to be visible in game, they must be in the tablist as well. Remember the NPC in tablist issue? If you don't mind players not appearing in game, get a plugin that hides all players. If you want to see them in game however, your only choice is to put a lot of empty lines into header, which will push all players out of the screen.
 
-## #18 - How to add images to tablist?
+## #17 - How to add images to tablist?
 You can check out [this reddit post](https://www.reddit.com/r/admincraft/comments/llrgty/comment/gnswdcz/?utm_source=share&utm_medium=web2x&context=3). When using the symbol in configuration using \u format, don't forget to use `""` in config instead of `''`.
