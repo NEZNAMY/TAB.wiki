@@ -34,3 +34,5 @@ If you don't have your permission plugin synced using MySQL for sharing groups a
 use-bukkit-permissions-manager: true
 ```
 When enabling it, all group **and** permission requests will be done through [Bridge plugin](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) to take data from backend servers. Your groups will now match data from backend server a player is connected to (in case of LuckPerms `/lp user <player> info`).  
+  
+When assigning by permissions instead of taking primary group directly from permission plugin, the permission nodes (`tab.group.<name>`) will be taken from backend servers instead.
