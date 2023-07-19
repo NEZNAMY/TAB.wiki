@@ -19,17 +19,13 @@ TAB does not depend on any other plugins.
     </thead>
     <tbody>
         <tr>
-            <td rowspan=3>Vanilla</td>
+            <td rowspan=2>Vanilla</td>
             <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a></td>
             <td>✔ (1.5 - 1.20.1)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.spongepowered.org/">Sponge</a></td>
             <td>✔ (1.9 - 1.20.1)*</td>
-        </tr>
-        <tr>
-            <td rowspan=1><a href="https://kryptonmc.org/">Krypton</a></td>
-            <td>✔</td>
         </tr>
     </tbody>
     <tbody>
