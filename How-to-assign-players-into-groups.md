@@ -2,6 +2,7 @@
 * [About](#about)
 * [Option 1: Primary group from permission plugin](#option-1-primary-group-from-permission-plugin)  
 * [Option 2: Permission nodes](#option-2-permission-nodes)
+* [Taking groups from backend servers when TAB is on BungeeCord](#taking-groups-from-backend-servers-when-tab-is-on-bungeecord)
 
 ## About
 TAB uses groups to assign properties (such as tabprefix) and sort players in tablist (if sorting by groups). You have 2 ways of configuring primary groups of players in TAB.  
@@ -24,3 +25,12 @@ Instead of taking whole groups, TAB will check for permission nodes and assign g
 #2 - if a player has permission for more than one group, the list will be used to pick the correct one (the one higher in the list).  
 
 **Don't forget that OP = all permissions!** That's the whole point of OP function. To grant all permissions. In that case, you need to negate permissions in your permission plugin for other groups which are higher than player's wanted group (depending on your permission plugin it can be achieved using `-tab.group.groupname` or setting the permission value to false).
+
+# Taking groups from backend servers when TAB is on BungeeCord
+By default, TAB takes groups from permission plugin installed on the same server instance. In case of proxy installation, groups are by default taken from the proxy. To see how is your proxy permission plugin configured, use its respective command (for LuckPerms it's `/lpb user <player> info` instead of `/lp`).  
+  
+If you don't have your permission plugin synced using MySQL for sharing groups and don't wish to, and want groups to be taken from backend servers instead, enable the config option:  
+```
+use-bukkit-permissions-manager: true
+```
+When enabling it, all group **and** permission requests will be done through [Bridge plugin](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) to take data from backend servers. Your groups will now match data from backend server a player is connected to (in case of LuckPerms `/lp user <player> info`).  
