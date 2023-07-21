@@ -7,8 +7,8 @@
     * [Pattern 3: else](#pattern-3-else)
   * [Supported content in values](#supported-content-in-values)
 * [Using in other plugins](#using-in-other-plugins)
-* [Additional info](#additional-info)
-  * [Additional note 1 - Placeholders with "." inside](#additional-note-1---placeholders-with--inside)
+* [Examples](#examples)
+  * [Example 1 - Adding brackets to placeholder output if it returns non-empty value](#example-1---adding-brackets-to-placeholder-output-if-it-returns-non-empty-value)
 
 
 # About  
@@ -109,3 +109,19 @@ These replacements are only supported inside TAB. They won't work in other plugi
 If you want to use these in other plugins, you'll need to [enable tab's PlaceholderAPI expansion](https://github.com/NEZNAMY/TAB/wiki/Placeholders#placeholderapi) and use `%tab_replace_<placeholder>%`. If you for example configure output for %player_health%, use `%tab_replace_player_health%`.  
   
 This only works for PlaceholderAPI placeholders, not TAB's internal ones. For TAB's internal ones use `%tab_placeholder_<placeholder>`, such as for %health% use `%tab_placeholder_health%`.  
+  
+# Examples
+## Example 1 - Adding brackets to placeholder output if it returns non-empty value
+When displaying faction or clan of players, you may want to add brackets if player is in a faction/clan, but not show them if they are not in one. To achieve this, we are going to use [Pattern 1: Exact text](#pattern-1-exact-text) and [Pattern 3: else](#pattern-3-else). If placeholder returned nothing, show nothing. Otherwise, show the output with added brackets:  
+```
+placeholder-output-replacements:
+  "%my_placeholder%":
+    "": ""
+    "else": "[%my_placeholder%] "
+```
+Note that you'll need to match the placeholder output exactly. Not all clan/faction-like plugins return empty value when player doesn't have any. They may return just a color code, such as `&7`, in which case replacing empty value won't work. To see what the exact output of a placeholder is, use `/tab parse <player> <placeholder>` and check "Without colors" part. Example:  
+```
+  "%my_placeholder%":
+    "&7": ""
+    "else": "[%my_placeholder%] "
+```
