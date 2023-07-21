@@ -121,6 +121,7 @@ placeholder-output-replacements:
 ```
 Note that you'll need to match the placeholder output exactly. Not all clan/faction-like plugins return empty value when player doesn't have any. They may return just a color code, such as `&7`, in which case replacing empty value won't work. To see what the exact output of a placeholder is, use `/tab parse <player> <placeholder>` and check "Without colors" part. If that's the case, you'll need to change it on the left side. Example:  
 ```
+placeholder-output-replacements:
   "%my_placeholder%":
     "&7": ""
     "else": "[%my_placeholder%] "
