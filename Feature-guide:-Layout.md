@@ -154,7 +154,7 @@ As a result, enabling [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Fe
 Layout feature is capable of working with all online players connected to the server where TAB is installed, meaning it can show players from all servers when installed on BungeeCord. Because of this, if you use layout, you can just disable global playerlist to reduce resource usage.
 
 ## Additional note 3 - Entries in chat complete
-Since 1.19.3, entries will also appear in chat complete. The mechanic I was using to hide them on older versions was removed in 1.19.3. There is currently no way to avoid this.
+Since 1.19.3, entries will also appear in chat complete. The mechanic I was using to hide them on older versions can no longer be used since 1.19.3. There is currently no way to avoid this. Not even everyone's beloved Hypixel found a solution to this.  
 
 # Examples
 ## Example 1
