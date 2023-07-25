@@ -96,7 +96,4 @@ To set the header and/or footer for a player, use the following:
 * `HeaderFooterManager#setFooter(TabPlayer, String)`
 * `HeaderFooterManager#setHeaderAndFooter(TabPlayer, String, String)`
 
-To reset the header and/or footer for a player back to their original values, use the following:
-* `HeaderFooterManager#resetHeader(TabPlayer, String)`
-* `HeaderFooterManager#resetFooter(TabPlayer, String)`
-* `HeaderFooterManager#resetHeaderAndFooter(TabPlayer, String, String)`
+To reset the header and/or footer for a player back to their original values, use `null` as argument.  
