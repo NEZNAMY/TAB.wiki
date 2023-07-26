@@ -68,6 +68,7 @@ Placeholders must be refreshed. All internal placeholders have manually defined 
 | %server%                    | -1 | name of server where player is |
 | %serveronline%              | 1000 | amount of online players on server where the player is (excluding vanished players) |
 | %online_\<servername\>%       | 1000 | amount of online players on specified server (excluding vanished players) |
+| %playerlist-group_\<group\>% | 1000 | amount of online players in specified [global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) group (therefore the feature must be enabled) |
 
 # PlaceholderAPI
 PlaceholderAPI is supported and relational placeholders are supported too. When parsing relational placeholders, TAB puts viewer as the first player argument and target player as second argument.  
