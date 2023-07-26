@@ -12,6 +12,7 @@
   * [Additional note 3 - Position desync](#additional-note-3---position-desync)
   * [Additional note 4 - Hiding empty lines](#additional-note-4---hiding-empty-lines)
   * [Additional note 5 - Visible armor stands in spectator gamemode](#additional-note-5---visible-armor-stands-in-spectator-gamemode)
+  * [Additional note 6 - Position bug on Camels](#additional-note-6---position-bug-on-camels)
 * [API](#api)
 
 # About
@@ -82,6 +83,9 @@ When a line is effectively empty, it is not displayed at all. This means if a li
 ## Additional note 5 - Visible armor stands in spectator gamemode
 When in spectator gamemode, the client renders invisible entities and makes them transparent. Since this feature uses armor stands, you'll see armor stands above everyone. It is not possible for the plugin to modify client code.
 
+## Additional note 6 - Position bug on Camels
+When riding a Camel (added in 1.20), player position on Bukkit-based servers is wrong and flickering, making armor stands flicker as well. This is a server-sided bug ([proof](https://youtu.be/lm2fvOQgsIU)) and there is no reasonable way to avoid this on TAB's end. We will need to wait for a fix.  
+  
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
   
