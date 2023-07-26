@@ -85,7 +85,7 @@ When in spectator gamemode, the client renders invisible entities and makes them
 
 ## Additional note 6 - Position bug on Camels
 When riding a Camel (added in 1.20), player position on Bukkit-based servers is wrong and flickering, making armor stands flicker as well. This is a server-sided bug ([proof](https://youtu.be/lm2fvOQgsIU)) and there is no reasonable way to avoid this on TAB's end. We will need to wait for a fix.  
-A workaround is to disable the feature for players on camels using `disable-condition: "%vehicle%<-Camel"`.  
+A workaround is to disable the feature for players on camels using `disable-condition: "%vehicle%<-Camel"` (won't work on BungeeCord though, as the internal placeholder is not available there, you'll need to look for a PlaceholderAPI one).  
   
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
