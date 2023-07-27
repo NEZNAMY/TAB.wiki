@@ -84,7 +84,7 @@ When a line is effectively empty, it is not displayed at all. This means if a li
 When in spectator gamemode, the client renders invisible entities and makes them transparent. Since this feature uses armor stands, you'll see armor stands above everyone. It is not possible for the plugin to modify client code.
 
 ## Additional note 6 - Position bug on Camels
-When riding a Camel (added in 1.20), player position on Bukkit-based servers is wrong and flickering, making armor stands flicker as well. This is a server-sided bug ([proof](https://youtu.be/lm2fvOQgsIU)) and there is no reasonable way to avoid this on TAB's end. We will need to wait for a fix.  
+When riding a Camel (added in 1.20), player position on Bukkit-based servers is wrong and flickering, making armor stands flicker as well. This is a server-sided bug ([more info](https://gist.github.com/NEZNAMY/33c296f113fb9bf712c8710af0c91c6b)) and there is no reasonable way to avoid this on TAB's end. We will need to wait for a fix.  
 A workaround is to disable the feature for players on camels using `disable-condition: "%vehicle%<-Camel"` (won't work on BungeeCord though, as the internal placeholder is not available there, you'll need to look for a PlaceholderAPI one).  
   
 # API
