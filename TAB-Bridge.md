@@ -15,6 +15,7 @@ Installation is as simple as it can be. Put it into plugins folder of your backe
 * Allow unlimited nametag mode feature with TAB on BungeeCord​
 * Allow TAB's PlaceholderAPI expansion with TAB on BungeeCord​
 * Encodes scoreboard packets (if TAB is installed on Velocity, which doesn't offer them)​
+* Forward player's gamemode for spectator fix feature to work
 
 # Compatibility
 Just like with Minecraft, when there is a change in the communication protocol, older software will not be compatible with the new one. You should always be running latest versions of both TAB and Bridge.  
