@@ -2,11 +2,11 @@
 * [Requirements](#requirements)
 * [Supported server software and versions](#supported-server-software-and-versions)  
 * [Supported features per platform](#supported-features-per-platform)  
-* [Supported java versions](#supported-java-versions)  
 * [Compatibility issues](#compatibility-issues)  
 
 # Requirements
-TAB does not depend on any other plugins.
+TAB does not depend on any other plugins.  
+It is compiled with Java 8 and therefore supports any version of 8 and above.
 
 # Supported server software and versions
 <table>
@@ -94,9 +94,6 @@ TAB does not depend on any other plugins.
 ✔ = Fully functional  
  ❗ = Anti-override missing  
 ❌ = Completely missing  
-  
-# Supported Java versions
-TAB is compiled with **Java 8** and should support all versions above it, since Java is backwards compatible.   Plugin was tested and worked fine on **Java 17** as well and should support any and all future versions.
 
 # Compatibility issues
 * **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
