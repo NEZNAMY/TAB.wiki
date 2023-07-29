@@ -12,6 +12,7 @@
   * [Additional note 1 - YellowNumber incompatibility](#additional-note-1---yellownumber-incompatibility)
   * [Additional note 2 - Global playerlist incompatibility](#additional-note-2---global-playerlist-incompatibility)
   * [Additional note 3 - Entries in chat complete](#additional-note-3---entries-in-chat-complete)
+  * [Additional note 4 - Per world playerlist incompatibility](#additional-note-4---per-world-playerlist-incompatibility)
 * [Examples](#examples)
   * [Example 1](#example-1)
   * [Example 2](#example-2)
@@ -155,6 +156,57 @@ Layout feature is capable of working with all online players connected to the se
 
 ## Additional note 3 - Entries in chat complete
 Since 1.19.3, entries will also appear in chat complete. The mechanic I was using to hide them on older versions can no longer be used since 1.19.3. There is currently no way to avoid this. Not even everyone's beloved Hypixel found a solution to this.  
+
+## Additional note 4 - Per world playerlist incompatibility
+Layout works by adding 80 fake players into the tablist, pushing real player entries out of view. Because of this, when using [per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist), the feature will only hide the real players, which are outside of tablist and not visible anyway and not touch the layout entries. However, you can replicate the same effect using layout feature itself, using conditions.  
+<details>
+  <summary>Example</summary>
+
+*We are going to ignore fixed slots in the examples, as they don't affect anything and you can just configure them however you want.*  
+Let's create 2 layouts, one for world `world1` and one for world `world2`. Each layout only displays players in that world.
+```
+  layouts:
+    layout1:
+      condition: "%world%=world1"
+      fixed-slots: []
+      groups:
+        players:
+          condition: "%world%=world1"
+          slots:
+            - 1-80
+    layout2:
+      condition: "%world%=world2"
+      fixed-slots: []
+      groups:
+        players:
+          condition: "%world%=world2"
+          slots:
+            - 1-80
+```
+You can also merge multiple worlds into a group.  
+```
+  layouts:
+    layout1:
+      condition: "%world%=world1|%world%=world2"
+      fixed-slots: []
+      groups:
+        players:
+          condition: "%world%=world1|%world%=world2"
+          slots:
+            - 1-80
+```
+You can also replicate "ignore-effect-in-worlds" by creating a layout with condition for displaying, but not for groups.  
+```
+  layouts:
+    globalWorld:
+      condition: "%world%=globalWorld"
+      fixed-slots: []
+      groups:
+        players: # No condition here to show all players
+          slots:
+            - 1-80
+```
+</details>
 
 # Examples
 ## Example 1
