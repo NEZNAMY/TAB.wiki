@@ -3,11 +3,18 @@ This is a collection of random information about the plugin not necessarily limi
 
 # Content
 * [Bedrock compatibility](#bedrock-compatibility)
+  * [Detection](#detection)
+  * [Differences](#differences)
+  * [Issues with `.` in name](#issues-with--in-name) 
 * [Vanish detection](#vanish-detection)
 * [Async player loading](#async-player-loading)
 * [Scoreboard objective and team naming](#scoreboard-objective-and-team-naming)
 
 # Bedrock compatibility
+## Detection
+For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance and if TAB is on bukkit and floodgate is on both bungeecord and bukkit, make sure [they are connected](https://wiki.geysermc.org/floodgate/setup/). To make sure floodgate is configured correctly, set `debug: true` in TAB config and check console output on join/reload. It should say `Floodgate returned bedrock status TRUE for player <player>`. If it says `FALSE` for an actual bedrock player, you didn't connect floodgate properly.  
+  
+## Differences
 It is job of plugin allowing bedrock clients to connect (probably Geyser) to correctly translate all packets. If you are experiencing an issue on bedrock but not java, it is most likely not an issue in TAB code.  
   
 Currently, TAB does check for bedrock clients for:  
@@ -15,12 +22,14 @@ Currently, TAB does check for bedrock clients for:
 * Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) for bedrock players.
 * Disabling [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) for bedrock players due to many issues with the feature on bedrock.
   
-These are the only 3 known changes that are required on TAB side. For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance (if TAB is on bukkit and floodgate is on both bungeecord and bukkit, make sure [they are connected](https://wiki.geysermc.org/floodgate/setup/)).  
+These are the only 3 known changes that are required on TAB side. 
   
+## Issues with `.` in name
 If you configured Geyser to prefix bedrock player names with `.`, it will mess up config loading, because `.` is used to split section path. This means that using `/tab player <playername containing .> ...` will not work.  
-There are 2 workarounds available:  
-* Use player UUID if commands are executed via another plugin (`/tab player <uuid> ...`)
+There are 3 solutions available:  
+* Use player UUID if commands are executed via another plugin (`/tab player <uuid> ...`).
 * Use `playeruuid` type, which accepts player name and saves the online player's UUID (`/tab playeruuid <player name> ...`).  
+* Use a different username prefix than `.`.
 
 # Vanish detection
 Although TAB does not manage player vanishing in any way, it checks for vanish status for features to be properly compatible. At the moment, vanishing detection is used for:  
