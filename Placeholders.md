@@ -33,7 +33,7 @@ Placeholders must be refreshed. All internal placeholders have manually defined 
 ## Universal
 | Identifier  | Refresh interval | Description |
 | ------------- | ------------- | ------------- |
-| %online%         | 1000 | total online player count (excluding vanished players) |
+| %online%         | 1000 | total online player count on server where plugin is installed (excluding [vanished players](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection)) |
 | %world%          | -1 | name of world where player is |
 | %worldonline%    | 1000 | amount of players in the same world (excluding vanished players) |
 | %ping%           | 500 | Player's ping to the server where TAB is installed. <br />**Note**: This value is measured by the server and TAB is only retrieving that value. If it's wrong, it's not a TAB issue. |
