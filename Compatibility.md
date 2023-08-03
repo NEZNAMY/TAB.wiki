@@ -95,7 +95,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
  ❗ = Anti-override missing  
 ❌ = Completely missing  
   
-*When enablig [layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) feature, anti-override has no effect and therefore is not needed at all, because the visible slots are fake players and plugins trying to override TAB would change display names of the real players, which are not visible.  
+*When enablig [layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) feature, anti-override has no effect and therefore is not needed at all. This is because the visible slots are fake players and plugins trying to format tablist names of players would change display names of the real players and not the fake ones, while the real players are not visible.  
 
 # Compatibility issues
 * **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
