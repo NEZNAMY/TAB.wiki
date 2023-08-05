@@ -221,13 +221,13 @@ _DEFAULT_:
 If you are not using all 3 lines, you can also remove them from static lines. You may also need to adjust static height, since you may want different height of the prefix+name+suffix line based on if you have belowname or not, to avoid the line being too high.
 
 # Displaying AFK status in tablist
-First, you'll need to find a PlaceholderAPI placeholder for your AFK plugin in their documentation (for essentials it's %essentials_afk%, for CMI %cmi_user_afk_symbol%) (don't forget to install placeholderapi and the respective expansion of your afk plugin). Then, use the placeholder in configuration wherever you want it. Assuming you want it for all players, use `_DEFAULT_` group keyword in **groups.yml** for default settings for all groups. Combined with other suffix settings, it may look like this:  
+First, you'll need to find a PlaceholderAPI placeholder for your AFK plugin in their documentation (for essentials it's %essentials_afk%, for CMI %cmi_user_afk_symbol%) (don't forget to install placeholderapi and the respective expansion of your afk plugin). Then, use the placeholder in configuration wherever you want it. Assuming you want it for all players, use `_DEFAULT_` group keyword in **groups.yml** for default settings for all groups. Combined with other settings, it may look like this for tabsufffix:  
 ```
 _DEFAULT_:
   tabsuffix: "%luckperms-suffix% %essentials_afk%"
 ```
 Or running an in-game command: `/tab group _DEFAULT_ tabsuffix %luckperms-suffix% %essentials_afk%`.  
-This is not limited to displaying AFK status in suffix, you can also using it in tabprefix instead.  
+This is not limited to displaying AFK status in suffix, you can also using it in tabprefix instead (or nametags).  
 Lastly, you will most likely need to set up [placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) for the placeholder, as lots of them, including the %essentials_afk% placeholder used as an example, return `yes` and `no` values, which you most likely want to customize. An example customization may look like this:  
 ```
 placeholder-output-replacements:
