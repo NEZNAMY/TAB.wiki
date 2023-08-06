@@ -76,20 +76,20 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
 * Unzip the plugin jar, go to `me/neznamy/tab/platforms/` and delete everything except `sponge7`.
   
 # Supported features per platform
-| Feature \ Platform | Bukkit / Hybrid | Sponge / Fabric | BungeeCord | Velocity |
+| Feature \ Platform | Bukkit / Hybrid | Sponge | Fabric | BungeeCord | Velocity |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
-| [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) | ✔ | ✔ | ✔ (1.9+) | ✔ (1.9+) |
-| [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) | ❌ | ❌ | ✔ | ✔ |
-| [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) | ✔ | ✔ | ✔ | ✔ |
-| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ |
-| [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) & [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist) | ✔ |  ❗ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
-| [Per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) | ✔ | ❌ | ❌ | ❌ |
-| [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard) | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
-| [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) | ✔ | ✔ | ✔ | ✔ |
-| [Tablist names](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) | ✔ |  ❗* | ✔ |  ❗* |
-| [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
-| [Unlimited Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) | ✔ | ❌ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
+| [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) | ✔ | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
+| [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) | ✔ | ✔ | ✔ | ✔ (1.9+) | ✔ (1.9+) |
+| [Global Playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) | ❌ | ❌ | ❌ | ✔ | ✔ |
+| [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) & [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist) | ✔ |  ❗ | ❗ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
+| [Per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) | ✔ | ❌ | ❌ | ❌ | ❌ |
+| [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard) | ✔ | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
+| [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) | ✔ | ✔ | ✔ | ✔ | ✔ |
+| [Tablist names](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) | ✔ |  ❗* | ❗* | ✔ |  ❗* |
+| [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) | ✔ | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
+| [Unlimited Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) | ✔ | ❌ | ❌ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
   
 ✔ = Fully functional  
  ❗ = Anti-override missing  
