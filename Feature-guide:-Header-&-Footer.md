@@ -6,6 +6,8 @@
   * [Per-group / per-player](#per-group--per-player)
 * [Additional info](#additional-info)
   * [Additional note 1 - Not resetting on server switch](#additional-note-1---not-resetting-on-server-switch)
+* [Tips & Tricks](#tips--tricks)
+  * [Tip 1 - Dynamic line count](#tip-1---dynamic-line-count)
 * [API](#api)
 
 # About
@@ -85,6 +87,30 @@ Same for users, which can be configured in **users.yml**.
 When under a BungeeCord network and having TAB installed on backend server and switching to another server, the header/footer will not reset. This is because BungeeCord makes it look like a world switch to the client. To avoid this, you have 2 options:  
 * Install TAB on BungeeCord and disable header/footer on the server.
 * Install a(nother) plugin that sends some, or even empty header/footer on join.
+
+# Tips & Tricks
+## Tip 1 - Dynamic line count
+The entire header is just a single character sequence that allows newline symbol (`\n`) for new lines. It is only being split into multiple lines in config for convenience to make it readable when configuring and editing. Same for footer.  
+If using a placeholder that returns the newline symbol, it will create a new line. You can use this to your advantage and create a [conditional placeholder](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) or an [animation](https://github.com/NEZNAMY/TAB/wiki/Animations) that includes newline in some frames.  
+<details>
+  <summary>Example</summary>
+
+**animations.yml**
+```
+MyAnimation:
+  change-interval: 1000
+  texts:
+    - "First frame with only 1 line"
+    - "Second frame\nconsisting of 2 lines"
+```
+**config.yml**
+```
+header-footer:
+  header:
+    - "%animation:MyAnimation%"
+```
+Note that the animation texts are wrapped in `""`, not `''`. This is important, because `""` take the `\` symbol as an escape symbol and turn the `\n` properly into the newline symbol, while `''` will copy the text literally and you will end up with literal \n in the text.
+</details>
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
