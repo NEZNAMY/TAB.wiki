@@ -13,6 +13,7 @@
   * [Additional note 4 - Hiding empty lines](#additional-note-4---hiding-empty-lines)
   * [Additional note 5 - Visible armor stands in spectator gamemode](#additional-note-5---visible-armor-stands-in-spectator-gamemode)
   * [Additional note 6 - Position bug on Camels](#additional-note-6---position-bug-on-camels)
+  * [Additional note 7 - Client-sided visual bugs](#additional-note-7---client-sided-visual-bugs)
 * [API](#api)
 
 # About
@@ -86,6 +87,14 @@ When in spectator gamemode, the client renders invisible entities and makes them
 ## Additional note 6 - Position bug on Camels
 When riding a Camel (added in 1.20), player position on Bukkit-based servers is wrong and flickering, making armor stands flicker as well. This is a server-sided bug ([more info](https://gist.github.com/NEZNAMY/33c296f113fb9bf712c8710af0c91c6b)) and there is no reasonable way to avoid this on TAB's end. We will need to wait for a fix.  
 A workaround is to disable the feature for players on camels using `disable-condition: "%vehicle%<-Camel"` (won't work on BungeeCord though, as the internal placeholder is not available there, you'll need to look for a PlaceholderAPI one).  
+
+## Additional note 7 - Client-sided visual bugs
+### [1.8 - 1.10.2] Flickering on sneaking
+When sneaking, armor stands will disappear in wrong location for a single frame.  
+https://github.com/NEZNAMY/TAB/assets/6338394/534f7054-6919-46ea-a125-f025f0607dde  
+  
+### [1.14.x] Missing sneaking flag
+On these versions, sneaking flag of armor stands is completely ignored by the client. For that reason, when player is sneaking, armor stands will be hidden entirely.  
   
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
