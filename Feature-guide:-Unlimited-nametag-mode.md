@@ -103,8 +103,8 @@ To access this feature, you'll need to obtain `UnlimitedNametagManager` instance
 If unlimited nametag mode is disabled, the returned object will **not** be an instance of `UnlimitedNametagManager`.  
 You can merge both checks using  
 ```
-if (TabAPI.getInstance().getTeamManager() instanceof UnlimitedNametagManager) {
-    UnlimitedNametagManager unm = (UnlimitedNametagManager) TabAPI.getInstance().getTeamManager();
+if (TabAPI.getInstance().getNameTagManager() instanceof UnlimitedNametagManager) {
+    UnlimitedNametagManager unm = (UnlimitedNametagManager) TabAPI.getInstance().getNameTagManager();
     //do stuff
 }
 ```
