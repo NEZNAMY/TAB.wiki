@@ -2,7 +2,7 @@
 * [About](#about)
 * [Internal placeholders](#internal-placeholders)
   * [Universal](#universal)
-  * [Bukkit only](#bukkit-only)
+  * [Backend only](#backend-only)
   * [BungeeCord only](#bungeecord-only)
 * [PlaceholderAPI](#placeholderapi)
 * [Relational placeholders](#relational-placeholders)
@@ -27,10 +27,10 @@ TAB offers various placeholders to display the most common information. It also 
 Basic placeholders provided by the plugin. Most of these placeholders were added because they were requested by people who don't want to install another plugin just to show username. Some of them have configurable output in config.yml in `Placeholders` section. Unused placeholders do not affect performance in any way.  
   
 Placeholders must be refreshed. All internal placeholders have manually defined refresh interval, which I found the most optimal and cannot be changed. Time is in milliseconds. `-1` is used for placeholders which are in fact constants (such as %player%), or fire an event each time they change, which can be listened to (such as %world%) and value updated. Refresh interval for conditions is set to be equal to fastest refreshing placeholder used inside each condition.  
-  
-**Warning: Trying to use a bukkit-only placeholder on bungeecord will result in those placeholders to not work!** Use their PlaceholderAPI alternatives with [PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/How-to-set-up-PlaceholderAPI-support-on-bungeecord).
 
 ## Universal
+These placeholders are available on all platforms.  
+  
 | Identifier  | Refresh interval | Description |
 | ------------- | ------------- | ------------- |
 | %online%         | 1000 | total online player count on server where plugin is installed (excluding [vanished players](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection)) |
@@ -55,12 +55,14 @@ Placeholders must be refreshed. All internal placeholders have manually defined 
 | %vanished% | 1000 | Returns true/false based on player's vanish status. Used for internal functionality, but can be used as a display placeholder as well. |
 | %% | -1 | Returns the `%` symbol. Useful to display `%` symbol without breaking all placeholders after it |
 
-## Bukkit only
-| Identifier  | Refresh interval | Description |
-| ------------- | ------------- | ------------- |
-| %health%            | 100 | Player's health, rounded up to match Minecraft's heart display. |
-| %tps%               | 1000 | TPS of server from the last minute (measured by server) |
-| %mspt%              | 1000 | server's current milliseconds per tick (requires paper core) |
+## Backend only
+These placeholders only work when TAB is installed on a backend server (Bukkit / Sponge / Fabric), they don't work when TAB is on BungeeCord. If you have TAB installed on BungeeCord and wish to use these, use their [PlaceholderAPI](https://github.com/NEZNAMY/TAB/wiki/Quick-PlaceholderAPI-startup-guide) alternative with [Bridge plugin](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) installed for PlaceholderAPI support on BungeeCord.
+| Identifier  | Refresh interval | Description | PlaceholderAPI alternative |
+| ------------- | ------------- | ------------- | ------------- |
+| %health%            | 100 | Player's health, rounded up to match Minecraft's heart display. | %player_health_rounded% |
+| %displayname%       | 500 | Player's display name value set by permission plugin. | %player_displayname% |
+| %tps%               | 1000 | TPS of server from the last minute (measured by server) | %server_tps_1% |
+| %mspt%              | 1000 | server's current milliseconds per tick (Paper / Sponge 8+ / Fabric only) | - |
 
 ## BungeeCord only
 | Identifier  | Refresh interval | Description |
