@@ -41,7 +41,8 @@ Example: `%world%=world` will pass if player is in world `world`.
 `!=`: not equal to (opposite of the above)  
 Example: `%world%!=world` will pass if player is in any world except `world`.  
   
-**Note**: For `=` and `!=` you can check for empty output of a placeholder using `%my_placeholder%=` and `%my_placeholder%!=`.  
+**Note 1**: For `=` and `!=` you can check for empty output of a placeholder using `%my_placeholder%=` and `%my_placeholder%!=`.  
+**Note 2**: When checking for placeholder's output using /tab parse command, keep in mind the placeholder might end with a space, but you will not notice it in chat. To solve this, include some dummy characters in the parse command, such as `/tab parse me .%placeholder%.`, with the ending `.` making it obvious if there is a space or not.  
   
 `<-`: contains (left side for full text, right side text to contain)  
 Example: `%world%<-lobby-` will pass if player is in any world that contains `lobby-` (such as `lobby-1` etc).  
