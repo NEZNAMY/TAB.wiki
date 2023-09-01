@@ -106,3 +106,12 @@ To ensure the best possible experience, TAB is currently checking for player's v
 * Not try to send [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) to 1.7 and lower
 * Disable [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) for 1.7 and lower due to a 16 character limit total to take advantage of the mechanic where nametags are displayed in tablist, which extends the limit to up to 48 characters (16 prefix, 16 name, 16 suffix)
 * Play around <1.13 limitations of [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard)
+* Cutting nametag prefix/suffix to 16 characters for <1.13, but keeping it full for 1.13+
+  
+When version detection fails, plugin's workarounds will be wrong and cause problems, such as:
+* Nametag prefix/suffix being cut to 16 characters, even for 1.13+ clients  
+* Scoreboard lines limited to ~26 characters, even for 1.13+ clients  
+* Scoreboard lines limited to 14 characters, even for < 1.13 clients  
+* Scoreboard lines might be out of order
+* RGB colors displaying as legacy colors for 1.16+ clients 
+* Layout being out of order for 1.19.3+ clients
