@@ -10,11 +10,10 @@
 * [Tips & Tricks](#tips--tricks)
 * [Limitations](#limitations)
 * [Additional info](#additional-info)
-  * [Additional note 1 - Nametag format in tablist](#additional-note-1---nametag-format-in-tablist)
-  * [Additional note 2 - NPC (in)compatibility](#additional-note-2---npc-incompatibility)
-  * [Additional note 3 - Prefix/suffix on pets](#additional-note-3---prefixsuffix-on-pets)
-  * [Additional note 4 - Changing name itself](#additional-note-4---changing-name-itself)
-  * [Additional note 5 - F1 view](#additional-note-5---f1-view)
+  * [Additional note 1 - NPC (in)compatibility](#additional-note-1---npc-incompatibility)
+  * [Additional note 2 - Prefix/suffix on pets](#additional-note-2---prefixsuffix-on-pets)
+  * [Additional note 3 - Changing name itself](#additional-note-3---changing-name-itself)
+  * [Additional note 4 - F1 view](#additional-note-4---f1-view)
 * [API](#api)
   * [Changing prefix and suffix](#changing-prefix-and-suffix)
   * [Collision](#collision)
@@ -142,19 +141,16 @@ _DEFAULT_:
 **Bypass**: Enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)  
 
 # Additional info
-## Additional note 1 - Nametag format in tablist
-When [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) is disabled, nametag prefix/suffix will be displayed in tablist instead. This is a minecraft mechanic. If you don't want any prefixes in tablist, keep the feature enabled but don't set any prefixes. Disabling it is only useful to allow other plugins to use the feature.
-
-## Additional note 2 - NPC (in)compatibility
+## Additional note 1 - NPC (in)compatibility
 Teams are bound to player names, not uuids or entity ids. Because of that, they will affect all player entities with that name. This includes NPCs with same names as online players and prefixes/suffixes will be displayed on those as well. To avoid it, make their names not match any online player and use holograms to display them instead (Citizens has an option for this).
 
-## Additional note 3 - Prefix/suffix on pets
+## Additional note 2 - Prefix/suffix on pets
 Since 1.9 teams affect tamed animals as well, displaying prefix/suffix on them as well and if [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) is enabled, they will be completely invisible. If you want to avoid it, install [this plugin](https://www.spigotmc.org/resources/109466/).
 
-## Additional note 4 - Changing name itself
+## Additional note 3 - Changing name itself
 Teams do not allow to change the nametag name itself. Changing name is a complicated process which is slightly out of scope of the plugin as well, this is what nick plugins are about. On top of that, it's a pain requiring a ton of different packets which change their structure every version and with how many versions TAB supports it doesn't sound like fun doing. This effect can however be achieved by making vanilla nametag invisible and using armor stands instead. If you're interested in this, check out [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode).
 
-## Additional note 5 - F1 view
+## Additional note 4 - F1 view
 Using teams causes player nametags to remain visible when using F1 view. This cannot be avoided by the plugin in any way. The only possible solution would be to modify the client.
 
 # API
