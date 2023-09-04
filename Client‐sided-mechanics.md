@@ -4,7 +4,7 @@
 * [Tablist entry overlap](#tablist-entry-overlap)
 
 # About
-This is a collection of mechanics explaining how does the minecraft client process information from the server and what you can and what you cannot impact.
+This is a collection of mechanics related to the plugin explaining how does the minecraft client process information from the server and what you can and what you cannot impact.
 
 # Nametag format in tablist
 When disabling [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting), nametag prefix/suffix will be displayed in tablist instead. If you don't want any prefixes in tablist, keep the feature enabled but don't set any prefixes. Disabling this option is only useful to allow other plugins to use the feature.
