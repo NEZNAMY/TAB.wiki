@@ -103,7 +103,6 @@ To ensure the best possible experience, TAB is currently checking for player's v
   * Show armor stands in height that matches vanilla tags which has been changing over the versions
 * Use RGB color codes for 1.16+ and use closest (or forced) legacy color for 1.15-
 * Use 1.9+ bossbar on 1.8 servers for 1.9+ players using ViaVersion API
-* Not try to send [Header/Footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer) to 1.7 and lower
 * Disable [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) for 1.7 and lower due to a 16 character limit total to take advantage of the mechanic where nametags are displayed in tablist, which extends the limit to up to 48 characters (16 prefix, 16 name, 16 suffix)
 * Play around <1.13 limitations of [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard)
 * Cutting nametag prefix/suffix to 16 characters for <1.13, but keeping it full for 1.13+
