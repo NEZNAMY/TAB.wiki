@@ -33,7 +33,7 @@ These placeholders are available on all platforms.
   
 | Identifier  | Refresh interval | Description |
 | ------------- | ------------- | ------------- |
-| %online%         | 1000 | total online player count on server where plugin is installed (excluding [vanished players](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection)) |
+| %online%         | 1000 | Total online player count on server where plugin is installed (excluding [vanished players](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection)). If the plugin is installed on a proxy, it will show total player count on the whole network. |
 | %world%          | -1 | name of world where player is |
 | %worldonline%    | 1000 | amount of players in the same world (excluding vanished players) |
 | %ping%           | 500 | Player's ping to the server where TAB is installed. <br />**Note**: This value is measured by the server and TAB is only retrieving that value. If it's wrong, it's not a TAB issue. |
