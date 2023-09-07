@@ -34,25 +34,25 @@ These placeholders are available on all platforms.
 | Identifier  | Refresh interval | Description |
 | ------------- | ------------- | ------------- |
 | %online%         | 1000 | Total online player count on server where plugin is installed (excluding [vanished players](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection)). If the plugin is installed on a proxy, it will show total player count on the whole network. |
-| %world%          | -1 | name of world where player is |
-| %worldonline%    | 1000 | amount of players in the same world (excluding vanished players) |
+| %world%          | -1 | Name of world where player is |
+| %worldonline%    | 1000 | Amount of players in the same world (excluding [vanished players](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection)) as the player |
 | %ping%           | 500 | Player's ping to the server where TAB is installed. <br />**Note**: This value is measured by the server and TAB is only retrieving that value. If it's wrong, it's not a TAB issue. |
-| %player%         | -1 | player's real name, result of .getName(), cannot be fooled by plugins that change player name |
-| %time%           | 500 | current real time, output configurable in config.yml |
-| %date%           | 60000 | current date, output configurable in config.yml |
-| %staffonline%    | 2000 | amount of online players with tab.staff permission |
-| %nonstaffonline% | 2000 | amount of online players without tab.staff permission ( online - staffonline ) |
-| %memory-used%    | 200 | used RAM of server in MB |
-| %memory-max%     | -1 | total RAM of server in MB |
-| %memory-used-gb% | 200 | used RAM of server in GB |
-| %memory-max-gb%  | -1 | total RAM of server in GB |
-| %player-version% | -1 | version of player, such as "1.14.4" |
-| %player-version-id% | -1 | network ID of player's version |
-| %luckperms-prefix%  | 1000 | prefix from LuckPerms from the same instance when TAB is installed |
-| %luckperms-suffix%  | 1000 | suffix from LuckPerms from the same instance when TAB is installed |
-| %displayname%       | 500 | display name set by permission plugin, typically prefix + name + suffix |
-| %group% | 1000 | Returns player's primary group name. Used for internal functionality, but can be used as a display placeholder as well. |
-| %vanished% | 1000 | Returns true/false based on player's vanish status. Used for internal functionality, but can be used as a display placeholder as well. |
+| %player%         | -1 | Player's name |
+| %time%           | 500 | Current real time, output is configurable in **config.yml** in `time-format` option |
+| %date%           | 60000 | Current date, output is configurable in **config.yml** in `date-format` option |
+| %staffonline%    | 2000 | Amount of online players with `tab.staff` permission |
+| %nonstaffonline% | 2000 | Amount of online players without `tab.staff` permission |
+| %memory-used%    | 200 | Used RAM of server in MB |
+| %memory-max%     | -1 | Total RAM of server in MB |
+| %memory-used-gb% | 200 | Used RAM of server in GB |
+| %memory-max-gb%  | -1 | Total RAM of server in GB |
+| %player-version% | -1 | User-friendly version of player, such as `1.14.4`. For versions that share the same protocol version number, the higher one is returned (for example 1.20 & 1.20.1 -> 1.20.1 is returned) |
+| %player-version-id% | -1 | Network ID of player's version. You can see the full version map [here](https://wiki.vg/Protocol_version_numbers). Useful for conditions to create per-version results. |
+| %luckperms-prefix%  | 1000 | Prefix from LuckPerms from the server where TAB is installed |
+| %luckperms-suffix%  | 1000 | Suffix from LuckPerms from the server where TAB is installed |
+| %displayname%       | 500 | Display name variable set by permission plugin, typically prefix + name + suffix |
+| %group% | 1000 | Returns player's primary group name. Created for internal functionality, but can be used as a display placeholder as well. |
+| %vanished% | 1000 | Returns `true`/`false` based on player's vanish status. Created for internal functionality, but can be used as a display placeholder as well. |
 | %% | -1 | Returns the `%` symbol. Useful to display `%` symbol without breaking all placeholders after it |
 
 ## Backend only
@@ -67,10 +67,10 @@ These placeholders only work when TAB is installed on a backend server (Bukkit /
 ## BungeeCord only
 | Identifier  | Refresh interval | Description |
 | ------------- | ------------- | ------------- |
-| %server%                    | -1 | name of server where player is |
-| %serveronline%              | 1000 | amount of online players on server where the player is (excluding vanished players) |
-| %online_\<servername\>%       | 1000 | amount of online players on specified server (excluding vanished players) |
-| %playerlist-group_\<group\>% | 1000 | amount of online players in specified [global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) group (therefore the feature must be enabled) |
+| %server%                    | -1 | Name of server where player is, defined in proxy's config. |
+| %serveronline%              | 1000 | Amount of online players on server where the player is (excluding vanished players) |
+| %online_\<servername\>%       | 1000 | Amount of online players on specified server (excluding vanished players) |
+| %playerlist-group_\<group\>% | 1000 | Amount of online players in specified [global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) group (therefore the feature must be enabled) |
 
 # PlaceholderAPI
 PlaceholderAPI is supported and relational placeholders are supported too. When parsing relational placeholders, TAB puts viewer as the first player argument and target player as second argument.  
