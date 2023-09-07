@@ -47,7 +47,7 @@ These placeholders are available on all platforms.
 | %memory-used-gb% | 200 | Used RAM of server in GB |
 | %memory-max-gb%  | -1 | Total RAM of server in GB |
 | %player-version% | -1 | User-friendly version of player, such as `1.14.4`. For versions that share the same protocol version number, the higher one is returned (for example 1.20 & 1.20.1 -> 1.20.1 is returned) |
-| %player-version-id% | -1 | Network ID of player's version. You can see the full version map [here](https://wiki.vg/Protocol_version_numbers). Useful for conditions to create per-version results. |
+| %player-version-id% | -1 | Network ID of player's version. You can see the full version map on [fan wiki](https://wiki.vg/Protocol_version_numbers) for all versions or [TAB's source code](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/ProtocolVersion.java) for releases only. Useful for conditions to create per-version results. |
 | %luckperms-prefix%  | 1000 | Prefix from LuckPerms from the server where TAB is installed |
 | %luckperms-suffix%  | 1000 | Suffix from LuckPerms from the server where TAB is installed |
 | %displayname%       | 500 | Display name variable set by permission plugin, typically prefix + name + suffix |
