@@ -222,9 +222,9 @@ If you are not using all 3 lines, you can also remove them from static lines. Yo
 
 # Displaying AFK status in tablist
 First, you'll need to find a PlaceholderAPI placeholder for your AFK plugin in their documentation, such as
-* %essentials_afk% for Essentials
-* %cmi_user_afk_symbol% for CMI
-* %purpur_player_afk% for Purpur (server software)
+* `%essentials_afk%` for Essentials
+* `%cmi_user_afk_symbol%` for CMI
+* `%purpur_player_afk%` for Purpur (server software)
   
 Don't forget to install PlaceholderAPI and the respective expansion of your afk plugin.  
   
