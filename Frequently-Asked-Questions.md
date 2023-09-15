@@ -96,3 +96,5 @@ Kind of. MiniMessage support **is** included, however, this doesn't mean it is g
   * It **is** included in Paper 1.16.5 and higher, Velocity and Sponge 8. 
   * It **is not** included in Spigot, any server software for 1.16.4 and lower, BungeeCord (and any of its forks), Sponge 7 and Fabric.
 * You may not use any legacy color codes (&) in the text where you want MiniMessage support. If you use them, MiniMessage parser will throw an error. Therefore, if trying to use both legacy colors and MiniMessage syntax, MiniMessage syntax will not work.
+  
+This list is not final. There might still be other reasons why MiniMessage won't work for you which are not known yet.
