@@ -87,15 +87,13 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
 | [Per world playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Per-world-playerlist) | ✔ | ❌ | ❌ | ❌ | ❌ |
 | [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard) | ✔ | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
 | [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix) | ✔ | ✔ | ✔ | ✔ | ✔ |
-| [Tablist names](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) | ✔ |  ❗* | ❗* | ✔ |  ❗* |
+| [Tablist names](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) | ✔ |  ❗ | ❗ | ✔ |  ❗ |
 | [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) | ✔ | ✔ | ✔ | ✔ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
 | [Unlimited Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) | ✔ | ❌ | ❌ | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) | ✔ (via [Bridge](https://builtbybit.com/resources/tab-bridge.21641/)) |
   
 ✔ = Fully functional  
  ❗ = Anti-override missing  
 ❌ = Completely missing  
-  
-*When enablig [layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) feature, anti-override has no effect and therefore is not needed at all. This is because the visible slots are fake players and plugins trying to format tablist names of players would change display names of the real players and not the fake ones, while the real players are not visible.  
 
 # Compatibility issues
 * **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
