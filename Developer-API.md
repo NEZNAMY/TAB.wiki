@@ -30,7 +30,7 @@ For Maven users, you can add the API dependency like this:
   <dependency>
     <groupId>me.neznamy</groupId>
     <artifactId>tab-api</artifactId>
-    <version>4.0.0</version>
+    <version>4.0.2</version>
     <scope>provided</scope>
   </dependency>
 </dependencies>
@@ -45,7 +45,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'me.neznamy:tab-api:4.0.0'
+    compileOnly 'me.neznamy:tab-api:4.0.2'
 }
 ```
 
@@ -56,7 +56,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("me.neznamy", "tab-api", "4.0.0")
+    compileOnly("me.neznamy", "tab-api", "4.0.2")
 }
 ```
 
