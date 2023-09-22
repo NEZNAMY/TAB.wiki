@@ -77,14 +77,7 @@ PlaceholderAPI is supported and relational placeholders are supported too. When 
   
 You can find most of placeholders that PlaceholderAPI offers on [PlaceholderAPI wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). Some plugins are not listed there, for those you'll need to check their own wiki for placeholders.  
   
-TAB also offers its own placeholders into PlaceholderAPI. To enable the expansion, set
-```
-placeholders:
-  register-tab-expansion: true
-```
-in config.yml.  
-
-Full list of placeholders:  
+TAB also offers its own placeholders into PlaceholderAPI. Full list of placeholders:  
 | Identifier  | Description |
 | ------------- | ------------- |
 | %tab_tabprefix% | Current tabprefix with replaced placeholders |
