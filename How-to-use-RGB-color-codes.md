@@ -5,6 +5,9 @@
 * [Invalid code handling](#invalid-code-handling)
 * [Compatibility with <1.16](#compatibility-with-116)
   * [Manually defining legacy color](#manually-defining-legacy-color)
+* [Fonts](#fonts)
+  * [Usage](#usage-1)
+  * [Compatibility with RGB and gradients](#compatibility-with-rgb-and-gradients)
 
 # Introduction
 As of 1.16 mojang introduced RGB color support. This allows us to use 256^3 different colors instead of the original 16 ones. This is not supported on <1.16 in any way.  
@@ -57,3 +60,26 @@ Usage:
 * `{#RRGGBB|L>}Text{#RRGGBB<}`  
 * `<$#RRGGBB|L>Text<$#RRGGBB>`  
 * `<gradient:#RRGGBB|L:#RRGGBB>Text</gradient>`
+
+# Fonts
+The plugin offers usage of the font feature introduced in Minecraft 1.16.  
+This does NOT refer to different character sets!  
+
+## Usage
+The syntax is `<font:FONT_NAME>Text</font>` where `FONT_NAME` is name of your desired font.  
+  
+**Example**  
+`<font:minecraft:alt>This is a text written in minecraft enchantment table language which no one understands</font>`  
+  
+**Result**  
+![image](https://github.com/NEZNAMY/TAB/assets/6338394/9a19cb1b-2761-4500-b058-2e7a7cd68d14)
+
+
+## Compatibility with RGB and gradients
+When trying to use both font and RGB or gradients, font must be outside and RGB/gradients inside.  
+  
+**Example**  
+`<font:minecraft:alt><#00FF00>This is a colorful text written in minecraft enchantment table language which no one understands, but it looks pretty</#FF0000></font>`  
+  
+**Result**  
+![image](https://github.com/NEZNAMY/TAB/assets/6338394/81da5bc4-1920-4dad-bcf5-002b5de741f8)
