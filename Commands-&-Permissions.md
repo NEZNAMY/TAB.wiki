@@ -10,9 +10,9 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
   * [/tab group \<group\>](#tab-group-group)
   * [/tab groups](#tab-groups)
 * [Bossbar](#bossbar)
-  * [/tab bossbar](#tab-bossbar)
-  * [/tab announce bar \<name\> \<length\>](#tab-announce-bar-name-length)
-  * [/tab send bar \<player\> \<bar name\> \<length\>](#tab-send-bar-player-name-duration)
+  * [/tab bossbar send \<name\> \[player\]](#tab-bossbar-show-name-player)
+  * [/tab bossbar [on/off/toggle] [player] [options]](#tab-bossbar-onofftoggle-player-options)
+  * [/tab bossbar announce \<name\> \<length\>](#tab-bossbar-announce-name-duration)
 * [Scoreboard](#scoreboard)
   * [/tab scoreboard show \<name\> \[player\]](#tab-scoreboard-show-name-player)
   * [/tab scoreboard [on/off/toggle] [player] [options]](#tab-scoreboard-onofftoggle-player-options)
@@ -74,19 +74,6 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 * **Permission:** `tab.grouplist`
 * **Description:** Shows list of all groups that have anything assigned to them, either globally or per-world / per-server. Handy when plugin is connected to MySQL, where you have no other way to effectively check your groups.
 
-# Bossbar
-## /tab bossbar
-* **Permission:** `tab.bossbar.toggle`
-* **Description:** Toggles bossbar(s) for player who executed the command
-
-## /tab announce bar \<name\> \<duration\>
-* **Permission:** `tab.announce.bar`
-* **Description:** Shows the boss bar with the given `name` to every player on the server for the given `duration`, in seconds.
-
-## /tab send bar \<player\> \<name\> \<duration\>
-* **Permission:** `tab.send.bar`
-* **Description:** Sends the boss bar with the given `name` to the given `player` for the given `duration`, in seconds.
-
 # Scoreboard
 ## /tab scoreboard show \<name\> \[player\]
 * **Permission:** `tab.scoreboard.show` for showing to yourself, `tab.scoreboard.show.other` for showing to others.  
@@ -101,6 +88,21 @@ If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Perm
 ## /tab scoreboard announce \<name\> \<duration\>
 * **Permission:** `tab.announce.scoreboard`
 * **Description:** Shows the scoreboard with the given `name` to every player on the server for the given `duration`, in seconds.
+
+# Bossbar
+## /tab bossbar show \<name\> \[player\]
+* **Permission:** `tab.bossbar.show` for showing to yourself, `tab.bossbar.show.other` for showing to others.  
+* **Description:** Shows the bossbar with the given `name`, either to yourself if no `player` was given, or to the given `player`.
+
+## /tab bossbar [on/off/toggle] [player] [options]
+* **Permission:** `tab.bossbar.toggle` for toggling for yourself, `tab.bossbar.toggle.other` for toggling for others.  
+* **Description:** Shows / hides / toggles bossbar of specified player. If no player was given, command affects the sender.  
+* **Options:**  
+  * `-s` for silent toggling (no chat message for affected player)
+
+## /tab bossbar announce \<name\> \<duration\>
+* **Permission:** `tab.announce.bar`
+* **Description:** Shows the bossbar with the given `name` to every player on the server for the given `duration`, in seconds.
 
 # Nametags / Teams
 ## /tab nametag preview
