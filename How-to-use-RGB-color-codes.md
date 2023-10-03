@@ -63,7 +63,7 @@ Usage:
 
 # Fonts
 The plugin offers usage of the font feature introduced in Minecraft 1.16.  
-This does NOT refer to different character sets!  
+**Warning!** This does NOT refer to different character sets! This refers to different fonts defined in resource packs or MC itself.  
 
 ## Usage
 The syntax is `<font:FONT_NAME>Text</font>` where `FONT_NAME` is name of your desired font.  
