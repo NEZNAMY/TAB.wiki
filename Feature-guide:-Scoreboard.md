@@ -179,12 +179,12 @@ Then, we will use output of this animation as a display condition. If animation 
   scoreboards:
     scoreboard1:
       display-condition: "%animation:switchingScoreboard%=1" # If animation is on the first frame
-      title: Scoreboard 1
+      title: "Scoreboard 1"
       lines:
       - 'Text'
     # Animation is on the second frame
     scoreboard2:
-      title: Scoreboard 2
+      title: "Scoreboard 2"
       lines:
       - 'Text'
 ```
