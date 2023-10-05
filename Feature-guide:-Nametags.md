@@ -27,9 +27,9 @@ Nametags are controlled by a feature called scoreboard teams. They offer 6 prope
 * Suffix - suffix displayed in nametag, it will be referred to as `tagsuffix`  
 * Nametag visibility rule
 * Collision rule
-* Team color (1.13+) - used to set name and glow color (check out [How to make TAB compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins))
+* Team color (1.13+) - used to set name and glow color (check out [How to make TAB compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins)) (on 1.12- it uses last color of prefix).  
   
-When enabling this feature, TAB will control all of these. It is not possible to take values from 2 different teams (plugins). Compatibility with other plugins can be achieved with placeholders. If you want sorting but not nametags, just don't configure any prefix/suffix. If you want another plugin to handle teams, configure sorting in that plugin.  
+When enabling this feature, TAB will control all of these. It is not possible to take values from 2 different teams (plugins). Most of the compatibility problems with other plugins can be solved with placeholders. If you want sorting but not nametags, just don't configure any prefix/suffix. If you want another plugin to handle teams, configure sorting in that plugin.  
   
 This feature can be configured in **config.yml** under **scoreboard-teams** section.  
 
