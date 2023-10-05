@@ -16,6 +16,7 @@
   * [Announcing a scoreboard](#announcing-a-scoreboard)
 * [Examples](#examples)
   * [Example 1 - per-world scoreboards](#example-1---per-world-scoreboards)
+  * [Example 2 - Periodical scoreboard switching](#example-2---periodical-scoreboard-switching)
 
 # About
 Scoreboard objective with SIDEBAR display slot.  
@@ -160,3 +161,31 @@ We will be using a condition of "equals" (=) type and check for output of `%worl
       - 'You are not in any of the worlds listed above'
 ```
 *Note: This is just an example, the plugin is not limited to displaying scoreboard only per world. If you want per server scoreboards on BungeeCord, use %server% with server names. If you want worldguard regions, use %worldguard_region_name% with region names. This works for any placeholder offered by the plugin or by PlaceholderAPI.*  
+
+# Example 2 - Periodical scoreboard switching
+We can use [animations](https://github.com/NEZNAMY/TAB/wiki/Animations) to make the plugin switch between scoreboards using display condition. Let's say we want to switch between 2 scoreboards. First, we create an animation:  
+**animations.yml**
+```
+switchingScoreboard:
+  change-interval: 10000
+  texts:
+  - "1"
+  - "2"
+```
+This animation will switch frames every 10 seconds.  
+Then, we will use output of this animation as a display condition. If animation is on the first frame, display first scoreboard. Otherwise, display second scoreboard.  
+**config.yml**
+```
+  scoreboards:
+    scoreboard1:
+      display-condition: "%animation:switchingScoreboard%=1" # If animation is on the first frame
+      title: Scoreboard 1
+      lines:
+      - 'Text'
+    # Animation is on the second frame
+    scoreboard2:
+      title: Scoreboard 2
+      lines:
+      - 'Text'
+```
+We don't need to define display condition for second scoreboard, since if animation is not on the first frame, it has to be on the second one. If using more than 2, you will need to define display condition for all of them (except the last one).
