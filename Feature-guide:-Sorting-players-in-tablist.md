@@ -40,10 +40,12 @@ scoreboard-teams:
     - "GROUPS:owner,admin,mod,default"
 ```
 **Verify** configured sorting priority of players using `/tab debug <player>`.  
+  
 It should show a message like this:  
-![image](https://github.com/NEZNAMY/TAB/assets/6338394/095d8523-e8c0-4eff-8935-b0b8e6e0d5ff)
+![image](https://github.com/NEZNAMY/TAB/assets/6338394/095d8523-e8c0-4eff-8935-b0b8e6e0d5ff)  
+  
 If a group is not in the list, you will get the following:  
-![image](https://github.com/NEZNAMY/TAB/assets/6338394/9c530873-87c9-4db7-8916-a6121dbeed37)
+![image](https://github.com/NEZNAMY/TAB/assets/6338394/9c530873-87c9-4db7-8916-a6121dbeed37)  
 If that's the case, you forgot to add that group into the list.
   
 ## PERMISSIONS
