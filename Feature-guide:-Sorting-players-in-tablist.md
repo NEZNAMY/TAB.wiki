@@ -9,6 +9,7 @@
   * [PLACEHOLDER_Z_TO_A](#placeholder_z_to_a)
   * [PLACEHOLDER_LOW_TO_HIGH](#placeholder_low_to_high)
   * [PLACEHOLDER_HIGH_TO_LOW](#placeholder_high_to_low)
+* [Multiple elements with the same priority](#multiple-elements-with-the-same-priority)
 * [Combining multiple sorting types](#combining-multiple-sorting-types)
 * [Additional settings](#additional-settings)
 * [Additional info](#additional-info)
@@ -40,13 +41,6 @@ scoreboard-teams:
   sorting-types:
     - "GROUPS:owner,admin,mod,default"
 ```
-If you want 2 or more groups with the same priority, separate them with `|` symbol. Example:  
-```
-scoreboard-teams:
-  sorting-types:
-    - "GROUPS:owner,admin,vip1|vip2,default"
-```
-Where `vip1` and `vip2` will be sorted with the same priority (3rd).  
   
 ## PERMISSIONS
 **This method is not recommended, as many low quality servers give OP to every staff member and don't know how to negate permissions, making this option not function as intended. If you think you can pull it off, and sorting by primary group is not an option, you can give this a try.  
@@ -119,6 +113,16 @@ scoreboard-teams:
   sorting-types:
     - "PLACEHOLDER_HIGH_TO_LOW:%luckperms_highest_group_weight%"
 ```
+
+# Multiple elements with the same priority
+If using a sorting type that uses pre-defined values ([GROUPS](#groups), [PERMISSIONS](#permissions) or [PLACEHOLDER](#placeholder)), you can sort multiple elements with the same priority by separating them with `|` symbol. Example using group sorting:  
+```
+scoreboard-teams:
+  sorting-types:
+    - "GROUPS:owner,admin,vip1|vip2,default"
+```
+Where `vip1` and `vip2` will be sorted with the same priority (3rd).  
+This works for permissions and pre-defined placeholder values as well.  
 
 # Combining multiple sorting types
 Since `sorting-types` is a list, you are able to use more than one sorting type. Sorting type priorities go in the same order as defined in the config. Let's take a look at the default config:  
