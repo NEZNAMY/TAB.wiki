@@ -221,7 +221,7 @@ _DEFAULT_:
 If you are not using all 3 lines, you can also remove them from static lines. You may also need to adjust static height, since you may want different height of the prefix+name+suffix line based on if you have belowname or not, to avoid the line being too high.
 
 # Displaying AFK status in tablist
-First, you'll need to find a PlaceholderAPI placeholder for your AFK plugin in their documentation, such as
+First, you'll need to get an AFK plugin. TAB does not track player AFK status. Then, find a PlaceholderAPI placeholder for your AFK plugin in their documentation, such as
 * `%essentials_afk%` for Essentials
 * `%cmi_user_afk_symbol%` for CMI
 * `%purpur_player_afk%` for Purpur (server software)
