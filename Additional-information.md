@@ -12,6 +12,7 @@ This is a collection of random information about the plugin not necessarily limi
 * [Per-version experience](#per-version-experience)
   * [Detection](#detection-1)
   * [Differences](#differences-1)
+* [Debug config option](#debug-config-option)
 
 # Bedrock compatibility
 ## Detection
@@ -114,3 +115,11 @@ When version detection fails, plugin's workarounds will be wrong and cause probl
 * Scoreboard lines might be out of order
 * RGB colors displaying as legacy colors for 1.16+ clients 
 * Layout being out of order for 1.19.3+ clients
+
+# Debug config option
+You may have noticed `debug: false` in your config. Enabling it will unlock extra console messages beyond the usual miconfiguration / errors. They give a deeper information about what's going on in the plugin in case a more complex issue comes up. Currently, it offers the following:  
+* Prints thrown errors into console as well, instead of just errors.log file. They are printed into the console even if error log reaches 1MB limit.
+* Sends a message how long each feature + total it took to process player join/quit or plugin reload. High values may suggest something is not optimized correctly. Originally added for myself when optimizing, but adding/removing it each time would be too much of a hassle, so it remains as a debug message.
+* Sends a message when plugin detects player name change by a nick plugin. Since lots of things are bound to player names, having players change their name and plugin not detecting it would result in plugin not working correctly them. Therefore, every time a player changes nickname (or resets it), a message should pop up.
+* Sends message whenever another plugin sends a scoreboard (such as a minigame plugin) and TAB hides it own. Then, when that other plugin removes its scoreboard, TAB sends its own back (and sends a console message).
+* [Incoming in 4.0.7] Sends a message if plugin attempted to send packet to a player who left already. On bungeecord 1.20.2+ this causes an error if not checked. This is completely the plugin's fault if it happens, but it cannot be shown to everyone, since it would require steps to reproduce and most users are not going to cooperate, resulting in stalling issues.
