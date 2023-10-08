@@ -13,6 +13,8 @@
     * [Short format](#short-format)
 * [Refresh interval](#refresh-interval)
 * [Tips & Tricks](#tips--tricks)
+* [Examples](#examples)
+  * [Example 1 - Colored ping using intervals](#example-1---chaining-conditions)
 
 # About
 Conditions / conditional placeholders allow you to create output which depends on output of other placeholders or permission requirement.  
@@ -157,3 +159,30 @@ To configure refresh intervals of placeholders, check out the [Optimization guid
 # Tips & Tricks
 For string operators, text must match placeholder's output exactly, including color codes. If you are using [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements), condition must contain the altered output.  
 To see the exact output of a placeholder including color codes, use `/tab parse <player> <placeholder>`.
+
+# Examples
+## Example 1 - Chaining conditions
+Let's create colored ping by chaining conditions using multiple intervals for ping quality. This specific case would be easier done using [replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements), but this is just an example. Let's say we want <50 for good, <100 for medium and 100+ for bad. Let's create the first condition:  
+```
+conditions:
+  ping:
+    conditions:
+    - "%ping%<50"
+    true: "&a%ping%"
+    false: "%condition:ping2%"
+```
+When ping is <50, display it as green. Otherwise, use another condition. Put them together and we get  
+```
+conditions:
+  ping:
+    conditions:
+    - "%ping%<50"
+    true: "&a%ping%" # Ping is < 50, display as green
+    false: "%condition:ping2%" # Ping is 50+, check another condition
+  ping2:
+    conditions:
+    - "%ping%<100"
+    true: "&e%ping%" # Ping is < 100, display as yellow
+    false: "&c%ping%" # Ping is 100+, display as red
+```
+Finally, we can use this ping placeholder using `%condition:ping%`.
