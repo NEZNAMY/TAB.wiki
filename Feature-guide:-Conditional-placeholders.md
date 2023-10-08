@@ -185,4 +185,5 @@ conditions:
     true: "&e%ping%" # Ping is < 100, display as yellow
     false: "&c%ping%" # Ping is 100+, display as red
 ```
-Finally, we can use this ping placeholder using `%condition:ping%`.
+Finally, we can use this ping placeholder using `%condition:ping%`.  
+This example chained 2 conditions, but more can be used. There is no limit.  
