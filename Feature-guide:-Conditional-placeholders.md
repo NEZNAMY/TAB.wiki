@@ -14,7 +14,7 @@
 * [Refresh interval](#refresh-interval)
 * [Tips & Tricks](#tips--tricks)
 * [Examples](#examples)
-  * [Example 1 - Colored ping using intervals](#example-1---chaining-conditions)
+  * [Example 1 - Chaining conditions](#example-1---chaining-conditions)
 
 # About
 Conditions / conditional placeholders allow you to create output which depends on output of other placeholders or permission requirement.  
