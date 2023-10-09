@@ -238,7 +238,7 @@ This is not limited to displaying AFK status in suffix, you can also using it in
   
 
 Finally, you will most likely need to set up [placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) for the placeholder, as lots of them, including the %essentials_afk% placeholder used as an example, return `yes` and `no` values, which you most likely want to customize.  
-As mentioned, by default, Essentials' afk placeholder returns `yes` / `no` (unless modified in PlaceholderAPI's config.yml). Other placeholders may return different values. To find out what a placeholder returned, use `/tab parse <player> <placeholder>`.  
+As mentioned, by default, Essentials' afk placeholder returns `yes` / `no` (unless modified in PlaceholderAPI's config.yml). Other placeholders may return different values. To find out what a placeholder returned, use `/tab parse <player> <placeholder>`. Don't forget to include color codes as well.  
 An example customization may look like this:  
 ```
 placeholder-output-replacements:
@@ -246,5 +246,4 @@ placeholder-output-replacements:
     "yes": " &4&lAFK"
     "no": "" # display nothing if not afk
 ```
-To find out what does a placeholder return exactly, use `/tab parse <player> <AFK placeholder>` and then use the output in replacements (including colors).  
 Keep in mind that some placeholders don't need this. For example CMI has 2 placeholders - %cmi_user_afk% that returns true/false, and %cmi_user_afk_symbol% that returns AFK text configured in CMI configuration. Therefore, if you decide to use the latter one, you don't need to set up replacements.
