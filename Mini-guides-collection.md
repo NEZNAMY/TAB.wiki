@@ -237,7 +237,9 @@ Or running an in-game command: `/tab group _DEFAULT_ tabsuffix %luckperms-suffix
 This is not limited to displaying AFK status in suffix, you can also using it in tabprefix instead (or nametags).  
   
 
-Finally, you will most likely need to set up [placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) for the placeholder, as lots of them, including the %essentials_afk% placeholder used as an example, return `yes` and `no` values, which you most likely want to customize. An example customization may look like this:  
+Finally, you will most likely need to set up [placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) for the placeholder, as lots of them, including the %essentials_afk% placeholder used as an example, return `yes` and `no` values, which you most likely want to customize.  
+As mentioned, by default, Essentials' afk placeholder returns `yes` / `no` (unless modified in PlaceholderAPI's config.yml). Other placeholders may return different values. To find out what a placeholder returned, use `/tab parse <player> <placeholder>`.  
+An example customization may look like this:  
 ```
 placeholder-output-replacements:
   "%essentials_afk%":
