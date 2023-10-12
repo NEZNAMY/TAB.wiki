@@ -55,13 +55,14 @@ For multiple worlds/servers to share the same settings, separate them with `;`.
 For worlds/servers starting with a specified text, use `*` after the shared part. For ending with a shared part, use `*` at the beginning.  
 Example:  
 ```
-per-world:
-  world1;world2:
-    header:
-      - "Shared header in worlds world1 and world2"
-  lobby-*:
-    header:
-      - "Header in all worlds starting with lobby-"
+header-footer:
+  per-world:
+    world1;world2:
+      header:
+        - "Shared header in worlds world1 and world2"
+    lobby-*:
+      header:
+        - "Header in all worlds starting with lobby-"
 ```
   
 **Note**: To make per-world work on BungeeCord, install the [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on your backend servers.
