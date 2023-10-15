@@ -66,7 +66,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
-            <td> ❗ (not ready for production and no support will be provided)</a></td>
+            <td>✔</td>
         </tr>
     </tbody>
 </table>
