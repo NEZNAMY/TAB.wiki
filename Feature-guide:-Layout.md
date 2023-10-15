@@ -230,15 +230,15 @@ layout:
           slots:
           - 2-20
         survival:
-          condition: "%server=survival%"
+          condition: "%server%=survival"
           slots:
           - 22-40
         creative:
-          condition: "%server=creative%"
+          condition: "%server%=creative"
           slots:
           - 42-60
         skyblock:
-          condition: "%server=skyblock%"
+          condition: "%server%=skyblock"
           slots:
           - 62-80
 ```
