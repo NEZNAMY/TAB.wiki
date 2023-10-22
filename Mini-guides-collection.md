@@ -7,6 +7,9 @@ Combine the knowledge gathered by reading the wiki to get interesting results, m
 * [BedWars1058 compatibility](#bedwars1058-compatibility)
 * [Moving nametag when player wears a hat](#moving-nametag-when-player-wears-a-hat)
 * [Displaying AFK status in tablist](#displaying-afk-status-in-tablist)
+* [Showing combined online player count from multiple servers](#showing-combined-online-player-count-from-multiple-servers)
+  * [Option 1 - Using global playerlist](#option-1---using-global-playerlist)
+  * [Option 2 - Using PlaceholderAPI](#option-2---using-placeholderapi)
 
 # Displaying kill / death counter in tablist
 This example uses PlaceholderAPI placeholders.  
@@ -249,4 +252,26 @@ placeholder-output-replacements:
     "yes": " &4&lAFK"
     "no": "" # display nothing if not afk
 ```
-Keep in mind that some placeholders don't need this. For example CMI has 2 placeholders - %cmi_user_afk% that returns true/false, and %cmi_user_afk_symbol% that returns AFK text configured in CMI configuration. Therefore, if you decide to use the latter one, you don't need to set up replacements.
+Keep in mind that some placeholders don't need this. For example CMI has 2 placeholders - %cmi_user_afk% that returns true/false, and %cmi_user_afk_symbol% that returns AFK text configured in CMI configuration. Therefore, if you decide to use the latter one, you don't need to set up replacements.  
+  
+# Showing combined online player count from multiple servers
+## Option 1 - Using global playerlist
+First way is to install TAB on the proxy and enable [global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist). It allows you to create groups of servers that share playerlist. These groups can then be used to show player count on those servers using a placeholder. Using the following example:  
+```
+global-playerlist:
+  enabled: true
+  server-groups:
+    lobbies:
+      - lobby1
+      - lobby2
+```
+Servers `lobby1` and `lobby2` will share playerlist. You will also be able to use placeholder formula `%playerlist-group_<group>%`, in this case `%playerlist-group_lobbies%`. It will show amount of players on `lobby1` and `lobby2` combined.  
+  
+Advantage of this is the natural compatibility with global playerlist's settings, which is also its disavantage, since global playerlist has to be configured that way. When using [layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) feature, global playerlist is redundant and having it enabled only for the placeholder is inefficient.  
+
+## Option 2 - Using PlaceholderAPI
+Unlike the first option, this one offers much more freedom, but also requires another plugin. First, you'll need to [download PlaceholderAPI and its expansions called math and bungee](https://github.com/NEZNAMY/TAB/wiki/Quick-PlaceholderAPI-startup-guide) (`/papi ecloud download bungee`, `/papi ecloud download math`, `/papi reload`).  
+First, you need placeholders for online count on specific servers. Bungee expansion does exactly that. The format is `%bungee_<server>%`. To merge the online counts, use math expansion. The syntax will be `%math_0_<expression>%`, where `expression` uses online counts from specific servers from bungee expansion. Finally, you'll end up with a placeholder like `%math_0_{bungee_lobby1}+{bungee_lobby2}%`. This placeholder will merge online counts from `lobby1` and `lobby2`.  
+Please note that by default, bungee expansion updates values only every 30 seconds. This can be changed in PlaceholderAPI's config. If the numbers still don't show correct value, check if the placeholder works correctly using `/papi parse me <placeholder>`. If not, this is not a TAB issue.  
+  
+Advantage of this is no requirement for a specific TAB feature to be enabled, which also includes no need to have TAB installed on the proxy. The downside is relying on 3rd party software. If TAB is on proxy, you'll also need [bridge plugin](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge).  
