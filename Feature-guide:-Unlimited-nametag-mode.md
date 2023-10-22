@@ -17,7 +17,9 @@
 * [API](#api)
 
 # About
-Minecraft's name tags have a lot of [limitations](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#limitations). This feature makes the nametag invisible and places invisible armor stands there instead (if you're wondering why not area effect clouds or text display, [here's why](https://www.youtube.com/watch?v=NaFw6lTt67Y)), bypassing all limits and allowing more lines as well. These are teleported every time players move, making it nearly impossible to notice. They are fully packet based (meaning they don't exist server side and will not stay in the map if anything goes wrong) and are processed asynchronously (has NO impact on your TPS).  
+Minecraft's name tags have a lot of [limitations](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#limitations). This feature makes the nametag invisible and places invisible armor stands there instead (if you're wondering why not area effect clouds or text display, [here's why](https://www.youtube.com/watch?v=NaFw6lTt67Y)), bypassing all limits and allowing more lines as well.  
+These are teleported every time players move, making it nearly impossible to notice. They are fully packet based (meaning they don't exist server side and will not stay in the map if anything goes wrong) and are processed asynchronously (has NO impact on your TPS).  
+The alternate solution - riding the player - is not implemented. Regardless of potentially unsatisfactory experience, the current method (teleporting) took years to perfect and it is expected to take no less for another completely different mode. It would also result in many compatibility issues with player riding plugins and similar.    
 
 ![image](https://user-images.githubusercontent.com/6338394/179712783-95d6cf50-d95f-406f-ba01-08d2e284e425.png)
 
