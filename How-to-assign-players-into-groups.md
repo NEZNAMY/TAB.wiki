@@ -18,9 +18,9 @@ Verify group using `/tab debug <player>`. It should say `Primary permission grou
 
 ## Option 2: Permission nodes
 Instead of taking whole groups, TAB will check for permission nodes and assign groups based on highest permission.  
-1. Go to [config.yml](https://github.com/NEZNAMY/TAB/wiki/config.yml) and set `assign-groups-by-permissions: true`.  
+1. Go to config.yml and set `assign-groups-by-permissions: true`.  
 2. Give `tab.group.<group name>` permission to the user/permission group.
-3. Put all possible groups into [primary-group-finding-list](https://github.com/NEZNAMY/TAB/wiki/config.yml#primary-group-finding-list). This is needed because:  
+3. Put all possible groups into `primary-group-finding-list`. This is needed because:  
 #1 - there's no way to get list of permissions of a player, only checking for a permission. The list will be used for list of permissions to check for.  
 #2 - if a player has permission for more than one group, the list will be used to pick the correct one (the one higher in the list).  
 
