@@ -140,7 +140,7 @@ would turn into
       lines:
       - 'Line of text'
 ```
-Don't forget to add this condition to all of your scoreboards if you have more than 1 (for those with an existing condition merge them using `;`.  
+Don't forget to add this condition to all of your scoreboards if you have more than 1 (for those with an existing condition merge them using `;`).  
 Keep in mind [placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) apply to placeholders here as well, so if you configured a fancy output for that placeholder, you'll need to use it in the display condition as well. To see what exactly has placeholder returned, use `/btab parse <player> <placeholder>`.  
 </details>
 
