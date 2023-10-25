@@ -118,6 +118,7 @@ TAB automatically detects scoreboard coming from other plugins and when one is s
 This detection must be available on your platform. For that, see Scoreboard section on [compatibility page](https://github.com/NEZNAMY/TAB/wiki/Compatibility#supported-features-per-platform). If it says ✔, the detection is available. If it says ❗, it means this detection is not available on your platform. As a result, when the other plugin hides its scoreboard, TAB will not be able to resend its own.  
   
 If you want this detection and it's not supported by your platform, you can achieve it using an alternate solution with conditions that will make TAB display no scoreboard if the condition is not met. For this, you'll need to have more information about when exactly do plugins send scoreboards and how to detect it.  
+  
 <details>
   <summary>Example using PremiumVanish</summary>
 
@@ -141,7 +142,6 @@ would turn into
 ```
 Don't forget to add this condition to all of your scoreboards if you have more than 1 (for those with an existing condition merge them using `;`.  
 Keep in mind [placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) apply to placeholders here as well, so if you configured a fancy output for that placeholder, you'll need to use it in the display condition as well. To see what exactly has placeholder returned, use `/btab parse <player> <placeholder>`.  
-
 </details>
 
 # API
