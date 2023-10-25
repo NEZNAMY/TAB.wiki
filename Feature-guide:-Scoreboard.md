@@ -120,6 +120,7 @@ This detection must be available on your platform. For that, see Scoreboard sect
 If you want this detection and it's not supported by your platform, you can achieve it using an alternate solution with conditions that will make TAB display no scoreboard if the condition is not met. For this, you'll need to have more information about when exactly do plugins send scoreboards and how to detect it.  
 <details>
   <summary>Example using PremiumVanish</summary>
+
 When you are vanished using PremiumVanish plugin, placeholder `%premiumvanish_isvanished%` will return `Yes` instead of the usual `No`. You can put this as a display condition to all defined scoreboards.  
 An original
 ```
@@ -140,6 +141,7 @@ would turn into
 ```
 Don't forget to add this condition to all of your scoreboards if you have more than 1 (for those with an existing condition merge them using `;`.  
 Keep in mind [placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) apply to placeholders here as well, so if you configured a fancy output for that placeholder, you'll need to use it in the display condition as well. To see what exactly has placeholder returned, use `/btab parse <player> <placeholder>`.  
+
 </details>
 
 # API
