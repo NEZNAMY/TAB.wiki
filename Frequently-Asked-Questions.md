@@ -17,6 +17,7 @@
 * [#16 - Is there a way to remove all players from tablist?](#16---is-there-a-way-to-remove-all-players-from-tablist)
 * [#17 - How to add images to tablist?](#17---how-to-add-images-to-tablist)
 * [#18 - Is MiniMessage supported?](#18---is-minimessage-supported)
+* [#19 - Is it possible to show amount of players in a specific group, similar to staffonline placeholder?](#19---is-it-possible-to-show-amount-of-players-in-a-specific-group-similar-to-staffonline-placeholder)
 
 ## #1 - Why are NPCs showing up in the tablist?
 See [Citizens FAQ](https://wiki.citizensnpcs.co/Frequently_Asked_Questions#Why_are_NPCs_showing_up_in_the_tablist.3F).
@@ -98,3 +99,6 @@ Kind of. MiniMessage support **is** included, however, this doesn't mean it is g
 * You may not use any legacy color codes (&) in the text where you want MiniMessage support. If you use them, MiniMessage parser will throw an error. Therefore, if trying to use both legacy colors and MiniMessage syntax, MiniMessage syntax will not work.
   
 This list is not final. There might still be other reasons why MiniMessage won't work for you which are not known yet.
+
+## #19 - Is it possible to show amount of players in a specific group, similar to staffonline placeholder?
+The plugin's internal placeholders are limited and this kind of functionality is not included. However, you can achieve this using PlaceholderAPI's `PlayerList` expansion and following [this example](https://github.com/Tanguygab/PlayerList-PlaceholderAPI-Expansion/wiki#list-of-players-in-group).
