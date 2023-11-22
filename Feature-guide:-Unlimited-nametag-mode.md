@@ -111,14 +111,12 @@ if (TabAPI.getInstance().getNameTagManager() instanceof UnlimitedNametagManager)
 }
 ```
 Just like with prefix and suffix, you have now access to the name itself:  
-* `UnlimitedNametagManager#setName(TabPlayer, String)`
-* `UnlimitedNametagManager#resetName(TabPlayer)`
+* `UnlimitedNametagManager#setName(TabPlayer, String)` (using `null` string will reset it back to original)
 * `UnlimitedNametagManager#getCustomName(TabPlayer)`
 * `UnlimitedNametagManager#getOriginalName(TabPlayer)`
   
 You can do this for any defined line. Find out which lines are defined using `UnlimitedNametagManager#getDefinedLines()` and then you can use  
-* `UnlimitedNametagManager#setLine(TabPlayer, String line, String value)`
-* `UnlimitedNametagManager#resetLine(TabPlayer, String line)`
+* `UnlimitedNametagManager#setLine(TabPlayer, String line, String value)` (using `null` string will reset it back to original)
 * `UnlimitedNametagManager#getCustomLine(TabPlayer, String line)`
 * `UnlimitedNametagManager#getOriginalLine(TabPlayer, String line)`
   
