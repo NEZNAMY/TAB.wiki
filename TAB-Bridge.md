@@ -3,7 +3,7 @@ When TAB is installed on BungeeCord, the plugin has very limited access to infor
 Bridge is a backend plugin that sends this data to the proxy, allowing TAB to work better when installed on BungeeCord.  
 You can download it from [GitHub](https://github.com/NEZNAMY/TAB-Bridge/releases) or [Spigot](https://www.spigotmc.org/resources/83966).  
 # Installation
-Installation is as simple as it can be. Put it into plugins folder of your backend servers. **Bridge is NOT a BungeeCord plugin!**. Bridge itself has no config file, as everything is configured in the main plugin.  
+Installation is as simple as it can be. Put it into plugins folder of your backend servers. **Bridge is NOT a BungeeCord plugin!** Bridge itself has no config file, as everything is configured in the main plugin.  
 
 # Features
 * Forwarding PlaceholderAPI support to the proxy​
