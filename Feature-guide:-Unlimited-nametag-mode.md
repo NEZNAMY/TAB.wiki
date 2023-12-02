@@ -92,7 +92,7 @@ A workaround is to disable the feature for players on camels using `disable-cond
 
 ## Additional note 7 - Client-sided visual bugs
 ### [1.8 - 1.10.2] Flickering on sneaking
-When sneaking, armor stands will disappear in wrong location for a single frame.  
+When sneaking, armor stands will appear in wrong location for a single frame.  
 https://github.com/NEZNAMY/TAB/assets/6338394/534f7054-6919-46ea-a125-f025f0607dde  
   
 ### [1.14.x] Missing sneaking flag
