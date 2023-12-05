@@ -28,7 +28,7 @@ It is job of plugin allowing bedrock clients to connect (probably Geyser) to cor
 Currently, TAB does check for bedrock clients for:  
 * Displaying scoreboard numbers as 1-15 instead of all 0 even if it's set to all 0, because lines would not be ordered correctly.  
 * Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) for bedrock players.
-* Disabling [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number) for bedrock players due to many issues with the feature on bedrock.
+* Disabling [Playerlist objective](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Playerlist-Objective) for bedrock players due to many issues with the feature on bedrock.
   
 These are the only 3 known changes that are required on TAB side. 
   
@@ -43,14 +43,14 @@ There are 3 solutions available:
 Although TAB does not manage player vanishing in any way, it checks for vanish status for features to be properly compatible. At the moment, vanishing detection is used for:  
 * `%vanished%` placeholder (used for internal functionality, but can be used to display vanish status if one wants to)
 * `%online%`, `%serveronline%`, `%worldonline%` and `%staffonline` will not count vanished players
-* [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) uses it to make sure it doesn't add extra spaces due to vanished players people cannot see (unless player can see vanished players, see below).
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) makes vanish plugins unable to remove players on other servers from tablist, vanish check will make TAB remove vanished players.
 * Potentially hide vanished players from [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
+* Unregister teams of vanished players to players who cannot see them to prevent third party client exploits from seeing vanished players.
   
 Permission `tab.seevanished` allows players to:  
 * See vanished players in [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist).
-* Makes [Aligned tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Aligned-Tabsuffix) count for vanished players when applying spaces for alignment.  
 * See vanished players in [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
+* Not have teams of vanished players unregistered, which would make them not appear sorted properly and have no nametag prefix/sufffix.
   
 For a player to be detected, at least one condition must be met:  
 * When TAB is installed on BungeeCord, PremiumVanish is installed as well and PV says player is vanished, player is considered vanished.
