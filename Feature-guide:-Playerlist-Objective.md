@@ -13,6 +13,7 @@ The scoreboard objective with PLAYER_LIST display slot. It supports 2 display ty
 ![](https://images-ext-2.discordapp.net/external/RxWu_5hBSLUWqS7vCvSPY9PnNxkYfAMQQXwkbi6GEyU/https/image.prntscr.com/image/edpM4XpOT1q3SsQ5vYNjzQ.png)  
 
 Since 1.20.3, it can display any text.  
+![image](https://github.com/NEZNAMY/TAB/assets/6338394/2300b73e-d0cb-4eec-8ff1-e16be60bba49)
   
 This feature can be configured in **config.yml** under **playerlist-objective** section.  
 
