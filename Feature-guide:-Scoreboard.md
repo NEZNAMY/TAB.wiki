@@ -34,6 +34,18 @@ Title of the scoreboard.
 
 ## lines
 Up to 15 lines of text. You can define more, but client won't display them.  
+  
+Since 1.20.3, you can also configure the value on the right side, which no longer has to be a red number. To set it, use `|` symbol and put right-side text after it. Example:  
+```
+      lines:
+      - "Left side text 1|Right side text 1"
+      - "Left side text 2....|Right side text 2...."
+      - "Left side text 3.......|Right side text 3......."
+```
+Will give you the following:  
+![image](https://github.com/NEZNAMY/TAB/assets/6338394/785e4e66-935c-4233-8a16-f3e34386cfd0)  
+  
+The right side text will not be visible on 1.20.2 and lower.
 
 **Note:** When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.
 
@@ -99,7 +111,7 @@ time - amount of seconds to display the scoreboard for
 * Title is limited to 32 characters (including color codes) on <1.13.  
 * Line length is limited to 26 characters (including color codes) on <1.13 (64 on lines with static text). See [Longer lines](#longer-lines) for a possible bypass.
 * Only displays up to 15 lines.  
-* No, the red numbers on the right really cannot be removed from the plugin side (a client modification / resource pack is needed).  
+* The red numbers on the right really cannot be removed from the plugin side (a client modification / resource pack is needed) on 1.20.2 and lower. They no longer appear on 1.20.3+ and instead any text can be configured (see above).  
 
 # Longer lines
 In order to make sure the scoreboard never flickers, it's only using prefix/suffix components to display text. These can easily be changed without any visual issues. The player name part, however, cannot be changed. A line has to be completely removed and a new one added. There's a chance a frame is rendered between these 2 packets are sent, causing the scoreboard to have 1 line missing for 1 frame, causing visual issue known as "flickering".  
