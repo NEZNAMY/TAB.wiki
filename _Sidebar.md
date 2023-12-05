@@ -4,7 +4,6 @@
 * [Commands & Permissions](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions)  
 * [Frequently Asked Questions](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions)  
 * [Compatibility](https://github.com/NEZNAMY/TAB/wiki/Compatibility)
-* [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations)  
 * [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups)  
 * [Known issues](https://github.com/NEZNAMY/TAB/wiki/Known-issues)
 * [TAB-Bridge plugin](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge)
@@ -23,7 +22,7 @@
 * [Sorting in tablist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)  
 * [Spectator fix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix)
 * [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting)
-* [Yellow Number](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Yellow-number)
+* [Playerlist objective](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Playerlist-Objective)
 * [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)
 
 ## Functions
