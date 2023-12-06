@@ -3,6 +3,7 @@
 * [Type 2: Plugins that change profile name](#type-2-plugins-that-change-profile-name)
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1 - Nickname prefix](#tip-1---nickname-prefix)
+  * [Tip 2 - Sorting nicked players with lowest priority](#tip-2---sorting-nicked-players-with-lowest-priority)
 
 # Type 1: Plugins that offer nickname placeholder
 **Example plugins: Essentials, CMI**  
@@ -41,3 +42,33 @@ conditions:
     no: "~%essentials_nickname%" # If nickname != player name -> player is nicked
 ```
 Then, use `%condition:nick%` in your `customtabname` & `customtagname` instead of the placeholder directly.
+
+# Tip 2 - Sorting nicked players with lowest priority
+Let's say your sorting list looks like this:  
+```
+  sorting-types:
+    - "GROUPS:owner,admin,mod,helper,builder,vip,default"
+    - "PLACEHOLDER_A_TO_Z:%player%"
+```
+Let's also assume that you want every nicked player to be sorted as `default`. This can be achieved using [sorting by placeholder](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#placeholder) and creating a [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that will return output based on nick status. First, let's create the condition:  
+```
+conditions:
+  group:
+    conditions:
+    - '%haonick_isNicked%=true'
+    yes: "default"
+    no: "%group%"
+```
+When the condition is met, meaning player is nicked, it will return the group we want nicked players to be sorted as, in this case `default`. Otherwise, return player's actual group.  
+The condition check may differ with different nickname plugins. You will need to check documentation of your nickname plugin to see what kind of placeholders it offers and what they return (you can also use `/tab parse` to see what exactly did a placeholder return).  
+In this case, we are using placeholder `%haonick_isNicked%`, which returns `true` for nicked players.  
+If using Essentials, the line would look like this: `%essentials_nickname%!=%player%`, because Essentials is made to return player's actual name when not nicked, meaning when it's not equal, player is nicked.  
+  
+Finally, use the conoditional placeholder in sorting:  
+```
+  sorting-types:
+  - PLACEHOLDER:%condition:group%:owner,admin,mod,helper,builder,vip,default"
+  - PLACEHOLDER_A_TO_Z:%player%
+```
+This will result in nicked players being sorted as `default`.  
+If you want to achieve something more complicated, such as not only sorted as default, but another rank, you will need to dig deeper into your problem, analyzing available placeholders and functions that will help you achieve your result.  
