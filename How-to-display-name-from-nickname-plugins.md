@@ -64,7 +64,7 @@ The condition check may differ with different nickname plugins. You will need to
 In this case, we are using placeholder `%haonick_isNicked%`, which returns `true` for nicked players.  
 If using Essentials, the line would look like this: `%essentials_nickname%!=%player%`, because Essentials is made to return player's actual name when not nicked, meaning when it's not equal, player is nicked.  
   
-Finally, use the conoditional placeholder in sorting:  
+Finally, use the conditional placeholder in sorting:  
 ```
   sorting-types:
   - PLACEHOLDER:%condition:group%:owner,admin,mod,helper,builder,vip,default"
