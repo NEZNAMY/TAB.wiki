@@ -35,12 +35,12 @@ Title of the scoreboard.
 ## lines
 Up to 15 lines of text. You can define more, but client won't display them.  
   
-Since 1.20.3, you can also configure the value on the right side, which no longer has to be a red number. To set it, use `|` symbol and put right-side text after it. Example:  
+Since 1.20.3, you can also configure the value on the right side, which no longer has to be a red number. To set it, use `||` sequence and put right-side text after it. Example:  
 ```
       lines:
-      - "Left side text 1|Right side text 1"
-      - "Left side text 2....|Right side text 2...."
-      - "Left side text 3.......|Right side text 3......."
+      - "Left side text 1||Right side text 1"
+      - "Left side text 2....||Right side text 2...."
+      - "Left side text 3.......||Right side text 3......."
 ```
 Will give you the following:  
 ![image](https://github.com/NEZNAMY/TAB/assets/6338394/785e4e66-935c-4233-8a16-f3e34386cfd0)  
