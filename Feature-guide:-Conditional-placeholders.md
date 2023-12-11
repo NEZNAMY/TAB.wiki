@@ -12,7 +12,6 @@
   * [Display condition of a feature](#display-condition-of-a-feature)
     * [Short format](#short-format)
 * [Refresh interval](#refresh-interval)
-* [Tips & Tricks](#tips--tricks)
 * [Examples](#examples)
   * [Example 1 - Chaining conditions](#example-1---chaining-conditions)
 
@@ -44,7 +43,6 @@ Example: `%world%=world` will pass if player is in world `world`.
 Example: `%world%!=world` will pass if player is in any world except `world`.  
   
 **Note 1**: For `=` and `!=` you can check for empty output of a placeholder using `%my_placeholder%=` and `%my_placeholder%!=`.  
-**Note 2**: When checking for placeholder's output using /tab parse command, keep in mind the placeholder might end with a space, but you will not notice it in chat. To solve this, include some dummy characters in the parse command, such as `/tab parse me .%placeholder%.`, with the ending `.` making it obvious if there is a space or not.  
   
 `<-`: contains (left side for full text, right side text to contain)  
 Example: `%world%<-lobby-` will pass if player is in any world that contains `lobby-` (such as `lobby-1` etc).  
@@ -54,6 +52,9 @@ Example: `%world%|-lobby-` will pass if player is in any world that starts with 
 
 `-|`: ends with (left side for full text, right side text to end with)  
 Example: `%world%-|nether` will pass if player is in any world that ends with `nether` (such as `world_nether` etc).  
+  
+**Note 2**: For string operators, text must match placeholder's output exactly, including color codes. If you are using [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements), condition must contain the altered output.  
+To see the exact output of a placeholder including color codes, use `/tab parse <player> <placeholder>`.  
 
 ## Permission
 `permission:<value>`: permission requirement  
@@ -155,10 +156,6 @@ display-condition: "%server%=lobby|%server%=lobby2"
 Conditions are just placeholders afterall, and, as such, they must be refreshed priodically. Refresh intervals of conditions are not directly configurable. They are based on placeholders used inside (subconditions, yes/no values).  
 Permission checks count as 1000ms.  
 To configure refresh intervals of placeholders, check out the [Optimization guide](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).
-
-# Tips & Tricks
-For string operators, text must match placeholder's output exactly, including color codes. If you are using [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements), condition must contain the altered output.  
-To see the exact output of a placeholder including color codes, use `/tab parse <player> <placeholder>`.
 
 # Examples
 ## Example 1 - Chaining conditions
