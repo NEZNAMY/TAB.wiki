@@ -134,7 +134,7 @@ Yellow: 1307755006
 # Additional settings
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
-| direction | COLUMNS | Defines direction of slots. Options are COLUMNS (top to bottom, left to right) and ROWS (left to right, top to bottom).
+| direction | COLUMNS | Defines direction of slots. Options are COLUMNS (top to bottom, left to right) and ROWS (left to right, top to bottom). This does not only change the slot numbers in configuration, but will also affect the way players are being filled into player groups. |
 | enable-remaining-players-text | true | When enabled, the last slot of player group will show how many more players there are, instead of using the last slot for one more player.
 | remaining-players-text | "... and %s more" | Text to show if option above is enabled.
 | default-skin | "mineskin:1753261242" | Default skin to display for fixed slots that do not define a skin, empty slots and fixed slots with invalid skin.
