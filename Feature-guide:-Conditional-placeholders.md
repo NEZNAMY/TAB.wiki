@@ -14,7 +14,7 @@
 * [Refresh interval](#refresh-interval)
 * [Examples](#examples)
   * [Example 1 - Chaining conditional placeholders](#example-1---chaining-conditional-placeholders)
-  * [Example 2 - Conditions in conditions]()
+  * [Example 2 - Conditions in conditions](#example-2---conditions-in-conditions)
 
 # About
 Conditions / conditional placeholders allow you to create output which depends on output of other placeholders or permission requirement.  
