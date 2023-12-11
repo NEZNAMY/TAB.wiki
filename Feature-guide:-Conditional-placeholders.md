@@ -13,7 +13,8 @@
     * [Short format](#short-format)
 * [Refresh interval](#refresh-interval)
 * [Examples](#examples)
-  * [Example 1 - Chaining conditions](#example-1---chaining-conditions)
+  * [Example 1 - Chaining conditional placeholders](#example-1---chaining-conditional-placeholders)
+  * [Example 2 - Conditions in conditions]()
 
 # About
 Conditions / conditional placeholders allow you to create output which depends on output of other placeholders or permission requirement.  
@@ -158,7 +159,7 @@ Permission checks count as 1000ms.
 To configure refresh intervals of placeholders, check out the [Optimization guide](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).
 
 # Examples
-## Example 1 - Chaining conditions
+## Example 1 - Chaining conditional placeholders
 Let's create colored ping by chaining conditions using multiple intervals for ping quality. This specific case would be easier done using [replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements), but this is just an example. Let's say we want <50 for good, <100 for medium and 100+ for bad. Let's create the first condition:  
 ```
 conditions:
@@ -184,3 +185,21 @@ conditions:
 ```
 Finally, we can use this ping placeholder using `%condition:ping%`.  
 This example chained 2 conditions, but more can be used. There is no limit.  
+  
+# Example 2 - Conditions in conditions
+If you want to use a condition in another one, for example to use both AND and OR types, create 2 conditions and use one in the other one.  
+For example, if we want to check that player is in server `lobby` **and** in worlds **either** `world1` or `world2`, it can be achieved in the following way:  
+```
+conditions:
+  world:
+    conditions:
+      - "%world%=world1"
+      - "%world%=world2"
+    type: OR
+  main:
+    conditions:
+      - "%condition:world%=true"
+      - "%server%=lobby"
+    type: AND
+```
+Then, use condition `main` as the display condition. Note that `yes/no` values were not defined, as such, they default to `true` and `false`, respectively. Therefore, we use the placeholder from the condition and check if the result is `true`. Then, check if player is also in the specified server.  
