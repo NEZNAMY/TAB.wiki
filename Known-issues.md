@@ -6,3 +6,7 @@ You may see unwanted space at the end of a line of text even if you didn't confi
 
 # 1.15.x - Strikethrough and underline
 Using &m (strikethrough) and &n (underline) does not work in header and last line of scoreboard.
+
+# 1.20.?+ - Chat over tablist
+Visual bug rendering chat over the tablist.
+![image](https://github.com/NEZNAMY/TAB/assets/6338394/ac990bc2-d457-4ed7-bcf1-71399d11e04c)
