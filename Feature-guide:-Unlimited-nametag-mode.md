@@ -58,6 +58,8 @@ test:
   belowname: "belowname line"
   another: "line of text under belowname"
   myCustomLine: "my line with fixed height"
+_DEFAULT_:
+  abovename: "Default abovename for everyone"
 ```
 
 ## Additional settings
