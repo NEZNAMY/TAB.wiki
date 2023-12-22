@@ -13,8 +13,11 @@ If your permission plugin is not supported, you can use [Option 2](#option-2-per
 
 ## Option 1: Primary group from permission plugin
 This is the default method and recommended. TAB will ask your permission plugin for player's primary group.  
+To use it, keep `assign-groups-by-permissions: false` in your config.  
+  
 Put players into groups in your permission plugin (don't forget to configure weights - for luckperms /lp group \<group\> setweight \<number\>).  
-Verify group using `/tab debug <player>`. It should say `Primary permission group: <your group>`.  
+  
+**Verify** group using `/tab debug <player>`. It should say `Primary permission group: <your group>`.  
 
 ## Option 2: Permission nodes
 Instead of taking whole groups, TAB will check for permission nodes and assign groups based on highest permission.  
