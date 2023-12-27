@@ -111,7 +111,7 @@ To ensure the best possible experience, TAB is currently checking for player's v
 When version detection fails, plugin's workarounds will be wrong and cause problems, such as:
 * Nametag prefix/suffix being cut to 16 characters, even for 1.13+ clients  
 * Scoreboard lines limited to ~26 characters, even for 1.13+ clients  
-* Scoreboard lines limited to 14 characters, even for < 1.13 clients  
+* Scoreboard lines limited to 14 characters for < 1.13 clients  
 * Scoreboard lines might be out of order
 * RGB colors displaying as legacy colors for 1.16+ clients 
 * Layout being out of order for 1.19.3+ clients
