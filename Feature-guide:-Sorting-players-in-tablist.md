@@ -65,12 +65,12 @@ scoreboard-teams:
 ## PLACEHOLDER
 This method sorts players using the output of a placeholder and comparing that to pre-defined values.  
 To configure this sorting type, write the placeholder that you want to use, followed by a colon (`:`), followed by a comma separated list of outputs to check against.  
-For example, if you want to sort players using the output of the `%afk%` placeholder, depending on whether it is `yes` or `no`, you would do that using a configuration such as `PLACEHOLDER:%afk%:no,yes`, where players who the placeholder outputs `no` for will be sorted above players who the placeholder outputs `yes` for in this case, putting AFK players on the bottom.  
+For example, if you want to sort players using the output of the `%essentials_afk%` placeholder, depending on whether it is `yes` or `no`, you would do that using a configuration such as `PLACEHOLDER:%essentials_afk%:no,yes`, where players who the placeholder outputs `no` for will be sorted above players who the placeholder outputs `yes` for in this case, putting AFK players on the bottom.  
 Example:  
 ```yaml
 scoreboard-teams:
   sorting-types:
-    - "PLACEHOLDER:%afk%:no,yes"
+    - "PLACEHOLDER:%essentials_afk%:no,yes"
 ```
 
 ## PLACEHOLDER_A_TO_Z
