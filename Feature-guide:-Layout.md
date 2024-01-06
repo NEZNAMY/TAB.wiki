@@ -148,7 +148,6 @@ Yellow: 1307755006
 To avoid showing fake players in tab-complete, TAB uses an empty string as the fake players' names.  
 Though Minecraft's scoreboard objectives (which help achieve the Playerlist objective feature) only use players' names and not players' UUIDs to define values.  
 As a result, it is impossible for TAB to assign a different value for each fake player since they all have the same name, making the [Playerlist objective](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Playerlist-Objective) feature incompatible.  
-If you still wish to have this effect, use the [Aligned Tabsuffix](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) feature as a replacement
 
 ## Additional note 2 - Global playerlist incompatibility
 The way this feature works is by pushing all real players out of the tablist and showing fake players instead.  
