@@ -51,7 +51,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         </tr>
         <tr>
             <td rowspan=1><a href="https://mohistmc.com/">Mohist</a></td>
-            <td>✔ (1.7.10 - 1.20.1)</td>
+            <td>✔ (1.7.10 - 1.20.2)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://catmc.org/">CatServer</a></td>
