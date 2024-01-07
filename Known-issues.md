@@ -9,3 +9,6 @@ Using &m (strikethrough) and &n (underline) does not work in header and last lin
 
 # 1.20 - 1.20.4 - Chat over tablist
 Visual bug rendering chat over the tablist ([MC-263256](https://bugs.mojang.com/browse/MC-263256)).
+
+# 1.20.2+ - Text not bold
+Since 1.20.2 or 1.20.3 text configured to be bold (using &l) may not appear bold. Steps to reproduce are currently unknown, if you have any information that may help, let us know.
