@@ -60,6 +60,7 @@ scoreboard-teams:
 Whether you need anti-override or not depends on configuration of your plugins. The easiest way is to have it enabled and see if you get `anti-override.log` file in TAB folder. If you don't, you don't need it. If you do, you'll need to do some configuring. [Here](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#additional-note-3---compatibility-issues-with-other-plugins) are a few examples of software and their team names, which you may find helpful.  
   
 #2 - Scoreboard detection of other plugins
+```
 scoreboard:
   respect-other-plugins: false
 ```
