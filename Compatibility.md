@@ -46,7 +46,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
             <td>✔ (1.7.10)</td>
         </tr>
         <tr>
-            <td rowspan=1><a href="https://magmafoundation.org/">Magma</a></td>
+            <td rowspan=1><a href="https://magmafoundation.org/">Magma</a> (abandoned)</td>
             <td>✔ (1.12.2 - 1.19.3)</td>
         </tr>
         <tr>
