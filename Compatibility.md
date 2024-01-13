@@ -59,7 +59,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         </tr>
         <tr>
             <td rowspan=1><a href="?">Arclight</a></td>
-            <td>✔ (1.18.2 - 1.20.4)</td>
+            <td>✔ (1.14.4 - 1.20.4)</td>
         </tr>
     </tbody>
     <tbody>
