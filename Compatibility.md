@@ -41,7 +41,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
     </tbody>
     <tbody>
         <tr>
-            <td rowspan=7>Hybrid</td>
+            <td rowspan=5>Hybrid</td>
             <td rowspan=1><a href="https://cyberdynecc.github.io/Thermos/index">Thermos</a> & forks</td>
             <td>✔ (1.7.10)</td>
         </tr>
