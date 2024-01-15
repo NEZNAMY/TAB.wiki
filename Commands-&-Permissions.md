@@ -1,5 +1,9 @@
-All of the commands that are available with TAB. Some of these commands have required permissions associated with them.
-If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Permissions are same on BungeeCord.
+#About
+This page lists all of the commands and permissions that are available with TAB. Commands have required permissions associated with them.
+
+**BungeeCord users:**
+* If you have TAB installed on **BungeeCord**, use **/btab** instead of /tab. Permissions are same on BungeeCord.
+* Permission nodes are checked on the server where the plugin is installed (by default). This means that with TAB on BungeeCord, permission nodes are checked on BungeeCord and therefore you'll need a permission plugin there as well. If you wish to take permission groups and checks from backend servers instead, set `use-bukkit-permissions-manager: true` in config.
 
 # Content
 * [Configuration](#configuration-commands)
