@@ -1,4 +1,4 @@
-#About
+# About
 This page lists all of the commands and permissions that are available with TAB. Commands have required permissions associated with them.
 
 **BungeeCord users:**
