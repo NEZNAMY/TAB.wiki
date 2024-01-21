@@ -15,3 +15,7 @@ The plugin is not abandoned. It is constantly getting updated to fix reported bu
 
 ## High performance
 Unlike with other plugins where "high performance" often means your CPU usage will be high, TAB has a very low CPU footprint. There is a [command](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-cpu) available that shows the entire plugin's CPU usage. Here you can see which part of TAB is occupying the most of your CPU, and there are [many ways to optimize TAB](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin) to get the most out of it, the most common being increasing refresh rates for individual placeholders if they're inefficient. This is done on a per-placeholder basis, instead of slowing down the refresh rate of an entire feature, which may break animations. Performance is also actively monitored on large servers, and observations show that it performs very well, meaning it will almost certainly perform even better on smaller servers.
+  
+## Simple yet powerful configuration
+Compared to other plugins, each feature is easier to configure and actually offers more.  
+Want a simple result with simple configuration? No problem. Want a complicated result? No problem.  
