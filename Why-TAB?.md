@@ -8,7 +8,7 @@ The plugin doesn't spam your console with errors, doesn't have compatibility iss
 All of the most requested features in a single plugin. No need to install many plugins, disable features so they don't conflict with each other, or be forced to run your server on a version that all of the plugins support in common. All features, all server versions in a single plugin.
 
 ## Beyond the limits
-Mojang decided to put some kind of limitation on almost every feature TAB offers. Other developers simply say "Mojang limit, nothing we can do about it, goodbye". This is not the case here. With every limitation I find, I look for ways to bypass it, and I've found most of them. As you can see on the [Limitations](https://github.com/NEZNAMY/TAB/wiki/Limitations) page, most of them explain how the limits can be bypassed, so you can have your server configured how you really want. These bypasses require a ton of work involved, and it's much easier to say "not possible" than actually doing it.
+Mojang decided to put some kind of limitation on almost every feature TAB offers. Other developers simply say "Mojang limit, nothing we can do about it, goodbye". This is not the case here. With every limitation I find, I look for ways to bypass it, and I've found most of them. These bypasses require a ton of work involved, and it's much easier to say "not possible" than actually doing it.
 
 ## Up to date
 The plugin is not abandoned. It is constantly getting updated to fix reported bugs, add support for new MC versions as they come out and get new optimizations that can help it run as smoothly as possible, whilst still working the way you want it to.
