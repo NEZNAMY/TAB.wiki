@@ -30,8 +30,8 @@ Scoreboards can be created in `scoreboards` section. You can define as many scor
 Each scoreboard defines up to 3 parameters:
 
 ## title
-Title of the scoreboard.
-
+Title of the scoreboard. Limited to 32 characters on MineCraft versions below 1.13 (including color codes. It is automatically centered by the client.  
+  
 ## lines
 Up to 15 lines of text. You can define more, but client won't display them.  
   
@@ -45,8 +45,10 @@ Since 1.20.3, you can also configure the value on the right side, which no longe
 Will give you the following:  
 ![image](https://github.com/NEZNAMY/TAB/assets/6338394/785e4e66-935c-4233-8a16-f3e34386cfd0)  
   
-The right side text will not be visible on 1.20.2 and lower.
-
+The right side text will not be visible on 1.20.2 and lower and numbers will be displayed instead.  
+  
+Left side of the text is automatically aligned to the left, while the right side is automatically aligned to the right. This is done by the client and is out of plugin's control. If you want to center a line, you'll need to do it manually. If dynamic placeholder output length is preventing your from doing it, you can try to bypass it by adding spaces before and after it to artificially increase and force the scoreboard width, such as `- "          Centered text          "` (or more spaces if needed).  
+  
 **Note:** When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.
 
 ## display-condition
