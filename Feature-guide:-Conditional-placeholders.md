@@ -132,7 +132,7 @@ In this example, scoreboard will only be displayed to players with `tab.admin` p
 ### Short format
 If trying to use a condition on place where it's available (bossbar display condition, scoreboard display condition) where you don't need the yes/no values, you can use a short format instead.  
 
-This can be use by simply creating all subconditions and separating them with `;` for `AND` condition type. For `OR` type, use `|`.  
+This can be used by simply creating all subconditions and separating them with `;` for `AND` condition type. For `OR` type, use `|`.  
 <details>
   <summary>Example</summary>
 
