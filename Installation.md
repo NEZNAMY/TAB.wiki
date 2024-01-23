@@ -13,7 +13,7 @@ Dynamic (re)loads at runtime such as `/plugman load tab` to load the plugin are 
 # BungeeCord
 ## Proxy installation
 This is the recommended setup. Put the plugin into plugins folder of the proxy server and restart it.  
-**Recommended**: Install [TAB-Bridge](https://www.mc-market.org/resources/21641) on your backend servers for PlaceholderAPI support and more.  
+**Recommended**: Install [TAB-Bridge](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) on your backend servers for PlaceholderAPI support and more.  
 **Note**: With BungeeCord installation use **/btab** command instead of **/tab**.  
   
 Advantages of proxy installation compared to installing on all backend servers instead:  
