@@ -3,6 +3,8 @@
 * [Creating a scoreboard](#creating-a-scoreboard)  
   * [title](#title)  
   * [lines](#lines)  
+    * [Alignment](#alignment)
+    * [Empty placeholder output](#empty-placeholder-output)
   * [display-condition](#display-condition)  
 * [Chaining scoreboards](#chaining-scoreboards)
 * [Announce command](#announce-command)  
@@ -51,7 +53,7 @@ The right side text will not be visible on 1.20.2 and lower and numbers will be 
 Left side of the text is automatically aligned to the left, while the right side is automatically aligned to the right. This is done by the client and is out of plugin's control. If you want to center a line, you'll need to do it manually. If dynamic placeholder output length is preventing your from doing it, you can try to bypass it by adding spaces before and after it to artificially increase and force the scoreboard width, such as `- "          Centered text          "` (or more spaces if needed).  
   
 ### Empty placeholder output
-**Note:** When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.
+When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.
 
 ## display-condition
 A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met to display this scoreboard. If it isn't met for the player, the next scoreboard's condition is checked.  
