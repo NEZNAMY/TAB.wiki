@@ -18,7 +18,7 @@ This is the recommended setup. Put the plugin into plugins folder of the proxy s
   
 Advantages of proxy installation compared to installing on all backend servers instead:  
 * Can use the [Global player list](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) 
-* Can use RGB colors for 1.16 clients even if backend servers are <1.16
+* Can use new content for new clients even if backend server version is old (1.16+ RGB codes, 1.20.3+ scoreboard features)
 * Avoid [header/footer](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer#additional-note-1---not-resetting-on-server-switch) and [bossbar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar#additional-note-2---not-hiding-on-server-switch) not disappearing on server switch  
 * Configuration files in a single place for easier editing / no need to use MySQL for syncing data
   
