@@ -151,7 +151,7 @@ For working with placeholders, you will need the `PlaceholderManager`. Get it us
 
 Placeholders have two attributes:
 * An identifier, which is used to uniquely identify the placeholder. This is also what's usually used for replacement. For example, in `%uptime%`, the identifier is `%uptime%`.
-* A refresh rate in milliseconds, which is how often the placeholder's refresh function will be called, to get a new value to display.
+* A refresh rate in milliseconds, which is how often the placeholder's refresh function will be called, to get a new value to display. Use `-1` to make the placeholder never refresh periodically. This can be used for either constants or placeholders that update on events and you wish to update their value manually using functions in respective placeholder interface.  
 
 ## Server placeholders
 Server placeholders are global to the entire plugin. Their values are not dependent on player.  
