@@ -119,6 +119,7 @@ public String onPlaceholderRequest(Player viewer, Player target, String identifi
 where `viewer` is the player looking and `target` is the player the value is being displayed on.  
   
 When trying to use placeholders from other plugins, you will need to check their documentation and search for relational placeholders. If your plugin does not appear to offer any, you ran out of luck and TAB cannot do anything about it.  
+In order to properly distinguish viewer/target (if needed), your relational placeholder expansion must follow the same order as TAB does. Since PlaceholderAPI never created any convention regarding this and instead calls the players `one` and `two`, I had to decide and this is the decision.  
 
 # Refreshing
 ## Refresh intervals
