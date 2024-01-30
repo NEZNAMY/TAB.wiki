@@ -112,7 +112,7 @@ Unlike classic placeholders which take either 0 (placeholders with same output f
 TAB does not offer any internal relational placeholders. However, it has full support for PlaceholderAPI placeholders. You can also register your own relational placeholders using the [API](#relational-placeholders-1). In PlaceholderAPI, all relational placeholder identifiers must start with `%rel_`. Same rule is used for placeholders registered with the API as well.  
   
 When passing players into the function, first player is the player viewing the text, second player is the one text is being displayed on.  
-Code wise, the function becomes 
+Code wise, the PlaceholderAPI request function becomes 
 ```
 public String onPlaceholderRequest(Player viewer, Player target, String identifier)
 ```
