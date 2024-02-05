@@ -55,7 +55,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Minecraft** | 1.7+ | 1.8+ | 1.8 - 1.16.1 |
 | **Platforms** | B | B, BC | B |
 | **Async** | ✔ | ❌ | ❌ |
-| Toggle command | ❌ | ❌ | ❌ |
+| Customizable toggle command | ❌ | ❌ | ❌ |
 
 # Nametags
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) |
