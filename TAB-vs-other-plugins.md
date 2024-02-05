@@ -59,7 +59,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Async** | ✔ | ❌ | ❌ | ❌ | ✔ |
 | Customizable toggle command | ❌ | ❌ | ❌ | ❌ | ❌ |
 | 1.20.3+ NumberFormat support | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Max line length limit (<1.13 / 1.13+) | 28-68 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | 29 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | 30 / 128 | 30 / 128 | 28 / 128 |
+| Max line length limit (<1.13 / 1.13+) | 28-68 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | 29 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | 30 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/5db3ba81-3956-4b84-950f-6132d5a10c71) | 30 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/5db3ba81-3956-4b84-950f-6132d5a10c71) | 28 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/5db3ba81-3956-4b84-950f-6132d5a10c71) |
 
 # Nametags
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) |
