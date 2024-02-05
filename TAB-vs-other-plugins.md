@@ -2,6 +2,18 @@
 # THIS PAGE IS WORK IN PROGRESS
 # ---------------------------------------
 
+# About
+This page compares TAB to other plugins offering similar features based on various parameters.  
+
+## Open issues
+Amount of open issues on GitHub. Keep in mind this number shouldn't be taken 100% seriously, because:
+* People often open issues to ask for help instead of reporting an issue.
+* If nobody is using a plugin, nobody can find bugs. Bug not found doesn't mean it's not there.
+* Some of the issues may be feature requests, which may not be present elsewhere as those are not accepted.
+
+## Price
+The price to obtain the jar. Most plugins are free, some are paid.  
+
 # Tablist
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [TabList](https://github.com/montlikadani/TabList) | [BungeeTabListPlus](https://github.com/CodeCrafter47/BungeeTabListPlus) |
 | ------------- | ------------- | ------------- | ------------- |
