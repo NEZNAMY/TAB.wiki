@@ -26,6 +26,9 @@ Supported platforms by the plugin. Full tracked list includes:
 * BungeeCord (BC)
 * Velocity (V)
 
+### Async
+Whether the plugin runs in server's main thread (sync) or in a different thread (async). If a plugin is running sync, it may slow down the server's TPS. All of these features can be done async.  
+
 # Tablist
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [TabList](https://github.com/montlikadani/TabList) | [BungeeTabListPlus](https://github.com/CodeCrafter47/BungeeTabListPlus) |
 | ------------- | ------------- | ------------- | ------------- |
@@ -33,6 +36,7 @@ Supported platforms by the plugin. Full tracked list includes:
 | **Price** | Free | Free | Free |
 | **Minecraft** | 1.8+ | 1.8+ | 1.8+ |
 | **Platforms** | B, S, Fa, BC, V | B, S, BC | B, BC |
+| **Async** | Yes | Yes | Yes |
 
 # Scoreboard
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [RealScoreboard](https://github.com/joserodpt/RealScoreboard) | [AnimatedScoreboard](https://www.spigotmc.org/resources/20848/) | [SternalBoard](https://github.com/ShieldCommunity/SternalBoard) | [KiteBoard](https://github.com/Niall7459/KiteBoard-Documentation) |
@@ -41,6 +45,7 @@ Supported platforms by the plugin. Full tracked list includes:
 | **Price** | Free | Free | Free | Free | 8.99 GBP |
 | **Minecraft** | 1.5+ | 1.13+ | 1.8+ | 1.7+ | 1.8 - 1.20.1 |
 | **Platforms** | B, S, Fa, BC, V | B | B | B | B |
+| **Async** | Yes | ? | ? | ? | ? |
   
 | Attribute | [FeatherBoard](https://www.spigotmc.org/resources/featherboard.2691/) | [UltraScoreboards](https://www.spigotmc.org/resources/ultra-scoreboards.93726/) |
 | ------------- | ------------- | ------------- |
@@ -48,6 +53,7 @@ Supported platforms by the plugin. Full tracked list includes:
 | **Price** | 19.99 EUR | 9.98 EUR |
 | **Minecraft** | 1.7+ | 1.8+ |
 | **Platforms** | B | B, BC |
+| **Async** | ? | ? |
 
 # Nametags
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) |
@@ -56,6 +62,7 @@ Supported platforms by the plugin. Full tracked list includes:
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.7+ |
 | **Platforms** | B, S, Fa, BC, V | B |
+| **Async** | Yes | ? |
 
 # Bossbar
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [UltraBar](https://github.com/ryandw11/UltraBar) |
@@ -64,6 +71,7 @@ Supported platforms by the plugin. Full tracked list includes:
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.12+ |
 | **Platforms** | B, S, Fa, BC, V | B |
+| **Async** | Yes | No |
 | Announcements | Yes (defined in config) | Yes (defined at runtime) |
 | Toggle command | Yes | No |
 | Display condition | Anything | On join / death / command / in worldguard region |
