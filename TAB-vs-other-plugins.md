@@ -36,7 +36,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Price** | Free | Free | Free |
 | **Minecraft** | 1.8+ | 1.8+ | 1.8+ |
 | **Platforms** | B, S, Fa, BC, V | B, S, BC | B, BC |
-| **Async** | Yes | Yes | Yes |
+| **Async** | ✔ | ✔ | ✔ |
 
 # Scoreboard
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [RealScoreboard](https://github.com/joserodpt/RealScoreboard) | [AnimatedScoreboard](https://www.spigotmc.org/resources/20848/) | [SternalBoard](https://github.com/ShieldCommunity/SternalBoard) | [KiteBoard](https://github.com/Niall7459/KiteBoard-Documentation) |
@@ -45,8 +45,8 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Price** | Free | Free | Free | Free | 8.99 GBP |
 | **Minecraft** | 1.5+ | 1.13+ | 1.8+ | 1.7+ | 1.8 - 1.20.1 |
 | **Platforms** | B, S, Fa, BC, V | B | B | B | B |
-| **Async** | Yes | Yes | Yes | Yes | Yes |
-| Toggle command | Yes | ? | ? | Yes | ? |
+| **Async** | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Toggle command | ✔ | ? | ? | ✔ | ? |
   
 | Attribute | [FeatherBoard](https://www.spigotmc.org/resources/featherboard.2691/) | [UltraScoreboards](https://www.spigotmc.org/resources/ultra-scoreboards.93726/) | [QuickBoard](https://github.com/tadeas-drab/QuickBoard) |
 | ------------- | ------------- | ------------- | ------------- |
@@ -54,8 +54,8 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Price** | 19.99 EUR | 9.98 EUR | Free |
 | **Minecraft** | 1.7+ | 1.8+ | 1.8 - 1.16.1 |
 | **Platforms** | B | B, BC | B |
-| **Async** | Yes | No | No |
-| Toggle command | ? | ? | ? |
+| **Async** | ✔ | ❌ | ❌ |
+| Toggle command | ✔ | ? | ? |
 
 # Nametags
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) |
@@ -64,7 +64,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.7+ |
 | **Platforms** | B, S, Fa, BC, V | B |
-| **Async** | Yes | No |
+| **Async** | ✔ | ❌ |
 
 # Bossbar
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [UltraBar](https://github.com/ryandw11/UltraBar) |
@@ -73,7 +73,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.12+ |
 | **Platforms** | B, S, Fa, BC, V | B |
-| **Async** | Yes | No |
-| Announcements | Yes (defined in config) | Yes (defined at runtime) |
-| Toggle command | Yes | No |
+| **Async** | ✔ | ❌ |
+| Announcements | ✔ (defined in config) | ✔ (defined at runtime) |
+| Toggle command | ✔ | ❌ |
 | Display condition | Anything | On join / death / command / in worldguard region |
