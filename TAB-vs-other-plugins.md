@@ -46,7 +46,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Minecraft** | 1.5+ | 1.13+ | 1.8+ | 1.7+ | 1.8 - 1.20.1 |
 | **Platforms** | B, S, Fa, BC, V | B | B | B | B |
 | **Async** | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Toggle command | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Customizable toggle command | ✔ | ❌ | ❌ | ❌ | ❌ |
   
 | Attribute | [FeatherBoard](https://www.spigotmc.org/resources/featherboard.2691/) | [UltraScoreboards](https://www.spigotmc.org/resources/ultra-scoreboards.93726/) | [QuickBoard](https://github.com/tadeas-drab/QuickBoard) |
 | ------------- | ------------- | ------------- | ------------- |
@@ -55,7 +55,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Minecraft** | 1.7+ | 1.8+ | 1.8 - 1.16.1 |
 | **Platforms** | B | B, BC | B |
 | **Async** | ✔ | ❌ | ❌ |
-| Toggle command | ✔ | ✔ | ✔ |
+| Toggle command | ❌ | ❌ | ❌ |
 
 # Nametags
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) |
