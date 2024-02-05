@@ -40,9 +40,11 @@ Supported Minecraft versions by the plugin.
 | ------------- | ------------- | ------------- |
 | Open issues | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/sgtcaze/NametagEdit) |
 | Price | Free | Free |
+| Minecraft versions | 1.5 - 1.20.4 | 1.7 - 1.20.4 |
 
 # Bossbar
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [UltraBar](https://github.com/ryandw11/UltraBar) |
 | ------------- | ------------- | ------------- |
 | Open issues | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/ryandw11/UltraBar) |
 | Price | Free | Free |
+| Minecraft versions | 1.5 - 1.20.4 | 1.12 - 1.20.4 |
