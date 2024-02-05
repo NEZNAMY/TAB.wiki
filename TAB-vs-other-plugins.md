@@ -24,7 +24,7 @@ Supported platforms by the plugin. Full tracked list includes:
 * Fabric (Fa)
 * Forge (Fo)
 * BungeeCord (BC)
-* Velocity (V)
+* Velocity ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c)
 
 ### Async
 Whether the plugin runs in server's main thread (sync) or in a different thread (async). If a plugin is running sync, it may slow down the server's TPS. All of these features can be done async.  
@@ -35,7 +35,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/montlikadani/TabList) | ![Issues](https://img.shields.io/github/issues/CodeCrafter47/BungeeTabListPlus) | ![Issues](https://img.shields.io/github/issues/TheYIMIR/SimpleTabList) | ![Issues](https://img.shields.io/github/issues/WiIIiam278/Velocitab) |
 | **Price** | Free | Free | Free | Free | Free |
 | **Minecraft** | 1.8+ | 1.8+ | 1.8+ | 1.16+ | 1.8+ |
-| **Platforms** | B, S, Fa, BC, V | B, S, BC | B, BC | B | V |
+| **Platforms** | B, S, Fa, BC, ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | B, S, BC | B, BC | B | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) |
 | **Async** | ✔ | ✔ | ✔ | ? | ✔ |
 
 # Scoreboard
@@ -44,7 +44,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/joserodpt/RealScoreboard) | - | ![Issues](https://img.shields.io/github/issues/ShieldCommunity/SternalBoard) | ![Issues](https://img.shields.io/github/issues/Niall7459/KiteBoard-Documentation) |
 | **Price** | Free | Free | Free | Free | 8.99 GBP |
 | **Minecraft** | 1.5+ | 1.13+ | 1.8+ | 1.7+ | 1.8 - 1.20.1 |
-| **Platforms** | B, S, Fa, BC, V | B | B | B | B |
+| **Platforms** | B, S, Fa, BC, ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | B | B | B | B |
 | **Async** | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Customizable toggle command | ✔ | ? | ? | ? | ? |
   
@@ -63,7 +63,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/sgtcaze/NametagEdit) |
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.7+ |
-| **Platforms** | B, S, Fa, BC, V | B |
+| **Platforms** | B, S, Fa, BC, ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | B |
 | **Async** | ✔ | ❌ |
 
 # Bossbar
@@ -72,7 +72,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/ryandw11/UltraBar) |
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.12+ |
-| **Platforms** | B, S, Fa, BC, V | B |
+| **Platforms** | B, S, Fa, BC, ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | B |
 | **Async** | ✔ | ❌ |
 | Announcements | ✔ (defined in config) | ✔ (defined at runtime) |
 | Toggle command | ✔ | ❌ |
