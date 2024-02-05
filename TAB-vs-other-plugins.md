@@ -19,7 +19,7 @@ Supported Minecraft versions by the plugin.
 
 ### Platforms
 Supported platforms by the plugin. Full tracked list includes:
-* Bukkit ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0)
+* Bukkit ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d)
 * Sponge ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352)
 * Fabric ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1)
 * Forge ![image](https://github.com/NEZNAMY/TAB/assets/6338394/90c5da03-0096-49e2-9ba8-0219b5b53109)
@@ -35,7 +35,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/montlikadani/TabList) | ![Issues](https://img.shields.io/github/issues/CodeCrafter47/BungeeTabListPlus) | ![Issues](https://img.shields.io/github/issues/TheYIMIR/SimpleTabList) | ![Issues](https://img.shields.io/github/issues/WiIIiam278/Velocitab) |
 | **Price** | Free | Free | Free | Free | Free |
 | **Minecraft** | 1.8+ | 1.8+ | 1.8+ | 1.16+ | 1.8+ |
-| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) |
+| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) |
 | **Async** | ✔ | ✔ | ✔ | ❌ | ✔ |
 
 # Scoreboard
@@ -44,7 +44,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/joserodpt/RealScoreboard) | - | ![Issues](https://img.shields.io/github/issues/ShieldCommunity/SternalBoard) | ![Issues](https://img.shields.io/github/issues/Niall7459/KiteBoard-Documentation) |
 | **Price** | Free | Free | Free | Free | 8.99 GBP |
 | **Minecraft** | 1.5+ | 1.13+ | 1.8+ | 1.7+ | 1.8 - 1.20.1 |
-| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) |
+| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) |
 | **Async** | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Customizable toggle command | ✔ | ❌ | ❌ | ❌ | ❌ |
   
@@ -53,7 +53,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | - | - | ![Issues](https://img.shields.io/github/issues/tadeas-drab/QuickBoard) | ![Issues](https://img.shields.io/github/issues/r4g3baby/SimpleScore)
 | **Price** | 19.99 EUR | 9.98 EUR | Free | Free |
 | **Minecraft** | 1.7+ | 1.8+ | 1.8 - 1.16.1 | 1.8+ |
-| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) |
+| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) |
 | **Async** | ✔ | ❌ | ❌ | ? |
 | Customizable toggle command | ❌ | ❌ | ❌ | ❌ |
 
@@ -63,7 +63,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/sgtcaze/NametagEdit) |
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.7+ |
-| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) |
+| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) |
 | **Async** | ✔ | ❌ |
 
 # Bossbar
@@ -72,7 +72,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/ryandw11/UltraBar) |
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.12+ |
-| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) |
+| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d) |
 | **Async** | ✔ | ❌ |
 | Announcements | ✔ (defined in config) | ✔ (defined at runtime) |
 | Toggle command | ✔ | ❌ |
