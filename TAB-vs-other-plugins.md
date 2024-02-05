@@ -78,4 +78,4 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Async** | ✔ | ❌ | ❌ |
 | Announcements | ✔ (defined in config) | ✔ (defined at runtime) | ✔ (defined at runtime) |
 | Toggle command | ✔ | ❌ | ❌ |
-| Display condition | Anything | On join / death / command / in worldguard region | ❌ |
+| Display condition | Anything that has a placeholder | On join / death / command / in worldguard region | ❌ |
