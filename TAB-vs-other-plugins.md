@@ -22,7 +22,7 @@ Supported platforms by the plugin. Full tracked list includes:
 * Bukkit ![image](https://github.com/NEZNAMY/TAB/assets/6338394/2a26ac4c-b5c1-49ba-9e63-c31f2a5c857d)
 * Sponge ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352)
 * Fabric ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1)
-* Forge ![image](https://github.com/NEZNAMY/TAB/assets/6338394/7d6dec41-d22e-4947-a96d-9ffd7f982219)
+* Forge ![image](https://github.com/NEZNAMY/TAB/assets/6338394/268c1571-0087-466b-b502-ec16017ac1d6)
 * BungeeCord ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9)
 * Velocity ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c)
 
