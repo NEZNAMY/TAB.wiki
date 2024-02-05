@@ -17,6 +17,15 @@ The price to obtain the jar. Most plugins are free, some are paid.
 ### Minecraft 
 Supported Minecraft versions by the plugin.  
 
+### Platforms
+Supported platforms by the plugin. Full tracked list includes:
+* Bukkit
+* Sponge
+* Fabric
+* Forge
+* BungeeCord
+* Velocity
+
 # Tablist
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [TabList](https://github.com/montlikadani/TabList) | [BungeeTabListPlus](https://github.com/CodeCrafter47/BungeeTabListPlus) |
 | ------------- | ------------- | ------------- | ------------- |
