@@ -48,7 +48,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Async** | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Customizable toggle command | ✔ | ❌ | ❌ | ❌ | ❌ |
 | 1.20.3+ NumberFormat support | ✔ | ❌ | ❌ | ❌ | ❌ |
-| Line length limit (<1.13 / 1.13+) | 64 / ∞ | - / ∞ | 30 / ∞ | 30 / ∞ | ? / ? |
+| Line length limit (<1.13 / 1.13+) | 64 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | - / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | 30 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | 30 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | ? / ? |
   
 | Attribute | [FeatherBoard](https://www.spigotmc.org/resources/featherboard.2691/) | [UltraScoreboards](https://www.spigotmc.org/resources/ultra-scoreboards.93726/) | [QuickBoard](https://github.com/tadeas-drab/QuickBoard) | [SimpleScore](https://github.com/r4g3baby/SimpleScore) | [InfiniteScoreboard](https://www.spigotmc.org/resources/infinite-scoreboard.87425/) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -59,7 +59,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Async** | ✔ | ❌ | ❌ | ❌ | ✔ |
 | Customizable toggle command | ❌ | ❌ | ❌ | ❌ | ❌ |
 | 1.20.3+ NumberFormat support | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Max line length limit (<1.13 / 1.13+) | ? / ? | 29 / ∞ | 30 / 128 | 30 / 128 | 28 / 128 |
+| Max line length limit (<1.13 / 1.13+) | 28-68 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | 29 / ![image](https://github.com/NEZNAMY/TAB/assets/6338394/3c7c3e31-31e6-4bce-9453-b74b0cadd942) | 30 / 128 | 30 / 128 | 28 / 128 |
 
 # Nametags
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) |
