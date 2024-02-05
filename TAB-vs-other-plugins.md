@@ -63,7 +63,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Open issues** | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/sgtcaze/NametagEdit) |
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.7+ |
-| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) BC ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) |
+| **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/f3cc3194-6dfc-4b15-8d46-52144a4a0352) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/ffbf8384-fff5-4a32-8fc5-0768246e91c1) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/99ae3191-7b35-4883-91a9-4edbb1e88ac9) ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) |
 | **Async** | ✔ | ❌ |
 
 # Bossbar
