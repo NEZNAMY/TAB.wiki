@@ -14,7 +14,7 @@ Amount of open issues on GitHub. Keep in mind this number shouldn't be taken 100
 ### Price
 The price to obtain the jar. Most plugins are free, some are paid.  
 
-### Minecraft versions
+### Minecraft 
 Supported Minecraft versions by the plugin.  
 
 # Tablist
@@ -22,7 +22,7 @@ Supported Minecraft versions by the plugin.
 | ------------- | ------------- | ------------- | ------------- |
 | Open issues | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/montlikadani/TabList) | ![Issues](https://img.shields.io/github/issues/CodeCrafter47/BungeeTabListPlus) |
 | Price | Free | Free | Free |
-| Minecraft versions | 1.8+ | 1.8+ | 1.8+ |
+| Minecraft | 1.8+ | 1.8+ | 1.8+ |
 
 # Scoreboard
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [RealScoreboard](https://github.com/joserodpt/RealScoreboard) | [AnimatedScoreboard](https://www.spigotmc.org/resources/20848/) | [SternalBoard](https://github.com/ShieldCommunity/SternalBoard) | [KiteBoard](https://github.com/Niall7459/KiteBoard-Documentation) |
@@ -40,11 +40,11 @@ Supported Minecraft versions by the plugin.
 | ------------- | ------------- | ------------- |
 | Open issues | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/sgtcaze/NametagEdit) |
 | Price | Free | Free |
-| Minecraft versions | 1.5+ | 1.7+ |
+| Minecraft | 1.5+ | 1.7+ |
 
 # Bossbar
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [UltraBar](https://github.com/ryandw11/UltraBar) |
 | ------------- | ------------- | ------------- |
 | Open issues | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/ryandw11/UltraBar) |
 | Price | Free | Free |
-| Minecraft versions | 1.5+ | 1.12+ |
+| Minecraft | 1.5+ | 1.12+ |
