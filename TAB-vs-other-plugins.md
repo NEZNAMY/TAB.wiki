@@ -59,7 +59,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Async** | ✔ | ❌ | ❌ | ❌ | ✔ |
 | Customizable toggle command | ❌ | ❌ | ❌ | ❌ | ❌ |
 | 1.20.3+ NumberFormat support | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Line length limit (<1.13 / 1.13+) | ? / ? | ? / ∞ | ? / ? | ? / 128 | ? / 128 |
+| Line length limit (<1.13 / 1.13+) | ? / ? | ? / ∞ | 32 / 128 | ? / 128 | ? / 128 |
 
 # Nametags
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) |
