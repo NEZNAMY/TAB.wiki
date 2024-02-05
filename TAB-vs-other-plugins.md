@@ -46,7 +46,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Minecraft** | 1.5+ | 1.13+ | 1.8+ | 1.7+ | 1.8 - 1.20.1 |
 | **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0), ![image](https://github.com/NEZNAMY/TAB/assets/6338394/7c4d05ed-f794-4dc0-97d1-c873502b7580), Fa, BC, ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e32a78b3-3840-4de5-9c29-ace03d05a62c) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) |
 | **Async** | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Customizable toggle command | ✔ | ? | ? | ? | ? |
+| Customizable toggle command | ✔ | ❌ | ❌ | ❌ | ❌ |
   
 | Attribute | [FeatherBoard](https://www.spigotmc.org/resources/featherboard.2691/) | [UltraScoreboards](https://www.spigotmc.org/resources/ultra-scoreboards.93726/) | [QuickBoard](https://github.com/tadeas-drab/QuickBoard) | [SimpleScore](https://github.com/r4g3baby/SimpleScore) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -55,7 +55,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Minecraft** | 1.7+ | 1.8+ | 1.8 - 1.16.1 | 1.8+ |
 | **Platforms** | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0), BC | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) | ![image](https://github.com/NEZNAMY/TAB/assets/6338394/e1320d24-4657-48c7-a2a7-832be471abd0) |
 | **Async** | ✔ | ❌ | ❌ | ? |
-| Customizable toggle command | ❌ | ? | ❌ | ❌ |
+| Customizable toggle command | ❌ | ❌ | ❌ | ❌ |
 
 # Nametags
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) |
