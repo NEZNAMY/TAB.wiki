@@ -71,7 +71,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Async** | ✔ | ❌ |
 | Customization | Per-group<br />Per-player<br />Per-world<br />Per-server | Per-group<br />Per-player |
 | PlaceholderAPI support | ✔ | ✔ |
-| Bonus | Option to use armor stands to bypass<br />all limits and support multiple lines | - |
+| Bonus | - Option to use armor stands to bypass<br />   all limits and support multiple lines<br />- Anti-override to avoid random plugins breaking it | - |
 
 # Sorting
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) | [TabList](https://github.com/montlikadani/TabList) |
