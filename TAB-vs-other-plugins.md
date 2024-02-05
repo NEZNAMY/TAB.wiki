@@ -48,7 +48,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Async** | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Customizable toggle command | ✔ | ❌ | ❌ | ❌ | ❌ |
 | 1.20.3+ NumberFormat support | ✔ | ❌ | ❌ | ❌ | ❌ |
-| Line length limit (<1.13 / 1.13+) | 64 / Unlimited | ? / ? | ? / ? | ? / ? | ? / ? |
+| Line length limit (<1.13 / 1.13+) | 64 / Unlimited | ? / Unlimited | ? / Unlimited | ? / Unlimited | ? / ? |
   
 | Attribute | [FeatherBoard](https://www.spigotmc.org/resources/featherboard.2691/) | [UltraScoreboards](https://www.spigotmc.org/resources/ultra-scoreboards.93726/) | [QuickBoard](https://github.com/tadeas-drab/QuickBoard) | [SimpleScore](https://github.com/r4g3baby/SimpleScore) | [InfiniteScoreboard](https://www.spigotmc.org/resources/infinite-scoreboard.87425/) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -59,7 +59,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Async** | ✔ | ❌ | ❌ | ❌ | ✔ |
 | Customizable toggle command | ❌ | ❌ | ❌ | ❌ | ❌ |
 | 1.20.3+ NumberFormat support | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Line length limit (<1.13 / 1.13+) | ? / ? | ? / ? | ? / ? | ? / ? | ? / ? |
+| Line length limit (<1.13 / 1.13+) | ? / ? | ? / Unlimited | ? / ? | ? / 128 | ? / 128 |
 
 # Nametags
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [NametagEdit](https://github.com/sgtcaze/NametagEdit) |
