@@ -64,3 +64,6 @@ Supported platforms by the plugin. Full tracked list includes:
 | **Price** | Free | Free |
 | **Minecraft** | 1.5+ | 1.12+ |
 | **Platforms** | B, S, Fa, BC, V | B |
+| Announcements | Yes (defined in config) | Yes (defined at runtime) |
+| Toggle command | Yes | No |
+| Display condition | Anything | On join / death / command / in worldguard region |
