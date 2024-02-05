@@ -14,11 +14,15 @@ Amount of open issues on GitHub. Keep in mind this number shouldn't be taken 100
 ### Price
 The price to obtain the jar. Most plugins are free, some are paid.  
 
+### Minecraft versions
+Supported Minecraft versions by the plugin.  
+
 # Tablist
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [TabList](https://github.com/montlikadani/TabList) | [BungeeTabListPlus](https://github.com/CodeCrafter47/BungeeTabListPlus) |
 | ------------- | ------------- | ------------- | ------------- |
 | Open issues | ![Issues](https://img.shields.io/github/issues/NEZNAMY/TAB) | ![Issues](https://img.shields.io/github/issues/montlikadani/TabList) | ![Issues](https://img.shields.io/github/issues/CodeCrafter47/BungeeTabListPlus) |
 | Price | Free | Free | Free |
+| Minecraft versions | 1.8 - 1.20.4 | 1.8 - 1.20.4 | 1.8 - 1.20.4 |
 
 # Scoreboard
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [RealScoreboard](https://github.com/joserodpt/RealScoreboard) | [AnimatedScoreboard](https://www.spigotmc.org/resources/20848/) | [SternalBoard](https://github.com/ShieldCommunity/SternalBoard) | [KiteBoard](https://github.com/Niall7459/KiteBoard-Documentation) |
