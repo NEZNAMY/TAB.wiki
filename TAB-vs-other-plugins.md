@@ -39,6 +39,7 @@ Whether the plugin runs in server's main thread (sync) or in a different thread 
 | **Async** | ✔ |
 | PlaceholderAPI support | ✔ |
 | 1.20.3+ NumberFormat support | ✔ |
+| Conditionally disable the feature | If any specified condition is met |
 
 # Tablist
 | Attribute | [TAB](https://github.com/NEZNAMY/TAB)| [TabList](https://github.com/montlikadani/TabList) | [BungeeTabListPlus](https://github.com/CodeCrafter47/BungeeTabListPlus) | [SimpleTabList](https://github.com/TheYIMIR/SimpleTabList) | [Velocitab](https://github.com/WiIIiam278/Velocitab) |
