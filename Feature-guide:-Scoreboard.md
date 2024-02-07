@@ -115,7 +115,7 @@ time - amount of seconds to display the scoreboard for
 
 # Limitations
 * Title is limited to 32 characters (including color codes) on <1.13.  
-* Line length is limited to 26 characters (including color codes) on <1.13 (64 on lines with static text). See [Longer lines](#longer-lines) for a possible bypass.
+* Line length is limited to 28 characters (including color codes) on <1.13 (68 on lines with static text / [Longer lines](#longer-lines)). 
 * Only displays up to 15 lines.  
 * The red numbers on the right really cannot be removed from the plugin side (a client modification / resource pack is needed) on 1.20.2 and lower. They no longer appear on 1.20.3+ and instead any text can be configured (see above).  
 
