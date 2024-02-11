@@ -135,8 +135,8 @@ _DEFAULT_:
 * Prefix/suffix length is limited to 16 characters (including color codes) on <1.13.  
 * Name cannot be effectively changed and plugin doesn't offer it.  
 * Since 1.13 the name can only have one code. That is either color or magic code (such as &4 or &l), but not both.  
-* Name does not support RGB codes.
-* Name color and glow color are managed by the same variable, which means they cannot be different.
+* Name does not support RGB codes. Any used RGB colors will be rounded to the nearest legacy code.
+* Name color and glow color are managed by the same value, which means they cannot be different.
 
 **Bypass**: Enable [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode)  
 
