@@ -80,7 +80,9 @@ When using a modified client, you may end up with double nametags. One of them i
 **Note:** Armor stand movement will be delayed. This is caused by ping and missing movement animation of self when moving. The delay is not visible when looking at other players (since other players animate along with armor stands).
 
 ## Additional note 3 - Position desync
-When flying (and sprinting?) into view distance of another player, position of the flying player will appear in the wrong location. This is a minecraft bug that has been present for years and is still present. Armor stands, however, appear on player's real location. As a result, armor stands will not be synced with player's position for other players. Easy way to confirm this is to crouch down until you hit the ground. You will magically teleport to the correct location for other players.
+When flying (and sprinting?) into view distance of another player, position of the flying player will appear in the wrong location. This is a minecraft bug that has been present for years and is still present. Armor stands, however, appear on player's real location. As a result, armor stands will not be synced with player's position for other players. Easy way to confirm this is to crouch down until you hit the ground. You will magically teleport to the correct location for other players.  
+[Video showcase](https://www.youtube.com/watch?v=_yAH2qyhhQw).  
+Without TAB (or without unlimited nametags) this desync issue is still present, however, nametags are rendered by the client above the character, so you don't notice it.  
 
 ## Additional note 4 - Hiding empty lines
 When a line is effectively empty, it is not displayed at all. This means if a line is not configured at all, it is hidden. If a line contains a placeholder and that placeholder returned empty value and there's nothing else in the line (or only color codes), the line will also be hidden and shown again if placeholder changes value.
