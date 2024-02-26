@@ -19,7 +19,6 @@ Installation is as simple as it can be. Put it into plugins folder of your backe
 
 # Compatibility
 Just like with Minecraft, when there is a change in the communication protocol, older software will not be compatible with the new one. You should always be running latest versions of both TAB and Bridge.  
-Currently, TAB 4.0.2+ requires Bridge 3.1.0+.
 
 # Confirming it works
 You have many ways to verify TAB and Bridge are properly connected. Besides checking if the features above work, the easiest one is to run `/btab debug <player>`.  
