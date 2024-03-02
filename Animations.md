@@ -46,8 +46,8 @@ To use an animation, use `%animation:<name>%` format. In the example above it's 
 
 # External tools
 If you want an animation that's too complicated to be done manually, you can check out these websites:  
-https://www.birdflop.com/resources/animtab/
-https://starve-l.github.io/tab-animation.html
+* https://www.birdflop.com/resources/animtab/  
+* https://starve-l.github.io/tab-animation.html  
 
 # Additional info
 ## Additional note 1 - Frame synchronization
