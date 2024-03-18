@@ -24,7 +24,6 @@ Gradients:
 * `<#RRGGBB>Text</#RRGGBB>`  
 * `{#RRGGBB>}Text{#RRGGBB<}`  
 * `<$#RRGGBB>Text<$#RRGGBB>`  
-* `<gradient:#RRGGBB:#RRGGBB>Text</gradient>`  
 
 TAB uses the first by default, but is able to accept the other types as well without leaving any characters (such as `{}`) behind.  
 **Gradients only support 2 colors, using more will result in an invalid syntax and won't work.**
