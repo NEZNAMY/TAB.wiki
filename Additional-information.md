@@ -42,7 +42,7 @@ There are 3 solutions available:
 # Vanish detection
 Although TAB does not manage player vanishing in any way, it checks for vanish status for features to be properly compatible. At the moment, vanishing detection is used for:  
 * `%vanished%` placeholder (used for internal functionality, but can be used to display vanish status if one wants to)
-* `%online%`, `%serveronline%`, `%worldonline%` and `%staffonline` will not count vanished players
+* `%online%`, `%serveronline%`, `%worldonline%` and `%staffonline%` will not count vanished players
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) makes vanish plugins unable to remove players on other servers from tablist, vanish check will make TAB remove vanished players.
 * Potentially hide vanished players from [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
 * Unregister teams of vanished players to players who cannot see them to prevent third party client exploits from seeing vanished players.
