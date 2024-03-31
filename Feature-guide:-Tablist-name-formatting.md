@@ -69,7 +69,7 @@ per-server:
       tabprefix: "&a" # Everyone in server "server1" will have this prefix
 ```
 For multiple worlds/servers to share the same settings, separate them with `;`.  
-For worlds/server starting with a specified text, use `*` after shared part. For ending with a shared part, use `*` at the beginning.  
+For worlds/servers starting with a specified text, use `*` after shared part. For ending with a shared part, use `*` at the beginning.  
 Example:  
 ```
 per-world:
