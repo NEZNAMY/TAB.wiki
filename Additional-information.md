@@ -88,7 +88,7 @@ You can check what version the plugin thinks player has using any of the followi
 Player game version detection may fail. Here are a few possible scenarios why:
 * ViaVersion is installed on BungeeCord
   * And TAB on BungeeCord as well - ViaVersion makes BungeeCord API return version of the backend server player is connected to instead of player's actual version
-  * And TAB is on backend servers - There is no ViaVersion to hook into, therefore there is no suspicion of player not using server's version not having a way to verify it
+  * And TAB is on backend servers - There is no ViaVersion to hook into, therefore there is no suspicion of player not using server's version and not having a way to verify it
 * ViaVersion API returns `-1` - There is currently no known cause when or why this happens. However, when this happens, TAB prints a console warn notifying this has happened. Plugin will assume player is using same version as the server in such cases.
   
 When game version is not detected correctly, player's experience will be very limited, see below.  
