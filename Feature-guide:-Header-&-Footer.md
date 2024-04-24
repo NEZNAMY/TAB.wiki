@@ -110,7 +110,6 @@ header-footer:
   header:
     - "%animation:MyAnimation%"
 ```
-Note that the animation texts are wrapped in `""`, not `''`. This is important, because `""` take the `\` symbol as an escape symbol and turn the `\n` properly into the newline symbol, while `''` will copy the text literally and you will end up with literal \n in the text.
 </details>
 
 # API
