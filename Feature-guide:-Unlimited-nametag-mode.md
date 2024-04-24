@@ -9,11 +9,10 @@
 * [Additional info](#additional-info)  
   * [Additional note 1 - Belowname incompatibility](#additional-note-1---belowname-incompatibility)
   * [Additional note 2 - F5 view](#additional-note-2---f5-view)
-  * [Additional note 3 - Position desync](#additional-note-3---position-desync)
-  * [Additional note 4 - Hiding empty lines](#additional-note-4---hiding-empty-lines)
-  * [Additional note 5 - Visible armor stands in spectator gamemode](#additional-note-5---visible-armor-stands-in-spectator-gamemode)
-  * [Additional note 6 - Position bug on Camels](#additional-note-6---position-bug-on-camels)
-  * [Additional note 7 - Client-sided visual bugs](#additional-note-7---client-sided-visual-bugs)
+  * [Additional note 3 - Hiding empty lines](#additional-note-3---hiding-empty-lines)
+  * [Additional note 4 - Visible armor stands in spectator gamemode](#additional-note-4---visible-armor-stands-in-spectator-gamemode)
+  * [Additional note 5 - Position bug on Camels](#additional-note-5---position-bug-on-camels)
+  * [Additional note 6 - Client-sided visual bugs](#additional-note-6---client-sided-visual-bugs)
 * [API](#api)
 
 # About
@@ -79,22 +78,17 @@ As a result of armor stands being spawned on top of you for everyone, using unof
 When using a modified client, you may end up with double nametags. One of them is the vanilla one and second is using armor stands. Modified clients usually don't respect visibility rule and make nametag visible despite TAB setting it to be invisible.  
 **Note:** Armor stand movement will be delayed. This is caused by ping and missing movement animation of self when moving. The delay is not visible when looking at other players (since other players animate along with armor stands).
 
-## Additional note 3 - Position desync
-When flying (and sprinting?) into view distance of another player, position of the flying player will appear in the wrong location. This is a minecraft bug that has been present for years and is still present. Armor stands, however, appear on player's real location. As a result, armor stands will not be synced with player's position for other players. Easy way to confirm this is to crouch down until you hit the ground. You will magically teleport to the correct location for other players.  
-[Video showcase](https://www.youtube.com/watch?v=_yAH2qyhhQw).  
-Without TAB (or without unlimited nametags) this desync issue is still present, however, nametags are rendered by the client above the character, so you don't notice it.  
-
-## Additional note 4 - Hiding empty lines
+## Additional note 3 - Hiding empty lines
 When a line is effectively empty, it is not displayed at all. This means if a line is not configured at all, it is hidden. If a line contains a placeholder and that placeholder returned empty value and there's nothing else in the line (or only color codes), the line will also be hidden and shown again if placeholder changes value.
   
-## Additional note 5 - Visible armor stands in spectator gamemode
+## Additional note 4 - Visible armor stands in spectator gamemode
 When in spectator gamemode, the client renders invisible entities and makes them transparent. Since this feature uses armor stands, you'll see armor stands above everyone. It is not possible for the plugin to modify client code.
 
-## Additional note 6 - Position bug on Camels
+## Additional note 5 - Position bug on Camels
 When riding a Camel (added in 1.20), player position on Bukkit-based servers is wrong and flickering, making armor stands flicker as well. This is a server-sided bug ([more info](https://gist.github.com/NEZNAMY/33c296f113fb9bf712c8710af0c91c6b)) and there is no reasonable way to avoid this on TAB's end. We will need to wait for a fix.  
 A workaround is to disable the feature for players on camels using `disable-condition: "%vehicle%<-Camel"` (won't work on BungeeCord though, as the internal placeholder is not available there, you'll need to look for a PlaceholderAPI one).  
 
-## Additional note 7 - Client-sided visual bugs
+## Additional note 6 - Client-sided visual bugs
 ### [1.8 - 1.10.2] Flickering on sneaking
 When sneaking, armor stands will appear in wrong location for a single frame.  
 https://github.com/NEZNAMY/TAB/assets/6338394/534f7054-6919-46ea-a125-f025f0607dde  
