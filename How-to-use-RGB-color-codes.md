@@ -58,7 +58,6 @@ Usage:
 * `<#RRGGBB|L>Text</#RRGGBB>`  
 * `{#RRGGBB|L>}Text{#RRGGBB<}`  
 * `<$#RRGGBB|L>Text<$#RRGGBB>`  
-* `<gradient:#RRGGBB|L:#RRGGBB>Text</gradient>`
 
 # Fonts
 The plugin offers usage of the font feature introduced in Minecraft 1.16.  
