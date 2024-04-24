@@ -23,6 +23,7 @@ mysql:
   database: tab
   username: user
   password: password
+  useSSL: true
 ```
 Enabling it will enable MySQL. The other settings are pretty straight forward.
 
