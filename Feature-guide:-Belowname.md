@@ -2,7 +2,7 @@
 * [About](#about)
 * [Configuration](#configuration)
 * [Additional info](#additional-info)
-  * [Additional note 1 - Unlimited nametag mode incompatibility](#additional-note-1---unlimited-nametag-mode-incompatibility)
+  * [Additional note 1 - Copying nametag visibility rule](#additional-note-1---copying-nametag-visibility-rule)
   * [Additional note 2 - Hidden on sneak on 1.8](#additional-note-2---hidden-on-sneak-on-18)
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1 - Heart symbol](#tip-1---heart-symbol)
@@ -29,8 +29,9 @@ The feature can be configured in **config.yml** under **belowname-objective** se
 | disable-condition | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever. |
 
 # Additional Info
-## Additional note 1 - Unlimited nametag mode incompatibility
-The feature is affected by nametag visibility rule. This means that when nametag is set to invisible, belowname will be invisible as well. This is important to know, especially when enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which makes nametags invisible so it can display armor stands instead. To make it visible again, configure belowname property for your groups again (for example by running `/tab group _DEFAULT_ belowname &c%health% &fHealth`).  
+## Additional note 1 - Copying nametag visibility rule
+The minecraft feature is programmed to be affected by nametag visibility rule. This means that when nametag is set to invisible, belowname will be invisible as well.  
+This is important to know, especially when enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which makes nametags invisible so it can display armor stands instead. To make it visible again, configure belowname property for your groups again (for example by running `/tab group _DEFAULT_ belowname &c%health% &fHealth`).  
 
 ## Additional note 2 - Hidden on sneak on 1.8
 Belowname is not visible on 1.8.x clients when player is sneaking. This is client-sided behavior and cannot be changed by the server.
