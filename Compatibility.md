@@ -5,7 +5,7 @@
 * [Plugin hooks](#plugin-hooks)
   * [All platforms](#all-platforms)
   * [Bukkit](#bukkit)
-  * [BungeeCord](#bungeecprd)
+  * [BungeeCord](#bungeecord)
   * [Fabric](#fabric)
   * [Sponge](#sponge)
   * [Velocity](#velocity)
