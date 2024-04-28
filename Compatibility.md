@@ -126,7 +126,7 @@ In order to enhance user experience, TAB hooks into other plugins for better exp
 [**RedisBungee**](https://github.com/ProxioDev/RedisBungee) - Communicating with other proxies to properly display visuals on players on another proxy.  
 
 ## Fabric
-[fabric-permissions-api](https://github.com/lucko/fabric-permissions-api) - Supporting permission nodes instead of OP levels.  
+[**fabric-permissions-api**](https://github.com/lucko/fabric-permissions-api) - Supporting permission nodes instead of OP levels.  
   
 ## Sponge
 *None*  
