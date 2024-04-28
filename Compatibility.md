@@ -2,6 +2,13 @@
 * [Requirements](#requirements)
 * [Supported server software and versions](#supported-server-software-and-versions)  
 * [Supported features per platform](#supported-features-per-platform)  
+* [Plugin hooks](#plugin-hooks)
+  * [All platforms](#all-platforms)
+  * [Bukkit](#bukkit)
+  * [BungeeCord](#bungeecprd)
+  * [Fabric](#fabric)
+  * [Sponge](#sponge)
+  * [Velocity](#velocity)
 * [Compatibility issues](#compatibility-issues)  
 
 # Requirements
@@ -100,6 +107,33 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
 ✔ = Fully functional  
  ❗ = NameTags: Anti-override missing, Scoreboard: [compatibility with other plugins](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard#compatibility-with-other-plugins) missing.  
 ❌ = Completely missing  
+
+# Plugin hooks
+In order to enhance user experience, TAB hooks into other plugins for better experience. This set of plugins is different for each platform based on their availability. Some are available on all platforms, some only in a few.  
+## All platforms
+[**Floodgate**](https://github.com/GeyserMC/Floodgate) - For properly detecting bedrock players to adapt features for best possible user experience.  
+[**LuckPerms**](https://github.com/LuckPerms/LuckPerms) - Detecting permission groups of players for per-group settings.  
+[**ViaVersion**](https://github.com/ViaVersion/ViaVersion) - For properly detecting player version to adapt features for best possible user experience.  
+  
+## Bukkit
+[**LibsDisguises**](https://github.com/libraryaddict/LibsDisguises) - Detecting disguised players to disable collision to avoid endless push by colliding with own copy created by LibsDisguises.  
+[**PlaceholderAPI**](https://github.com/PlaceholderAPI/PlaceholderAPI) - Allows users to use its placeholders inside TAB.  
+[**PremiumVanish**](https://www.spigotmc.org/resources/14404) - Supporting PV's vanish levels instead of using a basic vanish compatibility system.  
+[**Vault**](https://github.com/milkbowl/Vault) - Detecting permission groups of players for per-group settings.  
+  
+## BungeeCord
+[**PremiumVanish**](https://www.spigotmc.org/resources/14404) - Supporting PV's vanish levels instead of using a basic vanish compatibility system.  
+[**RedisBungee**](https://github.com/ProxioDev/RedisBungee) - Communicating with other proxies to properly display visuals on players on another proxy.  
+
+## Fabric
+[fabric-permissions-api](https://github.com/lucko/fabric-permissions-api) - Supporting permission nodes instead of OP levels.  
+  
+## Sponge
+*None*  
+
+## Velocity
+[**PremiumVanish**](https://www.spigotmc.org/resources/14404) - Supporting PV's vanish levels instead of using a basic vanish compatibility system.  
+[**RedisBungee**](https://github.com/ProxioDev/RedisBungee) - Communicating with other proxies to properly display visuals on players on another proxy.  
 
 # Compatibility issues
 * **Glow plugins** will fail to apply glow color correctly. Check [How to make the plugin compatible with glow plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-make-TAB-compatible-with-glow-plugins) for more information.
