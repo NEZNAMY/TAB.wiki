@@ -27,7 +27,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
     <tbody>
         <tr>
             <td rowspan=2>Vanilla</td>
-            <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a></td>
+            <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> (+ forge hybrids)</td>
             <td>✔ (1.5 - 1.20.5)</td>
         </tr>
         <tr>
@@ -44,29 +44,6 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         <tr>
             <td rowspan=1><a href="https://minecraftforge.net">Forge</a></td>
             <td>❌</td>
-        </tr>
-    </tbody>
-    <tbody>
-        <tr>
-            <td rowspan=5>Hybrid</td>
-            <td rowspan=1><a href="https://cyberdynecc.github.io/Thermos/index">Thermos</a> & forks</td>
-            <td>✔ (1.7.10)</td>
-        </tr>
-        <tr>
-            <td rowspan=1><a href="https://magmafoundation.org/">Magma</a> (abandoned)</td>
-            <td>✔ (1.12.2 - 1.19.3)</td>
-        </tr>
-        <tr>
-            <td rowspan=1><a href="https://mohistmc.com/">Mohist</a></td>
-            <td>✔ (1.7.10 - 1.20.2)</td>
-        </tr>
-        <tr>
-            <td rowspan=1><a href="https://catmc.org/">CatServer</a></td>
-            <td>✔ (1.12.2 - 1.18.2)</td>
-        </tr>
-        <tr>
-            <td rowspan=1><a href="?">Arclight</a></td>
-            <td>✔ (1.14.4 - 1.20.4)</td>
         </tr>
     </tbody>
     <tbody>
