@@ -27,7 +27,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
     <tbody>
         <tr>
             <td rowspan=2>Vanilla</td>
-            <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> (+ forge hybrids)</td>
+            <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> (+forge hybrids)</td>
             <td>✔ (1.5 - 1.20.5)</td>
         </tr>
         <tr>
