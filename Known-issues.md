@@ -11,4 +11,5 @@ Using &m (strikethrough) and &n (underline) does not work in header, last line o
 Visual bug rendering chat over the tablist ([MC-263256](https://bugs.mojang.com/browse/MC-263256)).
 
 # 1.20.3+ - Text not bold
-Since 1.20.3 text configured to be bold (using &l) may not appear bold. Steps to reproduce are currently unknown, if you have any information that may help, let us know.
+Since 1.20.3 text configured to be bold (using &l) may not appear bold. Steps to reproduce are currently unknown, if you have any information that may help, let us know.  
+Clue #1 - It might be a BungeeCord bug breaking bold text. It may or may not have been fixed.
