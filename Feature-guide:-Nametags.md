@@ -43,7 +43,7 @@ admin:
   tagprefix: "&4&lAdmin &r"
 ```
 
-This can also be achieved with commands, in this case `/tab group admin tabprefix "&4&lAdmin &r"`.  
+This can also be achieved with commands, in this case `/tab group admin tagprefix "&4&lAdmin &r"`.  
   
 **users.yml**  
 ```
@@ -86,7 +86,7 @@ Example:
 per-world:
   world1;world2:
     _DEFAULT_:
-      tagsuffix: "Shared tabsuffix in worlds world1 and world2"
+      tagsuffix: "Shared tagsuffix in worlds world1 and world2"
   lobby-*:
     _DEFAULT_:
       tagsuffix: "Suffix in all worlds starting with lobby-"
