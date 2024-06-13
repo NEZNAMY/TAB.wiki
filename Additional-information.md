@@ -98,10 +98,6 @@ To ensure the best possible experience, TAB is currently checking for player's v
 * [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout):
   * Disable for 1.7 and lower due to massive tablist differences and plugin not being adapted to those
   * Use alternate method of sorting the entries for 1.19.3+ using entry names, as the previous, better option was removed
-* [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode):
-  * Hide armor stands for 1.14.x players when sneaking due to a bug with sneaking armor stands
-  * Disable for 1.7 and lower due to armor stands not being available there and nametags not supporting invisible option
-  * Show armor stands in height that matches vanilla tags which has been changing over the versions
 * Use RGB color codes for 1.16+ and use closest (or forced) legacy color for 1.15-
 * Use 1.9+ bossbar on 1.8 servers for 1.9+ players using ViaVersion API
 * Disable [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) for 1.7 and lower due to a 16 character limit total to take advantage of the mechanic where nametags are displayed in tablist, which extends the limit to up to 48 characters (16 prefix, 16 name, 16 suffix)
