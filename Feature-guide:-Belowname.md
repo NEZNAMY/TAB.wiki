@@ -14,7 +14,6 @@ The scoreboard objective with BELOW_NAME display slot that adds another line of 
 ![](https://images-ext-1.discordapp.net/external/YlGPCRDJVeZZI0TPWmVBKyHszxSkjatmclyqUThvTz8/https/image.prntscr.com/image/jcETUzVQQYqectQ2aI4iqQ.png)
   
 This line automatically appears on all player entities when enabled. **Therefore, it is not possible to only display it on some players or not display it on NPCs**.  
-However, if you want to only display it on real players, you can disable this feature, enable [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) and run `/tab group _DEFAULT_ belowname %health% Health` (or any other text you want). That way an armor stand will be used to display text instead, not being on NPCs.
   
 The feature can be configured in **config.yml** under **belowname-objective** section.  
 
@@ -31,7 +30,6 @@ The feature can be configured in **config.yml** under **belowname-objective** se
 # Additional Info
 ## Additional note 1 - Copying nametag visibility rule
 The minecraft feature is programmed to be affected by nametag visibility rule. This means that when nametag is set to invisible, belowname will be invisible as well.  
-This is important to know, especially when enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/config.yml#unlimited-nametag-prefix-suffix-mode) which makes nametags invisible so it can display armor stands instead. To make it visible again, configure belowname property for your groups again (for example by running `/tab group _DEFAULT_ belowname &c%health% &fHealth`).  
 
 ## Additional note 2 - Hidden on sneak on 1.8
 Belowname is not visible on 1.8.x clients when player is sneaking. This is client-sided behavior and cannot be changed by the server.
@@ -54,5 +52,3 @@ If you want health to display health as 0-10 instead of 0-20, you can achieve it
 * The text is same on all players, therefore cannot be personalized (such as player's faction). Only the [score] can be per-player.  
 * It appears on all entites of player type. **This includes player NPCs.**  
 * Text length is limited to 32 characters on <1.13  
-
-All of these limits can be bypassed by enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) and configuring belowname property for your groups (for example by running `/tab group _DEFAULT_ belowname &c%health% &fHealth`).  
