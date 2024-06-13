@@ -1,5 +1,5 @@
 # MARKED FOR REMOVAL
-This feature was marked for removal in a future TAB release. No support with it will be provided and no bugs will be fixed. See https://gist.github.com/NEZNAMY/f4cabf2fd9251a836b5eb877720dee5c for more info. If you found this link anywhere on the wiki (except the sidebar), let me know, so I can remove it.  
+**This feature was marked for removal in a future TAB release. No support with it will be provided and no bugs will be fixed. See https://gist.github.com/NEZNAMY/f4cabf2fd9251a836b5eb877720dee5c for more info. If you found this link anywhere on the wiki (except the sidebar), let me know, so I can remove it.**  
 
 # Content
 * [About](#about)  
