@@ -41,7 +41,6 @@ This page lists all of the commands and permissions that are available with TAB.
 #### Properties
 * For tablist: `tabprefix`, `customtabname`, and `tabsuffix`.
 * For nametag: `tagprefix` and `tagsuffix`.
-* Additional properties available when [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) is enabled: `abovename`, `belowname`, and `customtagname`.
 
 #### Options
 * `-s <server>` - Applying value only for a specific server
@@ -110,9 +109,9 @@ This page lists all of the commands and permissions that are available with TAB.
 * **Description:** Shows the bossbar with the given `name` to every player on the server for the given `duration`, in seconds.
 
 # Nametags / Teams
-## /tab nametag preview
-* **Permission:** `tab.nametag.preview`
-* **Description:**  Since unlimited nametag mode uses armor stands instead of vanilla nametags, clients that allow you to see your own nametag won't work for abovename/belowname lines. For this reason, this command was made so you can see your own armor stands and test if it looks like what you expect it to.
+## /tab nametag toggle
+* **Permission:** `tab.nametag.toggle`
+* **Description:** Toggles nametag visibility view for the player who ran the command. After toggling it, the player will not see anyone's nametag.  
 #### Notes
 * There's a delay in armor stand movement. This is caused by ping and movement animations. This delay is not present when looking at other players.
 * This command is a toggle.
