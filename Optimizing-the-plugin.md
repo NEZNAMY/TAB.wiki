@@ -8,6 +8,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#4 - Disable anti-override](#4---disable-anti-override)  
 * [#5 - Disabling ByteBuf deserialization (BungeeCord only)](#5---disabling-bytebuf-deserialization-bungeecord-only)
 * [#6 - Disable tablist name formatting](#6---disable-tablist-name-formatting)
+* [#7 - Disable TAB expansion](#7---disable-tab-expansion)
 
 # #1 - Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, such as placeholder for max player counts, since that value doesn't change at runtime. Another option is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
@@ -72,3 +73,7 @@ As we already know from [Client-sided mechanics](https://github.com/NEZNAMY/TAB/
 * You don't have any plugin formatting the tablist names
   
 Whether you have another plugin attempting to handle them or not may not be easy to identify with a lot of plugins and not enough time spent configuring them. In that case, your best choice is to try it and see. If tablist names break, it means you have another plugin and cannot take advantage of this optimization option.  
+
+# #7 - Disable TAB expansion
+In order to maximize performance of TAB's response to PlaceholderAPI request, values are tracked in advance and then quickly returned. This process takes resources and is especially heavy on proxy installation, where values must be constantly sent to bridge using plugin messages.  
+Disabling TAB's PlaceholderAPI expansion if you don't use it improves performance.
