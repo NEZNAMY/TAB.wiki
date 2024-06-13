@@ -1,8 +1,6 @@
 # Content
 * [Tablist](#tablist)
 * [Nametag](#nametag)
-  * [Option 1 - Unlimited nametag mode](#option-1---unlimited-nametag-mode)
-  * [Option 2 - Changing using a nickname plugin](#option-2---changing-using-a-nickname-plugin)
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1 - Nickname prefix](#tip-1---nickname-prefix)
   * [Tip 2 - Sorting nicked players with lowest priority](#tip-2---sorting-nicked-players-with-lowest-priority)
