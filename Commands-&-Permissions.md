@@ -22,7 +22,6 @@ This page lists all of the commands and permissions that are available with TAB.
   * [/tab scoreboard [on/off/toggle] [player] [options]](#tab-scoreboard-onofftoggle-player-options)
   * [/tab scoreboard announce \<name\> \<length\>](#tab-scoreboard-announce-name-duration)
 * [Nametags / Teams](#nametags--teams)
-  * [/tab nametag preview](#tab-nametag-preview)
   * [/tab nametag toggle](#tab-nametag-toggle)
   * [/tab setcollision <player> <true/false>](#tab-setcollision-player-truefalse)
 * [MySQL](#mysql)
@@ -109,13 +108,6 @@ This page lists all of the commands and permissions that are available with TAB.
 * **Description:** Shows the bossbar with the given `name` to every player on the server for the given `duration`, in seconds.
 
 # Nametags / Teams
-## /tab nametag toggle
-* **Permission:** `tab.nametag.toggle`
-* **Description:** Toggles nametag visibility view for the player who ran the command. After toggling it, the player will not see anyone's nametag.  
-#### Notes
-* There's a delay in armor stand movement. This is caused by ping and movement animations. This delay is not present when looking at other players.
-* This command is a toggle.
-
 ## /tab nametag toggle
 * **Permission:** `tab.nametag.toggle`
 * **Description:** Toggles nametag visibility on all players for player who ran the command. Running the command again will make nametags visible again.
