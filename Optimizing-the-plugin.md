@@ -44,7 +44,7 @@ By default, TAB prevents other plugins from overriding it. This is because many 
 scoreboard-teams:
   anti-override: false
 ```
-Tablist formatting is tricker, as override attempts are not logged, because it would cause high CPU usage and have a lot of false positives. You will need to try and see.  
+Tablist formatting is tricker, as override attempts are not logged, because it would have a lot of false positives. You will need to try and see.  
 
 ```
 tablist-name-formatting:
