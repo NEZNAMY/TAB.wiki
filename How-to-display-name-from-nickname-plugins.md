@@ -21,13 +21,7 @@ This example uses `%essentials_nickname%` placeholder from Essentials. Giving it
 **WARNING: Do NOT put nickname placeholder into tabprefix! You will end up with double names!**  
   
 # Nametag
-Nametags are more complicated, because they consist of player's username, team prefix and team suffix. There is no intended way to do this.  
-
-## Option 1 - Unlimited nametag mode
-Enabling [unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode) will hide player's name tag and display armor stands instead. This armor stand's text is now a single text split into 3 parts (tagprefix, customtagname, tagsuffix) for convenience. All of these parts can now be freely configured. Follow [Tablist](#tablist) section and use `customtagname` instead of `customtabname`.  
-
-## Option 2 - Changing using a nickname plugin
-Some nickname plugins actually change name in game profile, which also changes it in nametag. You will need to find one that offers this and then use it. This is a complicated process with lots of side effects, so TAB does not offer it.  
+Nametags are more complicated, because they consist of player's username, team prefix and team suffix. There is no intended way to do this. The only way is changing it using a nickname plugin. Some nickname plugins actually change name in game profile, which also changes it in nametag. You will need to find one that offers this and then use it. This is a complicated process with lots of side effects, so TAB does not offer it.  
 
 # Proper compatibility with plugins that change profile name
 If using a nickname plugin that changes player's profile name in order to change it in the name tag, this has lots of side effects. Most notably, it breaks all name-bound features, especially [nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) and [sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist). For that reason, TAB must detect name change. This is done automatically on Bukkit, BungeeCord and Fabric. This detection is not available on Sponge and Velocity.  
