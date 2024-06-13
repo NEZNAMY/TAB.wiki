@@ -12,7 +12,6 @@ Installation is as simple as it can be. Put it into plugins folder of your backe
 * Forwarding permission groups of players if no permission plugin is installed on BungeeCord​
 * Forwarding vanish status for compatibility with global playerlist / layout features​
 * Forward player's world for %world% and per-world settings
-* Allow unlimited nametag mode feature with TAB on BungeeCord​
 * Allow TAB's PlaceholderAPI expansion with TAB on BungeeCord​
 * Encodes scoreboard packets (if TAB is installed on Velocity, which doesn't offer them)​
 * Forward player's gamemode for spectator fix feature to work
