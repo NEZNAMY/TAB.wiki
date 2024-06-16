@@ -18,18 +18,16 @@
 For Maven users, you can add the API dependency like this:
 
 ```xml
-<repositories>
-	<repository>
-	    <id>jitpack.io</id>
-	    <url>https://jitpack.io</url>
-	</repository>
-</repositories>
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
 
 <dependency>
-	<groupId>com.github.NEZNAMY</groupId>
-	<artifactId>TAB-API</artifactId>
-	<version>4.1.6</version>
-	<scope>provided</scope>
+    <groupId>com.github.NEZNAMY</groupId>
+    <artifactId>TAB-API</artifactId>
+    <version>4.1.6</version>
+    <scope>provided</scope>
 </dependency>
  ```
 
