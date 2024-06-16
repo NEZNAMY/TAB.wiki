@@ -77,7 +77,12 @@ Whether you have another plugin attempting to handle them or not may not be easy
 
 # #7 - Disable TAB expansion
 In order to maximize performance of TAB's response to PlaceholderAPI request, values are tracked in advance and then quickly returned. This process takes resources and is especially heavy on proxy installation, where values must be constantly sent to bridge using plugin messages.  
-Disabling TAB's PlaceholderAPI expansion if you don't use it improves performance.
+Disabling TAB's PlaceholderAPI expansion if you don't use it improves performance.  
+**config.yml**:  
+```
+placeholders:
+  register-tab-expansion: false
+```
 
 # #8 - Increase permission refresh interval
 Plugin needs to constantly check permissions for:
