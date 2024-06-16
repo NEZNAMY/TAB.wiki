@@ -19,21 +19,18 @@ For Maven users, you can add the API dependency like this:
 
 ```xml
 <repositories>
-  <repository>
-    <id>krypton</id>
-    <url>https://repo.kryptonmc.org/releases</url>
-  </repository>
+	<repository>
+	    <id>jitpack.io</id>
+	    <url>https://jitpack.io</url>
+	</repository>
 </repositories>
 
-<dependencies>
-  <!-- TAB -->
-  <dependency>
-    <groupId>me.neznamy</groupId>
-    <artifactId>tab-api</artifactId>
-    <version>4.0.2</version>
-    <scope>provided</scope>
-  </dependency>
-</dependencies>
+<dependency>
+	<groupId>com.github.NEZNAMY</groupId>
+	<artifactId>TAB-API</artifactId>
+	<version>4.1.6</version>
+	<scope>provided</scope>
+</dependency>
  ```
 
 Or, for Gradle users, here's a few examples:
@@ -41,11 +38,11 @@ Or, for Gradle users, here's a few examples:
 Groovy:
 ```groovy
 repositories {
-    maven { url 'https://repo.kryptonmc.org/releases' }
+    maven { url 'https://jitpack.io' }
 }
 
 dependencies {
-    compileOnly 'me.neznamy:tab-api:4.0.2'
+    compileOnly 'me.neznamy:TAB-API:4.1.6'
 }
 ```
 
@@ -56,7 +53,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("me.neznamy", "tab-api", "4.0.2")
+    compileOnly("me.neznamy", "TAB-API", "4.1.6")
 }
 ```
 
