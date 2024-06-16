@@ -9,6 +9,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#5 - Disabling ByteBuf deserialization (BungeeCord only)](#5---disabling-bytebuf-deserialization-bungeecord-only)
 * [#6 - Disable tablist name formatting](#6---disable-tablist-name-formatting)
 * [#7 - Disable TAB expansion](#7---disable-tab-expansion)
+* [#8 - Increase permission refresh interval](#8---increase-permission-refresh-interval)
 
 # #1 - Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, such as placeholder for max player counts, since that value doesn't change at runtime. Another option is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
@@ -77,3 +78,16 @@ Whether you have another plugin attempting to handle them or not may not be easy
 # #7 - Disable TAB expansion
 In order to maximize performance of TAB's response to PlaceholderAPI request, values are tracked in advance and then quickly returned. This process takes resources and is especially heavy on proxy installation, where values must be constantly sent to bridge using plugin messages.  
 Disabling TAB's PlaceholderAPI expansion if you don't use it improves performance.
+
+# #8 - Increase permission refresh interval
+Plugin needs to constantly check permissions for:
+* Permission checks in conditions
+* Permission checks if sorting by permissions
+* Group retrieving from permission plugin (for sorting / per-group properties)
+* Prefix/suffix placeholders taking data from permission plugin
+  
+Default value  
+```
+permission-refresh-interval: 1000
+```
+refreshes them every second. If you don't need any permission/group changes to take effect within a second, you can increase this value for better performance.
