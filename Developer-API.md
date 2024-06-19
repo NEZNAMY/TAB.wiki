@@ -47,7 +47,7 @@ dependencies {
 Kotlin:
 ```kotlin
 repositories {
-    maven("https://repo.kryptonmc.org/releases")
+    maven("https://jitpack.io")
 }
 
 dependencies {
