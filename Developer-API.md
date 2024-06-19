@@ -40,7 +40,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'me.neznamy:TAB-API:4.1.6'
+    compileOnly 'com.github.NEZNAMY:TAB-API:4.1.6'
 }
 ```
 
@@ -51,7 +51,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("me.neznamy", "TAB-API", "4.1.6")
+    compileOnly("com.github.NEZNAMY", "TAB-API", "4.1.6")
 }
 ```
 
