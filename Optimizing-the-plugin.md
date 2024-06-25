@@ -1,20 +1,20 @@
 This guide will explain all primary ways you can reduce plugin's CPU usage.  
-The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-cpu) command. If the numbers appear to be higher than they should be, check this guide for various ways to optimize the plugin.  
+The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-cpu) command. If the numbers appear to be higher than they should be, check this guide for various ways to optimize the plugin. Most of these apply for all platforms, but some of them are only specific for some platforms.  
 
 # Content
-* [#1 - Static text instead of placeholders](#1---static-text-instead-of-placeholders)  
-* [#2 - Placeholder refresh intervals](#2---placeholder-refresh-intervals)  
-* [#3 - Don't use RGB](#3---dont-use-rgb)  
-* [#4 - Disable anti-override](#4---disable-anti-override)  
-* [#5 - Disabling ByteBuf deserialization (BungeeCord only)](#5---disabling-bytebuf-deserialization-bungeecord-only)
-* [#6 - Disable tablist name formatting](#6---disable-tablist-name-formatting)
-* [#7 - Disable TAB expansion](#7---disable-tab-expansion)
-* [#8 - Increase permission refresh interval](#8---increase-permission-refresh-interval)
+* [#1 - [All platforms] Static text instead of placeholders](#1---all-platforms-static-text-instead-of-placeholders)  
+* [#2 - [All platforms] Placeholder refresh intervals](#2---all-platforms-placeholder-refresh-intervals)  
+* [#3 - [All platforms] Don't use RGB](#3---all-platforms-dont-use-rgb)  
+* [#4 - [All platforms] Disable anti-override](#4---all-platforms-disable-anti-override)  
+* [#5 - [All platforms] Disable tablist name formatting](#5---all-platforms-disable-tablist-name-formatting)
+* [#6 - [All platforms] Increase permission refresh interval](#6---all-platforms-increase-permission-refresh-interval)
+* [#7 - [BungeeCord / Velocity] Disable TAB expansion](#7---bungeecord--velocity-disable-tab-expansion)
+* [#8 - [BungeeCord] Disabling ByteBuf deserialization](#8---bungeecord-disabling-bytebuf-deserialization)
 
-# #1 - Static text instead of placeholders
+# #1 - [All platforms] Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, such as placeholder for max player counts, since that value doesn't change at runtime. Another option is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
 
-# #2 - Placeholder refresh intervals
+# #2 - [All platforms] Placeholder refresh intervals
 Some placeholders take a long time to process and result in high cpu usage. However, this can be optimized by configuring refresh interval of placeholders.  
   
 This only works for PlaceholderAPI placeholders. Internal ones have an interval hardcoded already with values I found the most appropriate.  
@@ -36,10 +36,10 @@ Refresh interval is in milliseconds. It must be divisible by 50.
   
 Keep in mind that CPU measurement is reset every 10 seconds. This means that if you configure a higher refresh interval than 10000, there will be intervals when placeholder didn't refresh at all, making it look like the CPU is perfect, while on the next refresh it may be high. For this reason, if you want to cleanly track usage, keep interval at 10000 at most. Using a higher interval will help if needed, but may lead to misleading info in cpu output.  
 
-# #3 - Don't use RGB
+# #3 - [All platforms] Don't use RGB
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time. Sticking to legacy colors results in better performance.  
 
-# #4 - Disable anti-override
+# #4 - [All platforms] Disable anti-override
 By default, TAB prevents other plugins from overriding it. This is because many server owners are not competent enough to configure their plugins correctly, such as disabling CMI collision handling which breaks nametags or even disabling team handling in paper. This obviously causes higher CPU usage. TAB logs all override attemps of teams into [anti-override.log](https://github.com/NEZNAMY/TAB/wiki/Action-logging#anti-overridelog) file. If you didn't get the file, it looks like you configured your plugins correctly. In that case, you can disable anti-override for teams in TAB.  
 ```
 scoreboard-teams:
@@ -52,7 +52,36 @@ tablist-name-formatting:
   anti-override: false
 ```
 
-# #5 - Disabling ByteBuf deserialization (BungeeCord only)
+# #5 - [All platforms] Disable tablist name formatting
+As we already know from [Client-sided mechanics](https://github.com/NEZNAMY/TAB/wiki/Client%E2%80%90sided-mechanics#nametag-format-in-tablist) page, nametag format appears in tablist if tablist name is not defined. You can take advantage of this to effectively disable one entire feature and its cpu usage, while not losing on anything. However, you can only do this if:  
+* You are fine with nametag and tablist formats being identical, which also means all [nametag limitations](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#limitations) will transfer to tablist as well
+* You don't have any plugin formatting the tablist names
+  
+Whether you have another plugin attempting to handle them or not may not be easy to identify with a lot of plugins and not enough time spent configuring them. In that case, your best choice is to try it and see. If tablist names break, it means you have another plugin and cannot take advantage of this optimization option.  
+
+# #6 - [All platforms] Increase permission refresh interval
+Plugin needs to constantly check permissions for:
+* Permission checks in conditions
+* Permission checks if sorting by permissions
+* Group retrieving from permission plugin (for sorting / per-group properties)
+* Prefix/suffix placeholders taking data from permission plugin
+  
+Default value  
+```
+permission-refresh-interval: 1000
+```
+refreshes them every second. If you don't need any permission/group changes to take effect within a second, you can increase this value for better performance.
+
+# #7 - [BungeeCord / Velocity] Disable TAB expansion
+In order to maximize performance of TAB's response to PlaceholderAPI request, values are tracked in advance and then quickly returned. This process takes resources and is especially heavy on proxy installation, where values must be constantly sent to bridge using plugin messages.  
+Disabling TAB's PlaceholderAPI expansion if you don't use it improves performance.  
+**config.yml**:  
+```
+placeholders:
+  register-tab-expansion: false
+```
+
+# #8 - [BungeeCord] Disabling ByteBuf deserialization
 In order for anti-override to work properly, some packets must be manually deserialized due to BungeeCord not doing it. If you don't need it, you can disable those functions, which will also disable the deserialization completely. To do so, you must disable 2 functions (only having 1 disabled is not enough):  
 #1 - Anti-override for teams
 ```
@@ -67,32 +96,3 @@ scoreboard:
   respect-other-plugins: false
 ```
 TAB checks for packets sent by other plugins and if another plugin sends a scoreboard, TAB hides its own and resends it after the other plugin removes it. If you don't use scoreboard feature, this option is naturally disabled. If you do, but don't need compatibility with other plugins, you can disable this option.  
-
-# #6 - Disable tablist name formatting
-As we already know from [Client-sided mechanics](https://github.com/NEZNAMY/TAB/wiki/Client%E2%80%90sided-mechanics#nametag-format-in-tablist) page, nametag format appears in tablist if tablist name is not defined. You can take advantage of this to effectively disable one entire feature and its cpu usage, while not losing on anything. However, you can only do this if:  
-* You are fine with nametag and tablist formats being identical, which also means all [nametag limitations](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#limitations) will transfer to tablist as well
-* You don't have any plugin formatting the tablist names
-  
-Whether you have another plugin attempting to handle them or not may not be easy to identify with a lot of plugins and not enough time spent configuring them. In that case, your best choice is to try it and see. If tablist names break, it means you have another plugin and cannot take advantage of this optimization option.  
-
-# #7 - Disable TAB expansion
-In order to maximize performance of TAB's response to PlaceholderAPI request, values are tracked in advance and then quickly returned. This process takes resources and is especially heavy on proxy installation, where values must be constantly sent to bridge using plugin messages.  
-Disabling TAB's PlaceholderAPI expansion if you don't use it improves performance.  
-**config.yml**:  
-```
-placeholders:
-  register-tab-expansion: false
-```
-
-# #8 - Increase permission refresh interval
-Plugin needs to constantly check permissions for:
-* Permission checks in conditions
-* Permission checks if sorting by permissions
-* Group retrieving from permission plugin (for sorting / per-group properties)
-* Prefix/suffix placeholders taking data from permission plugin
-  
-Default value  
-```
-permission-refresh-interval: 1000
-```
-refreshes them every second. If you don't need any permission/group changes to take effect within a second, you can increase this value for better performance.
