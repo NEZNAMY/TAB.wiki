@@ -10,6 +10,7 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#6 - [All platforms] Increase permission refresh interval](#6---all-platforms-increase-permission-refresh-interval)
 * [#7 - [BungeeCord / Velocity] Disable TAB expansion](#7---bungeecord--velocity-disable-tab-expansion)
 * [#8 - [BungeeCord] Disabling ByteBuf deserialization](#8---bungeecord-disabling-bytebuf-deserialization)
+* [#9 - [Velocity] Disabling header/footer translation](#9---velocity-disabling-headerfooter-translation)
 
 # #1 - [All platforms] Static text instead of placeholders
 Static text doesn't need to be refreshed periorically, resulting in better performance. Some placeholders can be replaced with static text, such as placeholder for max player counts, since that value doesn't change at runtime. Another option is to configure prefixes per-group in config instead of using placeholders to take those values from permission plugin.
@@ -96,3 +97,8 @@ scoreboard:
   respect-other-plugins: false
 ```
 TAB checks for packets sent by other plugins and if another plugin sends a scoreboard, TAB hides its own and resends it after the other plugin removes it. If you don't use scoreboard feature, this option is naturally disabled. If you do, but don't need compatibility with other plugins, you can disable this option.  
+
+# #9 - [Velocity] Disabling header/footer translation
+Velocity offers header/footer translation of translatable components, however, TAB does not use these. Despite that, attempts to "translate" it are still there, causing the whole feature to use up to 3x more CPU than it would without it. There is no way to disable this inside Velocit itself, however, there is a third party [fork](https://github.com/GemstoneGG/Velocity-CTD/) that offers it.  
+**Use at your own risk**.  
+After installing, default velocity.toml file will contain `translate-header-footer = true` option. If just upgrading, you will need to add it there yourself. Setting it to `false` will disable this function.
