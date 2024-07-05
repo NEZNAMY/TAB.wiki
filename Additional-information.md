@@ -44,13 +44,13 @@ Although TAB does not manage player vanishing in any way, it checks for vanish s
 * `%vanished%` placeholder (used for internal functionality, but can be used to display vanish status if one wants to)
 * `%online%`, `%serveronline%`, `%worldonline%` and `%staffonline%` will not count vanished players
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) makes vanish plugins unable to remove players on other servers from tablist, vanish check will make TAB remove vanished players.
-* Potentially hide vanished players from [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
+* Hide vanished players from [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
 * Unregister teams of vanished players to players who cannot see them to prevent third party client exploits from seeing vanished players.
   
 Permission `tab.seevanished` allows players to:  
 * See vanished players in [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist).
 * See vanished players in [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
-* Not have teams of vanished players unregistered, which would make them not appear sorted properly and have no nametag prefix/sufffix.
+* Not have teams of vanished players unregistered, which would make them not appear sorted properly and have no nametag prefix/suffix.
   
 For a player to be detected, at least one condition must be met:  
 * When TAB is installed on BungeeCord, PremiumVanish is installed as well and PV says player is vanished, player is considered vanished.
