@@ -17,7 +17,7 @@ This line automatically appears on all player entities when enabled. **Therefore
   
 The feature can be configured in **config.yml** under **belowname-objective** section.  
   
-The feature's propoperties are displayed as `[score]` + space + `text`, where `[score]` is:  
+The feature's properties are displayed as `[score]` + space + `text`, where `[score]` is:  
 * `number` for 1.20.2- (will show `0` on NPCs)
 * `fancy-display-players` for 1.20.3+ (will show `fancy-display-default` on NPCs)
 
