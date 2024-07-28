@@ -18,9 +18,11 @@ This is a collection of random information about the plugin not necessarily limi
 ## Detection
 For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance and if TAB is on bukkit and floodgate is on both bungeecord and bukkit, make sure [they are connected](https://wiki.geysermc.org/floodgate/setup/).  
   
-To make sure floodgate is configured correctly, set `debug: true` in TAB config and check console output on join/reload.  
-It should say `Floodgate returned bedrock status TRUE for player <player>`.  
-If it says `FALSE` for an actual bedrock player, you didn't connect floodgate properly.  
+To make sure floodgate is configured correctly you have 2 options:
+* Set `debug: true` in TAB config and check console output on join/reload. It should say `Floodgate returned bedrock status TRUE for player <player>`.  
+* Run `/tab parse <player> %bedrock%`. It should return `true`.  
+
+If any of them say `false` for an actual bedrock player, you didn't connect floodgate correctly.  
   
 ## Differences
 It is job of plugin allowing bedrock clients to connect (probably Geyser) to correctly translate all packets. If you are experiencing an issue on bedrock but not java, it is most likely not an issue in TAB code.  
