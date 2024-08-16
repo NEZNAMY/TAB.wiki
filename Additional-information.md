@@ -16,7 +16,7 @@ This is a collection of random information about the plugin not necessarily limi
 
 # Bedrock compatibility
 ## Detection
-For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance and if TAB is on bukkit and floodgate is on both bungeecord and bukkit, make sure [they are connected](https://wiki.geysermc.org/floodgate/setup/).  
+For TAB to properly detect player as a bedrock player, floodgate and TAB must be installed on the same server instance and if TAB is on bukkit and floodgate is on both bungeecord and bukkit, make sure [they are connected](https://geysermc.org/wiki/floodgate/setup/?platform=proxy-servers).  
   
 To make sure floodgate is configured correctly you have 2 options:
 * Set `debug: true` in TAB config and check console output on join/reload. It should say `Floodgate returned bedrock status TRUE for player <player>`.  
