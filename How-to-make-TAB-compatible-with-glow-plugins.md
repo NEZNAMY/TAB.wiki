@@ -34,6 +34,6 @@ _DEFAULT_:
 With this example, all players will have green visible name, despite their glow color.
 
 ## Examples of glow plugins with placeholders
-- [eGlow](https://www.spigotmc.org/resources/63295/) (%eglow_glowcolor%) (Free)
+- [eGlow](https://www.spigotmc.org/resources/63295/) (%eglow_glowcolor%) (Paid)
 - [CMI](https://www.spigotmc.org/resources/3742/) (%cmi_user_glow_code%) (Paid)
 - ... more ?
