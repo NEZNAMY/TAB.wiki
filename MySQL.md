@@ -4,6 +4,7 @@
 * [Data conversion](#data-conversion)
   * [Downloading from MySQL to files](#downloading-from-mysql-to-files)
   * [Uploading from files to MySQL](#uploading-from-files-to-mysql)
+* [Synchronization frequency](#synchronization-frequency)
 
 # About
 By default, groups and users are stored in separate files (groups.yml and users.yml).  
@@ -44,3 +45,12 @@ Existing data in files will not intentionally be deleted, but may get overwritte
 This can be done using `/tab mysql upload` command (permission is `tab.mysql.upload`). It will upload all content from groups.yml and users.yml into MySQL.  
 This command requires the MySQL function enabled.  
 Existing data in database will not intentionally be deleted, but may get overwritten.  
+  
+# Synchronization frequency
+When using files to store data, it's simple - groups.yml and users.yml files are loaded into memory and read from when needed. When a command is ran to update something, it is updated in memory and saved into files as well.  
+  
+When using MySQL, the plugin has to keep data up to date with other servers, but at the same time not kill the server with requests all the time.  
+For writing, both groups and users, whenever a command is used to update something, the update is sent to the database immediately.  
+For reading, data is updated as following:
+  * Groups - All data from groups table is loaded into memory on load (server start, plugin reload). When a player joins in or any other action, values from memory are checked. Therefore, if a change is made on another server, it will not be visible until plugin reload.
+  * Users - Nothing is loaded on plugin load. Whenever a player joins, all data of that player is requested from the database. Therefore, if player's data changes on another server, it is visible immediately when player joins this one, without the need to reload the plugin.
