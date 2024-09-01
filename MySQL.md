@@ -1,4 +1,5 @@
 * [About](#about)
+* [Availability](#availability)
 * [Enabling](#enabling)
 * [Configuration changes](#configuration-changes)
 * [Data conversion](#data-conversion)
@@ -13,6 +14,17 @@ Enabling MySQL will use it as storage of groups and users instead of the files.
 playerdata.yml file (for toggling scoreboard/bossbar and remembering decision) is not affected and will still be used instead of MySQL. It may be added in the future.  
   
 All tables from TAB are prefixed with `tab_`, currently `tab_groups` for groups and `tab_users` for users.  
+
+# Availability
+Before attempting to use the function, make sure your server software has an integrated MySQL driver. TAB does not contain it by itself. See compatibility matrix below for current information about compatibility:  
+  
+| Platform | Available |
+| ------------- | ------------- |
+| Bukkit | ✔ |
+| BungeeCord | ✔ |
+| Fabric | ❌ |
+| Sponge | ❌ |
+| Velocity | ❌ |
 
 # Enabling
 Find this section in **config.yml**:
