@@ -1,6 +1,5 @@
 # Content
 * [About](#about)
-* [Enabling](#enabling)
 * [Configuration](#configuration)
   * [Groups and users](#groups-and-users)
   * [Per-world / per-server](#per-world--per-server)
