@@ -41,7 +41,10 @@ Belowname is not visible on 1.8.x clients when player is sneaking. This is clien
 
 ## Additional note 3 - Visible on NPCs
 Belowname objective is automatically attached to all entities of player type with the default value of `0` (<1.20.3) or value configured as `fancy-display-default` (1.20.3+). This includes player NPCs.  
-There is currently only 1 way to make them not visible on NPCs. From [Additional note 1 - Copying nametag visibility rule](#additional-note-1---copying-nametag-visibility-rule) we know that belowname is not visible if player's nametag is invisible. NPC plugin can take advantage of this by using teams to hide the original name and display a hologram instead. This is how you can achieve it using the following popular NPC plugins:  
+  
+There is currently only 1 way to make them not visible on NPCs. From [Additional note 1 - Copying nametag visibility rule](#additional-note-1---copying-nametag-visibility-rule) we know that belowname is not visible if player's nametag is invisible. NPC plugin can take advantage of this by using teams to hide the original name and display a hologram instead.  
+  
+This is how you can achieve it using the following popular NPC plugins:  
 * **Citizens**:
   * 1. Select the NPC (`/npc select <ID>` or `/npc select` to select the nearest NPC)
   * 2. Hide its original nametag (which also hides belowname) using `/npc name`
