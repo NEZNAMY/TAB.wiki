@@ -46,9 +46,9 @@ There is currently only 1 way to make them not visible on NPCs. From [Additional
   
 This is how you can achieve it using the following popular NPC plugins:  
 * **Citizens**:
-  * 1. Select the NPC (`/npc select <ID>` or `/npc select` to select the nearest NPC)
-  * 2. Hide its original nametag (which also hides belowname) using `/npc name`
-  * 3. Display your desired text using `/npc hologram add <text>` ([more info](https://wiki.citizensnpcs.co/Commands#:~:text=the%20NPC%20hitbox-,/npc%20hologram,-add%20%5Btext%5D%20%7C%20set))
+  * 1 - Select the NPC (`/npc select <ID>` or `/npc select` to select the nearest NPC)
+  * 2 - Hide its original nametag (which also hides belowname) using `/npc name`
+  * 3 - Display your desired text using `/npc hologram add <text>` ([more info](https://wiki.citizensnpcs.co/Commands#:~:text=the%20NPC%20hitbox-,/npc%20hologram,-add%20%5Btext%5D%20%7C%20set))
 
 # Tips & Tricks
 ## Tip 1 - Heart symbol
