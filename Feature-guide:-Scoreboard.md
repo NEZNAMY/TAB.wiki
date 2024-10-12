@@ -20,6 +20,7 @@
 * [Examples](#examples)
   * [Example 1 - per-world scoreboards](#example-1---per-world-scoreboards)
   * [Example 2 - Periodical scoreboard switching](#example-2---periodical-scoreboard-switching)
+  * [Example 3 - Per-version scoreboards](#example-3---per-version-scoreboards)
 
 # About
 Scoreboard objective with SIDEBAR display slot.  
@@ -225,3 +226,35 @@ Then, we will use output of this animation as a display condition. If animation 
       - 'Text'
 ```
 We don't need to define display condition for second scoreboard, since if animation is not on the first frame, it has to be on the second one. If using more than 2, you will need to define display condition for all of them (except the last one).
+
+# Example 3 - Per-version scoreboards
+1.20.3 has added new features to scoreboards, which are not visible to older clients. If you want to use new features for new players while still displaying things properly for older players, you'll need to create 2 different scoreboards.  
+You'll find 2 placeholders useful for this:
+* `%player-version-id%` - Returns network ID of player's protocol version. Unlike string versions, you can perform comparisons with these. You can find all version IDs [here](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/ProtocolVersion.java). For example, 1.20.3 is 765.
+* `%bedrock%` - Returns `true` if player is using bedrock edition, which does not support new functions either.
+  
+We only want the first scoreboard for players with version 765 or greater and not bedrock players. This can be achieved with the following condition: `display-condition: "%player-version-id%>=765;%bedrock%=false"`.  
+  
+Let's go ahead and set it up (with proper spacing):
+```
+  scoreboards:
+    scoreboard-1.20.3+:
+      title: "Scoreboard for 1.20.3+ and not bedrock"
+      display-condition: "%player-version-id%>=765;%bedrock%=false" # Only display it to players using 1.20.3+ AND NOT bedrock edition
+      lines:
+        - "* &eOnline&7:||%online%"
+        - "* &eCurrent World&7:||%worldonline%"
+        - "* &eStaff&7:||%staffonline%"
+        - "* &bRank&7:||%group%"
+        - "* &bPing&7:||%ping%&8ms"
+        - "* &bWorld&7:||%world%"
+    scoreboard:
+      title: "Scoreboard for <1.20.3 and bedrock"
+      lines:
+        - "* &eOnline&7: &f%online%"
+        - "* &eCurrent World&7: &f%worldonline%"
+        - "* &eStaff&7: &f%staffonline%"
+        - "* &bRank&7: &f%group%"
+        - "* &bPing&7: &f%ping%&8ms"
+        - "* &bWorld&7: &f%world%"
+```
