@@ -90,7 +90,7 @@ conditions:
 Finally, use this condition as value in `fancy-display-players`:  
 ```
 belowname-objective:
-  fancy-display-players: "%condition:belowname1"
+  fancy-display-players: "%condition:belowname1%"
 ```
 If you are under 1.20.3 and want to make `number` and `text` conditional, create 2 condition chains, one for each value and use them.  
   
