@@ -92,5 +92,6 @@ Finally, use this condition as value in `fancy-display-players`:
 belowname-objective:
   fancy-display-players: "%condition:belowname1"
 ```
+  
 If you are under 1.20.3 and want to make `number` and `text` conditional, create 2 condition chains, one for each value and use them.  
 *Note: This is just an example, the plugin is not limited to displaying different values only per world. If you want per server values on BungeeCord, use %server% with server names. If you want worldguard regions, use %worldguard_region_name% with region names. This works for any placeholder offered by the plugin or by PlaceholderAPI.*  
