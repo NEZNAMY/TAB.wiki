@@ -11,6 +11,7 @@
 * [Limitations](#limitations)
 * [Examples](#examples)
   * [Example 1 - Per-world values](#example-1---per-world-values)
+  * [Example 2 - Hiding `text` for 1.20.3+ players](#example-2---hiding-text-for-1203-players)
 
 # About
 The scoreboard objective with BELOW_NAME display slot that adds another line of text below nametag of players. It is only visible on players within 8 block range. This value is client sided and cannot be changed by the plugin.  
@@ -87,6 +88,8 @@ conditions:
     true: "Text to display in world world2" # Player is in world world2, display the text
     false: "Text to display in other worlds" # Player is not in any of the 2 worlds
 ```
+**WARNING: DO NOT JUST RANDOMLY PASTE THIS ENTIRE "CONDITIONS" SECTION INTO YOUR CONFIG! INSTEAD, EDIT YOUR EXISTING CONDITIONS SECTION TO PREVENT HAVING THE SECTION TWICE, HAVING SECOND ONE COMPLETELY OVERRIDE THE FIRST ONE!!!**  
+  
 Finally, use this condition as value in `fancy-display-players`:  
 ```
 belowname-objective:
@@ -95,3 +98,21 @@ belowname-objective:
 If you are under 1.20.3 and want to make `number` and `text` conditional, create 2 condition chains, one for each value and use them.  
   
 *Note: This is just an example, the plugin is not limited to displaying different values only per world. If you want per server values on BungeeCord, use %server% with server names. If you want worldguard regions, use %worldguard_region_name% with region names. This works for any placeholder offered by the plugin or by PlaceholderAPI.*  
+  
+## Example 2 - Hiding `text` for 1.20.3+ players
+1.20.3 has replaced `number` field, which is limited to a white number with value configurable as `fancy-display-players`, which has no limits. However, `text` field is still visible on 1.20.3+. If you support both version ranges and want to make the best out of the new functionality, you might want to not show `text` to 1.20.3+ players anymore, since you can fully customize the text you want to display in `fancy-display-players`.  
+  
+First, let's remind outselves what `text` *actually* is. It is actually called scoreboard title. Yes, just like the one on top of sidebar, just displayed elsewhere. This is why it displays on all players and placeholders are parsed for the viewing player. With this knowledge, all we need to do is check for player's version and only show something for 1.20.3+. For this, we will use `%player-version-id%` placeholder, which returns network protocol version of player's game version, which can then be compared to.
+```
+conditions:
+  version:
+    - "%player-version-id%>=765" # 1.20.3 is 765
+  true: "" # Show empty value for 1.20.3+
+  false: "Some text to display"
+```
+**WARNING: DO NOT JUST RANDOMLY PASTE THIS ENTIRE "CONDITIONS" SECTION INTO YOUR CONFIG! INSTEAD, EDIT YOUR EXISTING CONDITIONS SECTION TO PREVENT HAVING THE SECTION TWICE, HAVING SECOND ONE COMPLETELY OVERRIDE THE FIRST ONE!!!**  
+```
+belowname-objective:
+  text: "%condition:version%"
+```
+Unfortunately, due to the limitations of this feature, there is a forced space between `number`/`fancy-display-players` and `text`, even if the `text` is empty. You'll either need to live with it, or put some shared text there to avoid having a space at the end.  
