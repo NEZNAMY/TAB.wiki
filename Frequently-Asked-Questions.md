@@ -16,6 +16,7 @@
 * [#15 - How to add images to tablist?](#15---how-to-add-images-to-tablist)
 * [#16 - Is MiniMessage supported?](#16---is-minimessage-supported)
 * [#17 - Is it possible to show amount of players in a specific group, similar to staffonline placeholder?](#17---is-it-possible-to-show-amount-of-players-in-a-specific-group-similar-to-staffonline-placeholder)
+* [#18 - Why is the plugin flagged as a virus by Windows defender?](#18---why-is-the-plugin-flagged-as-a-virus-by-windows-defender)
 
 ## #1 - Why are NPCs showing up in the tablist?
 See [Citizens FAQ](https://wiki.citizensnpcs.co/Frequently_Asked_Questions#Why_are_NPCs_showing_up_in_the_tablist.3F).
@@ -93,4 +94,7 @@ Kind of. MiniMessage support **is** included, however, this doesn't mean it is g
 This list is not final. There might still be other reasons why MiniMessage won't work for you which are not known yet. If you believe MiniMessage should be supported on your server but doesn't work, open a bug report.  
 
 ## #17 - Is it possible to show amount of players in a specific group, similar to staffonline placeholder?
-The plugin's internal placeholders are limited and this kind of functionality is not included. However, you can achieve this using PlaceholderAPI's `PlayerList` expansion and following [this example](https://github.com/Tanguygab/PlayerList-PlaceholderAPI-Expansion/wiki#list-of-players-in-group).
+The plugin's internal placeholders are limited and this kind of functionality is not included. However, you can achieve this using PlaceholderAPI's `PlayerList` expansion and following [this example](https://github.com/Tanguygab/PlayerList-PlaceholderAPI-Expansion/wiki#list-of-players-in-group).  
+  
+## #18 - Why is the plugin flagged as a virus by Windows defender?
+Unfortunately the exact cause is not known. I can't even find out because windows defender is very non-deterministic. [Here](https://www.spigotmc.org/threads/windows-defender-false-positives.639507/)'s a spigot thread confirming this.
