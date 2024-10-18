@@ -9,6 +9,8 @@
   * [Tip 1 - Heart symbol](#tip-1---heart-symbol)
   * [Tip 2 - Displaying health as 0-10 or in %](#tip-2---displaying-health-as-0-10-or-in-)
 * [Limitations](#limitations)
+* [Examples](#examples)
+  * [Example 1 - Per-world values](#example-1---per-world-values)
 
 # About
 The scoreboard objective with BELOW_NAME display slot that adds another line of text below nametag of players. It is only visible on players within 8 block range. This value is client sided and cannot be changed by the plugin.  
@@ -68,3 +70,27 @@ If you want health to display health as 0-10 instead of 0-20, you can achieve it
 * The text is same on all players, therefore cannot be personalized (such as player's faction). Only the [score] can be per-player.  
 * It appears on all entites of player type. **This includes player NPCs.**  
 * Text length is limited to 32 characters on <1.13  
+  
+# Examples
+## Example 1 - Per-world values
+This feature doesn't directly support per-world values or similar. However, this can be achieved with conditions. Let's make `fancy-display-players` conditional based on world. Let's make an example with 3 worlds. Check if player is in world `world1`, then show one text. If not, check if player is in world `world2`, then show another text. If not, show final text. This can be achieved by chaining 2 conditions:  
+```
+conditions:
+  belowname1:
+    conditions:
+    - "%world%=world1"
+    true: "Text to display in world world1" # Player is in world world1, display the text
+    false: "%condition:belowname2%" # Player is not in world world1, check another condition
+  belowname2:
+    conditions:
+    - "%world%=world2"
+    true: "Text to display in world world2" # Player is in world world2, display the text
+    false: "Text to display in other worlds" # Player is not in any of the 2 worlds
+```
+Finally, use this condition as value in `fancy-display-players`:  
+```
+belowname-objective:
+  fancy-display-players: "%condition:belowname1"
+```
+If you are under 1.20.3 and want to make `number` and `text` conditional, create 2 condition chains, one for each value and use them.  
+*Note: This is just an example, the plugin is not limited to displaying different values only per world. If you want per server values on BungeeCord, use %server% with server names. If you want worldguard regions, use %worldguard_region_name% with region names. This works for any placeholder offered by the plugin or by PlaceholderAPI.*  
