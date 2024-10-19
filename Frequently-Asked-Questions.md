@@ -97,4 +97,6 @@ This list is not final. There might still be other reasons why MiniMessage won't
 The plugin's internal placeholders are limited and this kind of functionality is not included. However, you can achieve this using PlaceholderAPI's `PlayerList` expansion and following [this example](https://github.com/Tanguygab/PlayerList-PlaceholderAPI-Expansion/wiki#list-of-players-in-group).  
   
 ## #18 - Why is the plugin flagged as a virus by Windows defender?
-Unfortunately the exact cause is not known. I can't even find out because windows defender is very non-deterministic. [Here](https://www.spigotmc.org/threads/windows-defender-false-positives.639507/)'s a spigot thread confirming this.
+First of all, this is a false positive. [Here](https://www.spigotmc.org/threads/windows-defender-false-positives.639507/)'s a spigot thread confirming it.  
+  
+After experimenting with VirusTotal it turns out the anti-virus software used there flags [bStats](https://github.com/Bastian/bStats) library as malicious. Its purpose is to collect anonymous data about servers and submitting it to [bStats.org](https://bstats.org/), where plugin authors can see how many servers use their plugins (if they didn't disable it). It also checks for CPU and OS types, which could be the reason for the false positive. [Here](https://bstats.org/plugin/bukkit/TAB%20Reborn/5304) is one of TAB's pages as an example.
