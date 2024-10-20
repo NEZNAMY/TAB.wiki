@@ -13,6 +13,7 @@
   * [Additional note 2 - Global playerlist incompatibility](#additional-note-2---global-playerlist-incompatibility)
   * [Additional note 3 - Entries in chat complete [1.19.3 - 1.21.1]](#additional-note-3---entries-in-chat-complete-1193---1211)
   * [Additional note 4 - Per world playerlist incompatibility](#additional-note-4---per-world-playerlist-incompatibility)
+  * [Additional note 5 - Second layer of skin missing](#additional-note-5---second-layer-of-skin-missing)
 * [Examples](#examples)
   * [Example 1 - Per-server columns](#example-1---per-server-columns)
 
@@ -209,6 +210,9 @@ You can also replicate "ignore-effect-in-worlds" by creating a layout with condi
 ```
 </details>
 
+## Additional note 5 - Second layer of skin missing
+Layout works by creating 80 fake entries, pushing real players out of the tablist. Unfortunately, players must be spawned around the player viewing the tablist in order to see second layer of their skin. Since those fake entries you see are not the actual players and aren't spawned, as a result, you won't see second layer of skin of players. This can only be fixed by actually letting the real entries display in the tablist, which would require a rework of the feature, which is not planned.  
+  
 # Examples
 ## Example 1 - Per-server columns
 ```
