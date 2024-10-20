@@ -5,7 +5,7 @@
 * [#4 - Why is player sorting not working?](#4---why-is-player-sorting-not-working)
 * [#5 - How to add players to %staffonline% placeholder?](#5---how-to-add-players-to-the-staffonline-placeholder)
 * [#6 - How to make player heads visible in tablist?](#6---how-to-make-player-heads-visible-in-tablist)
-* [#7 - Where can i find current default config files?](https://github.com/NEZNAMY/TAB/tree/master/shared/src/main/resources/config)
+* [#7 - Where can i find current default config files?](#7---where-can-i-find-current-default-config-files)
 * [#8 - How can I split players into multiple columns?](#8---how-can-i-split-players-into-multiple-columns)
 * [#9 - How to use space in prefix/suffix command?](#9---how-to-use-spaces-in-prefixsuffix-command)
 * [#10 - Can I change/remove the green connection bar in tablist?](#10---can-i-changeremove-the-green-connection-bar-in-tablist)
@@ -45,7 +45,10 @@ If you want to allow pirates on your server, you can still display heads for pla
 Same goes for disabling heads - you cannot disable them if you have online mode enabled.  
 
 ## #7 - Where can i find current default config files?
-You can find all default files in the [source code](https://github.com/NEZNAMY/TAB/tree/master/shared/src/main/resources). You can also delete or rename a file and the plugin will regenerate it.
+You can do any of the following:
+* Check the [source code](https://github.com/NEZNAMY/TAB/tree/master/shared/src/main/resources/config). 
+* Delete or rename a file and the plugin will regenerate it.
+* Open the plugin jar as a zip file and take files from there.
 
 ## #8 - How can I split players into multiple columns?
 Players are put into columns by the client, it is not managed by the server. The only way is to get more players. They automatically split into more columns at 21, 41 and 61 players (due to limit of 20 entries per column). If you don't mind getting all 80 slots filled with fake player slots, check out the [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) feature.
