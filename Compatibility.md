@@ -28,18 +28,18 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         <tr>
             <td rowspan=2>Vanilla</td>
             <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> (+forge hybrids)</td>
-            <td>✔ (1.5 - 1.21.2)</td>
+            <td>✔ (1.5 - 1.21.3)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.spongepowered.org/">Sponge</a></td>
-            <td>✔ (1.9<sup>1</sup> - 1.21.1)</td>
+            <td>✔ (1.9<sup>1</sup> - 1.21.2)</td>
         </tr>
     </tbody>
     <tbody>
         <tr>
             <td rowspan=2>Modded</td>
             <td rowspan=1><a href="https://fabricmc.net">Fabric</a></td>
-            <td>✔ (1.14.4 - 1.21.2)</td>
+            <td>✔ (1.14.4 - 1.21.3)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://minecraftforge.net">Forge</a></td>
