@@ -22,15 +22,6 @@ This example uses the placeholder of the [eGlow](https://www.spigotmc.org/resour
 _DEFAULT_:
   tagprefix: '%vault-prefix%%eglow_glowcolor%'
 ```
-  
-Keep in mind glow color is the same as name color. That's because there's only one field handling both values. However, you can bypass this with [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode). When enabling it, you'll get access to `customtagname` property, which is really just a part of the final armor stand string and can be freely modified.  
-  
-To do so, you can configure for example  
-```
-_DEFAULT_:
-  customtagname: '&2%player%'
-```
-With this example, all players will have green visible name, despite their glow color.
 
 ## Examples of glow plugins
 - [eGlow](https://www.spigotmc.org/resources/63295/) (%eglow_glowcolor%) (Paid)
