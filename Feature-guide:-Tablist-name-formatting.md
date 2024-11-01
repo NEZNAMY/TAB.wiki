@@ -128,6 +128,7 @@ To set the values for the respective formatting, use the following:
 * `TabListFormatManager#setPrefix(TabPlayer, String)`
 * `TabListFormatManager#setName(TabPlayer, String)`
 * `TabListFormatManager#setSuffix(TabPlayer, String)`
+  
 To reset the values, set them to `null`.
   
 To get custom values previously set using the API (they will return `null` if no custom value is set):
