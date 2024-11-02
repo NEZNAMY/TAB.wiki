@@ -38,7 +38,7 @@ conditions:
     yes: "%player%"              # If nickname = player name -> player is not nicked
     no: "~%essentials_nickname%" # If nickname != player name -> player is nicked
 ```
-Then, use `%condition:nick%` in your `customtabname` & `customtagname` instead of the placeholder directly.
+Then, use `%condition:nick%` in your `customtabname` instead of the placeholder directly.
 
 # Tip 2 - Sorting nicked players with lowest priority
 Let's say your sorting list looks like this:  
