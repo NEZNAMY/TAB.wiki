@@ -38,7 +38,7 @@ Welcome:  #this is name of the animation
 This is an animation called `Welcome` with `change-interval` of `400` milliseconds, which is 2.5 refreshes per second. `Texts` are the actual frames of animation.  
 
 # Using an animation  
-To use an animation, use `%animation:<name>%` format. In the example above it's `%animation:Welcome%`. Animations are supported everywhere. That includes header/footer, prefix/suffix, belowname, yellow number, bossbar and more.
+To use an animation, use `%animation:<name>%` format. In the example above it's `%animation:Welcome%`. Animations are supported everywhere. That includes header/footer, prefix/suffix, belowname, playerlist objective, bossbar and more.
 
 # Tips & Tricks
 * Animations don't need to be fast. You can use them as a changing text in general.  
