@@ -12,7 +12,6 @@
 * [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#api)
 * [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#api)
-* [Unlimited nametag mode](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Unlimited-nametag-mode#api)
 
 # Adding the dependency
 
