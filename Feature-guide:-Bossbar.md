@@ -1,29 +1,29 @@
 # Content
 * [About](#about)
 * [Configuration](#configuration)
-  * [Defining bossbars](#defining-bossbars)
-    * [style](#style)
-    * [color](#color)
-    * [progress](#progress)
-    * [text](#text)
-    * [announcement-bar](#announcement-bar)
-    * [display-condition](#display-condition)
-  * [Announce command](#announce-command)
-  * [Additional settings](#additional-settings)
+    * [Defining bossbars](#defining-bossbars)
+        * [style](#style)
+        * [color](#color)
+        * [progress](#progress)
+        * [text](#text)
+        * [announcement-bar](#announcement-bar)
+        * [display-condition](#display-condition)
+    * [Announce command](#announce-command)
+    * [Additional settings](#additional-settings)
 * [Limitations](#limitations)
 * [Additional info](#additional-info)
-  * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
-  * [Additional note 2 - Not hiding on server switch](#additional-note-2---not-hiding-on-server-switch)
+    * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
+    * [Additional note 2 - Not hiding on server switch](#additional-note-2---not-hiding-on-server-switch)
 * [API](#api)
 * [Tips & Tricks](#tips--tricks)
-  * [Tip 1 - Animated bossbar color](#tip-1---animated-bossbar-color)
-  * [Tip 2 - Switching between bossbars with condition](#tip-2---switching-between-bossbars-with-condition)
+    * [Tip 1 - Animated bossbar color](#tip-1---animated-bossbar-color)
+    * [Tip 2 - Switching between bossbars with condition](#tip-2---switching-between-bossbars-with-condition)
 
 # About
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)  
-Bars with text on top of the screen originally designed to display health of ender dragon & wither, but plugins found another use for it. In 1.9 mojang added a packet dedicated to displaying text without requiring an entity and allowing customizable color and style as well. TAB only supports this new functionality and the feature does not support 1.8 and lower.  
-  
-This feature can be configured in **config.yml** under **bossbar** section.  
+Bars with text on top of the screen originally designed to display health of ender dragon & wither, but plugins found another use for it. In 1.9 mojang added a packet dedicated to displaying text without requiring an entity and allowing customizable color and style as well. TAB only supports this new functionality and the feature does not support 1.8 and lower.
+
+This feature can be configured in **config.yml** under **bossbar** section.
 
 # Configuration
 ## Defining bossbars
@@ -36,22 +36,22 @@ bossbar:
       progress: "100"
       text: "&fWebsite: &bwww.domain.com"
 ```
-Every bossbar line has 4 properties:  
+Every bossbar line has 4 properties:
 
 ### style
 Type of bossbar division.  
 You can choose from 5 styles: **PROGRESS**, **NOTCHED_6**, **NOTCHED_10**, **NOTCHED_12** and **NOTCHED_20**  
 ![](https://images-ext-1.discordapp.net/external/yMuJNksnulOd_ZtI3yGw6CaQhon-ewVHsqaMzT8RcGk/https/image.prntscr.com/image/FzWSvsalTW6YVRPPK3oa9g.png)  
-These were defined by mojang, no other options are available. Other plugins may be using different names, but it's the same result in the end.  
-  
-  
+These were defined by mojang, no other options are available. Other plugins may be using different names, but it's the same result in the end.
+
+
 ### color
 Color of bossbar.  
 You can choose from 7 colors: **BLUE**, **GREEN**, **PINK**, **PURPLE**, **RED**, **WHITE** and **YELLOW**  
 ![](https://images-ext-2.discordapp.net/external/MwNGvtNT0vspb_xiGUyx_WQNayvSmb8h0Sk4W7Vxfoc/https/image.prntscr.com/image/fM7kq5XIRCiTN5n-ffpNyA.png)  
-These were defined by mojang, no other options are available.  
-  
-  
+These were defined by mojang, no other options are available.
+
+
 ### progress
 A number from 0 to 100. Accepts decimals.  
 ![image](https://user-images.githubusercontent.com/6338394/196031770-2208848c-8e38-44cc-aa49-c86427160cab.png)  
@@ -62,7 +62,7 @@ Replace the text in between the `{}` with the actual placeholder you want to use
 You cannot use the `%placeholder%` format inside the math placeholder.
 
 Example for showing a player's health: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
-  
+
 ### text
 Text of the bossbar. Length is not limited, supports RGB codes on 1.16+. Does not support newlines.
 
@@ -80,7 +80,7 @@ bossbar:
 ```
 ### display-condition
 [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for player to see the bossbar. Even when using announce command on a bossbar with display condition, players must meet it to see the bossbar. When condition is not defined, bossbar has no requirement to be displayed.  
-**Example**:  
+**Example**:
 ```
 bossbar:
   bars:
@@ -94,9 +94,10 @@ bossbar:
 
 ## Announce command
 `/tab bossbar announce <name> <time>`  
-`name` is name of bossbar defined in config.yml under **bossbar** section, `time` is length of display time in seconds.  
+`name` is name of bossbar defined in config.yml under **bossbar** section, `time` is length of display time in seconds.
 
-When using a bossbar announcement, you have a new placeholder available: `%countdown%` that shows remaining time of the announce in seconds. You can further use this placeholder in progress for example, using Math expansion from PlaceholderAPI, such as `%math_{tab_placeholder_countdown}/<total time>*100%`.  
+When using a bossbar announcement, you have a new placeholder available: `%countdown%` that shows remaining time of the announcement in seconds. 
+You can further use this placeholder in progress for example, using Math expansion from PlaceholderAPI, such as `%math_{tab_placeholder_countdown}/<total time>*100%`.
 
 ## Additional settings
 | Option name | Default value | Description |
@@ -113,25 +114,25 @@ When using a bossbar announcement, you have a new placeholder available: `%count
 # Additional info
 ## Additional note 1 - Hiding bar itself
 If you want to hide the bossbar itself and only show text, this is possible, but not from the plugin's side. You'll need to create a custom resource pack where the bar doesn't show up and only text does. Then, you need to force your players to get the resource pack.
-  
+
 ## Additional note 2 - Not hiding on server switch
-When under a BungeeCord network and having TAB installed on backend server and switching to another server, the bossbar will not hide. This is because BungeeCord makes it look like a world switch to the client. To avoid this, the only way is to install TAB on BungeeCord and disable bossbar on that server.  
+When under a BungeeCord network and having TAB installed on backend server and switching to another server, the bossbar will not hide. This is because BungeeCord makes it look like a world switch to the client. To avoid this, the only way is to install TAB on BungeeCord and disable bossbar on that server.
 
 # API
-*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
-  
-To access this feature, you'll need to obtain `BossBarManager` instance. Get it using `TabAPI.getInstance().getBossBarManager()`. If this feature is disabled, the method will return `null`.  
-  
+*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
+
+To access this feature, you'll need to obtain `BossBarManager` instance. Get it using `TabAPI.getInstance().getBossBarManager()`. If this feature is disabled, the method will return `null`.
+
 A boss bar is made up of a few things:
-* A name. This is either the name given in the config, if the bar was loaded from the config, or a random UUID string when created with API.  
+* A name. This is either the name given in the config, if the bar was loaded from the config, or a random UUID string when created with API.
 * A title. This is the display message of the boss bar.
 * The progress from 0 to 100.
 * The color. This determines what color the boss bar will appear when it is shown to clients.
-* The style. This determines how many segments, if any, the boss bar will be split in to.
+* The style. This determines how many segments, if any, the boss bar will be split to.
 
-Let's start with methods in `BossBarManager`:  
-* `BossBarManager#createBossBar(String, float, BarColor, BarStyle` - Creates new bossbar using direct values.  
-* `BossBarManager#createBossBar(String, String, String, String` - Creates new bossbar. Accepts all of the previous as strings, to allow for placeholders, though the given placeholders must match the requirements (progress will be a number, color and style matching enum names).
+Let's start with methods in `BossBarManager`:
+* `BossBarManager#createBossBar(String, float, BarColor, BarStyle` - Creates new bossbar using direct values.
+* `BossBarManager#createBossBar(String, String, String, String` - Creates new bossbar. Accepts all the previous parameters as strings, to allow for placeholders, though the given placeholders must match the requirements (progress will be a number, color and style matching enum names).
 * `BossBarManager#getBossBar(String)` - Returns bossbar by name defined in config.
 * `BossBarManager#toggleBossBar(TabPlayer, boolean)` - Toggles all bossbars for specified player. The boolean flags whether toggle message defined in messages.yml should be sent to the player or not.
 * `BossBarManager#hasBossBarVisible(TabPlayer)` - Returns `true` if player has bossbars visible, `false` if disabled using toggling.
@@ -140,8 +141,8 @@ Let's start with methods in `BossBarManager`:
 * `BossBarManager#announceBossBar(String, int)` - Sends bossbar with specified name in config to all players for `int` milliseconds.
 * `BossBarManager#getAnnouncedBossBars()` - Returns all bossbars, which are currently being announced.
 * `BossBarManager#getRegisteredBossBars()` - Returns map of all registered bossbars using configuration or the API.
-  
-Methods in `BossBar`:  
+
+Methods in `BossBar`:
 * `BossBar#getName()` - Returns name of the bossbar defined in config, or randomly generated UUID string when generated using API.
 * `BossBar#setTitle(String)` - Sets title. Accepts placeholders, which will be replaced and periodically updated.
 * `BossBar#setProgress(String)` - Sets progress. Accepts placeholders, which will be replaced and periodically updated.
@@ -171,7 +172,7 @@ BossColor:
     - "BLUE"
     - "YELLOW"
 ```
-Then, use the animation in bossbar configuration  
+Then, use the animation in bossbar configuration
 ```
   bars:
     ServerInfo:
@@ -185,7 +186,7 @@ You can do the same with progress, style and text as well.
 
 ## Tip 2 - Switching between bossbars with condition
 If you want the plugin to switch between bossbars based on a condition, first consider using condition for text itself (or some other property). If this is not an option (you want text, color, style and progress to be different, which would result in 4 conditions), create 2 bars and give them the same condition, except negate it. If your original condition uses `=`, make second condition use `!=`. For number comparisons, negate `<` using `>=` and so on.  
-**Example**:  
+**Example**:
 ```
   bars:
     full:
