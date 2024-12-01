@@ -1,5 +1,5 @@
 # About
-This page lists all of the commands and permissions that are available with TAB. Commands have required permissions associated with them.
+This page lists all the commands and permissions that are available with TAB. Commands have required permissions associated with them.
 
 **BungeeCord / Velocity users:**
 * If you have TAB installed **on the proxy**, use **/btab** instead of /tab. Permissions are the same.
