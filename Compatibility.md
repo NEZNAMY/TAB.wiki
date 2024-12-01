@@ -63,7 +63,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
 * Compile the plugin yourself and use the jar from `sponge7/build/libs`, which only contains sponge support instead of the universal jar from `jar/build/libs`.
 * Unzip the plugin jar, go to `me/neznamy/tab/platforms/` and delete everything except `sponge7`.  
   
-<sup>2</sup> Latest only doesn't mean only the latest build will work, it means the plugin was made to be compatible with latest version/build. Since breaking changes don't happen too often, it means a wide range of versions is usually supported. When a breaking change occurs, plugin is updated to support new version, automatically making old versions incompatible. Since proxies support all client versions, there is never a reason to stay outdated, so you can always safely update to new version version/build of your proxy software if plugin requires it.  
+<sup>2</sup> Latest only doesn't mean only the latest build will work, it means the plugin was made to be compatible with latest version/build. Since breaking changes don't happen too often, it means a wide range of versions is usually supported. When a breaking change occurs, plugin is updated to support new version, automatically making old versions incompatible. Since proxies support all client versions, there is never a reason to stay outdated, so you can always safely update to new version/build of your proxy software if plugin requires it.  
   
 # Supported features per platform
 | Feature \ Platform | Bukkit / Hybrid | Sponge | Fabric | BungeeCord | Velocity |
