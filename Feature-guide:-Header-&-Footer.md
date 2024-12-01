@@ -11,18 +11,18 @@
 * [API](#api)
 
 # About
-Minecraft feature **introduced in 1.8** showing text above and below playerlist. It cannot be displayed on 1.7 clients in any way.  
-  
-![](https://images-ext-2.discordapp.net/external/Jm9G7_fX8Rq4KU-Syj57W2a_leel380bZ4lmd6c0vBs/https/image.prntscr.com/image/qvuAdtgZTDeZ4IeABi8I3g.png) 
+Minecraft feature **introduced in 1.8** showing text above and below playerlist. It cannot be displayed on 1.7 clients in any way.
 
-# Configuration  
+![](https://images-ext-2.discordapp.net/external/Jm9G7_fX8Rq4KU-Syj57W2a_leel380bZ4lmd6c0vBs/https/image.prntscr.com/image/qvuAdtgZTDeZ4IeABi8I3g.png)
+
+# Configuration
 | Option name | Default value | Description |
 | ------------- | ------------- | ------------- |
 | enabled | true | Enables / Disables the feature |
 | disable-condition | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever. |
 
-## Global settings  
-The example above is using this configuration:  
+## Global settings
+The example above is using this configuration:
 ```
 header-footer:
   header:
@@ -33,7 +33,7 @@ header-footer:
   - "2nd line of footer"
 ```
 It is the default header/footer for everyone, unless overridden in some way.
-  
+
 ## Per-world / per-server
 ```
 header-footer:
@@ -53,7 +53,7 @@ header-footer:
 
 For multiple worlds/servers to share the same settings, separate them with `;`.  
 For worlds/servers starting with a specified text, use `*` after the shared part. For ending with a shared part, use `*` at the beginning.  
-Example:  
+Example:
 ```
 header-footer:
   per-world:
@@ -64,7 +64,7 @@ header-footer:
       header:
         - "Header in all worlds starting with lobby-"
 ```
-  
+
 **Note**: To make per-world work on BungeeCord, install the [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on your backend servers.
 
 ## Per-group / per-player
@@ -85,14 +85,14 @@ Same for users, which can be configured in **users.yml**.
 
 # Additional info
 ## Additional note 1 - Not resetting on server switch
-When under a BungeeCord network and having TAB installed on backend server and switching to another server, the header/footer will not reset. This is because BungeeCord makes it look like a world switch to the client. To avoid this, you have 2 options:  
+When under a BungeeCord network and having TAB installed on backend server and switching to another server, the header/footer will not reset. This is because BungeeCord makes it look like a world switch to the client. To avoid this, you have 2 options:
 * Install TAB on BungeeCord and disable header/footer on the server.
-* Install a(nother) plugin that sends some, or even empty header/footer on join.
+* Install a plugin that sends some, or even empty header/footer on join.
 
 # Tips & Tricks
 ## Tip 1 - Dynamic line count
 The entire header is just a single character sequence that allows newline symbol (`\n`) for new lines. It is only being split into multiple lines in config for convenience to make it readable when configuring and editing. Same for footer.  
-If using a placeholder that returns the newline symbol, it will create a new line. You can use this to your advantage and create a [conditional placeholder](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) or an [animation](https://github.com/NEZNAMY/TAB/wiki/Animations) that includes newline in some frames.  
+If using a placeholder that returns the newline symbol, it will create a new line. You can use this to your advantage and create a [conditional placeholder](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) or an [animation](https://github.com/NEZNAMY/TAB/wiki/Animations) that includes newline in some frames.
 <details>
   <summary>Example</summary>
 
@@ -113,10 +113,10 @@ header-footer:
 </details>
 
 # API
-*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*  
-  
-To access this feature, you'll need to obtain `HeaderFooterManager` instance. Get it using `TabAPI.getInstance().getHeaderFooterManager()`. If this feature is disabled, the method will return `null`.  
-  
+*To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
+
+To access this feature, you'll need to obtain `HeaderFooterManager` instance. Get it using `TabAPI.getInstance().getHeaderFooterManager()`. If this feature is disabled, the method will return `null`.
+
 To set the header and/or footer for a player, use the following:
 * `HeaderFooterManager#setHeader(TabPlayer, String)`
 * `HeaderFooterManager#setFooter(TabPlayer, String)`
