@@ -11,7 +11,6 @@ The usage can be checked at any time using [**/tab cpu**](https://github.com/NEZ
 * [#7 - [BungeeCord / Velocity] Disable TAB expansion](#7---bungeecord--velocity-disable-tab-expansion)
 * [#8 - [BungeeCord / Velocity] Disable update-latency option in global playerlist](#8---bungeecord--velocity-disable-update-latency-option-in-global-playerlist)
 * [#9 - [BungeeCord] Disable ByteBuf deserialization](#9---bungeecord-disable-bytebuf-deserialization)
-* [#10 - [Velocity] Disable header/footer translation](#10---velocity-disable-headerfooter-translation)
 
 # #1 - [All platforms] Static text instead of placeholders
 Static text doesn't need to be refreshed periodically, resulting in better performance.
@@ -126,15 +125,3 @@ are a few examples of software and their team names, which you may find helpful.
 TAB checks for packets sent by other plugins, and if another plugin sends a scoreboard,
 TAB hides its own and resends it after the other plugin removes it.
 This check cannot be disabled if the scoreboard is enabled.
-
-# #10 - [Velocity] Disable header/footer translation
-Velocity offers header/footer translation of translatable components.
-However, TAB does not use these.
-Despite that, Velocity's attempt to "translate" the components is still there,
-causing the whole feature to use up to 3x more CPU than it would without it.
-There is no way to disable this inside Velocity itself,
-however, there is a third party [fork](https://github.com/GemstoneGG/Velocity-CTD/) that offers it.  
-**Use at your own risk**.  
-After installing, default velocity.toml file will contain `translate-header-footer = true` option.
-If just upgrading, you will need to add it there yourself.
-Setting it to `false` will disable this function.
