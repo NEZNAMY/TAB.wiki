@@ -165,6 +165,7 @@ If you need this, you should consider [conditional placeholders](https://github.
 If conditional placeholders would be too complicated to use, there are alternate ways. The main point of the solution is to create different placeholder that eventually calls the same function and returns the same result. This can be done by "wrapping" the placeholder into another one. The easiest way using existing TAB's functions is using animations. Create an animation with a single frame that contains the placeholder and configure replacements for that placeholder instead. 
 <details>
   <summary>Example for %ping%</summary>
+
 **animations.yml**:
 ```
 ping:
@@ -181,4 +182,5 @@ placeholder-output-replacements:
     "else": "&c%animation:ping%"
 ```
 Now, you can use `%ping%` for original output and `%animation:ping%` for replaced.  
+
 </details>
