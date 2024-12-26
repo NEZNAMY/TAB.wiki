@@ -6,13 +6,13 @@
   * [Mixed installation](#mixed-installation)
 * [Updating the plugin](#updating-the-plugin)
 
-# Bukkit/Spigot
+# Bukkit
 Installation on Bukkit/Spigot/Paper is as simple as it can be.
 Put the plugin into the plugins folder and restart the server.  
 Dynamic (re)loads at runtime such as `/plugman load tab` to load the plugin are fully supported.
 However, plugins hooking into TAB may break when you use plugman to reload it.
 
-# BungeeCord
+# BungeeCord / Velocity
 ## Proxy installation
 This is the recommended setup.
 Put the plugin into the plugins folder of the proxy server and restart it.  
