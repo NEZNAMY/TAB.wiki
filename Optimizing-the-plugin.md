@@ -51,7 +51,10 @@ Using a higher interval will help if needed, but may lead to misleading info in 
 Though RGB colors look good, they require the text to be split into several components with `color` field used instead of the whole text pasted into the `text` field. This is a complicated process that takes quite some time. Sticking to legacy colors results in better performance.
 
 # #4 - [All platforms] Don't use animations
-While animations look cool, they also have a high resource usage. This is because they work by spamming updates every time an animation switches to a new frame. When animations are not used, no updates need to be sent (unless another placeholder changes value), not causing extra CPU usage.
+While animations look cool, they also have a high resource usage.
+This is because they work by spamming updates every time an animation switches to a new frame.
+When animations are not used, no updates need to be sent (unless another placeholder changes value),
+not causing extra CPU usage.
 
 # #5 - [All platforms] Disable anti-override
 By default, TAB prevents other plugins from overriding it.
@@ -95,7 +98,9 @@ default value
 ```
 permission-refresh-interval: 1000
 ```
-refreshes them every second. If you don't need any permission/group changes to take effect within a second, you can increase this value for better performance.
+Refreshes them every second.
+If you don't need any permission/group changes to take effect within a second,
+you can increase this value for better performance.
 
 # #8 - [BungeeCord / Velocity] Disable TAB expansion
 To maximize the performance of TAB's response to PlaceholderAPI request,
@@ -118,11 +123,11 @@ In order for anti-override to work properly, some packets must be manually deser
 scoreboard-teams:
   anti-override: false
 ```
-Whether you need anti-override or not depends on the configuration of your plugins. 
-The easiest way is to have it enabled and see if you get `anti-override.log` file in TAB folder. 
+Whether you need anti-override or not depends on the configuration of your plugins.
+The easiest way is to have it enabled and see if you get `anti-override.log` file in TAB folder.
 If you don't, you don't need it.
-If you do, you'll need to do some configuring. 
-[Here](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#additional-note-3---compatibility-issues-with-other-plugins) 
+If you do, you'll need to do some configuring.
+[Here](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#additional-note-3---compatibility-issues-with-other-plugins)
 are a few examples of software and their team names, which you may find helpful.
 
 #2 - Scoreboard detection of other plugins
