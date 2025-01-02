@@ -163,7 +163,7 @@ To make the symbol display correctly without messing up placeholders, use `%%` t
 ## Internal placeholder is not working
 All TAB's internal placeholders are listed above. Some of them are bukkit only (meaning they won't work on bungeecord) and some are bungee only. **Trying to use a bukkit-only placeholder on bungeecord will not work.**  
 If you want to use those, [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) and find their PlaceholderAPI equivalent. A large portion of those are included on [PlaceholderAPI's wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders).  
-For example, you can use %vault_prefix% instead of %vault-prefix%, %player_health% instead of %health% and so on.
+For example, you can use %vault_prefix% instead of %vault-prefix%, %player_health_rounded% instead of %health% and so on.
 
 ## PlaceholderAPI placeholder is not working
 If you have TAB installed on bungeecord, make sure you [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) as there is no other way to retrieve data from technically a different server.
