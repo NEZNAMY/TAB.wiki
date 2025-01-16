@@ -11,9 +11,9 @@
 * [Additional info](#additional-info)
   * [Additional note 1 - Playerlist objective incompatibility](#additional-note-1---playerlist-objective-incompatibility)
   * [Additional note 2 - Global playerlist incompatibility](#additional-note-2---global-playerlist-incompatibility)
-  * [Additional note 3 - Entries in chat complete [1.19.3 - 1.21.1]](#additional-note-3---entries-in-chat-complete-1193---1211)
+  * [Additional note 3 - [1.19.3 - 1.21.1] Entries in chat complete](#additional-note-3---1193---1211-entries-in-chat-complete)
   * [Additional note 4 - Per world playerlist incompatibility](#additional-note-4---per-world-playerlist-incompatibility)
-  * [Additional note 5 - Second layer of skin missing](#additional-note-5---second-layer-of-skin-missing)
+  * [Additional note 5 - [1.8 - 1.21.3] Second layer of skin missing](#additional-note-5---18---1213-second-layer-of-skin-missing)
 * [Examples](#examples)
   * [Example 1 - Per-server columns](#example-1---per-server-columns)
 
@@ -166,7 +166,7 @@ The way this feature works is by pushing all real players out of the tablist and
 As a result, enabling [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) feature won't make any difference, since real players aren't visible in the tablist.  
 Layout feature is capable of working with all online players connected to the server where TAB is installed, meaning it can show players from all servers when installed on BungeeCord. Because of this, if you use layout, you can disable global playerlist to reduce resource usage.
 
-## Additional note 3 - Entries in chat complete [1.19.3 - 1.21.1]
+## Additional note 3 - [1.19.3 - 1.21.1] Entries in chat complete
 From 1.19.3 until 1.21.1 (inclusive), entries will also appear in chat complete.
 The mechanic used to hide them on <1.19.3 can no longer be used since 1.19.3.
 1.21.2 has added a new way of sorting players, which is being taken advantage of to restore empty chat complete.  
@@ -232,13 +232,14 @@ You can also replicate "ignore-effect-in-worlds" by creating a layout with condi
 ```
 </details>
 
-## Additional note 5 - Second layer of skin missing
+## Additional note 5 - [1.8 - 1.21.3] Second layer of skin missing
 Layout works by creating 80 fake entries, pushing real players out of the tablist.
 Unfortunately, players must be spawned around the player viewing the tablist to see the second layer of their skin.
 Since those fake entries you see are not the actual players and aren't spawned,
 as a result, you won't see the second layers of skins.
 This can only be fixed by actually letting the real entries display in the tablist,
-which would require a rework of the feature, which is not planned.
+which would require a rework of the feature, which is not planned.  
+**1.21.4 has added a new tablist option called "show hats", which layout sets to true. They will be visible for 1.21.4+ players on 1.21.4+ servers (using a proxy counts as being latest).**  
 
 # Examples
 ## Example 1 - Per-server columns
