@@ -112,7 +112,6 @@ To ensure the best possible experience, TAB is currently checking for player's v
 * [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout):
   * Disabled for 1.7 and lower due to massive tablist differences and plugin not being adapted to those
   * Use alternate method of sorting the entries for 1.19.3+ using entry names, as the previous, better option was removed
-* Use RGB color codes for 1.16+ and use closest (or forced) legacy color for 1.15-
 * Use 1.9+ bossbar on 1.8 servers for 1.9+ players using ViaVersion API
 * Disable [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) for 1.7 and lower due to a 16-character limit total to take advantage of the mechanic where nametags are displayed in tablist, which extends the limit to up to 48 characters (16 prefix, 16 name, 16 suffix)
 * Play around <1.13 limitations of [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard)
@@ -122,8 +121,6 @@ When version detection fails, plugin's workarounds will be wrong and cause probl
 * Nametag prefix/suffix being cut to 16 characters, even for 1.13+ clients
 * Scoreboard lines limited to ~26 characters, even for 1.13+ clients
 * Scoreboard lines limited to 14 characters for < 1.13 clients
-* Scoreboard lines might be out of order
-* RGB colors displayed as legacy colors for 1.16+ clients
 * Layout being out of order for 1.19.3+ clients
 
 # Debug config option
