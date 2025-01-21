@@ -35,7 +35,7 @@
 
 ## Other
 * [Additional information](https://github.com/NEZNAMY/TAB/wiki/Additional-information)
-* [Bedrock comptibility](https://github.com/NEZNAMY/TAB/wiki/Bedrock-compatibility)
+* [Bedrock compatibility](https://github.com/NEZNAMY/TAB/wiki/Bedrock-compatibility)
 * [Client-sided mechanics](https://github.com/NEZNAMY/TAB/wiki/Client%E2%80%90sided-mechanics)
 * [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API)
 * [How to display name from nickname plugins](https://github.com/NEZNAMY/TAB/wiki/How-to-display-name-from-nickname-plugins)
