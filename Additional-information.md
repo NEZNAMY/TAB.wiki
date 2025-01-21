@@ -108,20 +108,16 @@ Player game version detection may fail. Here are a few possible scenarios why:
 When a player's game version is not detected correctly, player's experience will be very limited, see below.
 
 ## Differences
-To ensure the best possible experience, TAB is currently checking for player's version to:
-* [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout):
-  * Disabled for 1.7 and lower due to massive tablist differences and plugin not being adapted to those
-  * Use alternate method of sorting the entries for 1.19.3+ using entry names, as the previous, better option was removed
-* Use 1.9+ bossbar on 1.8 servers for 1.9+ players using ViaVersion API
-* Disable [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) for 1.7 and lower due to a 16-character limit total to take advantage of the mechanic where nametags are displayed in tablist, which extends the limit to up to 48 characters (16 prefix, 16 name, 16 suffix)
-* Play around <1.13 limitations of [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard)
-* Cutting nametag prefix/suffix to 16 characters for <1.13, but keeping it full for 1.13+
+To ensure the best possible experience, TAB is currently checking for player's version to alter its logic in some way. If player version is not detected correctly, a side effect might occur instead, making the situation worse. You will not experience all of these, only those that affect the version difference between the server and client.  
 
-When version detection fails, plugin's workarounds will be wrong and cause problems, such as:
-* Nametag prefix/suffix being cut to 16 characters, even for 1.13+ clients
-* Scoreboard lines limited to ~26 characters, even for 1.13+ clients
-* Scoreboard lines limited to 14 characters for < 1.13 clients
-* Layout being out of order for 1.19.3+ clients
+| Change of logic | Negative side effect if version is not detected correctly |
+| ------------- | ------------- |
+| Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) for 1.7 players | [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) entries being sent into the tablist of the player, breaking it as the layout is not designed support 1.7 |
+| use alternate way of sorting [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) entries for 1.19.3 - 1.21.1 as the optimal sorting way cannot be used | [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) entries being out of order for 1.19.3 - 1.21.1 <br />Layout entries appearing in chat complete for <1.19.3 even if they don't have to |
+| Show 1.9+ bossbar on 1.8 servers for 1.9+ players using ViaVersion API| No 1.9+ bossbar for 1.9+ players on 1.8 server |
+| Disabling [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting) for 1.7 and lower due to a 16-character limit total to take advantage of the mechanic where nametags are displayed in tablist, which extends the limit to up to 48 characters (16 prefix, 16 name, 16 suffix) | Trying to fit the entire formatting into 16 characters, resulting in massive cutting and nametag feature not working |
+| Play around <1.13 limitations of [Scoreboard](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard) | Scoreboard lines limited to ~26 characters, even for 1.13+ clients <br />Scoreboard lines limited to 14 characters for < 1.13 clients |
+| Cutting nametag prefix/suffix to 16 characters for <1.13, but keeping it full for 1.13+ | Nametag prefix/suffix being cut to 16 characters, even for 1.13+ clients |
 
 # Debug config option
 You may have noticed `debug: false` in your config.
