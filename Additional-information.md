@@ -31,11 +31,9 @@ It is a job of plugin allowing bedrock clients to connect (probably Geyser) to c
 If you are experiencing an issue on bedrock but not java, it is most likely not an issue in TAB code.
 
 Currently, TAB does check for bedrock clients for:
-* Displaying scoreboard numbers as 1–15 instead of all 0 even if it's set to all 0, because lines would not be ordered correctly.
 * Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) for bedrock players.
-* Disabling [Playerlist objective](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Playerlist-Objective) for bedrock players due to many issues with the feature on bedrock.
 
-These are the only 3 known changes that are required on TAB side.
+This is the only known change that is required on TAB's side.
 
 ## Issues with `.` in name
 If you configured Geyser to prefix bedrock player names with `.`, it will mess up config loading,
