@@ -4,7 +4,6 @@
   * [Magic codes](#magic-codes)
 * [Invalid code handling](#invalid-code-handling)
 * [Compatibility with <1.16](#compatibility-with-116)
-  * [Manually defining legacy color](#manually-defining-legacy-color)
 * [Fonts](#fonts)
   * [Usage](#usage-1)
   * [Compatibility with RGB and gradients](#compatibility-with-rgb-and-gradients)
