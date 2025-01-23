@@ -43,27 +43,7 @@ For gradients, put the magic codes at the beginning of text. For example `<#00FF
 In case you accidentally use invalid hex color code, the plugin will simply ignore it and keep it in raw format.
 
 # Compatibility with <1.16
-Since <1.16 clients do not understand these color codes, something else must be displayed instead. The plugin will find the closest legacy color to the desired RGB combination and will use that color instead.
-
-## Manually defining legacy color
-If you want to specify a legacy color to use instead of plugin finding the closest one, you can define it by adding `|L` after RGB code, where `L` is a legacy color to use (0-9 a-f).  
-Usage for classic codes:
-* `#RRGGBB|L`
-* `&#RRGGBB|L`
-* `{#RRGGBB|L}`
-* `#<RRGGBB|L>`
-* `<#RRGGBB|L>`
-* `&x&R&R&G&G&B&B|L`
-
-For gradients,
-defining color will result in the whole text
-having the same color instead of each character converting to the closest colors,
-resulting in color groups.
-To define it, put `|L` after the beginning color of gradient.  
-Usage:
-* `<#RRGGBB|L>Text</#RRGGBB>`
-* `{#RRGGBB|L>}Text{#RRGGBB<}`
-* `<$#RRGGBB|L>Text<$#RRGGBB>`
+Since <1.16 clients do not understand these color codes, something else must be displayed instead. TAB, server software or viaversion (depending on your setup) will find the closest legacy color to the desired RGB combination and will use that color instead.
 
 # Fonts
 The plugin offers usage of the font feature introduced in Minecraft 1.16.  
