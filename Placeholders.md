@@ -159,7 +159,7 @@ When using a placeholder, you should know if it's a [TAB's internal placeholder]
 > [!CAUTION]
 > Remember that using `%` symbol will mess up placeholder starts and ends, breaking all placeholders after it.
 To make the symbol display correctly without messing up placeholders, use `%%` to display the symbol. 
-**Example:** `Sale 100% OFF! %some_placeholder%` -> `Sale 100%% OFF! %some_placeholder%`.
+> **Example:** `Sale 100% OFF! %some_placeholder%` -> `Sale 100%% OFF! %some_placeholder%`.
 
 ## Internal placeholder is not working
 All TAB's internal placeholders are listed above. Some of them are bukkit only (meaning they won't work on bungeecord) and some are bungee only. 
