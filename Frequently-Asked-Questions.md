@@ -115,7 +115,7 @@ MiniMessage support **is** included; however, this doesn't mean it is guaranteed
 Here are a few reasons why it may not work for you:
 * MiniMessage library must be included in your server software. TAB does not include this library.
   * It **is** included in Paper 1.18.2 and higher, Velocity and Sponge 8.
-  * It **is not** included in Spigot, any server software for 1.18.1 and lower, BungeeCord (and any of its forks), Sponge 7 and Fabric.
+  * It **is not** included in Spigot, any server software for 1.16.4 and lower, BungeeCord (and any of its forks), Sponge 7 and Fabric.
 * You may not use any legacy color codes (&) in the text where you want MiniMessage support. If you use them, MiniMessage parser will throw an error. Therefore, if trying to use both legacy colors and MiniMessage syntax, MiniMessage syntax will not work.
 * A plugin/mod might be shading an outdated/incomplete version of Adventure without relocating it, and java class loader might make TAB use the wrong source of the duplicated library.
 
