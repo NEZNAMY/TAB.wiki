@@ -61,11 +61,11 @@ A number from 0 to 100. Accepts decimals.
 ![image](https://user-images.githubusercontent.com/6338394/196031770-2208848c-8e38-44cc-aa49-c86427160cab.png)  
 If you want to show the progress of a placeholder's value relative to a maximum one, you can use the [Math Expansion](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) from PlaceholderAPI and use a placeholder like this one: `%math_{placeholder_current_value}/{placeholder_max_value}*100%` or `%math_{placeholder_current_value}/<max_value>*100%` if your max value is fixed.
 
-Notes:  
-Replace the text in between the `{}` with the actual placeholder you want to use and `<max_value>` with a valid number
+> [!NOTE]
+> Replace the text in between the `{}` with the actual placeholder you want to use and `<max_value>` with a valid number
 (i.e., 20).  
-You cannot use the `%placeholder%` format inside the math placeholder.
-
+You cannot use the `%placeholder%` format inside the math placeholder.  
+  
 Example for showing a player's health: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
 
 ### text
@@ -125,7 +125,7 @@ You'll need to create a custom resource pack where the bar doesn't show up and o
 Then, you need to force your players to get the resource pack.
 
 ## Additional note 2 - Not hiding on server switch
-When under a BungeeCord network and having TAB installed on backend server and switching to another server, the bossbar will not hide. This is because BungeeCord makes it look like a world switch to the client. To avoid this, the only way is to install TAB on BungeeCord and disable bossbar on that server.
+When under a proxy network and having TAB installed on backend server and switching to another server, the bossbar will not hide. This is because BungeeCord makes it look like a world switch to the client. To avoid this, the only way is to install TAB on BungeeCord and disable bossbar on that server.
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
