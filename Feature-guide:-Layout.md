@@ -170,7 +170,8 @@ Layout feature is capable of working with all online players connected to the se
 From 1.19.3 until 1.21.1 (inclusive), entries will also appear in chat complete.
 The mechanic used to hide them on <1.19.3 can no longer be used since 1.19.3.
 1.21.2 has added a new way of sorting players, which is being taken advantage of to restore empty chat complete.  
-**Note**: To hide entries from chat complete on 1.21.2+,
+> [!NOTE]
+> To hide entries from chat complete on 1.21.2+,
 the server also has to be 1.21.2+ so TAB can send the new content to the players
 (having TAB installed on proxy counts as using the latest version).
 
