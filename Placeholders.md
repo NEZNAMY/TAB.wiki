@@ -157,8 +157,7 @@ Configured refresh intervals and CPU usage of placeholders can be checked using 
 When using a placeholder, you should know if it's a [TAB's internal placeholder](#internal-placeholders) or a [PlaceholderAPI placeholder](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). If you don't, that's the problem.
 
 > [!CAUTION]
-> Remember that using `%` symbol will mess up placeholder starts and ends, breaking all placeholders after it.
-To make the symbol display correctly without messing up placeholders, use `%%` to display the symbol. 
+> Remember that using `%` symbol will mess up placeholder starts and ends, breaking all placeholders after it. To make the symbol display correctly without messing up placeholders, use `%%` to display the symbol.  
 > **Example:** `Sale 100% OFF! %some_placeholder%` -> `Sale 100%% OFF! %some_placeholder%`.
 
 ## Internal placeholder is not working
