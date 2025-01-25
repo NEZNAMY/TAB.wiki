@@ -65,7 +65,8 @@ header-footer:
         - "Header in all worlds starting with lobby-"
 ```
 
-**Note**: To make per-world work on BungeeCord, install the [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on your backend servers.
+> [!NOTE]
+> To make per-world work on proxy installation, install the [TAB-Bridge](https://www.mc-market.org/resources/21641) plugin on your backend servers.
 
 ## Per-group / per-player
 **groups.yml**
