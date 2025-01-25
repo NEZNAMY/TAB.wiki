@@ -63,13 +63,13 @@ This is how you can achieve it using the following popular NPC plugins:
 
 # Tips & Tricks
 ## Tip 1 - Heart symbol
-If you want to show health of players and display a heart symbol as text, you can use this one: `❤`.
-Make sure you [save config in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding),
-so it's loaded correctly.
+If you want to show health of players and display a heart symbol as text, you can use this one: `❤`.  
 ```
 belowname-objective:
   title: "&4❤"
 ```
+> [!IMPORTANT]
+> Make sure your config is saved in UTF-8 encoding to properly read the heart symbol.
 
 ## Tip 2 - Displaying health as 0-10 or in %
 If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
