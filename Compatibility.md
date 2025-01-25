@@ -32,7 +32,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.spongepowered.org/">Sponge</a></td>
-            <td>✔ (1.9<sup>1</sup> - 1.21.3)</td>
+            <td>✔ (1.9<sup>1</sup> - 1.21.4)</td>
         </tr>
     </tbody>
     <tbody>
