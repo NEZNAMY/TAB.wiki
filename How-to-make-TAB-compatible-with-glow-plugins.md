@@ -13,8 +13,7 @@ Glow color is managed by scoreboard teams, which also handle nametag formatting 
 The solution to get around this issue is to use the glow plugin's placeholder (if it has any).  
 This placeholder has to be at the end of the player's `tagprefix` as it has to be the last color in the prefix.  
 > [!WARNING] 
-> For Minecraft versions below 1.13 the prefix can't be longer than 14 characters due to [16-character limit]
-(https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) total
+> For Minecraft versions below 1.13 the prefix can't be longer than 14 characters due to [16-character limit](https://github.com/NEZNAMY/TAB/wiki/Limitations#name-tags) total
 (glow placeholder adds 2 characters - `&` and the color code)
 
 **Example:**
