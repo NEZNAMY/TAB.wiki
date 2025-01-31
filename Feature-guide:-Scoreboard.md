@@ -118,10 +118,10 @@ time - number of seconds to display the scoreboard for
 | delay-on-join-milliseconds | 0 | Delay in milliseconds to send scoreboard after joining. |
 
 # Limitations
-* The title is limited to 32 characters (including color codes) on <1.13.
-* Line length is limited to 28 characters (including color codes) on <1.13 (68 on lines with static text / [Longer lines](#longer-lines)).
-* Only displays up to 15 lines.
-* The red numbers on the right really cannot be removed from the plugin side (a client modification / resource pack is necessary) at 1.20.2 and lower. They no longer appear on 1.20.3+, and instead any text can be configured (see above).
+* [1.5 - 1.12.2] The title is limited to 32 characters (including color codes).
+* [1.5 - 1.12.2] Line length is limited to 28 characters (including color codes) (68 on lines with static text / [Longer lines](#longer-lines)).
+* [1.5 - 1.20.2] The red numbers on the right really cannot be removed from the plugin side (a client modification / resource pack is necessary).
+* The client only displays up to 15 lines. If a plugin sends more, only top 15 scores will be displayed. Changing this would require a client modification.
 
 # Longer lines
 To make sure the scoreboard never flickers, it's only using prefix/suffix components to display text.
