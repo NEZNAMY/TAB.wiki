@@ -26,7 +26,8 @@ This feature can be configured in **config.yml** under **playerlist-objective** 
 | disable-condition | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever. |
 
 # Limitations
-At 1.20.2 and lower, only 2 display types are supported - number and hearts. The number's color is yellow and cannot be changed.
+* [1.5 - 1.20.2] Only 2 display types are supported - yellow number and hearts.
+* [1.5 - 1.20.2] A yellow 0 will appear on all tablist entries that aren't actual players (such as NPCs and [layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) entries) and it cannot be removed.
 
 # Additional info
 ## Additional note 1 - Spectator gamemode
