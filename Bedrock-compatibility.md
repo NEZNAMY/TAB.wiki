@@ -21,7 +21,7 @@ If you are experiencing an issue on bedrock but not java, it is most likely not 
 Currently, TAB does check for bedrock clients for:
 * Disabling [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) for bedrock players.
 
-This is the only known change that is required on TAB's side.
+This is the only known change required on the TAB's side.
 
 # Issues with `.` in name
 If you configured Geyser to prefix bedrock player names with `.`, it will mess up config loading,
