@@ -64,8 +64,8 @@ If you want to show the progress of a placeholder's value relative to a maximum 
 > [!NOTE]
 > Replace the text in between the `{}` with the actual placeholder you want to use and `<max_value>` with a valid number
 (i.e., 20).  
-You cannot use the `%placeholder%` format inside the math placeholder.  
-  
+You cannot use the `%placeholder%` format inside the math placeholder.
+
 Example for showing a player's health: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
 
 ### text
@@ -102,17 +102,17 @@ bossbar:
 `name` is name of bossbar defined in config.yml under **bossbar** section, `time` is length of display time in seconds.
 
 When using a bossbar announcement, you have a new placeholder available:
-`%countdown%` that shows remaining time of the announcement in seconds. 
+`%countdown%` that shows remaining time of the announcement in seconds.
 You can further use this placeholder in progress, for example,
 using Math expansion from PlaceholderAPI, such as `%math_{tab_placeholder_countdown}/<total time>*100%`.
 
 ## Additional settings
-| Option name | Default value | Description |
-| ------------- | ------------- | ------------- |
-| enabled | false | Enables / Disables the feature |
-| toggle-command | /bossbar | A command to toggle bossbar visibility for player running the command. This command requires `tab.bossbar.toggle` permission. <br />**Note:** This command will not appear in command auto-complete, because it's not a real registered command. Registered commands must be defined in plugin jar directly and cannot be dynamic. If you want to solve this, you can try getting a dummy private plugin made which registers that command. |
-| remember-toggle-choice | false | When enabled, disabling bossbar using `toggle-command` is remembered between reloads and restarts. |
-| hidden-by-default | false | When enabled, bossbar will automatically be hidden until toggle command is used. |
+| Option name            | Default value | Description                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+|------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| enabled                | false         | Enables / Disables the feature                                                                                                                                                                                                                                                                                                                                                                                                              |
+| toggle-command         | /bossbar      | A command to toggle bossbar visibility for player running the command. This command requires `tab.bossbar.toggle` permission. <br />**Note:** This command will not appear in command auto-complete, because it's not a real registered command. Registered commands must be defined in plugin jar directly and cannot be dynamic. If you want to solve this, you can try getting a dummy private plugin made which registers that command. |
+| remember-toggle-choice | false         | When enabled, disabling bossbar using `toggle-command` is remembered between reloads and restarts.                                                                                                                                                                                                                                                                                                                                          |
+| hidden-by-default      | false         | When enabled, bossbar will automatically be hidden until toggle command is used.                                                                                                                                                                                                                                                                                                                                                            |
 
 # Limitations
 * Does not support newlines. If you want to display more lines, you'll need to create multiple bossbars.
@@ -121,11 +121,14 @@ using Math expansion from PlaceholderAPI, such as `%math_{tab_placeholder_countd
 # Additional info
 ## Additional note 1 - Hiding bar itself
 If you want to hide the bossbar itself and only show text, this is possible, but not from the plugin's side.
-You'll need to create a custom resource pack where the bar doesn't show up and only the text does.
+You'll need to create a custom resource pack where the bar is invisible.
 Then, you need to force your players to get the resource pack.
 
 ## Additional note 2 - Not hiding on server switch
-When under a proxy network and having TAB installed on backend server and switching to another server, the bossbar will not hide. This is because BungeeCord makes it look like a world switch to the client. To avoid this, the only way is to install TAB on BungeeCord and disable bossbar on that server.
+When under a proxy network and having TAB installed on backend server and switching to another server,
+the bossbar will not hide.
+This is because BungeeCord makes it look like a world switch to the client.
+To avoid this, the only way is to install TAB on BungeeCord and disable bossbar on that server.
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
