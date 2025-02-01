@@ -13,12 +13,12 @@ Dynamic (re)loads at runtime such as `/plugman load tab` to load the plugin are 
 However, plugins hooking into TAB may break when you use such ways to (re)load it.
 
 # BungeeCord / Velocity
-When running a network, you have 3 options:  
+When running a network, you have 3 options:
 * Installing TAB only on the proxy (recommended)
 * Installing TAB on all backend servers instead
-* Installing TAB everywhere and disabling features so they don't conflict (not recommended)
-  
-See below for more information regarding each way.  
+* Installing TAB everywhere and disabling features, so they don't conflict (not recommended)
+
+See below for more information regarding each way.
 
 ## Proxy installation
 This is the recommended setup.
@@ -26,7 +26,8 @@ Put the plugin into the plugins folder of the proxy server and restart it.
 **Recommended**:
 Install [TAB-Bridge](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) on your **backend servers** for PlaceholderAPI support and more.  
 **Recommended**:
-If you are using **Velocity**, install [VelocityScoreboardAPI](https://github.com/NEZNAMY/VelocityScoreboardAPI/) plugin **on the proxy** for scoreboard-related features to work.
+If you are using **Velocity**,
+install [VelocityScoreboardAPI](https://github.com/NEZNAMY/VelocityScoreboardAPI/) plugin **on the proxy** for scoreboard-related features to work.
 
 > [!NOTE]  
 > With proxy installation, use **/btab** command instead of **/tab**.
