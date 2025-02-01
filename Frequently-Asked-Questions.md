@@ -111,7 +111,9 @@ When using the symbol in configuration using \u format, remember to use `""` in 
 
 ## #16 - Is MiniMessage supported?
 Kind of.
-MiniMessage support **is** included; however, this doesn't mean it is guaranteed to work. MiniMessage library must be included in your server software. TAB does not include this library.
+MiniMessage support **is** included; however, this doesn't mean it is guaranteed to work.
+MiniMessage library must be included in your server software.
+TAB does not include this library.
 * It **is** included in **Paper 1.18.2** and higher, **Velocity** and **Sponge 8**.
 * It **is not** included in **Spigot**, any server software for 1.18.1 and lower, **BungeeCord**, **Sponge 7** and **Fabric**.
 
