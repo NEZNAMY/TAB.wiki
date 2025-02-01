@@ -157,19 +157,27 @@ Configured refresh intervals and CPU usage of placeholders can be checked using 
 When using a placeholder, you should know if it's a [TAB's internal placeholder](#internal-placeholders) or a [PlaceholderAPI placeholder](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders). If you don't, that's the problem.
 
 > [!CAUTION]
-> Remember that using `%` symbol will mess up placeholder starts and ends, breaking all placeholders after it. To make the symbol display correctly without messing up placeholders, use `%%` to display the symbol.  
+> Remember that using `%` symbol will mess up placeholder starts and ends, breaking all placeholders after it.
+> To make the symbol display correctly without messing up placeholders, use `%%` to display the symbol.  
 > **Example:** `Sale 100% OFF! %some_placeholder%` -> `Sale 100%% OFF! %some_placeholder%`.
 
 ## Internal placeholder is not working
-All TAB's internal placeholders are listed above. Some of them are bukkit only (meaning they won't work on bungeecord) and some are bungee only. 
+All TAB's internal placeholders are listed above.
+Some of them are bukkit only (meaning they won't work on bungeecord) and some are bungee only.
 > [!IMPORTANT]
-> Trying to use a bukkit-only placeholder on bungeecord will not work. If you want to use those, [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) and find their PlaceholderAPI equivalent. For example, you can use %vault_prefix% instead of %vault-prefix%, %player_health_rounded% instead of %health% and so on.
+> Trying to use a bukkit-only placeholder on bungeecord will not work.
+> If you want to use those,
+> [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge)
+> and find their PlaceholderAPI equivalent.
+> For example, you can use %vault_prefix% instead of %vault-prefix%,
+> %player_health_rounded% instead of %health% and so on.
 
 ## PlaceholderAPI placeholder is not working
 If you have TAB installed on bungeecord, make sure you [set up PlaceholderAPI support on bungeecord](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) as there is no other way to retrieve data from technically a different server.
 
 > [!TIP]
-> Use `/papi parse me <placeholder>` to check if the placeholder is working. If it does not work, the issue is not on TAB's end.
+> Use `/papi parse me <placeholder>` to check if the placeholder is working.
+> If it does not work, the issue is not on TAB's end.
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
