@@ -25,14 +25,14 @@ To enable sorting, you must have either [Nametags](https://github.com/NEZNAMY/TA
 > To verify you enabled sorting, run `/tab debug`. It will say `Sorting type:` followed by anything except `DISABLED`.
 
 # Methods of sorting
-Below are all the different methods that you can use to sort players in TAB.
+Below are all the different methods that you can use to sort players.
 
 ## GROUPS
 This is the default and recommended method. Players will be sorted by their primary permission group, according to the configured group list.
 
 First, put your players into groups in your permission plugin.
 All the ways to do it can be found
-at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).  
+at [How to assign players into groups](https://github.com/NEZNAMY/TAB/wiki/How-to-assign-players-into-groups).
 > [!TIP]
 > Verify player's group using `/tab debug <player>`.
 It should say `Primary permission group:` followed by group you configured.
@@ -56,7 +56,10 @@ If that's the case, you forgot to add that group into the list.
 
 ## PERMISSIONS
 > [!CAUTION]
-> This method is not recommended, as many low quality servers give OP to every staff member and don't know how to negate permissions, making this option not function as intended. If you think you can pull it off, and sorting by primary group is not an option, you can give this a try.  
+> This method is not recommended,
+> as many low quality servers give OP to every staff member and don't know how to negate permissions,
+> making this option not function as intended.
+> If you think you can pull it off, and sorting by primary group is not an option, you can give this a try.  
 This method is, however, handy when trying to sort specific players without assigning them into a group.
 
 This method will sort players based on permission nodes they have.  
@@ -69,7 +72,7 @@ scoreboard-teams:
     - "PERMISSIONS:my.permission.1,my.permission.2,my.permission.3"
 ```
 > [!TIP]  
-> Verify sorting permissions of a player using `/tab debug <player>`  
+> Verify sorting permissions of a player using `/tab debug <player>`
 
 ## PLACEHOLDER
 This method sorts players using the output of a placeholder and comparing that to pre-defined values.  
@@ -170,9 +173,9 @@ you will need to use outputs respectively when defining sorting as well.
 Although you can theoretically use as many sorting types as you want, there are still strict limits set by mojang. See more about these limits and how to avoid them as much as possible at [Additional note 1 - Limitations](#additional-note-1---limitations).
 
 # Additional settings
-| Option name | Default value | Description |
-| ------------- | ------------- | ------------- |
-| case-sensitive-sorting | true | When enabled, players will be sorted as A-Z a-z. When disabled, Aa-Zz. |
+| Option name            | Default value | Description                                                            |
+|------------------------|---------------|------------------------------------------------------------------------|
+| case-sensitive-sorting | true          | When enabled, players will be sorted as A-Z a-z. When disabled, Aa-Zz. |
 
 # Additional info
 ## Additional note 1 - Limitations
