@@ -42,12 +42,15 @@ For gradients, put the magic codes at the beginning of text. For example `<#00FF
 In case you accidentally use invalid hex color code, the plugin will simply ignore it and keep it in raw format.
 
 # Compatibility with <1.16
-Since <1.16 clients do not understand these color codes, something else must be displayed instead. TAB, server software or viaversion (depending on your setup) will find the closest legacy color to the desired RGB combination and will use that color instead.
+Since <1.16 clients do not understand these color codes, something else must be displayed instead.
+TAB, server software or viaversion (depending on your setup)
+will find the closest legacy color to the desired RGB combination and will use that color instead.
 
 # Fonts
-The plugin offers usage of the font feature introduced in Minecraft 1.16.  
+The plugin offers usage of the font feature introduced in Minecraft 1.16.
 > [!IMPORTANT]
-> This does NOT refer to different character sets! This refers to different fonts defined in resource packs or MC itself.
+> This does NOT refer to different character sets!
+> This refers to different fonts defined in resource packs or MC itself.
 
 ## Usage
 The syntax is `<font:FONT_NAME>Text</font>` where `FONT_NAME` is name of your desired font.
