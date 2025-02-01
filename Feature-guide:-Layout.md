@@ -144,13 +144,13 @@ Yellow: 1307755006
 ```
 
 # Additional settings
-| Option name | Default value | Description |
-| ------------- | ------------- | ------------- |
-| direction | COLUMNS | Defines direction of slots. Options are COLUMNS (top to bottom, left to right) and ROWS (left to right, top to bottom). This does not only change the slot numbers in configuration, but will also affect the way players are being filled into player groups. |
-| enable-remaining-players-text | true | When enabled, the last slot of player group will show how many more players there are, instead of using the last slot for one more player. |
-| remaining-players-text | "... and %s more" | Text to show if option above is enabled. |
-| default-skin | "mineskin:383747683" | Default skin to display for fixed slots that do not define a skin, empty slots and fixed slots with invalid skin. |
-| empty-slot-ping-value | 1000 | Ping value to use for fixed slots and empty slots. The ping intervals for bars are client sided and are as following: <br />- Negative value: ✖ <br />- 0 - 149: 5 bars <br />- 150 - 299: 4 bars <br />- 300 - 599: 3 bars <br />- 600 - 999: 2 bars <br />- 1000+: 1 bar |
+| Option name                   | Default value        | Description                                                                                                                                                                                                                                                                |
+|-------------------------------|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| direction                     | COLUMNS              | Defines direction of slots. Options are COLUMNS (top to bottom, left to right) and ROWS (left to right, top to bottom). This does not only change the slot numbers in configuration, but will also affect the way players are being filled into player groups.             |
+| enable-remaining-players-text | true                 | When enabled, the last slot of player group will show how many more players there are, instead of using the last slot for one more player.                                                                                                                                 |
+| remaining-players-text        | "... and %s more"    | Text to show if option above is enabled.                                                                                                                                                                                                                                   |
+| default-skin                  | "mineskin:383747683" | Default skin to display for fixed slots that do not define a skin, empty slots and fixed slots with invalid skin.                                                                                                                                                          |
+| empty-slot-ping-value         | 1000                 | Ping value to use for fixed slots and empty slots. The ping intervals for bars are client sided and are as following: <br />- Negative value: ✖ <br />- 0 - 149: 5 bars <br />- 150 - 299: 4 bars <br />- 300 - 599: 3 bars <br />- 600 - 999: 2 bars <br />- 1000+: 1 bar |
 
 ![image](https://user-images.githubusercontent.com/6338394/179363352-40f815d4-fc37-4ca1-8056-298488e84a60.png)
 ![image](https://user-images.githubusercontent.com/6338394/179355373-3e50b8c5-95d7-4470-b93f-deb162ccc145.png)
@@ -169,7 +169,7 @@ Layout feature is capable of working with all online players connected to the se
 ## Additional note 3 - [1.19.3 - 1.21.1] Entries in chat complete
 From 1.19.3 until 1.21.1 (inclusive), entries will also appear in chat complete.
 The mechanic used to hide them on <1.19.3 can no longer be used since 1.19.3.
-1.21.2 has added a new way of sorting players, which is being taken advantage of to restore empty chat complete.  
+1.21.2 has added a new way of sorting players, which is being taken advantage of to restore empty chat complete.
 > [!NOTE]
 > To hide entries from chat complete on 1.21.2+,
 the server also has to be 1.21.2+ so TAB can send the new content to the players
@@ -240,7 +240,8 @@ Since those fake entries you see are not the actual players and aren't spawned,
 as a result, you won't see the second layers of skins.
 This can only be fixed by actually letting the real entries display in the tablist,
 which would require a rework of the feature, which is not planned.  
-**1.21.4 has added a new tablist option called "show hats", which layout sets to true. They will be visible for 1.21.4+ players on 1.21.4+ servers (using a proxy counts as being latest).**  
+**1.21.4 has added a new tablist option called "show hats", which layout sets to true.
+They will be visible for 1.21.4+ players on 1.21.4+ servers (using a proxy counts as being latest).**
 
 # Examples
 ## Example 1 - Per-server columns
