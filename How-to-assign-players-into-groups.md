@@ -12,11 +12,14 @@ First option hooks into your permission plugin and takes groups from it. Therefo
 If your permission plugin is not supported, you can use [Option 2](#option-2-permission-nodes).
 
 ## Option 1: Primary group from permission plugin
-This is the default method and recommended. TAB will ask your permission plugin for player's primary group. There are 2 simple steps to this:  
-* Keep `assign-groups-by-permissions: false` in your config  
-* Put players into groups in your permission plugin  
+This is the default method and recommended.
+TAB will ask your permission plugin for player's primary group.
+There are 2 simple steps to this:
+* Keep `assign-groups-by-permissions: false` in your config
+* Put players into groups in your permission plugin
 > [!CAUTION]
-> If assigning players into multiple groups, make sure their weights are correct (for luckperms /lp group \<group\> setweight \<number\>).  
+> If assigning players into multiple groups, make sure their weights are correct
+> (for luckperms /lp group \<group\> setweight \<number\>).
 
 > [!TIP]
 > Verify player's group using `/tab debug <player>`. It should say `Primary permission group: <your group>`.
@@ -33,7 +36,11 @@ Instead of taking whole groups, TAB will check for permission nodes and assign g
    (the one higher in the list).
 
 > [!WARNING]
-> Remember that OP = all permissions! That's the whole point of OP function. To grant all permissions. In that case, you need to negate permissions in your permission plugin for other groups which are higher than player's wanted group.
+> Remember that OP = all permissions!
+> That's the whole point of OP function.
+> To grant all permissions.
+> In that case,
+> you need to negate permissions in your permission plugin for other groups which are higher than player's wanted group.
 
 # Taking groups from backend servers when TAB is on proxy
 By default, TAB takes groups from the permission plugin installed on the same server instance.
