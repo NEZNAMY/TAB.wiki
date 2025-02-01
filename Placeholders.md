@@ -102,11 +102,11 @@ Full list of placeholders:
 | %tab_tagprefix% | Current tagprefix with replaced placeholders |
 | %tab_tagsuffix% | Current tagsuffix with replaced placeholders |
 | %tab_customtabname% | Current customtabname with replaced placeholders |
-| %tab_tabprefix_raw% | Raw tabprefix containing unparsed placeholders |
-| %tab_tabsuffix_raw% | Raw tabsuffix containing unparsed placeholders |
-| %tab_tagprefix_raw% | Raw tagprefix containing unparsed placeholders |
-| %tab_tagsuffix_raw% | Raw tagsuffix containing unparsed placeholders |
-| %tab_customtabname_raw% | Raw customtabname containing unparsed placeholders |
+| %tab_tabprefix_raw% | Raw tabprefix containing raw placeholders |
+| %tab_tabsuffix_raw% | Raw tabsuffix containing raw placeholders |
+| %tab_tagprefix_raw% | Raw tagprefix containing raw placeholders |
+| %tab_tagsuffix_raw% | Raw tagsuffix containing raw placeholders |
+| %tab_customtabname_raw% | Raw customtabname containing raw placeholders |
 | %tab_scoreboard_name% | Returns name of player's currently displayed scoreboard or empty string if none is displayed due to no display condition being met |
 | %tab_scoreboard_visible% | "Enabled" if visible, "Disabled" if not |
 | %tab_bossbar_visible% | "Enabled" if visible, "Disabled" if not |
