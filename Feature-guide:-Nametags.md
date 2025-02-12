@@ -14,6 +14,7 @@
   * [Additional note 3 - Changing name itself](#additional-note-3---changing-name-itself)
   * [Additional note 4 - F1 view](#additional-note-4---f1-view)
   * [Additional note 5 - Transparent players](#additional-note-5---transparent-players)
+  * [Additional note 6 - Vanish compatibility](#additional-note-6---vanish-compatibility)
 * [API](#api)
   * [Changing prefix and suffix](#changing-prefix-and-suffix)
   * [Collision](#collision)
@@ -182,6 +183,10 @@ scoreboard-teams:
   enabled: false
 ```
 In config.yml. Keep in mind, you'll not be able to use any team features if you do so.
+
+# Additional note 6 - Vanish compatibility
+When a player is [vanished](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection), their team is unregistered for all other players who do **not** have `tab.seevanished` permission.  
+The purpose of this is to avoid players figuring out a staff member is still online but just vanished by "checking" registered teams and their members. The easiest way of "exploiting" this is to have a 3rd party client spawn a player entity with name of a chosen player (staff member) and seeing if their name is formatted (= team is registered = player is oline) or not (offline).
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
