@@ -6,3 +6,4 @@ A collection of things people have requested that I might look into implementing
 * Relational placeholder support in sorting
 * Conditional header/footer
 * Relational conditions for layout player groups
+* Improve bossbar announce placeholder(s)
