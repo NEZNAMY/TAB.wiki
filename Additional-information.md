@@ -28,7 +28,7 @@ Permission `tab.seevanished` allows players to:
 For a player to be detected, player has to have `vanished` metadata flag set to `true`.
 Most, (if not all) vanish plugins do this, including, but not limited to CMI,
 Essentials, SuperVanish, PremiumVanish and probably more.
-If TAB is installed on BungeeCord,
+If TAB is installed on proxy,
 [Bridge](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) must be installed on backend servers
 to forward vanish status to the proxy.
 
@@ -71,10 +71,8 @@ You can check what version the plugin thinks player has by using any of the foll
 * Set `debug: true` in config and check console messages on player join, it will send a message containing game version ViaVersion API has returned
 
 Player game version detection may fail. Here are a few possible scenarios why:
-* ViaVersion is installed on BungeeCord
-  * And TAB on BungeeCord as well - ViaVersion makes BungeeCord API return version of the backend server player is connected to instead of player's actual version
-  * And TAB is on backend servers - There is no ViaVersion to hook into, therefore, there is no suspicion of player not using server's version and not having a way to verify it
-* ViaVersion API returns `-1` - There is currently no known cause when or why this happens. However, when this happens, TAB prints a console warn notifying this has happened. Plugin will assume player is using the same version as the server in such cases.
+* ViaVersion is installed on proxy and TAB is on backend servers - There is no ViaVersion to hook into, therefore, there is no suspicion of player not using server's version and not having a way to verify it.
+* ViaVersion API returns `-1` - This was an issue in the past and hasn't been reported in years now.
 
 When a player's game version is not detected correctly, player's experience will be very limited, see below.
 
