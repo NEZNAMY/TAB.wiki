@@ -157,7 +157,7 @@ Refresh intervals of conditions are not directly configurable.
 They are based on placeholders used inside (subconditions, yes/no values).  
 Permission checks count as 1000ms.  
 To configure refresh intervals of placeholders,
-check out the [Optimization guide](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---placeholder-refresh-intervals).
+check out the [Optimization guide](https://github.com/NEZNAMY/TAB/wiki/Optimizing-the-plugin#2---all-platforms-placeholder-refresh-intervals).
 
 # Examples
 ## Example 1 - Chaining conditional placeholders
