@@ -18,7 +18,7 @@ At the moment, vanishing detection is used for:
 * `%online%`, `%serveronline%`, `%worldonline%` and `%staffonline%` will not count vanished players
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) makes vanish plugins unable to remove players on other servers from tablist, vanish check will make TAB remove vanished players.
 * Hide vanished players from [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout).
-* Unregister teams of vanished players to players who cannot see them to prevent third party client exploits from seeing vanished players.
+* [Unregister teams of vanished players](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags#additional-note-6---vanish-hook) to players who cannot see them to prevent third party client exploits from seeing vanished players.
 
 Permission `tab.seevanished` allows players to:
 * See vanished players in [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist).
