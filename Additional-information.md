@@ -11,8 +11,8 @@ This is a collection of random information about the plugin not necessarily limi
 * [Debug config option](#debug-config-option)
 
 # Vanish detection
-Although TAB does not manage vanishing players in any way,
-it checks vanish status for features to be properly compatible.
+TAB is not a vanish plugin and does not manage vanishing players in any way, therefore, is not responsible for removing vanished players from the tablist.
+However, it checks vanish status for features to be properly compatible.
 At the moment, vanishing detection is used for:
 * `%vanished%` placeholder (used for internal functionality, but can be used to display vanish status if one wants to)
 * `%online%`, `%serveronline%`, `%worldonline%` and `%staffonline%` will not count vanished players
