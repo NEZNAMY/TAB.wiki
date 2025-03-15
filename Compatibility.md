@@ -112,7 +112,8 @@ Supporting PremiumVanish's vanishing levels instead of using a basic compatibili
 Communicating with other proxies to properly display visuals on players on another proxy.
 
 ## Fabric
-[**fabric-permissions-api**](https://github.com/lucko/fabric-permissions-api) - Supporting permission nodes instead of OP levels.
+[**fabric-permissions-api**](https://github.com/lucko/fabric-permissions-api) - Supporting permission nodes instead of OP levels.  
+[**placeholder-api**](https://modrinth.com/mod/placeholder-api) - Displaying placeholders from that mod and offering TAB's placeholders into it.
 
 ## Sponge
 *None*
