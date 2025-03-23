@@ -1,4 +1,5 @@
 # Page content
+* [About](#about)
 * [Adding the dependency](#adding-the-dependency)
 * [Getting started](#getting-started)
 * [Lifespan of API calls](#lifespan-of-api-calls)
@@ -12,6 +13,11 @@
 * [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist#api)
 * [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting#api)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#api)
+
+# About
+This page explains how to import TAB's API into your project and together with other pages everything you can do with it.  
+
+Before starting please seriously reconsider if you really need this and cannot already achieve it using existing features (such as registering placeholders into PlaceholderAPI instead of TAB, using display conditions for scoreboards, ...). If not, consider making a request.  
 
 # Adding the dependency
 
