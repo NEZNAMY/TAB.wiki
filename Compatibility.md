@@ -63,7 +63,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
 * Compile the plugin yourself and use the jar from `sponge7/build/libs`, which only contains sponge support instead of the universal jar from `jar/build/libs`.
 * Unzip the plugin jar, go to `me/neznamy/tab/platforms/` and delete everything except `sponge7`.
   
-<sup>2</sup> For Fabric versions below 1.21.4, use TAB v5.0.7.  
+<sup>2</sup> For Fabric versions below 1.21.4, use TAB v5.0.7. If you have a reason for needing new plugin version on and older server version, you can backport it in the source code. Customers can request a backport made for their desired version on the customer discord they are part of.  
 <sup>3</sup> Latest only doesn't mean only the latest build will work,
 it means the plugin was made to be compatible with the latest version/build.
 Since breaking changes don't happen too often, it means a wide range of versions is usually supported.
