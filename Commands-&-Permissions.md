@@ -23,7 +23,8 @@ Commands have required permissions associated with them.
   * [/tab scoreboard [on/off/toggle] [player] [options]](#tab-scoreboard-onofftoggle-player-options)
   * [/tab scoreboard announce \<name\> \<length\>](#tab-scoreboard-announce-name-duration)
 * [Nametags / Teams](#nametags--teams)
-  * [/tab nametag toggle](#tab-nametag-toggle)
+  * [/tab nametag <show/hide/toggle> \[player\] \[viewer\] \[options\]](#tab-nametag-showhidetoggle-player-viewer-options)
+  * [/tab nametag <showview/hideview/toggleview> \[viewer\] \[options\]](#tab-nametag-showviewhideviewtoggleview-viewer-options)
   * [/tab setcollision <player> <true/false>](#tab-setcollision-player-truefalse)
 * [MySQL](#mysql)
   * [/tab mysql upload](#tab-mysql-upload)
@@ -109,9 +110,17 @@ Commands have required permissions associated with them.
 * **Description:** Shows the bossbar with the given `name` to every player on the server for the given `duration`, in seconds.
 
 # Nametags / Teams
-## /tab nametag toggle
-* **Permission:** `tab.nametag.toggle`
-* **Description:** Toggles nametag visibility on all players for player who ran the command. Running the command again will make nametags visible again.
+## /tab nametag <show/hide/toggle> \[player\] \[viewer\] \[options\]
+* **Permission:** `tab.nametag.visibility` (`tab.nametag.visibility.other` for toggling for other players)
+* **Description:** Shows / hides / toggles nametag of a specified player. If viewer is specified, view is only affected for the viewer.  
+* **Options:**
+  * `-s` for silent toggling (no chat message for affected player)
+
+## /tab nametag <showview/hideview/toggleview> \[viewer\] \[options\]
+* **Permission:** `tab.nametag.view` (`tab.nametag.view.other` for toggling for other players)
+* **Description:** Shows / hides / toggles nametag VIEW a specified player.
+* **Options:**
+  * `-s` for silent toggling (no chat message for affected player)
 
 ## /tab setcollision \<player\> \<true|false\>
 * **Permission:** `tab.setcollision`
