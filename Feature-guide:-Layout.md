@@ -169,11 +169,7 @@ Layout feature is capable of working with all online players connected to the se
 ## Additional note 3 - [1.19.3 - 1.21.1] Entries in chat complete
 From 1.19.3 until 1.21.1 (inclusive), entries will also appear in chat complete.
 The mechanic used to hide them on <1.19.3 can no longer be used since 1.19.3.
-1.21.2 has added a new way of sorting players, which is being taken advantage of to restore empty chat complete.
-> [!NOTE]
-> To hide entries from chat complete on 1.21.2+,
-the server also has to be 1.21.2+ so TAB can send the new content to the players
-(having TAB installed on proxy counts as using the latest version).
+1.21.2 has added a new way of sorting players, which is being taken advantage of to restore empty chat complete.  
 
 ## Additional note 4 - Per world playerlist incompatibility
 Layout works by adding 80 fake players into the tablist, pushing real player entries out of view.
@@ -241,7 +237,7 @@ as a result, you won't see the second layers of skins.
 This can only be fixed by actually letting the real entries display in the tablist,
 which would require a rework of the feature, which is not planned.  
 **1.21.4 has added a new tablist option called "show hats", which layout sets to true.
-They will be visible for 1.21.4+ players on 1.21.4+ servers (using a proxy counts as being latest).**
+They will be visible for 1.21.4+ players.**
 
 # Examples
 ## Example 1 - Per-server columns
