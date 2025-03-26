@@ -1,11 +1,26 @@
-TODO update for new 5.1.0 options
+# Enabling
+Find this section in your config:  
+```
+proxy-support:
+  enabled: true
+  # Supported types: PLUGIN, REDIS, RABBITMQ
+  type: PLUGIN
+  plugin:
+    # Compatible plugins: RedisBungee
+    # If enabled and compatible plugin is found, hook is enabled to work with proxied players
+    name: RedisBungee
+  redis:
+    url: 'redis://:password@localhost:6379/0'
+  rabbitmq:
+    exchange: 'plugin'
+    url: 'amqp://guest:guest@localhost:5672/%2F'
+```
+Pick your desired way and configure it. I don't know anything about redis or rabbitmq, so good luck.  
 
-When a plugin for linking proxies is detected, TAB automatically enables its hook to add support for it.
-No configuration is necessary.  
-Supported redis plugins:
+Supported plugins:
 * [RedisBungee](https://github.com/ProxioDev/RedisBungee)
 
-Supported features:
+# Supported features
 * [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname)
 * [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist)
 * [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) & [Sorting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Sorting-players-in-tablist)
