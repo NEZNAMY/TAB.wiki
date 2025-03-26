@@ -1,3 +1,5 @@
+TODO update for new 5.1.0 options
+
 When a plugin for linking proxies is detected, TAB automatically enables its hook to add support for it.
 No configuration is necessary.  
 Supported redis plugins:
