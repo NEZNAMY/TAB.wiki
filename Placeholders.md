@@ -60,6 +60,10 @@ These placeholders are available on all platforms.
 | %group%             | 1000             | Returns player's primary group name. Created for internal functionality, but can be used as a display placeholder as well.                                                                                                                                                                                                                           |
 | %vanished%          | 1000             | Returns `true`/`false` based on player's vanish status. Created for internal functionality, but can be used as a display placeholder as well.                                                                                                                                                                                                        |
 | %bedrock%           | -1               | Returns `true`/`false` based on whether player is using Bedrock edition or not (Java)                                                                                                                                                                                                                                                                |
+| %bossbar_announce_time_total_<bossbar>% | -1 | Total time (inputted value) of an announced bossbar. 
+|
+| %bossbar_announce_time_left_<bossbar>% | 100 | Remaining time of an announced bossbar. 
+|
 | %%                  | -1               | Returns the `%` symbol. Useful to display `%` symbol without breaking all placeholders after it                                                                                                                                                                                                                                                      |
 
 ## Backend only
