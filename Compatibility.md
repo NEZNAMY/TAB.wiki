@@ -28,7 +28,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         <tr>
             <td rowspan=2>Vanilla</td>
             <td rowspan=1><a href="https://getbukkit.org/">Bukkit</a> (+forge hybrids)</td>
-            <td>✔ (1.5 - 1.21.4)</td>
+            <td>✔ (1.5 - 1.21.5)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.spongepowered.org/">Sponge</a></td>
@@ -39,7 +39,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         <tr>
             <td rowspan=2>Modded</td>
             <td rowspan=1><a href="https://fabricmc.net">Fabric</a></td>
-            <td>✔ (1.14 - 1.21.4)</td>
+            <td>✔ (1.21.4 - 1.21.5<sup>2</sup>)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://minecraftforge.net">Forge</a></td>
@@ -50,11 +50,11 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         <tr>
             <td rowspan=2>Proxies</td>
             <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a></td>
-            <td>✔ (latest only<sup>2</sup>)</td>
+            <td>✔ (latest only<sup>3</sup>)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
-            <td>✔ (latest only<sup>2</sup>)</td>
+            <td>✔ (latest only<sup>3</sup>)</td>
         </tr>
     </tbody>
 </table>
@@ -62,8 +62,9 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
 
 * Compile the plugin yourself and use the jar from `sponge7/build/libs`, which only contains sponge support instead of the universal jar from `jar/build/libs`.
 * Unzip the plugin jar, go to `me/neznamy/tab/platforms/` and delete everything except `sponge7`.
-
-<sup>2</sup> Latest only doesn't mean only the latest build will work,
+  
+<sup>2</sup> For Fabric versions below 1.21.4, use TAB v5.0.7.  
+<sup>3</sup> Latest only doesn't mean only the latest build will work,
 it means the plugin was made to be compatible with the latest version/build.
 Since breaking changes don't happen too often, it means a wide range of versions is usually supported.
 When a breaking change occurs, the plugin is updated to support the new version,
