@@ -32,39 +32,40 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.spongepowered.org/">Sponge</a></td>
-            <td>✔ (1.9<sup>1</sup> - 1.21.4)</td>
+            <td>✔ (1.20.6 - 1.21.5)</td>
         </tr>
     </tbody>
     <tbody>
         <tr>
             <td rowspan=2>Modded</td>
             <td rowspan=1><a href="https://fabricmc.net">Fabric</a></td>
-            <td>✔ (1.21.4 - 1.21.5)<sup>2</sup></td>
+            <td>✔ (1.21.4 - 1.21.5)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://minecraftforge.net">Forge</a></td>
-            <td>❌</td>
+            <td>✔ (1.21.4 - 1.21.5)</td>
+        </tr>
+        <tr>
+            <td rowspan=1><a href="https://neoforged.net/">Neoforge</a></td>
+            <td>✔ (1.21.4 - 1.21.5)</td>
         </tr>
     </tbody>
     <tbody>
         <tr>
             <td rowspan=2>Proxies</td>
             <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a></td>
-            <td>✔ (latest only<sup>3</sup>)</td>
+            <td>✔ (latest only<sup>1</sup>)</td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
-            <td>✔ (latest only<sup>3</sup>)</td>
+            <td>✔ (latest only<sup>1</sup>)</td>
         </tr>
     </tbody>
 </table>
-<sup>1</sup> Due to a bug in Sponge 7, it cannot coexist in the same jar with classes compiled with Java higher than 8, which is required by some other platforms. To get the plugin to run on Sponge 7, you will need to do one of the following:  
 
-* Compile the plugin yourself and use the jar from `sponge7/build/libs`, which only contains sponge support instead of the universal jar from `jar/build/libs`.
-* Unzip the plugin jar, go to `me/neznamy/tab/platforms/` and delete everything except `sponge7`.
+Modded platforms only support the latest MC version(s). If you need a backport and no older version of TAB supports your desired server version, you'll need to edit it in the source code. Customers can ask for a backport on the customer discord.  
   
-<sup>2</sup> For Fabric versions below 1.21.4, use TAB v5.0.7. If you have a reason for needing new plugin version on and older server version, you can backport it in the source code. Customers can request a backport made for their desired version on the customer discord they are part of.  
-<sup>3</sup> Latest only doesn't mean only the latest build will work,
+<sup>1</sup> Latest only doesn't mean only the latest build will work,
 it means the plugin was made to be compatible with the latest version/build.
 Since breaking changes don't happen too often, it means a wide range of versions is usually supported.
 When a breaking change occurs, the plugin is updated to support the new version,
@@ -73,7 +74,7 @@ Since proxies support all client versions, there is never a reason to stay outda
 so you can always safely update to new version/build of your proxy software if the plugin requires it.
 
 # Supported features per platform
-| Feature \ Platform | Bukkit / Hybrid | Sponge | Fabric | BungeeCord | Velocity |
+| Feature \ Platform | Bukkit / Hybrid | Sponge | Fabric / Forge / Neoforge | BungeeCord | Velocity |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) | ✔ | ✔ | ✔ | ✔ | ✔ (via [VSAPI](https://github.com/NEZNAMY/VelocityScoreboardAPI/releases)) |
 | [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) | ✔ | ✔ | ✔ | ✔ | ✔ |
