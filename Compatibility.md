@@ -7,6 +7,7 @@
   * [Bukkit](#bukkit)
   * [BungeeCord](#bungeecord)
   * [Fabric](#fabric)
+  * [Forge / Neoforge](#forge--neoforge)
   * [Sponge](#sponge)
   * [Velocity](#velocity)
 * [Compatibility issues](#compatibility-issues)
@@ -117,6 +118,9 @@ Communicating with other proxies to properly display visuals on players on anoth
 [**fabric-permissions-api**](https://github.com/lucko/fabric-permissions-api) - Supporting permission nodes instead of OP levels.  
 [**placeholder-api**](https://modrinth.com/mod/placeholder-api) - Displaying placeholders from that mod and offering TAB's placeholders into it.
 
+## Forge / Neoforge
+[**LuckPerms**](https://github.com/LuckPerms/LuckPerms) - Permission checks with a string instead of using vanilla OP levels.
+  
 ## Sponge
 *None*
 
