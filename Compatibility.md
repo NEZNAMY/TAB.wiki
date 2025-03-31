@@ -37,7 +37,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
     </tbody>
     <tbody>
         <tr>
-            <td rowspan=2>Modded</td>
+            <td rowspan=3>Modded</td>
             <td rowspan=1><a href="https://fabricmc.net">Fabric</a></td>
             <td>✔ (1.21.4 - 1.21.5)</td>
         </tr>
