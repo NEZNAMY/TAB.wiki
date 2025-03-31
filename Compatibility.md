@@ -75,7 +75,7 @@ Since proxies support all client versions, there is never a reason to stay outda
 so you can always safely update to new version/build of your proxy software if the plugin requires it.
 
 # Supported features per platform
-| Feature \ Platform | Bukkit / Hybrid | Sponge | Fabric / Forge / Neoforge | BungeeCord | Velocity |
+| Feature \ Platform | Bukkit / Hybrid | Sponge | Fabric / Forge / NeoForge | BungeeCord | Velocity |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [Belowname](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname) | ✔ | ✔ | ✔ | ✔ | ✔ (via [VSAPI](https://github.com/NEZNAMY/VelocityScoreboardAPI/releases)) |
 | [BossBar](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar) | ✔ | ✔ | ✔ | ✔ | ✔ |
