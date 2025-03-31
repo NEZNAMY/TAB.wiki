@@ -7,9 +7,9 @@
 * [Compatibility with vanish plugins](#compatibility-with-vanish-plugins)
 
 # About
-This feature allows you to see players from other servers under a bungeecord network, instead of only seeing players on the same server.  
-To use this feature, you need [TAB installed on bungeecord](https://github.com/NEZNAMY/TAB/wiki/Installation#bungeecord). This option is not available on bukkit and will not be added.
-
+This feature allows you to see players from other servers, instead of only seeing players on the same server.  
+If you are on backend, you'll need to set up [Multi server suupport](https://github.com/NEZNAMY/TAB/wiki/Feature-info:-Multi-server-support) for proper linking of servers. On proxy installation, this does not need to be done.  
+  
 # Configuration
 | Option name                            | Default value | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |----------------------------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
