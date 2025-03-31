@@ -7,7 +7,7 @@
   * [Bukkit](#bukkit)
   * [BungeeCord](#bungeecord)
   * [Fabric](#fabric)
-  * [Forge / Neoforge](#forge--neoforge)
+  * [Forge / NeoForge](#forge--neoforge)
   * [Sponge](#sponge)
   * [Velocity](#velocity)
 * [Compatibility issues](#compatibility-issues)
@@ -47,7 +47,7 @@ It is compiled with Java 8 and therefore supports any version of 8 and above.
             <td>✔ (1.21.4 - 1.21.5)</td>
         </tr>
         <tr>
-            <td rowspan=1><a href="https://neoforged.net/">Neoforge</a></td>
+            <td rowspan=1><a href="https://neoforged.net/">NeoForge</a></td>
             <td>✔ (1.21.4 - 1.21.5)</td>
         </tr>
     </tbody>
@@ -118,7 +118,7 @@ Communicating with other proxies to properly display visuals on players on anoth
 [**fabric-permissions-api**](https://github.com/lucko/fabric-permissions-api) - Supporting permission nodes instead of OP levels.  
 [**placeholder-api**](https://modrinth.com/mod/placeholder-api) - Displaying placeholders from that mod and offering TAB's placeholders into it.
 
-## Forge / Neoforge
+## Forge / NeoForge
 [**LuckPerms**](https://github.com/LuckPerms/LuckPerms) - Permission checks with a string instead of using vanilla OP levels.
   
 ## Sponge
