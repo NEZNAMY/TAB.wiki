@@ -21,6 +21,7 @@
   * [Example 1 - Per-world scoreboards](#example-1---per-world-scoreboards)
   * [Example 2 - Periodical scoreboard switching](#example-2---periodical-scoreboard-switching)
   * [Example 3 - Per-version scoreboards](#example-3---per-version-scoreboards)
+  * [Example 4 - Conditional lines](#example-4---conditional-lines)
 
 # About
 Scoreboard objective with SIDEBAR display slot.
@@ -281,7 +282,7 @@ We don't need to define display condition for the second scoreboard,
 since if animation is not on the first frame, it has to be on the second one.
 If using more than 2, you will need to define display condition for all of them (except the last one).
 
-# Example 3 - Per-version scoreboards
+## Example 3 - Per-version scoreboards
 1.20.3 has added new features to scoreboards, which are not visible to older clients. If you want to use new features for new players while still displaying things properly for older players, you'll need to create 2 different scoreboards.  
 You'll find 2 placeholders useful for this:
 * `%player-version-id%` - Returns network ID of player's protocol version. Unlike with version names, you can perform numerical comparisons with these. You can find all version IDs [here](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/ProtocolVersion.java). For example, 1.20.3 is 765.
@@ -312,3 +313,23 @@ Let's go ahead and set it up (with proper spacing):
         - "* &bPing&7: &f%ping%&8ms"
         - "* &bWorld&7: &f%world%"
 ```
+
+## Example 4 - Conditional lines
+Sometimes you may want a dynamic line that only shows sometimes. TAB is already made to hide lines if they only consist of a placeholder that returned empty value. However, you may want to add more text around it, such as  
+```
+- "Faction: %factionsuuid_faction_name%"
+```
+Now, even if the placeholder returns empty string, text `Faction: ` will remain, and as such, the line will stay. In order to avoid this, create a [conditional placeholder](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). If the placeholder returned empty value, show empty value. Otherwise, show result of the placeholder with the static text:  
+```
+conditions:
+  faction:
+    conditions:
+    - '%factionsuuid_faction_name%='
+    yes: "" # No faction, return empty string to hide the line
+    no: "Faction: %factionsuuid_faction_name%" # Player has a faction, show the static text before it as well
+```
+Now, configure your scoreboard line as:  
+```
+- "%condition:faction%"
+```
+and it will only display if the placeholder returned non-empty value.
