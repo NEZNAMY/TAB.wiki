@@ -328,6 +328,11 @@ conditions:
     yes: "" # No faction, return empty string to hide the line
     no: "Faction: %factionsuuid_faction_name%" # Player has a faction, show the static text before it as well
 ```
+> [!WARNING]
+> DO NOT JUST RANDOMLY PASTE THIS ENTIRE "CONDITIONS" SECTION INTO YOUR CONFIG!
+> INSTEAD, EDIT YOUR EXISTING CONDITIONS SECTION TO PREVENT HAVING THE SECTION TWICE,
+> HAVING SECOND ONE COMPLETELY OVERRIDE THE FIRST ONE!
+  
 Now, configure your scoreboard line as:  
 ```
 - "%condition:faction%"
