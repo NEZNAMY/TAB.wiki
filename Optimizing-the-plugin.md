@@ -70,7 +70,6 @@ Plugin needs to constantly check permissions for:
 * Permission checks in conditions
 * Permission checks if sorting by permissions
 * Group retrieving from permission plugin (for sorting / per-group properties)
-* Prefix/suffix placeholders taking data from your permission plugin
 
 default value
 ```
