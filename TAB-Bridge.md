@@ -6,7 +6,7 @@ You can download it from [GitHub](https://github.com/NEZNAMY/TAB-Bridge/releases
 # Installation
 Installation is as simple as it can be.
 Put it into the plugins folder of your backend servers.
-Bridge is NOT a BungeeCord plugin!
+Bridge is NOT a proxy plugin!
 Bridge itself has no config file, as everything is configured in the main plugin.
 
 # Features
