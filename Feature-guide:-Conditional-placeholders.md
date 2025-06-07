@@ -1,7 +1,7 @@
 # Content
 * [About](#about)
 * [Condition types](#condition-types)
-  * [Number comparations](#number-comparations)
+  * [Number comparisons](#number-comparisons)
   * [Text operations](#text-operations)
   * [Permission](#permission)
 * [Multiple condition requirements](#multiple-condition-requirements)
@@ -24,7 +24,7 @@ They have 2 main uses in the plugin:
 * Conditional placeholders which return defined outputs in both cases if the condition passes or fails
 
 # Condition types
-## Number comparations
+## Number comparisons
 | Operation | Description              | Example                                                                        |
 |-----------|--------------------------|--------------------------------------------------------------------------------|
 | `>=`      | Greater than or equal to | `%ping%>=100` will pass if the player's ping is greater than or equal to `100` |
