@@ -71,7 +71,7 @@ These placeholders only work when TAB is installed on a backend server (Bukkit /
 | %health% | 100 | Player's health, rounded up to match Minecraft's heart display. | %player_health_rounded% |
 | %displayname% | 500 | Player's display name value set by permission plugin. | %player_displayname% |
 | %tps%               | 1000 | TPS of server from the last minute (measured by server, not available on Fabric as it doesn't measure the value) | %server_tps_1% |
-| %mspt%              | 1000 | Server's current milliseconds per tick (Paper / Sponge 8+ / Fabric only) | - |
+| %mspt%              | 1000 | Server's current milliseconds per tick (Paper / Sponge / Fabric only) | - |
 
 ## BungeeCord only
 | Identifier                   | Refresh interval | Description                                                                                                                                                                   |
