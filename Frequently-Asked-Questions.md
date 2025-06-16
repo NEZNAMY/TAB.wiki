@@ -101,8 +101,10 @@ Using `''` will result in the text being display literally, not as a code.
 ## #14 - Is there a way to remove all players from tablist?
 For a player to be visible in game, they must be in the tablist as well.
 Remember the NPC in tablist issue?
-If you don't mind players not appearing in the game, get a plugin that hides all players.
-If you want to see them in the game, however, your only choice is to put a lot of empty lines into header,
+If you don't mind players not appearing in the game, get a plugin that hides all players. 
+This is no longer a problem since 1.19.3. TAB, however, does not offer such functionality on any MC version.  
+  
+An alternative solution using TAB is putting a lot of empty lines into header,
 which will push all players out of the screen.
 
 ## #15 - How to add images to tablist?
