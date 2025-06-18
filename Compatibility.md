@@ -46,15 +46,15 @@ TAB's shared module is compiled with Java 8. For the platforms themselves, TAB d
         <tr>
             <td rowspan=3>Modded</td>
             <td rowspan=1><a href="https://fabricmc.net">Fabric</a></td>
-            <td>✔ (1.21.6)</td>
+            <td>✔ (1.21.6)<sup>1</sup></td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://minecraftforge.net">Forge</a></td>
-            <td>✔ (1.21.6)</td>
+            <td>✔ (1.21.6)<sup>1</sup></td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://neoforged.net/">NeoForge</a></td>
-            <td>✔ (1.21.6)</td>
+            <td>✔ (1.21.6)<sup>1</sup></td>
         </tr>
     </tbody>
     <tbody>
