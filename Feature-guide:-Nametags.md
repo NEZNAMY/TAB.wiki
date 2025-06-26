@@ -212,8 +212,10 @@ To get custom values previously set using the API (they will return `null` if no
 * `NameTagManager#getCustomSuffix(TabPlayer)`
 
 To get the original value set by the plugin based on configuration:
-* `NameTagManager#getOriginalPrefix(TabPlayer)`
-* `NameTagManager#getOriginalSuffix(TabPlayer)`
+* `NameTagManager#getOriginalRawPrefix(TabPlayer)` - Prefix with raw placeholder identifiers
+* `NameTagManager#getOriginalRawSuffix(TabPlayer)` - Suffix with raw placeholder identifiers
+* `NameTagManager#getOriginalReplacedPrefix(TabPlayer)` - Prefix with all placeholders parsed
+* `NameTagManager#getOriginalReplacedSuffix(TabPlayer)` - Suffix with all placeholders parsed
 
 > [!NOTE]
 > These values are only temporary,
