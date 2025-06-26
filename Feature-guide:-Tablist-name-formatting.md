@@ -155,8 +155,11 @@ To get custom values previously set using the API (they will return `null` if no
 * `TabListFormatManager#getCustomSuffix(TabPlayer)`
 
 To get the original value set by the plugin based on configuration:
-* `TabListFormatManager#getOriginalPrefix(TabPlayer)`
-* `TabListFormatManager#getOriginalName(TabPlayer)`
-* `TabListFormatManager#getOriginalSuffix(TabPlayer)`
+* `TabListFormatManager#getOriginalRawPrefix(TabPlayer)` - Prefix with raw placeholder identifiers
+* `TabListFormatManager#getOriginalRawName(TabPlayer)` - Name with raw placeholder identifiers
+* `TabListFormatManager#getOriginalRawSuffix(TabPlayer)` - Suffix with raw placeholder identifiers
+* `TabListFormatManager#getOriginalReplacedPrefix(TabPlayer)` - Prefix with all placeholders parsed
+* `TabListFormatManager#getOriginalReplacedName(TabPlayer)` - Name with all placeholders parsed
+* `TabListFormatManager#getOriginalReplacedSuffix(TabPlayer)` - Suffix with all placeholders parsed
 
 **Note**: These values are only temporary, meaning they won't get saved anywhere and will get reset on player quit or plugin reload. If you wish to save these values into file, use [commands](https://github.com/NEZNAMY/TAB/wiki/Commands-&-Permissions#tab-playergroupplayeruuid-name-property-value-options).  
