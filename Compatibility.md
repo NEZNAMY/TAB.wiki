@@ -61,11 +61,11 @@ TAB's shared module is compiled with Java 8. For the platforms themselves, TAB d
         <tr>
             <td rowspan=2>Proxies</td>
             <td rowspan=1><a href="https://ci.md-5.net/job/BungeeCord/">BungeeCord</a></td>
-            <td>✔ (latest only<sup>2</sup>)</td>
+            <td>✔ (latest only)<sup>2</sup></td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.velocitypowered.com/">Velocity</a></td>
-            <td>✔ (latest only<sup>2</sup>)</td>
+            <td>✔ (latest only)<sup>2</sup></td>
         </tr>
     </tbody>
 </table>
