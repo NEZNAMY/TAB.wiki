@@ -108,12 +108,14 @@ layouts:
 In this example, players with `tab.staff` permission will see `staff` layout, others will see `default` layout.
 
 # Skins
-In slots where players are, their skin is displayed. For fixed slots, if their skin is defined, it is used, otherwise `default-skin` is used. It is also used if invalid skin is specified anywhere.
+**If you're wondering how to enable / disable heads in the tablist, see [FAQ](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions#6---how-to-make-player-heads-visible-in-tablist).**  
+In slots which display a connected player, their skin is displayed.  
+For fixed slots, if their skin is defined, it is used, otherwise `default-skin` is used. It is also used if invalid skin is specified.
 
 ## Format
 Currently, TAB supports 3 skin formats:
-* `mineskin:<ID>` - takes UUID from [MineSkin](https://mineskin.org). You can find some pre-uploaded skins at the bottom of this page.
-* `player:<name>` - displays skin of player `name`
+* `mineskin:<UUID>` - takes UUID from [MineSkin](https://mineskin.org). You can find some pre-uploaded skins at the bottom of this page.
+* `player:<name>` - displays skin of player with the `name`
 * `texture:<texture>` - uses literal skin texture. This lets you use heads from [Minecraft-Heads](https://minecraft-heads.com/custom-heads) by taking the texture in the `Minecraft-URL` field.    
   ![](https://cdn.discordapp.com/attachments/817789229479624728/916373892237512715/unknown.png)
 
