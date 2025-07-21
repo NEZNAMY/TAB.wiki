@@ -18,7 +18,7 @@
 * [Examples](#examples)
     * [Example 1 - Animated bossbar color](#example-1---animated-bossbar-color)
     * [Example 2 - Switching between bossbars with condition](#example-2---switching-between-bossbars-with-condition)
-    * [Example 3 - Periodical appearing and disappearing]()
+    * [Example 3 - Periodical appearing and disappearing](#example-3---periodical-appearing-and-disappearing)
 
 # About
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)  
