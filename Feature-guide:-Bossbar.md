@@ -15,9 +15,9 @@
     * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
     * [Additional note 2 - Not hiding on server switch](#additional-note-2---not-hiding-on-server-switch)
 * [API](#api)
-* [Tips & Tricks](#tips--tricks)
-    * [Tip 1 - Animated bossbar color](#tip-1---animated-bossbar-color)
-    * [Tip 2 - Switching between bossbars with condition](#tip-2---switching-between-bossbars-with-condition)
+* [Examples](#examples)
+    * [Example 1 - Animated bossbar color](#example-1---animated-bossbar-color)
+    * [Example 2 - Switching between bossbars with condition](#example-2---switching-between-bossbars-with-condition)
 
 # About
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)  
@@ -175,8 +175,8 @@ Methods in `BossBar`:
 * `BossBar#containsPlayer(TabPlayer)` - Returns `true` if player can see this bossbar, `false` if not.
 * `BossBar#isAnnouncementBar()` - Returns `true` if this bossbar is defined as announcement bar in config, `false` if visible permanently.
 
-# Tips & Tricks
-## Tip 1 - Animated bossbar color
+# Examples
+## Example 1 - Animated bossbar color
 You can animate the color of a bossbar using [animations](https://github.com/NEZNAMY/TAB/wiki/Animations).  
 First, create an animation in **animations.yml**, such as
 ```
@@ -198,7 +198,7 @@ Then, use the animation in bossbar configuration
 This bossbar will change color every second between blue and yellow colors.  
 You can do the same with progress, style and text as well.
 
-## Tip 2 - Switching between bossbars with condition
+## Example 2 - Switching between bossbars with condition
 If you want the plugin to switch between bossbars based on a condition, first consider using condition for text itself
 (or some other property).
 If this is not an option (you want text, color, style and progress to be different, which would result in 4 conditions),
