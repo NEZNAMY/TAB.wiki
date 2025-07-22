@@ -89,7 +89,7 @@ belowname-objective:
 If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
 * `%math_0_{player_health}/2%` for 0-10
 * `%math_0_{player_health}*5%` for 0-100
-In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` expansion is downloaded.
+In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` and `player` expansions are downloaded.
 
 # Compatibility with other plugins
 TAB does not contain any sort of compatibility functionality for this feature. It will not try to prevent other plugins from apply the feature and neither will it detect it to re-add back once the other plugin removes it. Therefore, if another plugin also sends belowname objective, TAB's may not show anymore (depending on who sends it first). Make sure you do not have any other plugin sending it to ensure the feature works properly.
