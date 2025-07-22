@@ -8,24 +8,38 @@
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1 - Heart symbol](#tip-1---heart-symbol)
   * [Tip 2 - Displaying health as 0-10 or in %](#tip-2---displaying-health-as-0-10-or-in-)
+* [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Limitations](#limitations)
 * [Examples](#examples)
   * [Example 1 - Per-world values](#example-1---per-world-values)
   * [Example 2 - Hiding `title` for 1.20.3+ players](#example-2---hiding-title-for-1203-players)
 
 # About
-The scoreboard objective with BELOW_NAME display slot that adds another line of text below nametag of players.
-It is only visible on players within 8-block range.
-This value is client sided and cannot be changed by the plugin.  
+This features gives you control over Minecraft's scoreboard objective feature with BELOW_NAME slot.
+This line is displayed below the nametags of all player entities in game. It is not possible to explicitly disable this feature for NPCs, however, this goal can be achieved (see below for more info).
+It is only visible when within an 8-block range of the player (the range is hardcoded in the client and cannot be changed with a plugin).  
+  
+Example visual effect:  
 ![](https://images-ext-1.discordapp.net/external/YlGPCRDJVeZZI0TPWmVBKyHszxSkjatmclyqUThvTz8/https/image.prntscr.com/image/jcETUzVQQYqectQ2aI4iqQ.png)
+  
+The feature can be configured in **config.yml** under **belowname-objective** section.  
+This is how the default configuration looks:  
+```
+belowname-objective:
+  enabled: false
+  value: "%health%"
+  title: "&cHealth"
+  fancy-value: "&c%health%"
+  fancy-value-default: "NPC"
+  disable-condition: '%world%=disabledworld'
+```
 
-This line automatically appears on all player entities when enabled. **Therefore, it is not possible to only display it on some players or not display it on NPCs**.
-
-The feature can be configured in **config.yml** under **belowname-objective** section.
-
-The feature's properties are displayed as `[score]` + space + `title` (no, the space cannot be removed), where `[score]` is:
-* `value` for 1.20.2- (will show `0` on NPCs)
-* `fancy-value` for 1.20.3+ (will show `fancy-value-default` on NPCs)
+The displayed line is not one continuous configurable text. It consists of 2 parts (score and title) joined with a space.  
+The exact format is `[score]` + space + `title` (no, the space cannot be removed), where `[score]` is:
+* `value` for 1.20.2- (will show `0` on NPCs), which only supports numbers
+* `fancy-value` for 1.20.3+ (will show `fancy-value-default` on NPCs), which supports any text
+  
+As you can see, the feature still has limits, even on 1.20.3+. If you are below this version or still don't like the forced space, you are out of luck and cannot use this feature the way you would like to. If you have seen this feature seemingly limitless, it could be a feature that was a part of TAB, but removed later. This feature hid the original nametag and placed invisible armor stands instead. If you are interested in this kind of solution, you'll need to look into other plugins.  
 
 # Configuration
 | Option name         | Default value         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
@@ -34,7 +48,7 @@ The feature's properties are displayed as `[score]` + space + `title` (no, the s
 | value               | %health%              | [1.20.2-] An integer from -2147483648 to 2147483647, doesn't support decimal values. The number is always white. Supports placeholders with player-specific output, such as player health. Only visible on 1.20.2 and lower. <br/> **Note**: Even if you only support 1.20.3+, you still need to configure this value to properly evaluate to a number, because the value is still sent to the client (just not displayed). You can set it to `0` for simplicity.                                                              |
 | fancy-value         | &c%health%            | [1.20.3+] Any text, supports placeholders with per-player output. Only visible on 1.20.3+.                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | fancy-value-default | NPC                   | [1.20.3+] Default display for all player entities. Plugin uses the value above for every real player, therefore this default value will only appear on player entities which are not actual players, a.k.a. NPCs. Only visible on 1.20.3+.                                                                                                                                                                                                                                                                                     |
-| title               | Health                | Text displayed after `value`. It is formally called scoreboard title, which is displayed on all player entities and value is shared on all players and therefore not bound to specific players, which makes it unable to display the value per-player. It should only contain static text or placeholders which return same value for all players. All inserted placeholders are parsed for the player viewing the text. This is intentional to allow advanced configuration with conditions for per-world values for example. |
+| title               | Health                | Shared label shown after the score for every player entity. Everyone sees the same text (placeholders are parsed for the viewer). Use the `value`/`fancy-value` fields for per‑player data; use `title` only for static labels like `Health` or placeholders which are supposed to be parsed for the viewing player. |
 | disable-condition   | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever.                                                                                                                                                                                                                                                                                                                            |
 
 # Additional Info
@@ -69,12 +83,16 @@ belowname-objective:
   title: "&4❤"
 ```
 > [!IMPORTANT]
-> Make sure your config is saved in UTF-8 encoding to properly read the heart symbol.
+> Make sure your config is [saved in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) to properly read the heart symbol.
 
 ## Tip 2 - Displaying health as 0-10 or in %
 If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
 * `%math_0_{player_health}/2%` for 0-10
 * `%math_0_{player_health}*5%` for 0-100
+In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` expansion is downloaded.
+
+# Compatibility with other plugins
+TAB does not contain any sort of compatibility functionality for this feature. It will not try to prevent other plugins from apply the feature and neither will it detect it to re-add back once the other plugin removes it. Therefore, if another plugin also sends belowname objective, TAB's may not show anymore (depending on who sends it first). Make sure you do not have any other plugin sending it to ensure the feature works properly.
 
 # Limitations
 * [1.5 - 1.12.2] Title length is limited to 32 characters (including color codes).
