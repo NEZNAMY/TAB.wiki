@@ -7,12 +7,12 @@
   * [Additional note 3 - Visible on NPCs](#additional-note-3---visible-on-npcs)
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1 - Heart symbol](#tip-1---heart-symbol)
-  * [Tip 2 - Displaying health as 0-10 or in %](#tip-2---displaying-health-as-0-10-or-in-)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Limitations](#limitations)
 * [Examples](#examples)
   * [Example 1 - Per-world values](#example-1---per-world-values)
   * [Example 2 - Hiding `title` for 1.20.3+ players](#example-2---hiding-title-for-1203-players)
+  * [Example 3 - Displaying health as 0-10 or in %](#example-3---displaying-health-as-0-10-or-in-)
 
 # About
 This features gives you control over Minecraft's scoreboard objective feature with BELOW_NAME slot.
@@ -84,12 +84,6 @@ belowname-objective:
 ```
 > [!IMPORTANT]
 > Make sure your config is [saved in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) to properly read the heart symbol.
-
-## Tip 2 - Displaying health as 0-10 or in %
-If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
-* `%math_0_{player_health}/2%` for 0-10
-* `%math_0_{player_health}*5%` for 0-100
-In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` and `player` expansions are downloaded.
 
 # Compatibility with other plugins
 TAB does not contain any sort of compatibility functionality for this feature. It will not try to prevent other plugins from apply the feature and neither will it detect it to re-add back once the other plugin removes it. Therefore, if another plugin also sends belowname objective, TAB's may not show anymore (depending on who sends it first). Make sure you do not have any other plugin sending it to ensure the feature works properly.
@@ -178,3 +172,9 @@ Unfortunately, due to the limitations of this feature,
 there is a forced space between `value`/`fancy-value` and `title`,
 even if the `title` is empty.
 You'll either need to live with it, or put some shared text there to avoid having a space at the end.  
+  
+## Example 3 - Displaying health as 0-10 or in %
+If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
+* `%math_0_{player_health}/2%` for 0-10
+* `%math_0_{player_health}*5%` for 0-100
+In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` and `player` expansions are downloaded.
