@@ -5,6 +5,7 @@
   * [Additional note 1 - Copying nametag visibility rule](#additional-note-1---copying-nametag-visibility-rule)
   * [Additional note 2 - Hidden on sneak on 1.8](#additional-note-2---hidden-on-sneak-on-18)
   * [Additional note 3 - Visible on NPCs](#additional-note-3---visible-on-npcs)
+  * [Additional note 4 - Compatibility with modified clients]()
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Limitations](#limitations)
 * [Examples](#examples)
@@ -73,8 +74,11 @@ This is how you can achieve it using the following popular NPC plugins:
 * **Citizens**:
   * 1 - Select the NPC (`/npc select <ID>` or `/npc select` to select the nearest NPC)
   * 2 - Hide its original nametag (which also hides belowname) using `/npc name`
-  * 3 - Display your desired text using `/npc hologram add <text>` ([more info](https://wiki.citizensnpcs.co/Commands#:~:text=the%20NPC%20hitbox-,/npc%20hologram,-add%20%5Btext%5D%20%7C%20set))
-
+  * 3 - Display your desired text using `/npc hologram add <text>` ([more info](https://wiki.citizensnpcs.co/Commands#:~:text=the%20NPC%20hitbox-,/npc%20hologram,-add%20%5Btext%5D%20%7C%20set))  
+  
+# Additional note 4 - Compatibility with modified clients
+Sadly, this feature is suffering from bugs introduced by third party clients such as Feather and Lunar. These two completely ignore `fancy-value` as if it was never added into the game, even on 1.20.3+. This is just an example and it's not limited to these two clients and this one issue. If you experience issues with the feature and believe you configured it correctly, use vanilla client to make sure it's not caused by a broken client.  
+  
 # Compatibility with other plugins
 TAB does not contain any sort of compatibility functionality for this feature. It will not try to prevent other plugins from apply the feature and neither will it detect it to re-add back once the other plugin removes it. Therefore, if another plugin also sends belowname objective, TAB's may not show anymore (depending on who sends it first). Make sure you do not have any other plugin sending it to ensure the feature works properly.
 
