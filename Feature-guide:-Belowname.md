@@ -190,5 +190,6 @@ You can achieve this on `1.20.3+` using `healthbar` expansion from PlaceholderAP
 belowname-objective:
   fancy-value: "%healthbar_healthbar%"
 ```
-<img width="130" height="159" alt="image" src="https://github.com/user-attachments/assets/cef217ec-0a39-41ad-8457-f8f67a1e4b02" />
+<img width="130" height="159" alt="image" src="https://github.com/user-attachments/assets/cef217ec-0a39-41ad-8457-f8f67a1e4b02" />  
+  
 Sadly, there is no way to remove the forced space between `fancy-value` and `title`. You can only try to play around it by adding some static text after it, to make it look like the space is intended. Or you can just ignore the space and live with it.
