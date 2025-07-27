@@ -171,7 +171,7 @@ In order to use these placeholders, make sure PlaceholderAPI is installed and it
   
 # Tips & Tricks
 ## Tip 1 - Heart symbol
-If you want to show health of players and display a heart symbol as text, you can use this one: `❤`.
+If you want to show health of players and display a heart symbol instead of text saying "Health", you can use this one: `❤`.
 ```
 belowname-objective:
   title: "&4❤"
