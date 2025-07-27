@@ -5,14 +5,14 @@
   * [Additional note 1 - Copying nametag visibility rule](#additional-note-1---copying-nametag-visibility-rule)
   * [Additional note 2 - Hidden on sneak on 1.8](#additional-note-2---hidden-on-sneak-on-18)
   * [Additional note 3 - Visible on NPCs](#additional-note-3---visible-on-npcs)
-* [Tips & Tricks](#tips--tricks)
-  * [Tip 1 - Heart symbol](#tip-1---heart-symbol)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Limitations](#limitations)
 * [Examples](#examples)
   * [Example 1 - Per-world values](#example-1---per-world-values)
   * [Example 2 - Hiding `title` for 1.20.3+ players](#example-2---hiding-title-for-1203-players)
   * [Example 3 - Displaying health as 0-10 or in %](#example-3---displaying-health-as-0-10-or-in-)
+* [Tips & Tricks](#tips--tricks)
+  * [Tip 1 - Heart symbol](#tip-1---heart-symbol)
 
 # About
 This features gives you control over Minecraft's scoreboard objective feature with BELOW_NAME slot.
@@ -74,16 +74,6 @@ This is how you can achieve it using the following popular NPC plugins:
   * 1 - Select the NPC (`/npc select <ID>` or `/npc select` to select the nearest NPC)
   * 2 - Hide its original nametag (which also hides belowname) using `/npc name`
   * 3 - Display your desired text using `/npc hologram add <text>` ([more info](https://wiki.citizensnpcs.co/Commands#:~:text=the%20NPC%20hitbox-,/npc%20hologram,-add%20%5Btext%5D%20%7C%20set))
-
-# Tips & Tricks
-## Tip 1 - Heart symbol
-If you want to show health of players and display a heart symbol as text, you can use this one: `❤`.
-```
-belowname-objective:
-  title: "&4❤"
-```
-> [!IMPORTANT]
-> Make sure your config is [saved in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) to properly read the heart symbol.
 
 # Compatibility with other plugins
 TAB does not contain any sort of compatibility functionality for this feature. It will not try to prevent other plugins from apply the feature and neither will it detect it to re-add back once the other plugin removes it. Therefore, if another plugin also sends belowname objective, TAB's may not show anymore (depending on who sends it first). Make sure you do not have any other plugin sending it to ensure the feature works properly.
@@ -177,4 +167,14 @@ You'll either need to live with it, or put some shared text there to avoid havin
 If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
 * `%math_0_{player_health}/2%` for 0-10
 * `%math_0_{player_health}*5%` for 0-100
-In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` and `player` expansions are downloaded.
+In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` and `player` expansions are downloaded.  
+  
+# Tips & Tricks
+## Tip 1 - Heart symbol
+If you want to show health of players and display a heart symbol as text, you can use this one: `❤`.
+```
+belowname-objective:
+  title: "&4❤"
+```
+> [!IMPORTANT]
+> Make sure your config is [saved in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) to properly read the heart symbol.
