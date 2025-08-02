@@ -12,7 +12,7 @@
   * [Example 1 - Per-world values](#example-1---per-world-values)
   * [Example 2 - Hiding `title` for 1.20.3+ players](#example-2---hiding-title-for-1203-players)
   * [Example 3 - Displaying health as 0-10 or in %](#example-3---displaying-health-as-0-10-or-in-)
-  * [Example 4 - Healthbar using hearts](#example-4---healthbar-using-hearts)
+  * [Example 4 - Health bar using hearts](#example-4---health-bar-using-hearts)
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1 - Heart symbol](#tip-1---heart-symbol)
 
@@ -187,7 +187,7 @@ belowname-objective:
 > [!IMPORTANT]
 > Make sure your config is [saved in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) to properly read the heart symbol.
 
-# Example 4 - Healthbar using hearts
+# Example 4 - Health bar using hearts
 You can achieve this on `1.20.3+` using `healthbar` expansion from PlaceholderAPI:
 ```
 belowname-objective:
