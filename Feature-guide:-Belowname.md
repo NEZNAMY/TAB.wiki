@@ -19,13 +19,13 @@
 # About
 This features gives you control over Minecraft's scoreboard objective feature with BELOW_NAME slot.
 This line is displayed below the nametags of all player entities in game. It is not possible to explicitly disable this feature for NPCs, however, this goal can be achieved (see below for more info).
-It is only visible when within an 8-block range of the player (the range is hardcoded in the client and cannot be changed with a plugin).  
-  
+It is only visible when within an 8-block range of the player (the range is hardcoded in the client and cannot be changed with a plugin).
+
 Example visual effect:  
 ![](https://images-ext-1.discordapp.net/external/YlGPCRDJVeZZI0TPWmVBKyHszxSkjatmclyqUThvTz8/https/image.prntscr.com/image/jcETUzVQQYqectQ2aI4iqQ.png)
-  
+
 The feature can be configured in **config.yml** under **belowname-objective** section.  
-This is how the default configuration looks:  
+This is how the default configuration looks:
 ```
 belowname-objective:
   enabled: false
@@ -40,18 +40,18 @@ The displayed line is not one continuous configurable text. It consists of 2 par
 The exact format is `[score]` + space + `title` (no, the space cannot be removed), where `[score]` is:
 * `value` for 1.20.2- (will show `0` on NPCs), which only supports numbers
 * `fancy-value` for 1.20.3+ (will show `fancy-value-default` on NPCs), which supports any text
-  
-As you can see, the feature still has limits, even on 1.20.3+. If you are below this version or still don't like the forced space, you are out of luck and cannot use this feature the way you would like to. If you have seen this feature seemingly limitless, it could be a feature that was a part of TAB, but removed later. This feature hid the original nametag and placed invisible armor stands instead. If you are interested in this kind of solution, you'll need to look into other plugins.  
+
+As you can see, the feature still has limits, even on 1.20.3+. If you are below this version or still don't like the forced space, you are out of luck and cannot use this feature the way you would like to. If you have seen this feature seemingly limitless, it could be a feature that was a part of TAB, but removed later. This feature hid the original nametag and placed invisible armor stands instead. If you are interested in this kind of solution, you'll need to look into other plugins.
 
 # Configuration
-| Option name         | Default value         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|---------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| enabled             | true                  | Enables / Disables the feature                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| value               | %health%              | [1.20.2-] An integer from -2147483648 to 2147483647, doesn't support decimal values. The number is always white. Supports placeholders with player-specific output, such as player health. Only visible on 1.20.2 and lower. <br/> **Note**: Even if you only support 1.20.3+, you still need to configure this value to properly evaluate to a number, because the value is still sent to the client (just not displayed). You can set it to `0` for simplicity.                                                              |
-| fancy-value         | &c%health%            | [1.20.3+] Any text, supports placeholders with per-player output. Only visible on 1.20.3+, where it completely replaces `value`.                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| fancy-value-default | NPC                   | [1.20.3+] Default display for all player entities. Plugin uses the value above for every real player, therefore this default value will only appear on player entities which are not actual players, a.k.a. NPCs. Only visible on 1.20.3+.                                                                                                                                                                                                                                                                                     |
-| title               | Health                | Shared label shown after the score for every player entity. Everyone sees the same text (placeholders are parsed for the viewer). Use the `value`/`fancy-value` fields for per‑player data; use `title` only for static labels like `Health` or placeholders which are supposed to be parsed for the viewing player. |
-| disable-condition   | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever.                                                                                                                                                                                                                                                                                                                            |
+| Option name         | Default value         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+|---------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| enabled             | true                  | Enables / Disables the feature                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| value               | %health%              | [1.20.2-] An integer from -2147483648 to 2147483647, doesn't support decimal values. The number is always white. Supports placeholders with player-specific output, such as player health. Only visible on 1.20.2 and lower. <br/> **Note**: Even if you only support 1.20.3+, you still need to configure this value to properly evaluate to a number, because the value is still sent to the client (just not displayed). You can set it to `0` for simplicity. |
+| fancy-value         | &c%health%            | [1.20.3+] Any text, supports placeholders with per-player output. Only visible on 1.20.3+, where it completely replaces `value`.                                                                                                                                                                                                                                                                                                                                  |
+| fancy-value-default | NPC                   | [1.20.3+] Default display for all player entities. Plugin uses the value above for every real player, therefore this default value will only appear on player entities which are not actual players, a.k.a. NPCs. Only visible on 1.20.3+.                                                                                                                                                                                                                        |
+| title               | Health                | Shared label shown after the score for every player entity. Everyone sees the same text (placeholders are parsed for the viewer). Use the `value`/`fancy-value` fields for per‑player data; use `title` only for static labels like `Health` or placeholders which are supposed to be parsed for the viewing player.                                                                                                                                              |
+| disable-condition   | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever.                                                                                                                                                                                                                                                               |
 
 # Additional Info
 ## Additional note 1 - Copying nametag visibility rule
@@ -75,11 +75,11 @@ This is how you can achieve it using the following popular NPC plugins:
 * **Citizens**:
   * 1 - Select the NPC (`/npc select <ID>` or `/npc select` to select the nearest NPC)
   * 2 - Hide its original nametag (which also hides belowname) using `/npc name`
-  * 3 - Display your desired text using `/npc hologram add <text>` ([more info](https://wiki.citizensnpcs.co/Commands#:~:text=the%20NPC%20hitbox-,/npc%20hologram,-add%20%5Btext%5D%20%7C%20set))  
-  
+  * 3 - Display your desired text using `/npc hologram add <text>` ([more info](https://wiki.citizensnpcs.co/Commands#:~:text=the%20NPC%20hitbox-,/npc%20hologram,-add%20%5Btext%5D%20%7C%20set))
+
 # Additional note 4 - Compatibility with modified clients
-Sadly, this feature is suffering from bugs introduced by third party clients such as Feather and Lunar. These two completely ignore `fancy-value` as if it was never added into the game, even on 1.20.3+. This is just an example and it's not limited to these two clients and this one issue. If you experience issues with the feature and believe you configured it correctly, use vanilla client to make sure it's not caused by a broken client.  
-  
+Sadly, this feature is suffering from bugs introduced by third party clients such as Feather and Lunar. These two completely ignore `fancy-value` as if it was never added into the game, even on 1.20.3+. This is just an example and it's not limited to these two clients and this one issue. If you experience issues with the feature and believe you configured it correctly, use vanilla client to make sure it's not caused by a broken client.
+
 # Compatibility with other plugins
 TAB does not contain any sort of compatibility functionality for this feature. It will not try to prevent other plugins from applying the feature and neither will it detect it to re-add back once the other plugin removes it. Therefore, if another plugin also sends belowname objective, TAB's may not show anymore (depending on who sends it first). Make sure you do not have any other plugin sending it to ensure the feature works properly.
 
@@ -166,14 +166,14 @@ belowname-objective:
 Unfortunately, due to the limitations of this feature,
 there is a forced space between `value`/`fancy-value` and `title`,
 even if the `title` is empty.
-You'll either need to live with it, or put some shared text there to avoid having a space at the end.  
-  
+You'll either need to live with it, or put some shared text there to avoid having a space at the end.
+
 ## Example 3 - Displaying health as 0-10 or in %
 If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
 * `%math_0_{player_health}/2%` for 0-10
 * `%math_0_{player_health}*5%` for 0-100
-In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` and `player` expansions are downloaded.  
-  
+  In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` and `player` expansions are downloaded.
+
 # Tips & Tricks
 ## Tip 1 - Heart symbol
 If you want to show health of players and display a heart symbol instead of text saying "Health", you can use this one: `❤`.
@@ -182,14 +182,14 @@ belowname-objective:
   title: "&4❤"
 ```
 > [!IMPORTANT]
-> Make sure your config is [saved in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) to properly read the heart symbol.  
-  
+> Make sure your config is [saved in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) to properly read the heart symbol.
+
 # Example 4 - Healthbar using hearts
-You can achieve this on `1.20.3+` using `healthbar` expansion from PlaceholderAPI:  
+You can achieve this on `1.20.3+` using `healthbar` expansion from PlaceholderAPI:
 ```
 belowname-objective:
   fancy-value: "%healthbar_healthbar%"
 ```
 <img width="130" height="159" alt="image" src="https://github.com/user-attachments/assets/cef217ec-0a39-41ad-8457-f8f67a1e4b02" />  
-  
+
 Sadly, there is no way to remove the forced space between `fancy-value` and `title`. You can only try to play around it by adding some static text after it, to make it look like the space is intended. Or you can just ignore the space and live with it.
