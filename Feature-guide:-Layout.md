@@ -15,6 +15,7 @@
 * [Additional info](#additional-info)
   * [Additional note 1 - [1.19.3 - 1.21.1] Entries in chat complete](#additional-note-1---1193---1211-entries-in-chat-complete)
   * [Additional note 2 - [1.8 - 1.21.3] Second layer of skin missing](#additional-note-2---18---1213-second-layer-of-skin-missing)
+  * [Additional note 3 - Entry overlap](https://github.com/NEZNAMY/TAB/wiki/Feature-guide%3A-Layout/_edit#additional-note-3---entry-overlap)
 * [Examples](#examples)
   * [Example 1 - Per-server columns](#example-1---per-server-columns)
 
@@ -216,6 +217,25 @@ This can only be fixed by actually letting the real entries display in the tabli
 which would require a rework of the feature, which is not planned.  
 **1.21.4 has added a new tablist option called "show hats", which layout sets to true.
 They will be visible for 1.21.4+ players.**
+
+## Additional note 3 - Entry overlap
+Tablist entries automatically adapt their width based on the longest entry. 
+The final width is global for all columns, not just using the longest width in each respective column.
+When the requested width is higher than the game window can handle, the text in entries will start to overlap. 
+This is how it looks with 1/4 screen size, which is the default window size when launching Minecraft.  
+<img width="855" height="519" alt="image" src="https://github.com/user-attachments/assets/2a256b25-c672-49ea-8c8f-d670aa9efd43" />  
+This can be solved by increasing window size either manually, or by pressing the expand button on the top left, next to the "X".
+If it still looks the same for you even though you have the game in full screen, your GUI scale can be messed up.  
+  
+To fix it, go to `Esc -> Options -> Video Settings...` and set `GUI Scale: ` to a lower value.  
+  
+If you are looking for a more systematic solution that will automatically work for all of your players and not just you, the only way is to make the entries shorter. 
+Here are a few tips how to do that:
+* Avoid using suffix altogether
+* Do not use bold (`&l`) code
+* Use a shorter alternative for your prefixes, such as `A` instead of `Admin`
+* Remove unnecessary brackets from prefix
+
 
 # Examples
 ## Example 1 - Per-server columns
