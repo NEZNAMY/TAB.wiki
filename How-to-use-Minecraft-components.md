@@ -1,11 +1,11 @@
 # Content
 * [About](#about)
-  * [RGB Colors](#rgb-colors-116)
+  * [RGB Colors (1.16+)](#rgb-colors-116)
     * [Usage](#usage)
     * [Magic codes](#magic-codes)
     * [Invalid code handling](#invalid-code-handling)
     * [Compatibility with <1.16](#compatibility-with-116)
-  * [Fonts](#fonts)
+  * [Fonts (1.16+)](#fonts-116)
     * [Usage](#usage-1)
     * [Compatibility with RGB and gradients](#compatibility-with-rgb-and-gradients)
 * [Tips & Tricks](#tips--tricks)
@@ -55,7 +55,7 @@ Since <1.16 clients do not understand these color codes, something else must be 
 TAB, server software or viaversion (depending on your setup)
 will find the closest legacy color to the desired RGB combination and will use that color instead.
 
-## Fonts
+## Fonts (1.16+)
 The plugin offers usage of the font feature introduced in Minecraft 1.16.
 > [!IMPORTANT]
 > This does NOT refer to different character sets!
