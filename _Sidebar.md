@@ -31,7 +31,7 @@
 * [MySQL](https://github.com/NEZNAMY/TAB/wiki/MySQL)
 * [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements)
 * [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders)  
-* [RGB/font usage](https://github.com/NEZNAMY/TAB/wiki/How-to-use-RGB-color-codes)
+* [Component usage (RGB, fonts)](https://github.com/NEZNAMY/TAB/wiki/How-to-use-Minecraft-components)
 
 ## Other
 * [Additional information](https://github.com/NEZNAMY/TAB/wiki/Additional-information)
