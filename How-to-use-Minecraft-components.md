@@ -1,6 +1,6 @@
 # Content
 * [About](#about)
-  * [RGB Colors](#rgb-colors)
+  * [RGB Colors](#rgb-colors-116)
     * [Usage](#usage)
     * [Magic codes](#magic-codes)
     * [Invalid code handling](#invalid-code-handling)
@@ -12,9 +12,12 @@
   * [Tip 1 - Manually defining legacy color](#tip-1---manually-defining-legacy-color)
 
 # About
-In Minecraft 1.7, new feature called components was introduced.
+In Minecraft 1.7, new feature called components was introduced. This is an upgrade from using legacy colors (using § symbol) into creating a json object where text, color, and magic codes (boolean values) are separated.  
+Additionally, it received new features called hover event and click event. The only place this affects is chat, which TAB does not handle, so these functions are not implemented by TAB at all.  
+  
+Components have been receiving a lot of new functions since then, which are explained below.  
 
-## RGB colors
+## RGB colors (1.16+)
 As of 1.16, mojang introduced RGB color support.
 This allows us to use 16,777,216 different colors instead of the original 16 ones.
 This is not supported on <1.16 in any way.
