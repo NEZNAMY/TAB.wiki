@@ -1,13 +1,17 @@
 # Content
 * [About](#about)
-  * [RGB Colors (1.16+)](#rgb-colors-116)
-    * [Usage](#usage)
-    * [Magic codes](#magic-codes)
-    * [Invalid code handling](#invalid-code-handling)
-    * [Compatibility with <1.16](#compatibility-with-116)
-  * [Fonts (1.16+)](#fonts-116)
-    * [Usage](#usage-1)
-    * [Compatibility with RGB and gradients](#compatibility-with-rgb-and-gradients)
+* [RGB Colors (1.16+)](#rgb-colors-116)
+  * [Usage](#usage)
+  * [Magic codes](#magic-codes)
+  * [Invalid code handling](#invalid-code-handling)
+  * [Compatibility with <1.16](#compatibility-with-116)
+* [Fonts (1.16+)](#fonts-116)
+  * [Usage](#usage-1)
+  * [Compatibility with RGB and gradients](#compatibility-with-rgb-and-gradients)
+* [Shadow color (1.21.4+)](#shadow-color-1214)
+* [Object components (1.21.9+)](#object-components-1219)
+* [MiniMessage](#minimessage)
+* [Config options](#config-options)
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1 - Manually defining legacy color](#tip-1---manually-defining-legacy-color)
 
@@ -16,13 +20,15 @@ In Minecraft 1.7, new feature called components was introduced. This is an upgra
 Additionally, it received new features called hover event and click event. The only place this affects is chat, which TAB does not handle, so these functions are not implemented by TAB at all.  
   
 Components have been receiving a lot of new functions since then, which are explained below.  
+  
+There are also a few config options for components. You can find them in your **config.yml** under `components` section. They are explained [below](#config-options).  
 
-## RGB colors (1.16+)
+# RGB colors (1.16+)
 As of 1.16, mojang introduced RGB color support.
 This allows us to use 16,777,216 different colors instead of the original 16 ones.
 This is not supported on <1.16 in any way.
 
-### Usage
+## Usage
 Supported RGB formats:
 * `#RRGGBB`
 * `&#RRGGBB`
@@ -42,26 +48,26 @@ TAB uses the first by default, but is able to accept the other types as well wit
 
 You can use a tool like [this one](https://htmlcolorcodes.com/) to easily find suitable colors.
 
-### Magic codes
+## Magic codes
 Just like with legacy colors, use color first, then magic codes (in any order). For example with **bold**: `#00FFFF&lText`.
 
 For gradients, put the magic codes inside the text. Example: `<#00FF00>&lBold gradient text</#FF00FF>`.
 
-### Invalid code handling
+## Invalid code handling
 In case you accidentally use invalid hex color code, the plugin will simply ignore it and keep it in raw format.
 
-### Compatibility with <1.16
+## Compatibility with <1.16
 Since <1.16 clients do not understand these color codes, something else must be displayed instead.
 TAB, server software or viaversion (depending on your setup)
 will find the closest legacy color to the desired RGB combination and will use that color instead.
 
-## Fonts (1.16+)
+# Fonts (1.16+)
 The plugin offers usage of the font feature introduced in Minecraft 1.16.
 > [!IMPORTANT]
 > This does NOT refer to different character sets!
 > This refers to different fonts defined in resource packs or MC itself.
 
-### Usage
+## Usage
 The syntax is `<font:FONT_NAME>Text</font>` where `FONT_NAME` is name of your desired font.
 
 **Example**  
@@ -71,7 +77,7 @@ The syntax is `<font:FONT_NAME>Text</font>` where `FONT_NAME` is name of your de
 ![image](https://github.com/NEZNAMY/TAB/assets/6338394/9a19cb1b-2761-4500-b058-2e7a7cd68d14)
 
 
-### Compatibility with RGB and gradients
+## Compatibility with RGB and gradients
 When trying to use both font and RGB or gradients, font must be outside and RGB/gradients inside.
 
 **Example**  
@@ -79,6 +85,22 @@ When trying to use both font and RGB or gradients, font must be outside and RGB/
 
 **Result**  
 ![image](https://github.com/NEZNAMY/TAB/assets/6338394/81da5bc4-1920-4dad-bcf5-002b5de741f8)
+
+# Shadow color (1.21.4+)
+TAB (currently?) does not have any built-in way to convert text input into shadow color field. However, you can use [MiniMessage](#minimessage) for that. TAB will properly read this value from adventure components and convert it further into Minecraft components.  
+  
+# Object components (1.21.9+)
+> [!NOTE]
+> This is a draft for future versions - MC 1.21.9+ and TAB 5.3.0+.  
+  
+
+# MiniMessage
+
+# Config options
+| Option name         | Default value         | Description |
+|---------------------|-----------------------|--------------------|
+| minimessage-support | true                  | Enables / Disables MiniMessage support (if it's available) |
+| disable-shadow-for-heads | true              | Automatically disables shadows for head object components (1.21.9+) to match the appearance of online-mode heads, which don't use shadows. |
 
 # Tips & Tricks
 ## Tip 1 - Manually defining legacy color
