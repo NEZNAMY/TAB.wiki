@@ -95,8 +95,15 @@ TAB (currently?) does not have any built-in way to convert text input into shado
   
 
 # MiniMessage
+TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, however, it does not include this library on its own. Including it would cause conflicts, so it has to be included in the server software.  
+* It **is** included in **Paper 1.18.2+**, **Velocity** and **Sponge**.
+* It **is not** included in **Spigot**, any server software for **1.18.1-**, **BungeeCord**, **Fabric**, **Forge** and **NeoForge**.
+When MiniMessage is detected on your server, it is automatically used. All codes are translated to MiniMessage syntax and then parsed by MiniMessage.  
 
 # Config options
+> [!NOTE]
+> This is a draft for future versions - TAB 5.3.0+.  
+  
 | Option name         | Default value         | Description |
 |---------------------|-----------------------|--------------------|
 | minimessage-support | true                  | Enables / Disables MiniMessage support (if it's available) |
