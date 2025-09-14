@@ -10,6 +10,8 @@
   * [Compatibility with RGB and gradients](#compatibility-with-rgb-and-gradients)
 * [Shadow color (1.21.4+)](#shadow-color-1214)
 * [Object components (1.21.9+)](#object-components-1219)
+  * [Atlas sprite](#atlas-sprite)
+  * [Player sprite](#player-sprite)
 * [MiniMessage](#minimessage)
 * [Config options](#config-options)
 * [Tips & Tricks](#tips--tricks)
@@ -93,6 +95,11 @@ TAB (currently?) does not have any built-in way to convert text input into shado
 > [!NOTE]
 > This is a draft for future versions - MC 1.21.9+ and TAB 5.3.0+.  
   
+A new component of "object" type was added into the game in 1.21.9. It currently has 2 implementations described below.  
+  
+## Atlas sprite
+
+## Player sprite
 
 # MiniMessage
 TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, however, it does not include this library on its own. Including it would cause conflicts, so it has to be included in the server software.  
