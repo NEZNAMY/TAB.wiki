@@ -147,6 +147,7 @@ With dynamic UUID and name, but hardcoded texture.
 Additionally, you can use  
 * `<head:mineskin:ID>` to display skin from mineskin
 * `<head:texture:VALUE>` to display skin from defined texture
+  
 TAB will retrieve skin value + signature and use those values.  
   
 # MiniMessage
