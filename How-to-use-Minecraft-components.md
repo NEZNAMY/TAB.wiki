@@ -147,8 +147,8 @@ With dynamic UUID and name, but hardcoded texture.
 Additionally, you can use  
 * `<head:mineskin:ID>` to display skin from mineskin
 * `<head:texture:VALUE>` to display skin from defined texture
-
-
+TAB will retrieve skin value + signature and use those values.  
+  
 # MiniMessage
 TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, however, it does not include this library on its own. Including it would cause conflicts, so it has to be included in the server software.  
 * It **is** included in **Paper 1.18.2+**, **Velocity** and **Sponge**.
