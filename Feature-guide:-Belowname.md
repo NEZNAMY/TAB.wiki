@@ -76,8 +76,7 @@ This is how you can achieve it using the following popular NPC plugins:
   * 1 - Select the NPC (`/npc select <ID>` or `/npc select` to select the nearest NPC)
   * 2 - Hide its original nametag (which also hides belowname) using `/npc name`
   * 3 - Display your desired text using `/npc hologram add <text>` ([more info](https://wiki.citizensnpcs.co/Commands#:~:text=the%20NPC%20hitbox-,/npc%20hologram,-add%20%5Btext%5D%20%7C%20set))
-* **FancyNpcs**:
-  For this to work, FancyNpcs will require FancyHolograms as well
+* **FancyNpcs with FancyHolograms**:
   * 1 - Create a hologram with `/hologram create text <name>` (
   * 2 - Link your newly created hologram with your NPC: `/hologram edit <hologram name> linkWithNpc <NPC name>`.  
     Its original name will be hidden automatically so you don't need to manually do it.  
