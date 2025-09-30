@@ -39,7 +39,7 @@ TAB's shared module is compiled with Java 8. For the platforms themselves, TAB d
         </tr>
         <tr>
             <td rowspan=1><a href="https://www.spongepowered.org/">Sponge</a></td>
-            <td>✔ (1.20.6 - 1.21.7)</td>
+            <td>✔ (1.20.6 - 1.21.8)</td>
         </tr>
     </tbody>
     <tbody>
