@@ -12,6 +12,7 @@
 * [Object components (1.21.9+)](#object-components-1219)
   * [Atlas sprite](#atlas-sprite)
   * [Player sprite](#player-sprite)
+  * [Compatibility with < 1.21.9](#compatibility-with--1219)
 * [MiniMessage](#minimessage)
 * [Config options](#config-options)
 * [Tips & Tricks](#tips--tricks)
@@ -149,6 +150,19 @@ Additionally, you can use
 * `<head:texture:VALUE>` to display skin from defined texture
 
 TAB will retrieve skin value + signature and use those values.
+
+## Compatibility with < 1.21.9
+You may be wondering what happens when you try to use these and the client is below 1.21.9.  
+When using backend on < 1.21.9, **TAB Error Message** will be displayed for everyone (even 1.21.9+).  
+See table below for behavior based on your setup.  
+Backend = Bukkit, Forge, Fabric, NeoForge or Sponge.  
+  
+| Setup           | Legacy text decider | Displayed text for <1.21.9 players                                    |
+|-----------------|---------------------|-----------------------------------------------------------------------|
+| Backend <1.21.9 | TAB                 | `<Object components were added in 1.21.9>` (even for 1.21.9+ players) |
+| Backend 1.21.9+ | ViaVersion          | ? (the update is not public yet, only for donators)                   |
+| BungeeCord      | TAB                 | `<Object components were added in 1.21.9>`                            |
+| Velocity        | Velocity            | ? (not implemented yet)                                               |
 
 # MiniMessage
 TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, however, it does not include this library on its own. Including it would cause conflicts, so it has to be included in the server software.
