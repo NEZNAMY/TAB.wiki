@@ -19,11 +19,11 @@
 
 # About
 In Minecraft 1.7, new feature called components was introduced. This is an upgrade from using legacy colors (using § symbol) into creating a json object where text, color, and magic codes (boolean values) are separated.  
-Additionally, it received new features called hover event and click event. The only place this affects is chat, which TAB does not handle, so these functions are not implemented by TAB at all.  
-  
-Components have been receiving a lot of new functions since then, which are explained below.  
-  
-There are also a few config options for components. You can find them in your **config.yml** under `components` section. They are explained [below](#config-options).  
+Additionally, it received new features called hover event and click event. The only place this affects is chat, which TAB does not handle, so these functions are not implemented by TAB at all.
+
+Components have been receiving a lot of new functions since then, which are explained below.
+
+There are also a few config options for components. You can find them in your **config.yml** under `components` section. They are explained [below](#config-options).
 
 # RGB colors (1.16+)
 As of 1.16, mojang introduced RGB color support.
@@ -89,13 +89,13 @@ When trying to use both font and RGB or gradients, font must be outside and RGB/
 ![image](https://github.com/NEZNAMY/TAB/assets/6338394/81da5bc4-1920-4dad-bcf5-002b5de741f8)
 
 # Shadow color (1.21.4+)
-TAB (currently?) does not have any built-in way to convert text input into shadow color field. However, you can use [MiniMessage](#minimessage) for that. TAB will properly read this value from adventure components and convert it further into Minecraft components.  
-  
+TAB (currently?) does not have any built-in way to convert text input into shadow color field. However, you can use [MiniMessage](#minimessage) for that. TAB will properly read this value from adventure components and convert it further into Minecraft components.
+
 # Object components (1.21.9+)
 > [!NOTE]
-> This is a draft for future versions - MC 1.21.9+ and TAB 5.3.0+.  
-  
-A new component of "object" type was added into the game in 1.21.9. It currently has 2 implementations described below.  
+> This is a draft for future versions - MC 1.21.9+ and TAB 5.3.0+.
+
+A new component of "object" type was added into the game in 1.21.9. It currently has 2 implementations described below.
 
 > [!WARNING]
 > In order to use these, you will need to disable MiniMessage support, because object components were not added to MiniMessage yet. Even when they are added, TAB will require and update to read them from adventure. To disable MiniMessage suppport, set:
@@ -104,18 +104,18 @@ A new component of "object" type was added into the game in 1.21.9. It currently
 >   minimessage-support: false
 > ```
 > in **config.yml**.
-  
+
 > [!WARNING]
 > The syntax for object components is just temporary and will change in the future to match MiniMessage (once they add it) to avoid confusing users / adding conversion from TAB syntax to MiniMessage syntax even for these.
 > Expect the syntax to break in a future TAB update. For now, use the existing syntax for prototyping and testing.
-  
+
 ## Atlas sprite
-This type allows you to display any item or block. The syntax is 
+This type allows you to display any item or block. The syntax is
 ```
 <sprite:ATLAS:SPRITE>
 ```
 where `ATLAS` is the atlas and `SPRITE` is the sprite. Note that atlas can contain the `:` symbol. In order to make TAB recognize it properly, wrap at least the first value into quotes.  
-Example:  
+Example:
 ```
   header:
     - 'Diamond helmet: <sprite:"minecraft:blocks":"minecraft:item/diamond_helmet">'
@@ -127,11 +127,11 @@ Example:
 
 
 ## Player sprite
-This type allows you to display minecraft heads. There are 3 ways to define a head along with their TAB syntaxes:  
+This type allows you to display minecraft heads. There are 3 ways to define a head along with their TAB syntaxes:
 * `name`: `<head:name:NAME>` where `NAME` is player name
 * `uuid`: `<head:id:UUID>` where `UUID` is UUID of a player
 * `skin`: `<head:signed_texture:VALUE;SIGNATURE>` where `VALUE` and `SIGNATURE` are value and signature of that skin
-  
+
 Here is an example configuration
 ```
   footer:
@@ -143,28 +143,28 @@ Here is an example configuration
 With dynamic UUID and name, but hardcoded texture.  
 <img width="261" height="61" alt="image" src="https://github.com/user-attachments/assets/88e61963-9408-42fe-8075-95479c7fadda" />
 
-  
-Additionally, you can use  
+
+Additionally, you can use
 * `<head:mineskin:ID>` to display skin from mineskin
 * `<head:texture:VALUE>` to display skin from defined texture
-  
-TAB will retrieve skin value + signature and use those values.  
-  
+
+TAB will retrieve skin value + signature and use those values.
+
 # MiniMessage
-TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, however, it does not include this library on its own. Including it would cause conflicts, so it has to be included in the server software.  
+TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, however, it does not include this library on its own. Including it would cause conflicts, so it has to be included in the server software.
 * It **is** included in **Paper 1.18.2+**, **Velocity** and **Sponge**.
 * It **is not** included in **Spigot**, any server software for **1.18.1-**, **BungeeCord**, **Fabric**, **Forge** and **NeoForge**.
-  
-When MiniMessage is detected on your server, it is automatically used. All codes are translated to MiniMessage syntax and then parsed by MiniMessage.  
+
+When MiniMessage is detected on your server, it is automatically used. All codes are translated to MiniMessage syntax and then parsed by MiniMessage.
 
 # Config options
 > [!NOTE]
-> This is a draft for future versions - TAB 5.3.0+.  
-  
-| Option name         | Default value         | Description |
-|---------------------|-----------------------|--------------------|
-| minimessage-support | true                  | Enables / Disables MiniMessage support (if it's available). |
-| disable-shadow-for-heads | true              | Automatically disables shadows for head object components (1.21.9+) to match the appearance of online-mode heads, which don't use shadows. |
+> This is a draft for future versions - TAB 5.3.0+.
+
+| Option name              | Default value | Description                                                                                                                                |
+|--------------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| minimessage-support      | true          | Enables / Disables MiniMessage support (if it's available).                                                                                |
+| disable-shadow-for-heads | true          | Automatically disables shadows for head object components (1.21.9+) to match the appearance of online-mode heads, which don't use shadows. |
 
 # Tips & Tricks
 ## Tip 1 - Manually defining legacy color
