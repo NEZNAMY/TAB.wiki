@@ -153,7 +153,6 @@ TAB will retrieve skin value + signature and use those values.
 
 ## Compatibility with < 1.21.9
 You may be wondering what happens when you try to use these and the client is below 1.21.9.  
-When using backend on < 1.21.9, **TAB Error Message** will be displayed for everyone (even 1.21.9+).  
 See table below for behavior based on your setup.  
 Backend = Bukkit, Forge, Fabric, NeoForge or Sponge.  
   
