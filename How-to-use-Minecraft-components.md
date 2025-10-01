@@ -118,7 +118,7 @@ where `ATLAS` is the atlas and `SPRITE` is the sprite. Note that atlas can conta
 Example:
 ```
   header:
-    - 'Diamond helmet: <sprite:"minecraft:blocks":"minecraft:item/diamond_helmet">'
+    - '&bDiamond helmet: <sprite:"minecraft:blocks":"minecraft:item/diamond_helmet">'
     - 'Diamond chestplate: <sprite:"minecraft:blocks":"minecraft:item/diamond_chestplate">'
     - 'Diamond leggings: <sprite:"minecraft:blocks":"minecraft:item/diamond_leggings">'
     - 'Diamond boots: <sprite:"minecraft:blocks":"minecraft:item/diamond_boots">'
