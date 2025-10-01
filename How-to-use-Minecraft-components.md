@@ -123,6 +123,7 @@ Example:
 >   minimessage-support: false
 > ```
 > in **config.yml**.
+  
 This type allows you to display minecraft heads. There are 3 ways to define a head along with their TAB syntaxes:
 * `name`: `<head:name:NAME>` where `NAME` is player name
 * `uuid`: `<head:id:UUID>` where `UUID` is UUID of a player
