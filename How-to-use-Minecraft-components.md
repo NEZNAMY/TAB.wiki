@@ -98,7 +98,7 @@ TAB (currently?) does not have any built-in way to convert text input into shado
 A new component of "object" type was added into the game in 1.21.9. It currently has 2 implementations described below.
 
 > [!WARNING]
-> In order to use these, you will need to disable MiniMessage support, because object components were not added to MiniMessage yet. Even when they are added, TAB will require and update to read them from adventure. To disable MiniMessage suppport, set:
+> In order to use these, you will need to disable MiniMessage support, because object components were not added to MiniMessage yet. Even when they are added, TAB will require and update to read them from adventure. To disable MiniMessage support, set:
 > ```
 > components:
 >   minimessage-support: false
