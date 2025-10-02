@@ -92,8 +92,10 @@ MyAnimation:
 **config.yml**
 ```
 header-footer:
-  header:
-    - "%animation:MyAnimation%"
+  designs:
+    DesignName:
+      header:
+        - "%animation:MyAnimation%"
 ```
 </details>
 
