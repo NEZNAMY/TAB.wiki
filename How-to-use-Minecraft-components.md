@@ -93,9 +93,6 @@ When trying to use both font and RGB or gradients, font must be outside and RGB/
 TAB (currently?) does not have any built-in way to convert text input into shadow color field. However, you can use [MiniMessage](#minimessage) for that. TAB will properly read this value from adventure components and convert it further into Minecraft components.
 
 # Object components (1.21.9+)
-> [!NOTE]
-> This is a draft for future versions - MC 1.21.9+ and TAB 5.3.0+.
-
 A new component of "object" type was added into the game in 1.21.9. It currently has 2 implementations described below.
 
 ## Atlas sprite
