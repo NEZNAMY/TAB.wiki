@@ -1,9 +1,8 @@
 # Content
 * [About](#about)
 * [Configuration](#configuration)
-  * [Global settings](#global-settings)
-  * [Per-world / per-server](#per-world--per-server)
-  * [Per-group / per-player](#per-group--per-player)
+  * [Designs](#designs)
+  * [Chaining designs](#chaining-designs)
 * [Additional info](#additional-info)
   * [Additional note 1 - [1.8 - 1.20.1] Not resetting on server switch](#additional-note-1---18---1201-not-resetting-on-server-switch)
 * [Tips & Tricks](#tips--tricks)
@@ -20,70 +19,52 @@ Minecraft feature **introduced in 1.8** showing text above and below playerlist.
 |-------------------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | enabled           | true                  | Enables / Disables the feature                                                                                                                                                                      |
 | disable-condition | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever. |
+| designs           | *Map*                 | Designs to display based on conditions (see below for more info). |
 
-## Global settings
-The example above is using this configuration:
+# Designs
+A header/footer design has 3 options:
+  * `display-condition` (optional) - [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for the design to be displayed. If not defined, design will be displayed without any required condition. If player does not meet condition, another design may be displayed based on chaining (see below for more info).
+  * `header` - List of lines to display in the header.
+  * `footer` - List of lines to display in the footer.
+  
+**Example**:
 ```
 header-footer:
-  header:
-  - "This is the first line of header"
-  - "2nd line of header"
-  footer:
-  - "This is the first line of footer"
-  - "2nd line of footer"
-```
-It is the default header/footer for everyone, unless overridden in some way.
-
-## Per-world / per-server
-```
-header-footer:
-  per-world:
-    <your world>:
+  enabled: true
+  designs:
+    MyDesign:
+      display-condition: "%world%=world"  # Delete the line for no condition requirement
       header:
-        - "Header in specified world"
+        - "Header for world %world%"
       footer:
-        - "Footer in specified world"
-  per-server:
-    <your server>:
-      header:
-        - "Header in specified server"
-      footer:
-        - "Footer in specified server"
+        - "Footer for world %world%"
 ```
 
-For multiple worlds/servers to share the same settings, separate them with `;`.  
-For worlds/servers starting with a specified text, use `*` after the shared part. For ending with a shared part, use `*` at the beginning.  
+# Chaining designs
+When defining more than 1 design in config, the plugin will display the correct design based on conditions.
+The plugin goes through all defined designs, starting with the design on top.
+If the design's condition is met or not set, it is displayed.
+If not, the next defined design is checked and so on.
+If no suitable design is found (the last one has a condition requirement which wasn't met), none is displayed.
 Example:
 ```
 header-footer:
-  per-world:
-    world1;world2:
+  enabled: true
+  designs:
+    per-world:
+      display-condition: "%world%=world"
       header:
-        - "Shared header in worlds world1 and world2"
-    lobby-*:
+        - "Header for world %world%"
+      footer:
+        - "Footer for world %world%"
+    default:  # No display condition
       header:
-        - "Header in all worlds starting with lobby-"
+        - "Header for every world except %world%"
+      footer:
+        - "Footer for every world except %world%"
 ```
-
-> [!NOTE]
-> To make per-world work on proxy installation,
-> install the [TAB-Bridge](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) plugin on your backend servers.
-
-## Per-group / per-player
-**groups.yml**
-```
-MyGroup:
-  header:
-    - "This is a header for MyGroup group"
-  footer:
-    - "This is a footer for MyGroup group"
-per-world:
-  MyWorld:
-    TestGroup:
-      header:
-        - "Header for group TestGroup in world MyWorld"
-```
-Same for users, which can be configured in **users.yml**.
+Design `per-world` is checked first. If condition is not met, `default` is displayed.  
+If a chaining 3 or more and player meets 2 or more conditions for 2 (or more) different designs, the first one defined in the config will be displayed.  You can swap order of designs based on your priority needs.
 
 # Additional info
 ## Additional note 1 - [1.8 - 1.20.1] Not resetting on server switch
