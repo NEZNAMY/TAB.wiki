@@ -31,7 +31,7 @@ A header/footer design has 3 options:
 header-footer:
   enabled: true
   designs:
-    MyDesign:
+    MyDesign:  # Design name
       display-condition: "%world%=world"  # Delete the line for no condition requirement
       header:
         - "Header for world %world%"
