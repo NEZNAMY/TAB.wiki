@@ -164,9 +164,6 @@ TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, how
 When MiniMessage is detected on your server, it is automatically used. All codes are translated to MiniMessage syntax and then parsed by MiniMessage.
 
 # Config options
-> [!NOTE]
-> This is a draft for future versions - TAB 5.3.0+.
-
 | Option name              | Default value | Description                                                                                                                                |
 |--------------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 | minimessage-support      | true          | Enables / Disables MiniMessage support (if it's available).                                                                                |
