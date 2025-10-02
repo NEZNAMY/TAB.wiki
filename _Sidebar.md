@@ -26,7 +26,7 @@
 
 ## Functions
 * [Animations](https://github.com/NEZNAMY/TAB/wiki/Animations)
-* [Component usage (RGB, fonts)](https://github.com/NEZNAMY/TAB/wiki/How-to-use-Minecraft-components)
+* [Component usage (RGB, fonts, sprites)](https://github.com/NEZNAMY/TAB/wiki/How-to-use-Minecraft-components)
 * [Conditional placeholders](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders)
 * [Error logging](https://github.com/NEZNAMY/TAB/wiki/Error-logging)  
 * [MySQL](https://github.com/NEZNAMY/TAB/wiki/MySQL)
