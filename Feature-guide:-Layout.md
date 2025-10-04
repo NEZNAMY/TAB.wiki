@@ -73,7 +73,7 @@ They can be configured under `fixed-slots` option of each layout. The definition
 `SLOT` - The position of the fixed slot. It can be from 1 to 80. By default, the direction is set to columns, so the first column is 1-20.  
 `TEXT` - the text. It supports placeholders.  
 `SKIN` - layout's skin, see below for configuration.  
-Example:
+Example:  
 ```
 layouts:
   staff:
@@ -83,6 +83,13 @@ layouts:
       - '3|&8&m                       '
       - '4|&3TPS&f:'
       - '5|&b%tps%'
+```
+If you do not wish to use any fixed slots, make it an empty list (`[]`).  
+Example:  
+```
+layouts:
+  staff:
+    fixed-slots: []
 ```
 
 ## Player groups
