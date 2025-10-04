@@ -8,6 +8,8 @@
 * [Tips & Tricks](#tips--tricks)
   * [Tip 1 - Dynamic line count](#tip-1---dynamic-line-count)
 * [API](#api)
+* [Examples](#examples)
+  * [Example 1 - Per-version header/footer](#example-1---per-version-headerfooter)
 
 # About
 Minecraft feature **introduced in 1.8** showing text above and below playerlist. It cannot be displayed on 1.7 clients in any way.
@@ -109,3 +111,23 @@ To set the header and/or footer for a player, use the following:
 * `HeaderFooterManager#setHeaderAndFooter(TabPlayer, String, String)`
 
 To reset the header and/or footer for a player back to their original values, use `null` as argument.  
+  
+# Examples
+## Example 1 - Per-version header/footer
+Minecraft 1.21.9 has introduced [object components](https://github.com/NEZNAMY/TAB/wiki/How-to-use-Minecraft-components#object-components-1219), but these are not available for older versions. Let's make 2 designs, one for 1.21.9+ and second one for <1.21.9.  
+```
+header-footer:
+  enabled: true
+  designs:
+    newer-client:
+      display-condition: "%player-version-id%>=773" # 1.21.9 uses 773
+      header:
+        - "Look, it's your head! <head:name:%player%>"
+      footer:
+        - "Cool, isn't it?"
+    older-client:
+      header:
+        - "Regular header for old clients"
+      footer:
+        - "Consider updating your game"
+```
