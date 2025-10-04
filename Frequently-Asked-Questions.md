@@ -48,7 +48,9 @@ If you want to allow pirates on your server,
 you can still display heads for players who bought the game by changing their connections to online connections.
 Most commonly used plugins for this are [FastLogin](https://www.spigotmc.org/resources/14153/) and [JPremium](https://www.spigotmc.org/resources/27766/),
 which change connections of premium players who enabled it to online connections.  
-The same goes for disabling heads - you cannot disable them if you have online mode enabled.
+The same goes for disabling heads - you cannot disable them if you have online mode enabled.  
+  
+Minecraft 1.21.9 has added [object components](https://github.com/NEZNAMY/TAB/wiki/How-to-use-Minecraft-components#object-components-1219), which allow you to display player heads. You can put for example `<head:name:%player%>` at the beginning of tabprefix to simulate this.  
 
 ## #7 - Where can i find current default config files?
 You can do any of the following:
