@@ -152,7 +152,7 @@ Backend = Bukkit, Forge, Fabric, NeoForge or Sponge.
 | Setup           | Legacy text decider | Displayed text for <1.21.9 players                                    |
 |-----------------|---------------------|-----------------------------------------------------------------------|
 | Backend <1.21.9 | TAB                 | `<Object components were added in 1.21.9>` (even for 1.21.9+ players) |
-| Backend 1.21.9+ | ViaVersion          | [Client disconnects with a packet decoding error](https://github.com/ViaVersion/ViaBackwards/issues/1107)                   |
+| Backend 1.21.9+ | ViaVersion          | [Client disconnects with a packet decoding error](https://github.com/ViaVersion/ViaBackwards/issues/1107) (wait for ViaBackwards 5.5.1 or use a dev build, then it will be empty text)                  |
 | BungeeCord      | TAB                 | `<Object components were added in 1.21.9>`                            |
 | Velocity        | Velocity            | ? (not implemented yet)                                               |
 
