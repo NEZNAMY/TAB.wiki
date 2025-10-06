@@ -14,7 +14,7 @@
 * [Refresh interval](#refresh-interval)
 * [Examples](#examples)
   * [Example 1 - Chaining conditional placeholders](#example-1---chaining-conditional-placeholders)
-  * [Example 2 - Conditions in conditions](#example-2---conditions-in-conditions)
+  * [Example 2 - Combining AND and OR](#example-2---combining-and-and-or)
   * [Example 3 - Negating expressions](#example-3---negating-expressions)
 
 # About
@@ -187,9 +187,8 @@ conditions:
 Finally, we can use this ping placeholder using `%condition:ping%`.  
 This example chained 2 conditions, but more can be used. There is no limit.
 
-## Example 2 - Conditions in conditions
-If you want to use a condition in another one,
-for example, to use both "AND" and "OR" types, create 2 conditions and use one in the other one.  
+## Example 2 - Combining AND and OR
+If you want to combine both "AND" and "OR" types, create 2 conditions and use first one in the second one.  
 For example, if we want to check that player is in server `lobby` **and** in worlds **either** `world1` or `world2`,
 it can be achieved in the following way:
 ```
@@ -205,7 +204,7 @@ conditions:
       - "%server%=lobby"
     type: AND
 ```
-Then, use condition `main` as the display condition. Note that `yes`/`no` values were not defined, as such, they default to `true` and `false`, respectively. Therefore, we use the placeholder from the condition and check if the result is `true`. Then, check if player is also in the specified server.  
+Then, use condition `main` as the display condition (or as a placeholder - `%condition:main%`). Note that `true`/`false` values were not defined, as such, they default to `true` and `false`, respectively. Therefore, we use the placeholder from the condition and check if the result is `true`. Then, check if player is also in the specified server.  
   
 ## Example 3 - Negating expressions
 Most condition types contain their opposites, such as:
