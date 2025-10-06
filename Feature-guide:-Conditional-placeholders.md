@@ -213,11 +213,9 @@ Most condition types contain their opposites, such as:
 * `permission:` -> `!permission:`
 * `>=` -> `<`
 * `>` -> `<=`
-  
-However, some of them don't, as things could get too complicated. This includes:  
-* `|-` starts with
-* `-|` ends with
-* `<-` contains
+* `|-` -> `!|-`
+* `-|` -> `!-|`
+* `<-` -> `!<-`
   
 You can achieve this by creating a full condition and check if it returned false.  
 **Example:**  
