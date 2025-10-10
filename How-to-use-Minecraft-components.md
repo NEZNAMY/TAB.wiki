@@ -152,9 +152,9 @@ Backend = Bukkit, Forge, Fabric, NeoForge or Sponge.
 | Setup           | Legacy text decider | Displayed text for <1.21.9 players                                    |
 |-----------------|---------------------|-----------------------------------------------------------------------|
 | Backend <1.21.9 | TAB                 | `<Object components were added in 1.21.9>` (even for 1.21.9+ players) |
-| Backend 1.21.9+ | ViaVersion          | [Client disconnects with a packet decoding error](https://github.com/ViaVersion/ViaBackwards/issues/1107) (wait for ViaBackwards 5.5.1 or use a dev build, then it will be empty text)                  |
+| Backend 1.21.9+ | ViaVersion          | ViaBackwards 5.5.0 - [Client disconnects with a packet decoding error](https://github.com/ViaVersion/ViaBackwards/issues/1107) <br /> ViaBackwards 5.5.1+ - (empty)                   |
 | BungeeCord      | TAB                 | `<Object components were added in 1.21.9>`                            |
-| Velocity        | Velocity            | ? (not implemented yet)                                               |
+| Velocity        | Velocity            | Client disconnects with a packet decoding error                       |
 
 # MiniMessage
 TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, however, it does not include this library on its own. Including it would cause conflicts, so it has to be included in the server software.
