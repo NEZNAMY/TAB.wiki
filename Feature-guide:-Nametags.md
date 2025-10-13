@@ -147,10 +147,17 @@ _DEFAULT_:
 
 # Limitations
 * [1.5 - 1.12.2] Prefix/suffix length is limited to 16 characters (including color codes). Any characters beyond that will be cut to prevent players getting disconnected.
-* [1.13+] The name can only have one code. That is either color or magic code (such as &4 or &l), but not both.
-* The name cannot be effectively changed and the plugin doesn't offer it.
-* Name does not support RGB codes. Any used RGB colors will be rounded to the nearest legacy code.
+* [1.13+] Name color is controlled by a chat format enum constant. This means:
+  * Name can only have one code. That is either color or magic code (such as &4 or &l), but not both.
+  * Name does not support RGB codes. Any used RGB colors will be rounded to the nearest legacy code.
 * The same value manages name color and glow color, which means they cannot be different.
+* The name cannot be effectively changed and the plugin doesn't offer it.
+  
+If you want to avoid these at all costs, the only way is to create entities (armor stands / display) and make them ride the player (or teleport). TAB no longer offers this functionality due to a large amount of unfixable issues (full thread [here](https://gist.github.com/NEZNAMY/f4cabf2fd9251a836b5eb877720dee5c/)). You can, however, check out these 3rd party plugins (**not affiliated with me in any way, use at your own risk**):
+  * [UnlimitedNameTags](https://www.spigotmc.org/resources/unlimitednametags.117526/)
+  * [DisplayNameTags](https://github.com/Matt-MX/DisplayNameTags)
+  * [NotJustNamePlates](https://github.com/YouHaveTrouble/NotJustNameplates)
+  * [CustomNameplates](https://polymart.org/product/2543/customnameplates)
 
 # Additional info
 ## Additional note 1 - NPC (in)compatibility
