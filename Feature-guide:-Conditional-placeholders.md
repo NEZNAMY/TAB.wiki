@@ -43,7 +43,7 @@ They have 2 main uses in the plugin:
 | `\|-`     | Starts with (left side for full text, right side text to start with) | `%world%\|-lobby-` will pass if player is in any world that starts with `lobby-` (such as `lobby-1` etc.)    |
 | `!\|-`     | Not Starts with (left side for full text, right side text to not start with) | `%world%!\|-lobby-` will pass if player is in any world that does not start with `lobby-` (such as `lobby-1` etc.)    |
 | `-\|`     | Ends with (left side for full text, right side text to end with)     | `%world%-\|nether` will pass if player is in any world that ends with `nether` (such as `world_nether` etc.) |
-| `!-\|`     | Ends with (left side for full text, right side text to not end with)     | `%world%!-\|nether` will pass if player is in any world that does not end with `nether` (such as `world_nether` etc.) |
+| `!-\|`     | Not Ends with (left side for full text, right side text to not end with)     | `%world%!-\|nether` will pass if player is in any world that does not end with `nether` (such as `world_nether` etc.) |
 
 > [!NOTE]
 > For `=` and `!=` you can check for empty output of a placeholder using `%my_placeholder%=` and `%my_placeholder%!=`.
