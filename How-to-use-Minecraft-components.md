@@ -148,6 +148,8 @@ Here is an example for all types:
       - 'Head by mineskin: <head:mineskin:37e93c8e12cd426cb28fce31969e0674>'
       - 'Head by texture: <head:texture:ff9bb9e56125c8227b94bbda9f6e0f862931c229255ba8f1205d13c44c1bb561>'
 ```
+<img width="331" height="111" alt="image" src="https://github.com/user-attachments/assets/5912975a-a892-42c3-b9ab-7eab33ee42b6" />
+
 
 ## Compatibility with < 1.21.9
 You may be wondering what happens when you try to use these and the client is below 1.21.9.  
