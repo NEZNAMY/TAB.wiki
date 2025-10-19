@@ -121,28 +121,22 @@ Example:
 > ```
 > in **config.yml**.
   
-This type allows you to display minecraft heads. There are 3 ways to define a head along with their TAB syntaxes:
-* `name`: `<head:name:NAME>` where `NAME` is player name
-* `uuid`: `<head:id:UUID>` where `UUID` is UUID of a player
-* `skin`: `<head:signed_texture:VALUE;SIGNATURE>` where `VALUE` and `SIGNATURE` are value and signature of that skin
+This type allows you to display minecraft heads. There are 3 ways to define a head:
+| Type                     | Functionality                                                             |
+|--------------------------|---------------------------------------------------------------------------|
+| Player name              | The client checks recently received profiles (players on current server) and shows skin of player with that name. If no such player was found, connects to Mojang and gets skin of player with specified name. <br />Note: Using a plugin for changing skins will result in the skin being changed here too. If using offline mode and no skin plugin, head won't display correct skin even if such player is registered at Mojang. |
+| Player UUID              | The client checks recently received profiles (players on current server) and shows skin of player with that UUID. If no such player was found, connects to Mojang and gets skin of player with specified UUID |
+| Skin value and signature | The client displays skin from given value and signature |
 
-Here is an example configuration
-```
-  footer:
-    - "Head by your UUID: <head:id:%uuid%>"
-    - "Head by your name: <head:name:%player%>"
-    - "Head by raw texture: <head:signed_texture:ewogICJ0aW1lc3RhbXAiIDogMTc1NjMxNjc0OTk4MywKICAicHJvZmlsZUlkIiA6ICIyMzdkOGI1NTNmOTc0NzQ5YWE2MGU5ZmU5N2I0NTA2MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJfTkVaTkFNWV8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmY1ZTNhNWRmODkxYzEzMTdhZjUzMmMzNmY4NDgxNDBhNDBmMGZhMGNlZGRmZmEwNWU5NGU1NzU1OGQxY2Q4YyIKICAgIH0KICB9Cn0=;YFVoqA0CqWgnZhme5s/M7xtadURyLkyLWVsh0vN8BqdfwzN32nqlBJb2pRjkxIs0V21EOeKbGFjgdKQKzPRQdf6sTFQ/x0KOjUg8A/neAiwCvDSDrsTQ2Yf7yoVP6M2PpuB7te19N+I139mGY5psxU100x6GiV/uFfpUfG3XBJog43JtXzRJ9fRtoSeIEzqLrkpCmt6o5Mzo6GZFZc4CtI76OU90Mg9ZvTZTYelvtjFtllxTtkNZCcglzvh5R19+qtzLOzEr+N8m4Ed+5yZyezEb3LeeSgmbSLIjuOKuUupE+2F6yVYP3eKhgGLZ2G+cg9TZZjTCsNMzHqewM/1+qStzTQCdNmggXCGcIfC8HcYsBfdv4SicxBq8ff+BDyveFZMFyREpQNqX/fLmlz16cmxHvBQ9qqA+IzIsBJ7i/mrG78jBhkJsvtcHMHvTviXascCSQP1TCn58D6HJ/Agww6HFTJe/B6sX0Utzm0URE4jZK7wnhrx0q2H8OkCXc5ZwuXALqtvk0uWmZo2RMnIGQNi4nb5AUsGV8pNirhS16MfqZeJ4q0HGaIVscRp4jazab6kMVKusbuqQB1cZNbaao7mP1HAUVCd5geWQL4CQQIc6gv0q3KT2E45d0YeYqpy/RppKMWmg1+aQ5wVGQW4/p2mqXos71FKy6vP0ur6txd8=>"
-
-```
-With dynamic UUID and name, but hardcoded texture.  
-<img width="261" height="61" alt="image" src="https://github.com/user-attachments/assets/88e61963-9408-42fe-8075-95479c7fadda" />
-
-
-Additionally, you can use
-* `<head:mineskin:ID>` to display skin from mineskin
-* `<head:texture:VALUE>` to display skin from defined texture
-
-TAB will retrieve skin value + signature and use those values.
+Here are all the ways you can display player skins using TAB and their implementation (using `ALL CAPS` for "placeholder" text instead of `<>` to avoid confusion as `<>` is actual part of the syntax):
+| Syntax | Explanation | Implementation | Example |
+|-----|-------------|------------|-----|
+| `<head:name:NAME>` | Shows head defined by player name | name | `<head:name:%player%>` |
+| `<head:id:UUID>` | Shows head defined by player UUID | uuid |`<head:id:%uuid%>` |
+| `<head:signed_texture:VALUE;SIGNATURE>` | Shows head defined by value and signature | value and signature | (would be too long) |
+| `<head:player:NAME` | Connects to Mojang and retrieves value and signature of defined player | value and signature | `<head:player:%player%` |
+| `<head:mineskin:ID>` | Connects to Mineskin and retrieves value and signature of specified upload ID | value and signature | `<head:mineskin:37e93c8e12cd426cb28fce31969e0674>` |
+| `<head:texture:VALUE>` | Connects to Mojang and retrieves skin value and signature from "texture" | value and signature | `<head:texture:ff9bb9e56125c8227b94bbda9f6e0f862931c229255ba8f1205d13c44c1bb561>` |
 
 ## Compatibility with < 1.21.9
 You may be wondering what happens when you try to use these and the client is below 1.21.9.  
