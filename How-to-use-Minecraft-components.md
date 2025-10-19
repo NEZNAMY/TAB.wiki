@@ -129,14 +129,25 @@ This type allows you to display minecraft heads. There are 3 ways to define a he
 | Skin value and signature | The client displays skin from given value and signature |
 
 Here are all the ways you can display player skins using TAB and their implementation (using `ALL CAPS` for "placeholder" text instead of `<>` to avoid confusion as `<>` is actual part of the syntax):
-| Syntax | Explanation | Implementation | Example |
-|-----|-------------|------------|-----|
-| `<head:name:NAME>` | Shows head defined by player name | name | `<head:name:%player%>` |
-| `<head:id:UUID>` | Shows head defined by player UUID | uuid |`<head:id:%uuid%>` |
-| `<head:signed_texture:VALUE;SIGNATURE>` | Shows head defined by value and signature | value and signature | (would be too long) |
-| `<head:player:NAME` | Connects to Mojang and retrieves value and signature of defined player | value and signature | `<head:player:%player%` |
-| `<head:mineskin:ID>` | Connects to Mineskin and retrieves value and signature of specified upload ID | value and signature | `<head:mineskin:37e93c8e12cd426cb28fce31969e0674>` |
-| `<head:texture:VALUE>` | Connects to Mojang and retrieves skin value and signature from "texture" | value and signature | (would be too long) |
+| Syntax | Explanation | Implementation |
+|-----|-------------|------------|
+| `<head:name:NAME>` | Shows head defined by player name | name |
+| `<head:id:UUID>` | Shows head defined by player UUID | uuid |
+| `<head:signed_texture:VALUE;SIGNATURE>` | Shows head defined by value and signature | value and signature |
+| `<head:player:NAME` | Connects to Mojang and retrieves value and signature of defined player | value and signature |
+| `<head:mineskin:ID>` | Connects to Mineskin and retrieves value and signature of specified upload ID |
+| `<head:texture:VALUE>` | Connects to Mojang and retrieves skin value and signature from "texture" | value and signature |
+
+Here is an example for all types:
+```
+      footer:
+      - 'Head by id: <head:id:%uuid%>'
+      - 'Head by name: <head:name:%player%>'
+      - 'Head by raw texture: <head:signed_texture:ewogICJ0aW1lc3RhbXAiIDogMTc1NjMxNjc0OTk4MywKICAicHJvZmlsZUlkIiA6ICIyMzdkOGI1NTNmOTc0NzQ5YWE2MGU5ZmU5N2I0NTA2MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJfTkVaTkFNWV8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmY1ZTNhNWRmODkxYzEzMTdhZjUzMmMzNmY4NDgxNDBhNDBmMGZhMGNlZGRmZmEwNWU5NGU1NzU1OGQxY2Q4YyIKICAgIH0KICB9Cn0=;YFVoqA0CqWgnZhme5s/M7xtadURyLkyLWVsh0vN8BqdfwzN32nqlBJb2pRjkxIs0V21EOeKbGFjgdKQKzPRQdf6sTFQ/x0KOjUg8A/neAiwCvDSDrsTQ2Yf7yoVP6M2PpuB7te19N+I139mGY5psxU100x6GiV/uFfpUfG3XBJog43JtXzRJ9fRtoSeIEzqLrkpCmt6o5Mzo6GZFZc4CtI76OU90Mg9ZvTZTYelvtjFtllxTtkNZCcglzvh5R19+qtzLOzEr+N8m4Ed+5yZyezEb3LeeSgmbSLIjuOKuUupE+2F6yVYP3eKhgGLZ2G+cg9TZZjTCsNMzHqewM/1+qStzTQCdNmggXCGcIfC8HcYsBfdv4SicxBq8ff+BDyveFZMFyREpQNqX/fLmlz16cmxHvBQ9qqA+IzIsBJ7i/mrG78jBhkJsvtcHMHvTviXascCSQP1TCn58D6HJ/Agww6HFTJe/B6sX0Utzm0URE4jZK7wnhrx0q2H8OkCXc5ZwuXALqtvk0uWmZo2RMnIGQNi4nb5AUsGV8pNirhS16MfqZeJ4q0HGaIVscRp4jazab6kMVKusbuqQB1cZNbaao7mP1HAUVCd5geWQL4CQQIc6gv0q3KT2E45d0YeYqpy/RppKMWmg1+aQ5wVGQW4/p2mqXos71FKy6vP0ur6txd8=>'
+      - 'Head by player: <head:player:%player%>'
+      - 'Head by mineskin: <head:mineskin:37e93c8e12cd426cb28fce31969e0674>'
+      - 'Head by texture: <head:texture:ff9bb9e56125c8227b94bbda9f6e0f862931c229255ba8f1205d13c44c1bb561>'
+```
 
 ## Compatibility with < 1.21.9
 You may be wondering what happens when you try to use these and the client is below 1.21.9.  
