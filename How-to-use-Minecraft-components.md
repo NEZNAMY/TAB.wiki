@@ -136,7 +136,7 @@ Here are all the ways you can display player skins using TAB and their implement
 | `<head:signed_texture:VALUE;SIGNATURE>` | Shows head defined by value and signature | value and signature | (would be too long) |
 | `<head:player:NAME` | Connects to Mojang and retrieves value and signature of defined player | value and signature | `<head:player:%player%` |
 | `<head:mineskin:ID>` | Connects to Mineskin and retrieves value and signature of specified upload ID | value and signature | `<head:mineskin:37e93c8e12cd426cb28fce31969e0674>` |
-| `<head:texture:VALUE>` | Connects to Mojang and retrieves skin value and signature from "texture" | value and signature | `<head:texture:ff9bb9e56125c8227b94bbda9f6e0f862931c229255ba8f1205d13c44c1bb561>` |
+| `<head:texture:VALUE>` | Connects to Mojang and retrieves skin value and signature from "texture" | value and signature | (would be too long) |
 
 ## Compatibility with < 1.21.9
 You may be wondering what happens when you try to use these and the client is below 1.21.9.  
