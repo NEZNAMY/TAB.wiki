@@ -11,10 +11,10 @@ This will give you knowledge to do things you had no idea were possible, giving 
 A lot of examples on the wiki use PlaceholderAPI placeholders without explaining its installation step by step. If you are going to use the examples and aren't familiar with the plugin, check out [Quick PlaceholderAPI startup guide](https://github.com/NEZNAMY/TAB/wiki/Quick-PlaceholderAPI-startup-guide).
 
 # Terminology
-On order to not have to explain something every time it is mentioned, it will be explained here once. 
-| Name         | Description |
-|--------------|-----------------------|
-| proxy server | Server running BungeeCord or Velocity software, which are used to connect multiple servers, allowing easy transfer between them |
+On order to not have to explain something every time it is mentioned, it will be explained here once.
+| Name           | Description           |
+|----------------|-----------------------|
+| proxy server   | Server running BungeeCord or Velocity software, which are used to connect multiple servers, allowing easy transfer between them |
 | backend server | Minecraft server that is actually being played on, not a proxy. This includes Bukkit (and its forks), Sponge and modded servers (Fabric, Forge and NeoForge) |
 
 # Limitations of plugins
