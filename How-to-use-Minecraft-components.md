@@ -120,7 +120,7 @@ Example:
 >   minimessage-support: false
 > ```
 > in **config.yml**.
-  
+
 This type allows you to display minecraft heads. There are 3 ways to define a head:
 | Type                     | Functionality                                                             |
 |--------------------------|---------------------------------------------------------------------------|
@@ -148,19 +148,19 @@ Here is an example for all types:
       - 'Head by mineskin: <head:mineskin:37e93c8e12cd426cb28fce31969e0674>'
       - 'Head by texture: <head:texture:ff9bb9e56125c8227b94bbda9f6e0f862931c229255ba8f1205d13c44c1bb561>'
 ```
-  
+
 <img width="331" height="111" alt="image" src="https://github.com/user-attachments/assets/5912975a-a892-42c3-b9ab-7eab33ee42b6" />
 
 ## Compatibility with < 1.21.9
 You may be wondering what happens when you try to use these and the client is below 1.21.9.  
-See table below for behavior based on your setup.  
-  
-| Setup           | Legacy text decider | Displayed text for <1.21.9 players                                    |
-|-----------------|---------------------|-----------------------------------------------------------------------|
-| Backend <1.21.9 | TAB                 | `<Object components were added in 1.21.9>` (even for 1.21.9+ players) |
-| Backend 1.21.9+ | ViaVersion          | ViaBackwards 5.5.0 - [Client disconnects with a packet decoding error](https://github.com/ViaVersion/ViaBackwards/issues/1107) <br /> ViaBackwards 5.5.1+ - (empty)                   |
-| BungeeCord      | TAB                 | `<Object components were added in 1.21.9>`                            |
-| Velocity        | Velocity            | Client disconnects with a packet decoding error                       |
+See table below for behavior based on your setup.
+
+| Setup           | Legacy text decider | Displayed text for <1.21.9 players                                                                                                                                  |
+|-----------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Backend <1.21.9 | TAB                 | `<Object components were added in 1.21.9>` (even for 1.21.9+ players)                                                                                               |
+| Backend 1.21.9+ | ViaVersion          | ViaBackwards 5.5.0 - [Client disconnects with a packet decoding error](https://github.com/ViaVersion/ViaBackwards/issues/1107) <br /> ViaBackwards 5.5.1+ - (empty) |
+| BungeeCord      | TAB                 | `<Object components were added in 1.21.9>`                                                                                                                          |
+| Velocity        | Velocity            | Client disconnects with a packet decoding error                                                                                                                     |
 
 # MiniMessage
 TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, however, it does not include this library on its own. Including it would cause conflicts, so it has to be included in the server software.
