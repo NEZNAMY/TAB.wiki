@@ -186,8 +186,8 @@ conditions:
   rgb:
     conditions:
     - '%player-version-id%>=735'
-    yes: "#00FF00 RGB text"
-    no: "&a Legacy text"
+    true: "#00FF00 RGB text"
+    false: "&a Legacy text"
 ```
 Then, use this condition with `%condition:rgb%`.
 
