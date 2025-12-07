@@ -172,11 +172,9 @@ Some of them are backend only (meaning they won't work on proxy) and some are pr
 If an internal placeholder is not working, it is (most likely) not available on your platform.  
 > [!IMPORTANT]
 > Trying to use a backend-only placeholder on proxy will not work.
-> If you want to use those,
-> [set up PlaceholderAPI support on proxy](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge)
-> and find their PlaceholderAPI equivalent.
-> For example, you can use %vault_prefix% instead of %vault-prefix%,
-> %player_health_rounded% instead of %health% and so on.
+> If you want to use those, install
+> [TAB-Bridge](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) on backend servers
+> and use their PlaceholderAPI equivalents (listed above for each backend-only placeholder).
 
 ## PlaceholderAPI placeholder is not working
 If you have TAB installed on a proxy, make sure you [set up PlaceholderAPI support on proxy](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) as there is no other way to retrieve data from technically a different server.
