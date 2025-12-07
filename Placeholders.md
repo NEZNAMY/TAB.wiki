@@ -168,7 +168,8 @@ When using a placeholder, you should know if it's a [TAB's internal placeholder]
 
 ## Internal placeholder is not working
 All TAB's internal placeholders are listed above.
-Some of them are backend only (meaning they won't work on proxy) and some are proxy only.
+Some of them are backend only (meaning they won't work on proxy) and some are proxy only.  
+If an internal placeholder is not working, it is (most likely) not available on your platform.  
 > [!IMPORTANT]
 > Trying to use a backend-only placeholder on proxy will not work.
 > If you want to use those,
