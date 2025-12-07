@@ -148,4 +148,5 @@ If you have TAB installed on the backend servers, use `%bungee_total%` from [Pla
 In order for LuckPerms instances to pick up the changes to player data in real time, it needs to communicate the changes between proxy <-> backend.  
 If you notice changes not taking effect in TAB, try running `/lpb user <player> info` (or `/lpv` on velocity). If running the command updates it in TAB, that's the problem - LuckPerms instances not communicating in real time.  
   
-This is controlled by a LuckPerms setting called [messaging-service](https://luckperms.net/wiki/Syncing-data-between-servers#messaging-services). Set it to `pluginmsg` to make changes update immediately.
+This is controlled by a LuckPerms setting called [messaging-service](https://luckperms.net/wiki/Syncing-data-between-servers#messaging-services). Set it to `pluginmsg` to make changes update immediately.  
+Additionally, make sure `auto-push-updates` is still `true` (it is by default already).
