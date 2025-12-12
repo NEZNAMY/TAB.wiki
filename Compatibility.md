@@ -9,7 +9,6 @@
   * [BungeeCord](#bungeecord)
   * [Fabric](#fabric)
   * [Forge / NeoForge](#forge--neoforge)
-  * [Sponge](#sponge)
   * [Velocity](#velocity)
 * [Compatibility issues](#compatibility-issues)
 
@@ -18,7 +17,7 @@ TAB does not depend on any other plugins. The experience can however be enhanced
 
 ## Java
 TAB's shared module is compiled with Java 8. For the platforms themselves, TAB does have a higher requirement, however, it does not require a Java version higher than the server software itself does. Specifically:
-* Sponge, Fabric, Forge and NeoForge require Java 21
+* Fabric, Forge and NeoForge require Java 21
 * Velocity requires Java 17
 * Bukkit and BungeeCord are ok with Java 8
 
@@ -126,9 +125,6 @@ Communicating with other proxies to properly display visuals on players on anoth
 
 ## Forge / NeoForge
 [**LuckPerms**](https://github.com/LuckPerms/LuckPerms) - Permission checks with a string instead of using vanilla OP levels.
-
-## Sponge
-*None*
 
 ## Velocity
 [**PremiumVanish**](https://www.spigotmc.org/resources/14404) -
