@@ -167,21 +167,15 @@ When using a placeholder, you should know if it's a [TAB's internal placeholder]
 > **Example:** `Sale 100% OFF! %some_placeholder%` -> `Sale 100%% OFF! %some_placeholder%`.
 
 ## Internal placeholder is not working
-All TAB's internal placeholders are listed above.
-Some of them are backend only (meaning they won't work on proxy) and some are proxy only.  
-If an internal placeholder is not working, it is (most likely) not available on your platform.  
-> [!IMPORTANT]
-> Trying to use a backend-only placeholder on proxy will not work.
-> If you want to use those, install
-> [TAB-Bridge](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) on backend servers
-> and use their PlaceholderAPI equivalents (listed above for each backend-only placeholder).
+Here are few possible reasons:
+* You attempted to use a proxy-only placeholder on backend, or backend-only placeholder on proxy
+* You used the `%` symbol before the placeholder, breaking placeholder starts and ends (see above).
 
 ## PlaceholderAPI placeholder is not working
-If you have TAB installed on a proxy, make sure you [set up PlaceholderAPI support on proxy](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) as there is no other way to retrieve data from technically a different server.
-
-> [!TIP]
-> Use `/papi parse me <placeholder>` to check if the placeholder is working.
-> If it does not work, the issue is not on TAB's end.
+Here are few possible reasons:
+* The placeholder is not working in PlaceholderAPI. You can check this using `/papi parse me <placeholder>`. If it isn't working there, it's not a TAB issue. If the placeholder you used is advertised somewhere, make sure you have the adequate expansion downloaded.
+* If you have TAB installed on a proxy, make sure [TAB-Bridge](https://github.com/NEZNAMY/TAB/wiki/TAB-Bridge) is installed on backend servers to forward support to the proxy.
+* You used the `%` symbol before the placeholder, breaking placeholder starts and ends (see above).
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
