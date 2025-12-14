@@ -10,6 +10,7 @@
 * [API](#api)
 * [Examples](#examples)
   * [Example 1 - Per-version header/footer](#example-1---per-version-headerfooter)
+  * [Example 2 - Per-world header/footer](#example-2---per-world-headerfooter)
 
 # About
 Minecraft feature **introduced in 1.8** showing text above and below playerlist. It cannot be displayed on 1.7 clients in any way.
@@ -55,14 +56,14 @@ header-footer:
     per-world:
       display-condition: "%world%=world"
       header:
-        - "Header for world %world%"
+        - "Header for world world"
       footer:
-        - "Footer for world %world%"
+        - "Footer for world world"
     default:  # No display condition
       header:
-        - "Header for every world except %world%"
+        - "Header for every world except world"
       footer:
-        - "Footer for every world except %world%"
+        - "Footer for every world except world"
 ```
 Design `per-world` is checked first. If condition is not met, `default` is displayed.  
 If a chaining 3 or more and player meets 2 or more conditions for 2 (or more) different designs, the first one defined in the config will be displayed.  You can swap order of designs based on your priority needs.
@@ -130,4 +131,29 @@ header-footer:
         - "Regular header for old clients"
       footer:
         - "Consider updating your game"
+```
+
+## Example 2 - Per-world header/footer
+For this, we can use design chaining with conditions. There is no limit to how many worlds we can configure, but let's stick to 3 designs - one for `world`, one for `world2` and one for the rest.
+```
+header-footer:
+  enabled: true
+  designs:
+    world:
+      display-condition: "%world%=world" # Only show if player is in world "world"
+      header:
+        - "Header for world world"
+      footer:
+        - "Footer for world world"
+    world2:
+      display-condition: "%world%=world2" # Only show if player is in world "world2"
+      header:
+        - "Header for world world2"
+      footer:
+        - "Footer for world world2"
+    default:
+      header:
+        - "Header for all worlds except world and world2"
+      footer:
+        - "Footer for all worlds except world and world2"
 ```
