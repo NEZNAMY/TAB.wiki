@@ -10,7 +10,7 @@
 * [#9 - How to use space in prefix/suffix command?](#9---how-to-use-spaces-in-prefixsuffix-command)
 * [#10 - Can I change/remove the green connection bar in tablist?](#10---can-i-changeremove-the-green-connection-bar-in-tablist)
 * [#11 - Placeholder is not working](#11---placeholder-is-not-working)
-* [#12 - How can I display ItemsAdder images?](#12---how-can-i-display-itemsadder-images)
+* [#12 - How can I display images from resource pack plugin?](#12---how-can-i-display-images-from-resource-pack-plugin)
 * [#13 - How can I use UTF characters in configuration?](#13---how-can-i-use-utf-characters-in-configuration)
 * [#14 - Is there a way to remove all players from tablist?](#14---is-there-a-way-to-remove-all-players-from-tablist)
 * [#15 - How to add images to tablist?](#15---how-to-add-images-to-tablist)
@@ -83,7 +83,7 @@ Most common reasons for a placeholder to not work include:
 
 The full list of reasons can be found on the [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#placeholder-is-not-working) page.
 
-## #12 - How can I display ItemsAdder images?
+## #12 - How can I display images from resource pack plugin?
 ItemsAdder offers placeholders, which return the respective symbol to which your desired image is bound to. You can get them using ItemsAdder's PlaceholderAPI expansion using their `%img_<name>%` placeholder. ItemsAdder's internal placeholders (`:something:`) will not work in TAB.
 
 If you are unable to change the references
