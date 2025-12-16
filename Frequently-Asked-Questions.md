@@ -84,13 +84,28 @@ Most common reasons for a placeholder to not work include:
 The full list of reasons can be found on the [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#placeholder-is-not-working) page.
 
 ## #12 - How can I display images from resource pack plugin?
-ItemsAdder offers placeholders, which return the respective symbol to which your desired image is bound to. You can get them using ItemsAdder's PlaceholderAPI expansion using their `%img_<name>%` placeholder. ItemsAdder's internal placeholders (`:something:`) will not work in TAB.
-
-If you are unable to change the references
-(for example, because they are defined in permission plugin and used elsewhere as well),
-you can use [PlaceholderAPI](https://github.com/NEZNAMY/TAB/wiki/Quick-PlaceholderAPI-startup-guide)'s `imgfix` expansion
-that replaces format of given placeholders into the correct format.  
+Images work by mapping a chosen character to an image in a resource pack. 
+When the game receives this character, it displays the image instead of the character.
+What you need to do is send this character to the client.  
+Although resource pack plugins are not all the same, they all have things in common. 
+The first main functionality is offering placeholders. 
+You can use their PlaceholderAPI placeholders in TAB and they will return the symbol, which then the client displays as an image.
+The second main functionality is creating internal placeholders, which are different per plugin. 
+The plugin then listens to outgoing packets and replaces the internal placeholder with the symbol. 
+This can, however, fail. 
+Here are possible reasons why:
+* You have TAB on proxy, so backend plugin cannot modify packets sent by the proxy
+* TAB also listens to packets and modifies them to make sure no other plugin is overriding it. This mostly applies to [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting). TAB then ends up having the last shot, overriding the resource pack plugin.
+  
+In order to make sure images display properly, use PlaceholderAPI placeholders instead of internal placeholders of your resource pack plugins.
+Here is some extra information for each resource pack plugin you might find useful:
+* ItemsAdder:
+  * The PlaceholderAPI placeholders are formatted as `%img_<name>%`, internal placeholders (`:something:`) may not always work (see above).
+  * If you are unable to change the placeholder references from internal placeholders to PlaceholderAPI placeholders (for example, because they are defined in permission plugin and used elsewhere as well, where PlaceholderAPI isn't supported), you can use [PlaceholderAPI](https://github.com/NEZNAMY/TAB/wiki/Quick-PlaceholderAPI-startup-guide)'s `imgfix` expansion that replaces format of given placeholders into the correct format.  
 Example: `%luckperms_prefix%` -> `%imgfix_{luckperms_prefix}%`
+* Nexo:
+  * Here is a collection of tips from Nexo discord: <br /><img width="476" height="238" alt="image" src="https://github.com/user-attachments/assets/0eca8e9b-a73f-4e66-9c76-11a230e823b4" />  
+
 
 ## #13 - How can I use UTF characters in configuration?
 **Option 1**: [Save the file in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) and use your desired symbol directly.
