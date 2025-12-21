@@ -18,7 +18,7 @@
 
 # About
 This features gives you control over Minecraft's scoreboard objective feature with BELOW_NAME slot.
-This line is displayed below the nametags of all player entities in game. It is not possible to explicitly disable this feature for NPCs, however, this goal can be achieved (see below for more info).
+This line is displayed below the nametags of all player entities in game. It is not possible to explicitly disable this feature for NPCs; however, this goal can be achieved (see below for more info).
 It is only visible when within an 8-block range of the player (the range is hardcoded in the client and cannot be changed with a plugin).
 
 Example visual effect:  
@@ -38,10 +38,10 @@ belowname-objective:
 
 The displayed line is not one continuous configurable text. It consists of 2 parts (score and title) joined with a space.  
 The exact format is `[score]` + space + `title` (no, the space cannot be removed), where `[score]` is:
-* `value` for 1.20.2- (will show `0` on NPCs), which only supports numbers
+* `value` for 1.20.2- (will show `0` on NPCs), which only supports numbers (integers)
 * `fancy-value` for 1.20.3+ (will show `fancy-value-default` on NPCs), which supports any text
 
-As you can see, the feature still has limits, even on 1.20.3+. If you are below this version or still don't like the forced space, you are out of luck and cannot use this feature the way you would like to. If you have seen this feature seemingly limitless, it could be a feature that was a part of TAB, but removed later. This feature hid the original nametag and placed invisible armor stands instead. If you are interested in this kind of solution, you'll need to look into other plugins.
+As you can see, the feature still has limits, even on 1.20.3+. If you are below this version or still don't like the forced space before title, you are out of luck and cannot use this feature the way you would like to. If you have seen this feature seemingly limitless, it could be a feature that was a part of TAB, but removed later. This feature hid the original nametag and placed invisible armor stands instead. If you are interested in this kind of solution, you'll need to look into other plugins.
 
 # Configuration
 | Option name         | Default value         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
@@ -50,8 +50,8 @@ As you can see, the feature still has limits, even on 1.20.3+. If you are below 
 | value               | %health%              | [1.20.2-] An integer from -2147483648 to 2147483647, doesn't support decimal values. The number is always white. Supports placeholders with player-specific output, such as player health. Only visible on 1.20.2 and lower. <br/> **Note**: Even if you only support 1.20.3+, you still need to configure this value to properly evaluate to a number, because the value is still sent to the client (just not displayed). You can set it to `0` for simplicity. |
 | fancy-value         | &c%health%            | [1.20.3+] Any text, supports placeholders with per-player output. Only visible on 1.20.3+, where it completely replaces `value`.                                                                                                                                                                                                                                                                                                                                  |
 | fancy-value-default | NPC                   | [1.20.3+] Default display for all player entities. Plugin uses the value above for every real player, therefore this default value will only appear on player entities which are not actual players, a.k.a. NPCs. Only visible on 1.20.3+.                                                                                                                                                                                                                        |
-| title               | Health                | Shared label shown after the score for every player entity. Everyone sees the same text (placeholders are parsed for the viewer). Use the `value`/`fancy-value` fields for per‑player data; use `title` only for static labels like `Health` or placeholders which are supposed to be parsed for the viewing player.                                                                                                                                              |
-| disable-condition   | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever.                                                                                                                                                                                                                                                               |
+| title               | Health                | Shared label shown after the score for every player entity. Player sees the same text on everyone (= placeholders are parsed for the viewer). Use the `value`/`fancy-value` fields for per‑player data; use `title` only for static labels like `Health` or placeholders which are supposed to be parsed for the viewing player.                                                                                                                                              |
+| disable-condition   | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either name of a condition or a conditional expression) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever. <br/> **Note**: Disabling the feature for a player means sending objective unregister packet to them, which results in player not seeing belowname on anyone anymore. It doesn't work the other way around - you cannot disable this feature on target players, only for viewers.                                                                                                                                                                                                                                                              |
 
 # Additional Info
 ## Additional note 1 - Copying nametag visibility rule
@@ -93,9 +93,9 @@ Therefore, if another plugin also sends belowname objective, TAB's may not show 
 Make sure you do not have any other plugin sending it to ensure the feature works properly.
 
 # Limitations
-* [1.5 - 1.12.2] Title length is limited to 32 characters (including color codes).
-* [1.5 - 1.20.2] `value` is limited to a white number.
-* [Bedrock] Doesn't support 1.20.3+ features (`fancy-value`), `value` will be displayed instead, just like on <1.20.3
+* [1.12.2-] Title length is limited to 32 characters (including color codes).
+* [1.20.2-] `value` is limited to a white number.
+* [Bedrock] Doesn't support 1.20.3+ features (`fancy-value`), `value` will be displayed instead, just like on <1.20.3.
 * The format is a **[score] + space + shared title**. No, the space cannot be removed.
 * The title is the same on all players, therefore, it cannot be personalized (such as player's faction). Only [score] can be per-player.
 * It appears on all entities of player type. **This includes player NPCs.**
@@ -139,8 +139,7 @@ create two condition chains, one for each value and use them.
 > [!NOTE]
 > This is just an example, the plugin is not limited to displaying different values only per world.
 > If you want per server values on proxy, use %server% with server names.
-> If you want WorldGuard regions, use %worldguard_region_name% with region names.
-> This works for any placeholder offered by the plugin or by PlaceholderAPI.
+> This works for any placeholder offered by TAB or by PlaceholderAPI.
 
 ## Example 2 - Hiding `title` for 1.20.3+ players
 1.20.3 has replaced `value` field,
@@ -181,7 +180,6 @@ You'll either need to live with it, or put some shared text there to avoid havin
 If you want health to display health as 0-10 instead of 0-20, you can achieve it with PlaceholderAPI:
 * `%math_0_{player_health}/2%` for 0-10
 * `%math_0_{player_health}*5%` for 0-100
-  In order to use these placeholders, make sure PlaceholderAPI is installed and its `math` and `player` expansions are downloaded.
 
 # Tips & Tricks
 ## Tip 1 - Heart symbol
