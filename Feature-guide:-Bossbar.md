@@ -91,12 +91,12 @@ using Math expansion from PlaceholderAPI, such as `%math_{tab_placeholder_bossba
 If you want to hide the bossbar itself and only show text, this is possible, but not from the plugin's side.
 You'll need to create a custom resource pack where the bar is invisible and force your players to get the resource pack.
 Here is how to do it:  
-Minecraft 1.20+:  
+**Minecraft 1.20+**:  
 * Navigate to `assets/minecraft/textures/gui/sprites/boss_bar`. You will need to create 2 files. In this example, we will use `WHITE` Bossbar color.
 * Use GIMP or any other photo editing software and create a **1x1 px** image, that is fully transparent.
 * Name the file **white_progress.png**. Now copy-paste the same file and name it **white_background.png**.
 
-Minecraft 1.19.4-:  
+**Minecraft 1.19.4-**:  
 * Navigate to `assets/minecraft/textures/gui/`. You will need to download the default `bars.png` file (https://github.com/Faithful-Pack/Default-Java/blob/1.19.4/assets/minecraft/textures/gui/bars.png).
 * Use GIMP or any other Photo editing software and remove the White bars in the file. Save the file and move it to `assets/minecraft/textures/gui/`.
 
