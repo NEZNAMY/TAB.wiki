@@ -181,6 +181,16 @@ If you want health to display health as 0-10 instead of 0-20, you can achieve it
 * `%math_0_{player_health}/2%` for 0-10
 * `%math_0_{player_health}*5%` for 0-100
 
+## Example 4 - Health bar using hearts
+You can achieve this on `1.20.3+` using `healthbar` expansion from PlaceholderAPI:
+```
+belowname-objective:
+  fancy-value: "%healthbar_healthbar%"
+```
+<img width="130" height="159" alt="image" src="https://github.com/user-attachments/assets/cef217ec-0a39-41ad-8457-f8f67a1e4b02" />  
+
+Sadly, there is no way to remove the forced space between `fancy-value` and `title`. You can only try to play around it by adding some static text after it, to make it look like the space is intended. Or you can just ignore the space and live with it.
+
 # Tips & Tricks
 ## Tip 1 - Heart symbol
 If you want to show health of players and display a heart symbol instead of text saying "Health", you can use this one: `❤`.
@@ -190,13 +200,3 @@ belowname-objective:
 ```
 > [!IMPORTANT]
 > Make sure your config is [saved in UTF-8 encoding](https://github.com/NEZNAMY/TAB/wiki/How-to-save-the-config-in-UTF8-encoding) to properly read the heart symbol.
-
-# Example 4 - Health bar using hearts
-You can achieve this on `1.20.3+` using `healthbar` expansion from PlaceholderAPI:
-```
-belowname-objective:
-  fancy-value: "%healthbar_healthbar%"
-```
-<img width="130" height="159" alt="image" src="https://github.com/user-attachments/assets/cef217ec-0a39-41ad-8457-f8f67a1e4b02" />  
-
-Sadly, there is no way to remove the forced space between `fancy-value` and `title`. You can only try to play around it by adding some static text after it, to make it look like the space is intended. Or you can just ignore the space and live with it.
