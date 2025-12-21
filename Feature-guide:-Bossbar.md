@@ -2,14 +2,7 @@
 * [About](#about)
 * [Configuration](#configuration)
     * [Defining bossbars](#defining-bossbars)
-        * [style](#style)
-        * [color](#color)
-        * [progress](#progress)
-        * [text](#text)
-        * [announcement-bar](#announcement-bar)
-        * [display-condition](#display-condition)
     * [Announce command](#announce-command)
-    * [Additional settings](#additional-settings)
 * [Limitations](#limitations)
 * [Additional info](#additional-info)
     * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
@@ -19,83 +12,63 @@
     * [Example 1 - Animated bossbar color](#example-1---animated-bossbar-color)
     * [Example 2 - Switching between bossbars with condition](#example-2---switching-between-bossbars-with-condition)
     * [Example 3 - Periodical appearing and disappearing](#example-3---periodical-appearing-and-disappearing)
+    * [Example 4 - Dynamic progress tracking a relative placeholder value](#example-4---dynamic-progress-tracking-a-relative-placeholder-value)
 
 # About
+This feature allows you to send modern bossbars to players, which appear on top of the screen. 
+Only works on Minecraft 1.9 and up. 
+Supporting 1.8 and lower would require an entity to be spawned (wither / dragon), which TAB no longer offers.  
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)  
-Bars with text on top of the screen originally designed to display the health of ender dragon & wither,
-but plugins found another use for it.
-In 1.9, mojang added a packet
-dedicated to displaying text without requiring an entity and allowing customizable color and style as well.
-TAB only supports this new functionality, and the feature does not support 1.8 and lower.
 
-This feature can be configured in **config.yml** under **bossbar** section.
-
-# Configuration
-## Defining bossbars
+The feature can be configured in **config.yml** under **bossbar** section.
+This is how the default configuration looks:
 ```
 bossbar:
+  enabled: false
+  toggle-command: /bossbar
+  remember-toggle-choice: false
+  hidden-by-default: false
   bars:
-    MyBossbar:
-      style: "PROGRESS"
-      color: "%animation:barcolors%"
-      progress: "100"
+    ServerInfo:
+      style: "PROGRESS" # for 1.9+: PROGRESS, NOTCHED_6, NOTCHED_10, NOTCHED_12, NOTCHED_20
+      color: "%animation:barcolors%" # for 1.9+: BLUE, GREEN, PINK, PURPLE, RED, WHITE, YELLOW
+      progress: "100" # in %
       text: "&fWebsite: &bwww.domain.com"
 ```
-Every bossbar line has 4 properties:
+# Configuration
+See table below for description of this feature's settings.  
+  
+| Option name            | Default value | Description                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+|------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| enabled                | false         | Enables / Disables the feature                                                                                                                                                                                                                                                                                                                                                                                                              |
+| toggle-command         | /bossbar      | A command to toggle bossbar visibility for player running the command. This command requires `tab.bossbar.toggle` permission. <br />**Note:** Commands are not supposed to be registered / unregistered dynamically at runtime. As such, you may run into small issues when changing the toggle command and reloading. After you modify the command to your liking, reconnect to properly see it in tabcomplete. If you don't use TAB on a proxy, consider restarting the server as well for the old command to actually be unregistered. |
+| remember-toggle-choice | false         | When enabled, disabling bossbar using `toggle-command` is remembered between reloads and restarts.                                                                                                                                                                                                                                                                                                                                          |
+| hidden-by-default      | false         | When enabled, bossbar will automatically be hidden until toggle command is used.                                                                                                                                                                                                                                                                                                                                                            |
+| bars                   | *Map*         | Map of defined bossbars, see below for more information. |
 
-### style
-Type of bossbar division.  
-You can choose from 5 styles: **PROGRESS**, **NOTCHED_6**, **NOTCHED_10**, **NOTCHED_12** and **NOTCHED_20**  
-![](https://images-ext-1.discordapp.net/external/yMuJNksnulOd_ZtI3yGw6CaQhon-ewVHsqaMzT8RcGk/https/image.prntscr.com/image/FzWSvsalTW6YVRPPK3oa9g.png)  
-These were defined by mojang, no other options are available. Other plugins may be using different names, but it's the same result in the end.
+## Defining bossbars
+Bossbars can be defined in `bars` section. Bossbar name can be anything, but you cannot use the same name for 2 bossbars.  
+A bossbar consists of up to 6 properties:  
 
-
-### color
-Color of bossbar.  
-You can choose from 7 colors: **BLUE**, **GREEN**, **PINK**, **PURPLE**, **RED**, **WHITE** and **YELLOW**  
-![](https://images-ext-2.discordapp.net/external/MwNGvtNT0vspb_xiGUyx_WQNayvSmb8h0Sk4W7Vxfoc/https/image.prntscr.com/image/fM7kq5XIRCiTN5n-ffpNyA.png)  
-These were defined by mojang, no other options are available.
-
-
-### progress
-A number from 0 to 100. Accepts decimals.  
-![image](https://user-images.githubusercontent.com/6338394/196031770-2208848c-8e38-44cc-aa49-c86427160cab.png)  
-If you want to show the progress of a placeholder's value relative to a maximum one, you can use the [Math Expansion](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) from PlaceholderAPI and use a placeholder like this one: `%math_{placeholder_current_value}/{placeholder_max_value}*100%` or `%math_{placeholder_current_value}/<max_value>*100%` if your max value is fixed.
-
-> [!NOTE]
-> Replace the text in between the `{}` with the actual placeholder you want to use and `<max_value>` with a valid number
-(i.e., 20).  
-You cannot use the `%placeholder%` format inside the math placeholder.
-
-Example for showing a player's health: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
-
-### text
-Text of the bossbar. Length is not limited, supports RGB codes on 1.16+. Does not support newlines.
-
-### announcement-bar
-When set to true, the bossbar will not appear by default, only when used in announce command.
+| Option | Example | Description |
+|--------|---------|-------------|
+| style | PROGRESS | Type of bossbar division. You can choose from 5 styles: **PROGRESS**, **NOTCHED_6**, **NOTCHED_10**, **NOTCHED_12** and **NOTCHED_20**. <br /> ![](https://images-ext-1.discordapp.net/external/yMuJNksnulOd_ZtI3yGw6CaQhon-ewVHsqaMzT8RcGk/https/image.prntscr.com/image/FzWSvsalTW6YVRPPK3oa9g.png) <br /> These were defined by mojang, no other options are available. Other plugins may be using different names, but it's the same result in the end. |
+| color | BLUE | Color of bossbar. You can choose from 7 colors: **BLUE**, **GREEN**, **PINK**, **PURPLE**, **RED**, **WHITE** and **YELLOW**. <br /> ![](https://images-ext-2.discordapp.net/external/MwNGvtNT0vspb_xiGUyx_WQNayvSmb8h0Sk4W7Vxfoc/https/image.prntscr.com/image/fM7kq5XIRCiTN5n-ffpNyA.png) <br /> These were defined by mojang, no other options are available. |
+| progress | 100 | A number between 0 and 100. Accepts decimals. <br /> ![image](https://user-images.githubusercontent.com/6338394/196031770-2208848c-8e38-44cc-aa49-c86427160cab.png) |
+| text | "Hi" | Text of the bossbar. Length is not limited, supports RGB codes on 1.16+. Does not support newlines. |
+| announcement-bar | false | When set to `true`, the bossbar will not appear by default, only when used in announce command. |
+| display-condition | "%world%=world" | [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for player to see the bossbar. Even when using announce command on a bossbar with display condition, players must meet it to see the bossbar. When condition is not defined, bossbar has no requirement to be displayed.  |
+  
+Here is an example using all 6 properties:  
 ```
-bossbar:
   bars:
-    MyBossbar:
-      style: "PROGRESS"
-      color: "BLUE"
+    ServerInfo:
+      style: "PROGRESS" 
+      color: "PURPLE"
       progress: "100"
-      text: "Text"
-      announcement-bar: true #false or undefined means it will be visible all the time
-```
-### display-condition
-[Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for player to see the bossbar. Even when using announce command on a bossbar with display condition, players must meet it to see the bossbar. When condition is not defined, bossbar has no requirement to be displayed.  
-**Example**:
-```
-bossbar:
-  bars:
-    MyBossbar:
-      style: "PROGRESS"
-      color: "BLUE"
-      progress: "100"
-      text: "This bossbar is only visible in world 'world'"
-      display-condition: "%world%=world"
+      text: "Welcome to the nether!"
+      announcement-bar: false
+      display-condition: "%world%=world_nether"
 ```
 
 ## Announce command
@@ -108,14 +81,6 @@ When using a bossbar announcement, you have new placeholders available:
   
 You can further use these placeholders in progress, for example,
 using Math expansion from PlaceholderAPI, such as `%math_{tab_placeholder_bossbar_announce_time_left_<bossbar>}/{tab_placeholder_bossbar_announce_time_total_<bossbar>}*100%`.
-
-## Additional settings
-| Option name            | Default value | Description                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| enabled                | false         | Enables / Disables the feature                                                                                                                                                                                                                                                                                                                                                                                                              |
-| toggle-command         | /bossbar      | A command to toggle bossbar visibility for player running the command. This command requires `tab.bossbar.toggle` permission. <br />**Note:** Commands are not supposed to be registered / unregistered dynamically at runtime. As such, you may run into small issues when changing the toggle command and reloading. After you modify the command to your liking, reconnect to properly see it in tabcomplete. If you don't use TAB on a proxy, consider restarting the server as well for the old command to actually be unregistered. |
-| remember-toggle-choice | false         | When enabled, disabling bossbar using `toggle-command` is remembered between reloads and restarts.                                                                                                                                                                                                                                                                                                                                          |
-| hidden-by-default      | false         | When enabled, bossbar will automatically be hidden until toggle command is used.                                                                                                                                                                                                                                                                                                                                                            |
 
 # Limitations
 * Does not support newlines. If you want to display more lines, you'll need to create multiple bossbars.
@@ -244,4 +209,13 @@ Then, create a display condition that checks if the animation is on the first fr
       progress: "100" # in %
       text: "&fWebsite: &bwww.domain.com"
 ```
-Now, the bossbar will appear and disappear every 10 seconds.
+Now, the bossbar will appear and disappear every 10 seconds.  
+  
+## Example 4 - Dynamic progress tracking a relative placeholder value
+If you want to show the progress of a placeholder's value relative to a maximum one, you can use the [Math Expansion](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders#math) from PlaceholderAPI and use a placeholder like this one: `%math_{placeholder_current_value}/{placeholder_max_value}*100%` or `%math_{placeholder_current_value}/<max_value>*100%` if your max value is fixed.
+
+> [!NOTE]
+> Replace the text in between the `{}` with the actual placeholder you want to use and `<max_value>` with a valid number (i.e., 20).  
+  
+You cannot use the `%placeholder%` format inside the math placeholder.
+Example for showing a player's health: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
