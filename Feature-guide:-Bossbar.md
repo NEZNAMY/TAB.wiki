@@ -6,6 +6,7 @@
   * [Internal placeholders](#internal-placeholders)
   * [PlaceholderAPI placeholders](#placeholderapi-placeholders)
 * [Limitations](#limitations)
+* [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
     * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
 * [API](#api)
@@ -98,6 +99,9 @@ Here are TAB's PlaceholderAPI placeholders you can use when this feature is enab
 # Limitations
 * Does not support newlines. If you want to display more lines, you'll need to create multiple bossbars.
 * The bar itself cannot be removed from the server side. However, it can be removed with a resource pack.
+
+# Compatibility with other plugins
+TODO
 
 # Additional info
 ## Additional note 1 - Hiding bar itself
