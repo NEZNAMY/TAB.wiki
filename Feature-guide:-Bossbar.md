@@ -167,7 +167,7 @@ Then, use the animation in bossbar configuration
   bars:
     ServerInfo:
       style: "PROGRESS"
-      color: ""
+      color: "PURPLE"
       progress: "100"
       text: "%animation:BossBarText%"
 ```
