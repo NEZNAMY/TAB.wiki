@@ -217,8 +217,8 @@ Then, create a display condition that checks if the animation is on the first fr
     ServerInfo:
       display-condition: "%animation:bossbar-toggle%=ON" # Check for the first frame of the animation
       style: "PROGRESS"
-      color: "%animation:barcolors%"
-      progress: "100" # in %
+      color: "PURPLE"
+      progress: "100"
       text: "&fWebsite: &bwww.domain.com"
 ```
 Now, the bossbar will appear and disappear every 10 seconds.  
@@ -230,4 +230,7 @@ If you want to show the progress of a placeholder's value relative to a maximum 
 > Replace the text in between the `{}` with the actual placeholder you want to use and `<max_value>` with a valid number (i.e., 20).  
   
 You cannot use the `%placeholder%` format inside the math placeholder.
-Example for showing a player's health: `%math_{player_health}/20*100%` or `%math_{player_health}/{player_max_health}*100%`
+Example for showing a player's health:  
+`progress: "%math_{player_health}/20*100%"`  
+or  
+`progress: "%math_{player_health}/{player_max_health}*100%"` 
