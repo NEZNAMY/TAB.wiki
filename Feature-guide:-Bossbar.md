@@ -71,7 +71,7 @@ Here is an example using all 6 properties:
       display-condition: "%world%=world_nether"
 ```
 
-## Commands
+# Commands
 | Command | Permission | Description |
 |---------|------------|-------------|
 | /tab bossbar show \<name\> \[player\] | `tab.bossbar.show` (for yourself) <br /> `tab.bossbar.show.other` (for others) | Shows the bossbar with the given `name`, either to yourself if no `player` was given, or to the given `player`. |
