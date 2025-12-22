@@ -82,6 +82,7 @@ Here is an example using all 6 properties:
 Here are TAB's PlaceholderAPI placeholders you can use when this feature is enabled:
 | Placeholder | Description |
 |-------------|-------------|
+| `%tab_bossbar_visible% | "Enabled" if visible (not toggled with a command), "Disabled" if not (toggled with a command) |
 | `%bossbar_announce_time_left_<bossbar>%` | Returns remaining time of the announcement of specified bossbar (in seconds). |
 | `%bossbar_announce_time_total_<bossbar>%` | Returns total time of the announcement of specified bossbar (in seconds) (the inputted number). |
   
