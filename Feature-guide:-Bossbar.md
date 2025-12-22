@@ -6,7 +6,6 @@
 * [Limitations](#limitations)
 * [Additional info](#additional-info)
     * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
-    * [Additional note 2 - Not hiding on server switch](#additional-note-2---not-hiding-on-server-switch)
 * [API](#api)
 * [Examples](#examples)
     * [Example 1 - Changing text](#example-1---changing-text)
@@ -101,12 +100,6 @@ Here is how to do it:
 * Use GIMP or any other Photo editing software and remove the White bars in the file. Save the file and move it to `assets/minecraft/textures/gui/`.
 
 Finally, set your Bossbar color in TAB Config to `WHITE`. Now the line will be invisible!
-
-## Additional note 2 - Not hiding on server switch
-When under a proxy network and having TAB installed on backend server and switching to another server,
-the bossbar will not hide.
-This is because proxies makes it look like a world switch to the client.
-To avoid this, the only way is to install TAB on the proxy and disable bossbar on that server.
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
