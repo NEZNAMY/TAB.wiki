@@ -101,7 +101,9 @@ Here are TAB's PlaceholderAPI placeholders you can use when this feature is enab
 * The bar itself cannot be removed from the server side. However, it can be removed with a resource pack.
 
 # Compatibility with other plugins
-TODO
+Bossbar is a feature that can have multiple instances sent and displayed, so there is no possible conflict like in scoreboard for example. Every plugin manages its own bossbars and doesn't care about others.  
+  
+One thing to mention is the order of bossbars. They are ordered by the order they were received. This means the final order depends on which plugin is faster (or slower), which is something you can't really control. As such, there is no feasible way to control the order of bossbars across different plugins. TAB's own bossbars are sent in the order they are defined in the configuration, so that won't be a problem.
 
 # Additional info
 ## Additional note 1 - Hiding bar itself
