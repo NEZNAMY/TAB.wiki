@@ -2,7 +2,8 @@
 * [About](#about)
 * [Configuration](#configuration)
     * [Defining bossbars](#defining-bossbars)
-    * [Announce command](#announce-command)
+* [Commands](#commands)
+* [Placeholders](#placeholders)
 * [Limitations](#limitations)
 * [Additional info](#additional-info)
     * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
@@ -70,16 +71,21 @@ Here is an example using all 6 properties:
       display-condition: "%world%=world_nether"
 ```
 
-## Announce command
-`/tab bossbar announce <name> <time>`  
-`name` is name of bossbar defined in config.yml under **bossbar** section, `time` is length of display time in seconds.
+## Commands
+| Command | Permission | Description |
+|---------|------------|-------------|
+| /tab bossbar show \<name\> \[player\] | `tab.bossbar.show` (for yourself) <br /> `tab.bossbar.show.other` (for others) | Shows the bossbar with the given `name`, either to yourself if no `player` was given, or to the given `player`. |
+| /tab bossbar \[on/off/toggle\] \[player\] \[options\] | `tab.bossbar.toggle` (for yourself) <br /> `tab.bossbar.toggle.other` (for others) | Shows / hides / toggles bossbar of specified player. If no player was given, command affects the sender. You can use `-s` as option for silent toggling (no chat message for affected player) |
+ |/tab bossbar announce \<name\> \<duration\> | `tab.announce.bar` | Shows the bossbar with the given `name` to every player on the server for the given `duration`, in seconds. |
 
-When using a bossbar announcement, you have new placeholders available:  
-* `%bossbar_announce_time_left_<bossbar>%` - Returns remaining time of the announcement in seconds.  
-* `%bossbar_announce_time_total_<bossbar>%` - Returns total time of the announcement in seconds (the inputted number).
+# Placeholders
+Here are TAB's PlaceholderAPI placeholders you can use when this feature is enabled:
+| Placeholder | Description |
+|-------------|-------------|
+| `%bossbar_announce_time_left_<bossbar>%` | Returns remaining time of the announcement of specified bossbar (in seconds). |
+| `%bossbar_announce_time_total_<bossbar>%` | Returns total time of the announcement of specified bossbar (in seconds) (the inputted number). |
   
-You can further use these placeholders in progress, for example,
-using Math expansion from PlaceholderAPI, such as `%math_{tab_placeholder_bossbar_announce_time_left_<bossbar>}/{tab_placeholder_bossbar_announce_time_total_<bossbar>}*100%`.
+You can further use these placeholders in progress, for example, using Math expansion from PlaceholderAPI, such as `%math_{tab_placeholder_bossbar_announce_time_left_<bossbar>}/{tab_placeholder_bossbar_announce_time_total_<bossbar>}*100%` (remember to replace `<bossbar>` with the actual name of the bossbar).
 
 # Limitations
 * Does not support newlines. If you want to display more lines, you'll need to create multiple bossbars.
