@@ -3,8 +3,8 @@
 * [Configuration](#configuration)
 * [Commands](#commands)
 * [Placeholders](#placeholders)
-* [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Limitations](#limitations)
+* [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
   * [Additional note 1 - Copying nametag visibility rule](#additional-note-1---copying-nametag-visibility-rule)
   * [Additional note 2 - Hidden on sneak on 1.8](#additional-note-2---hidden-on-sneak-on-18)
@@ -62,12 +62,6 @@ This feature does not offer any commands.
 # Placeholders
 This feature does not offer any placeholders.
 
-# Compatibility with other plugins
-TAB does not contain any sort of compatibility functionality for this feature.
-It will not try to prevent other plugins from applying the feature and neither will it detect it to re-add back once the other plugin removes it.
-Therefore, if another plugin also sends belowname objective, TAB's may not show anymore (depending on who sends it first).
-Make sure you do not have any other plugin sending it to ensure the feature works properly.
-
 # Limitations
 * [1.12.2-] Title length is limited to 32 characters (including color codes).
 * [1.20.2-] `value` is limited to a white number.
@@ -75,6 +69,12 @@ Make sure you do not have any other plugin sending it to ensure the feature work
 * The format is a **[score] + space + shared title**. No, the space cannot be removed.
 * The title is the same on all players, therefore, it cannot be personalized (such as player's faction). Only [score] can be per-player.
 * It appears on all entities of player type. **This includes player NPCs.**
+
+# Compatibility with other plugins
+TAB does not contain any sort of compatibility functionality for this feature.
+It will not try to prevent other plugins from applying the feature and neither will it detect it to re-add back once the other plugin removes it.
+Therefore, if another plugin also sends belowname objective, TAB's may not show anymore (depending on who sends it first).
+Make sure you do not have any other plugin sending it to ensure the feature works properly.
 
 # Additional Info
 ## Additional note 1 - Copying nametag visibility rule
