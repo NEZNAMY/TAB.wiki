@@ -1,7 +1,6 @@
 # Content
 * [About](#about)
 * [Configuration](#configuration)
-    * [Defining bossbars](#defining-bossbars)
 * [Commands](#commands)
 * [Placeholders](#placeholders)
   * [Internal placeholders](#internal-placeholders)
@@ -47,8 +46,8 @@ See table below for description of this feature's settings.
 | remember-toggle-choice | false         | When enabled, disabling bossbar using `toggle-command` is remembered between reloads and restarts.                                                                                                                                                                                                                                                                                                                                          |
 | hidden-by-default      | false         | When enabled, bossbar will automatically be hidden until toggle command is used.                                                                                                                                                                                                                                                                                                                                                            |
 | bars                   | *Map*         | Map of defined bossbars, see below for more information. |
-
-## Defining bossbars
+  
+  
 Bossbars can be defined in `bars` section. Bossbar name can be anything, but you cannot use the same name for 2 bossbars.  
 A bossbar consists of up to 6 properties:  
 
