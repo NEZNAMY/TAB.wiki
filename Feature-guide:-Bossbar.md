@@ -9,7 +9,7 @@
     * [Additional note 2 - Not hiding on server switch](#additional-note-2---not-hiding-on-server-switch)
 * [API](#api)
 * [Examples](#examples)
-    * [Example 1 - Animated bossbar color](#example-1---animated-bossbar-color)
+    * [Example 1 - Changing text](#example-1---changing-text)
     * [Example 2 - Switching between bossbars with condition](#example-2---switching-between-bossbars-with-condition)
     * [Example 3 - Periodical appearing and disappearing](#example-3---periodical-appearing-and-disappearing)
     * [Example 4 - Dynamic progress tracking a relative placeholder value](#example-4---dynamic-progress-tracking-a-relative-placeholder-value)
@@ -152,27 +152,29 @@ Methods in `BossBar`:
 * `BossBar#isAnnouncementBar()` - Returns `true` if this bossbar is defined as announcement bar in config, `false` if visible permanently.
 
 # Examples
-## Example 1 - Animated bossbar color
-You can animate the color of a bossbar using [animations](https://github.com/NEZNAMY/TAB/wiki/Animations).  
+## Example 1 - Changing text
+You can make the change text periodically using [animations](https://github.com/NEZNAMY/TAB/wiki/Animations).  
 First, create an animation in **animations.yml**, such as
 ```
-BossColor:
+BossBarText:
   change-interval: 1000
   texts:
-    - "BLUE"
-    - "YELLOW"
+    - "Text1"
+    - "Text2"
 ```
 Then, use the animation in bossbar configuration
 ```
   bars:
     ServerInfo:
       style: "PROGRESS"
-      color: "%animation:BossColor%"
+      color: ""
       progress: "100"
-      text: "&fWebsite: &bwww.domain.com"
+      text: "%animation:BossBarText%"
 ```
-This bossbar will change color every second between blue and yellow colors.  
-You can do the same with progress, style and text as well.
+This bossbar will change text every second between `text1` and `text2`. You can make the change interval higher and add more texts to suit your needs.  
+
+> [!NOTE]
+> This works for style, color and progress as well, not just text. Just make sure the animation returns a valid value accepted by the field (listed enum constants for style and color, number between 0 and 100 for progress).
 
 ## Example 2 - Switching between bossbars with condition
 If you want the plugin to switch between bossbars based on a condition, first consider using condition for text itself
