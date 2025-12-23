@@ -3,6 +3,9 @@
 * [Configuration](#configuration)
   * [Designs](#designs)
   * [Chaining designs](#chaining-designs)
+* [Commands](#commands)
+* [Placeholders](#placeholders)
+* [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
   * [Additional note 1 - [1.8 - 1.20.1] Not resetting on server switch](#additional-note-1---18---1201-not-resetting-on-server-switch)
 * [Tips & Tricks](#tips--tricks)
@@ -23,9 +26,9 @@ Minecraft feature **introduced in 1.8** showing text above and below playerlist.
 | enabled           | true                  | Enables / Disables the feature                                    |
 | designs           | *Map*                 | Designs to display based on conditions (see below for more info). |
 
-# Designs
+## Designs
 A header/footer design has 3 options:
-  * `display-condition` (optional) - [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for the design to be displayed. If not defined, design will be displayed without any required condition. If player does not meet condition, another design may be displayed based on chaining (see below for more info).
+  * `display-condition` (optional) - [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either condition name or a conditional expression) that must be met for the design to be displayed. If not defined, design will be displayed without any required condition. If player does not meet condition, another design may be displayed based on chaining (see below for more info).
   * `header` - List of lines to display in the header.
   * `footer` - List of lines to display in the footer.
   
@@ -42,7 +45,7 @@ header-footer:
         - "Footer for world %world%"
 ```
 
-# Chaining designs
+## Chaining designs
 When defining more than 1 design in config, the plugin will display the correct design based on conditions.
 The plugin goes through all defined designs, starting with the design on top.
 If the design's condition is met or not set, it is displayed.
@@ -67,6 +70,15 @@ header-footer:
 ```
 Design `per-world` is checked first. If condition is not met, `default` is displayed.  
 If a chaining 3 or more and player meets 2 or more conditions for 2 (or more) different designs, the first one defined in the config will be displayed.  You can swap order of designs based on your priority needs.
+
+# Commands
+This feature does not offer any commands.
+
+# Placeholders
+This feature does not offer any placeholders.
+
+# Compatibility with other plugins
+Header/Footer is a feature that cannot be handled by multiple plugins at once. To make sure no other plugin sends their own Header/Footer when not disabled in the plugin's config properly, TAB will block header/footer coming from all other plugins if this feature is enabled (and not disabled for a player with a condition). An exception to this is Velocity installation, where this "anti-override" is not available.
 
 # Additional info
 ## Additional note 1 - [1.8 - 1.20.1] Not resetting on server switch
