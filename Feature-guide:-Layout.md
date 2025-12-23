@@ -4,7 +4,7 @@
   * [Layout](#layout)
     * [Fixed slots](#fixed-slots)
     * [Player groups](#player-groups)
-* [Managing multiple layouts with conditions](#managing-multiple-layouts-with-conditions)
+  * [Chaining layouts](#chaining-layouts)
 * [Skins](#skins)
   * [Format](#format)
 * [Additional settings](#additional-settings)
@@ -137,12 +137,12 @@ Example:
 ```
 In this example, slots `24-40` will be reserved for players with `tab.staff` permission. Players without that permission will be in slots `44-80`.
 
-# Managing multiple layouts with conditions
-You can define multiple layouts and display them based on a condition.
-To do so, define `condition` for layouts.
-Conditions are checked in the order layouts are defined in config.
-If layout doesn't specify condition, it is displayed with no requirement.
-If a player does not meet display condition for any layout, they will see the classic tablist.  
+## Chaining layouts
+When defining more than 1 layout in config, the plugin will display the correct design based on conditions.
+The plugin goes through all defined layouts, starting with the design on top.
+If the layout's condition is met or not set, it is displayed.
+If not, the next defined layout is checked and so on.
+If no suitable layout is found (the last one has a condition requirement which wasn't met), no layout is displayed (player will see the normal tablist). 
 Example:
 ```
 layouts:
