@@ -4,7 +4,10 @@
   * [Grouping players only from certain servers](#grouping-players-only-from-certain-servers)
   * [Configuring isolated servers](#configuring-isolated-servers)
   * [Seeing all players on the network from some server](#seeing-all-players-on-the-network-from-some-server)
+* [Commands](#commands)
+* [Placeholders](#placeholders)
 * [Compatibility with vanish plugins](#compatibility-with-vanish-plugins)
+* [API](#api)
 
 # About
 This feature allows you to see players from other servers, instead of only seeing players on the same server.  
@@ -71,5 +74,14 @@ global-playerlist:
 ```
 Now, players connected to "spyserver1" or "spyserver2" will see everyone on the network in tablist, but no one else (unless on another spy server / in the same server group) will see them.
 
+# Commands
+This feature does not offer any commands.
+
+# Placeholders
+This feature does not offer any placeholders.
+
 # Compatibility with vanish plugins
 For compatibility with vanish plugins, vanish status must be detected correctly. See [Additional information - Vanish detection](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection) for more info.
+
+# API
+This feature does not offer any API.
