@@ -3,8 +3,6 @@
 * [Configuration](#configuration)
   * [Design](#design)
   * [Chaining designs](#chaining-designs)
-* [Commands](#commands)
-* [Placeholders](#placeholders)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
   * [Additional note 1 - [1.8 - 1.20.1] Not resetting on server switch](#additional-note-1---18---1201-not-resetting-on-server-switch)
@@ -101,12 +99,6 @@ header-footer:
 ```
 Design `per-world` is checked first. If condition is not met, `default` is displayed.  
 If a chaining 3 or more and player meets 2 or more conditions for 2 (or more) different designs, the first one defined in the config will be displayed.  You can swap order of designs based on your priority needs.
-
-# Commands
-This feature does not offer any commands.
-
-# Placeholders
-This feature does not offer any placeholders.
 
 # Compatibility with other plugins
 Header/Footer is a feature that cannot be handled by multiple plugins at once. To make sure no other plugin sends their own Header/Footer when not disabled in the plugin's config properly, TAB will block header/footer coming from all other plugins if this feature is enabled (and not disabled for a player with a condition). An exception to this is Velocity installation, where this "anti-override" is not available.
