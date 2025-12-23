@@ -6,7 +6,7 @@
   * [Seeing all players on the network from some server](#seeing-all-players-on-the-network-from-some-server)
 * [Commands](#commands)
 * [Placeholders](#placeholders)
-* [Compatibility with vanish plugins](#compatibility-with-vanish-plugins)
+* [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [API](#api)
 
 # About
@@ -80,7 +80,7 @@ This feature does not offer any commands.
 # Placeholders
 This feature does not offer any placeholders.
 
-# Compatibility with vanish plugins
+# Compatibility with other plugins
 For compatibility with vanish plugins, vanish status must be detected correctly. See [Additional information - Vanish detection](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection) for more info.
 
 # API
