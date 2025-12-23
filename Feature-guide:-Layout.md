@@ -6,7 +6,6 @@
     * [Player groups](#player-groups)
   * [Chaining layouts](#chaining-layouts)
   * [Skins](#skins)
-* [Additional settings](#additional-settings)
 * [Compatibility](#compatibility)
   * [Playerlist objective incompatibility](#playerlist-objective-incompatibility)
   * [Global playerlist incompatibility](#global-playerlist-incompatibility)
