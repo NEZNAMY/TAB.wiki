@@ -1,11 +1,9 @@
 # Content
 * [About](#about)
 * [Configuration](#configuration)
-* [Creating a layout](#creating-a-layout)
-  * [Display condition](#display-condition)
-  * [default-skin](#default-skin)
-  * [Fixed slots](#fixed-slots)
-  * [Player groups](#player-groups)
+  * [Layout](#layout)
+    * [Fixed slots](#fixed-slots)
+    * [Player groups](#player-groups)
 * [Managing multiple layouts with conditions](#managing-multiple-layouts-with-conditions)
 * [Skins](#skins)
   * [Format](#format)
@@ -79,58 +77,24 @@ All of the options are explained in the following table.
 | empty-slot-ping-value         | 1000                 | Ping value to use for fixed slots and empty slots. The ping intervals for bars are client sided and are as following: <br />- Negative value: ✖ <br />- 0 - 149: 5 bars <br />- 150 - 299: 4 bars <br />- 300 - 599: 3 bars <br />- 600 - 999: 2 bars <br />- 1000+: 1 bar |
 | layouts                       | *Map*                | Layouts to display based on conditions (see below for more info). | 
 
-# Creating a layout
-Layouts can be creating in config under `layout.layouts` section. A layout has 4 settings: 
-* [Display condition](#display-condition) (optional)
-* [default-skin](#default-skin) (optional)
-* [Fixed slots](#fixed-slots)
-* [Player groups](#player-groups)
+## Layout
+A layout consists of the following options:
+| Option name | Description      |
+|-------------|------------------|
+| `condition` (optional) | [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either condition name or a conditional expression) that must be met for the layout to be displayed. If not defined, layout will be displayed without any required condition. If player does not meet condition, another layout may be displayed based on chaining (see below for more info). |
+| `default-skin` (optional)      | Overrides global `default-skin` setting for this layout. |
+| `slot-count` (optional)        | Amount of slots to show in this layout. If not specified, defaults to `80`. **This option is coming in TAB v5.5.0**. |
+| `fixed-slots`                  | List of fixed slots, see below for more info. |
+| `player-groups`                | Map of player groups, see below for more info. |
 
-## Display condition
-Condition that must be met for player to see the layout.
-If player does not meet the condition, the next defined layout's condition is checked.
-If a player does not meet any defined display condition, they will see the default tablist.
-Display condition is optional and doesn't need to be set.  
-For list of possible condition types see [Conditions page](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders).  
-Example:
-```
-layouts:
-  staff:
-    condition: "permission:tab.staff"
-```
-This layout will only be visible to players with `tab.staff` permission.
-
-## default-skin
-When configured, layout will override `default-skin` value and use that one for empty slots and fixed slots without skin definition. When not set, global `default-skin` will be displayed.  
-**Example**:  
-```
-layout:
-  enabled: true
-  direction: COLUMNS
-  default-skin: mineskin:37e93c8e12cd426cb28fce31969e0674  # Global default skin for all layouts
-  enable-remaining-players-text: true
-  remaining-players-text: '... and %s more'
-  empty-slot-ping-value: 1000
-  layouts:
-    test:
-      default-skin: player:Notch  # All empty slots will use skin of player "Notch" in this layout
-      fixed-slots: []
-      groups:
-        players:
-          slots:
-          - 1-80
-```
-
-## Fixed slots
+### Fixed slots
 These are slots with fixed position that contain configurable text and skin.  
-They can be configured under `fixed-slots` option of each layout. The definition syntax is `SLOT|TEXT|SKIN`. If you don't want to define custom skin for that slot, use `SLOT|TEXT`.  
+They can be configured under `fixed-slots` option of each layout. The definition syntax is `SLOT|TEXT[|SKIN]` (skin is optional). If you don't want to define custom skin for that slot, use `SLOT|TEXT`.  
 `SLOT` - The position of the fixed slot. It can be from 1 to 80. By default, the direction is set to columns, so the first column is 1-20.  
 `TEXT` - the text. It supports placeholders.  
 `SKIN` - layout's skin, see below for configuration.  
 Example:  
 ```
-layouts:
-  staff:
     fixed-slots:
       - '1|&3RAM&f:'
       - '2|&b%memory-used%MB / %memory-max%MB'
@@ -141,12 +105,12 @@ layouts:
 If you do not wish to use any fixed slots, make it an empty list (`[]`).  
 Example:  
 ```
-layouts:
-  staff:
-    fixed-slots: []
+  layouts:
+    staff:
+      fixed-slots: []
 ```
 
-## Player groups
+### Player groups
 These are groups of players that meet the specified condition. They consist of 2 parts - condition and slots.
 
 **1. Condition**  
@@ -160,16 +124,16 @@ Display condition is not required (can be used to make a "default" group with th
 Slot intervals dedicated to the group. Interval `1-5` would mean all slots from 1 to 5. In case you want to define multiple intervals to exclude some slots, define another interval below the first one.  
 Example:
 ```
-layouts:
-  myLayout:
-    groups:
-      staff:
-        condition: permission:tab.staff
-        slots:
-          - '24-40'
-      players:
-        slots:
-          - '44-80'
+  layouts:
+    myLayout:
+      groups:
+        staff:
+          condition: permission:tab.staff
+          slots:
+            - '24-40'
+        players:
+          slots:
+            - '44-80'
 ```
 In this example, slots `24-40` will be reserved for players with `tab.staff` permission. Players without that permission will be in slots `44-80`.
 
