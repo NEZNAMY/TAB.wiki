@@ -26,7 +26,15 @@ It is only visible when within an 8-block range of the player (the range is hard
 
 Example visual effect:  
 ![](https://images-ext-1.discordapp.net/external/YlGPCRDJVeZZI0TPWmVBKyHszxSkjatmclyqUThvTz8/https/image.prntscr.com/image/jcETUzVQQYqectQ2aI4iqQ.png)
+  
+The displayed line is not one continuous configurable text. It consists of 2 parts (score and title) joined with a space.  
+The exact format is `[score]` + space + `title` (no, the space cannot be removed), where `[score]` is:
+* `value` for 1.20.2- (will show `0` on NPCs), which only supports numbers (integers)
+* `fancy-value` for 1.20.3+ (will show `fancy-value-default` on NPCs), which supports any text
 
+As you can see, the feature still has limits, even on 1.20.3+. If you are below this version or still don't like the forced space before title, you are out of luck and cannot use this feature the way you would like to. If you have seen this feature seemingly limitless, it could be a feature that was a part of TAB, but removed later. This feature hid the original nametag and placed invisible armor stands instead. If you are interested in this kind of solution, you'll need to look into other plugins.
+
+# Configuration
 The feature can be configured in **config.yml** under **belowname-objective** section.  
 This is how the default configuration looks:
 ```
@@ -38,15 +46,8 @@ belowname-objective:
   fancy-value-default: "NPC"
   disable-condition: '%world%=disabledworld'
 ```
+All of the options are explained in the following table.  
 
-The displayed line is not one continuous configurable text. It consists of 2 parts (score and title) joined with a space.  
-The exact format is `[score]` + space + `title` (no, the space cannot be removed), where `[score]` is:
-* `value` for 1.20.2- (will show `0` on NPCs), which only supports numbers (integers)
-* `fancy-value` for 1.20.3+ (will show `fancy-value-default` on NPCs), which supports any text
-
-As you can see, the feature still has limits, even on 1.20.3+. If you are below this version or still don't like the forced space before title, you are out of luck and cannot use this feature the way you would like to. If you have seen this feature seemingly limitless, it could be a feature that was a part of TAB, but removed later. This feature hid the original nametag and placed invisible armor stands instead. If you are interested in this kind of solution, you'll need to look into other plugins.
-
-# Configuration
 | Option name         | Default value         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |---------------------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | enabled             | true                  | Enables / Disables the feature                                                                                                                                                                                                                                                                                                                                                                                                                                    |
