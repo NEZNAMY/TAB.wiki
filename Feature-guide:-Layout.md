@@ -6,6 +6,7 @@
     * [Player groups](#player-groups)
   * [Chaining layouts](#chaining-layouts)
   * [Skins](#skins)
+* [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Compatibility](#compatibility)
   * [Playerlist objective incompatibility](#playerlist-objective-incompatibility)
   * [Global playerlist incompatibility](#global-playerlist-incompatibility)
@@ -168,6 +169,10 @@ Currently, TAB supports these skin formats:
 | `mineskin:<UUID>` | `mineskin:37e93c8e12cd426cb28fce31969e0674` | Takes UUID from [MineSkin](https://mineskin.org). |
 | `player:<name>` | `player:Notch` | Displays skin of specified player. |
 | `texture:<texture>` | `texture:469b3bac406b51ba0e76c2c218aa4d45fde9ea7c101c85fbd8106c92c4aa36dd` | Uses skin texture from `textures.minecraft.net`. Skin browsing websites show this value. |
+
+# Compatibility with other plugins
+This feature does not have any compatibility issues with other plugins.  
+When it comes to compatibility with vanish plugins, see [Additional information - Vanish detection](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection).  
 
 # Compatibility
 ## Playerlist objective incompatibility
