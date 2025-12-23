@@ -22,6 +22,7 @@ Only works on Minecraft 1.9 and up.
 Supporting 1.8 and lower would require an entity to be spawned (wither / dragon), which TAB no longer offers.  
 ![](https://images-ext-2.discordapp.net/external/0H5v5gcK12jm-O_kljlx-iYdJ1Q3wBsY_Dch7Jr_aAk/https/image.prntscr.com/image/x4VewIuiRwO-XLGTvDxfWw.png)  
 
+# Configuration
 The feature can be configured in **config.yml** under **bossbar** section.
 This is how the default configuration looks:
 ```
@@ -37,8 +38,7 @@ bossbar:
       progress: "100" # in %
       text: "&fWebsite: &bwww.domain.com"
 ```
-# Configuration
-See table below for description of this feature's settings.  
+All of the options are explained in the following table.
   
 | Option name            | Default value | Description                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
