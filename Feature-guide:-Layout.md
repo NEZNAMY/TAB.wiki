@@ -5,8 +5,7 @@
     * [Fixed slots](#fixed-slots)
     * [Player groups](#player-groups)
   * [Chaining layouts](#chaining-layouts)
-* [Skins](#skins)
-  * [Format](#format)
+  * [Skins](#skins)
 * [Additional settings](#additional-settings)
 * [Compatibility](#compatibility)
   * [Playerlist objective incompatibility](#playerlist-objective-incompatibility)
@@ -160,17 +159,16 @@ layouts:
 ```
 In this example, players with `tab.staff` permission will see `staff` layout, others will see `default` layout.
 
-# Skins
+## Skins
 *If you're wondering how to enable / disable heads in the tablist, see [FAQ](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions#6---how-to-make-player-heads-visible-in-tablist).*  
-In slots which display a connected player, their skin is displayed.  
-For fixed slots, if their skin is defined, it is used, otherwise `default-skin` is used. It is also used if invalid skin is specified.
-
-## Format
-Currently, TAB supports 3 skin formats:
-* `mineskin:<UUID>` - takes UUID from [MineSkin](https://mineskin.org). You can find some pre-uploaded skins at the bottom of this page.
-* `player:<name>` - displays skin of player with the `name`
-* `texture:<texture>` - uses literal skin texture. This lets you use heads from [Minecraft-Heads](https://minecraft-heads.com/custom-heads) by taking the texture in the `Minecraft-URL` field.    
-  ![](https://cdn.discordapp.com/attachments/817789229479624728/916373892237512715/unknown.png)
+  
+For players, their skin is displayed. For fixed slots and empty slots, you can specify which skin to show using the same skin syntax.  
+Currently, TAB supports these skin formats:
+| Format | Example | Description |
+|--------|---------|-------------|
+| `mineskin:<UUID>` | `mineskin:37e93c8e12cd426cb28fce31969e0674` | Takes UUID from [MineSkin](https://mineskin.org). |
+| `player:<name>` | `player:Notch` | Displays skin of specified player. |
+| `texture:<texture>` | `texture:469b3bac406b51ba0e76c2c218aa4d45fde9ea7c101c85fbd8106c92c4aa36dd` | Uses skin texture from `textures.minecraft.net`. Skin browsing websites show this value. |
 
 # Additional settings
 
