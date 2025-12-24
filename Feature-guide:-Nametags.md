@@ -6,7 +6,6 @@
   * [Name color](#name-color)
 * [Commands](#commands)
 * [Placeholders](#placeholders)
-  * [Internal placeholders](#internal-placeholders)
   * [PlaceholderAPI placeholders](#placeholderapi-placeholders)
 * [Limitations](#limitations)
 * [Additional info](#additional-info)
