@@ -222,47 +222,6 @@ therefore doing it for such lines (like in the example above) has no effect.
 TAB automatically detects scoreboard coming from other plugins, and when one is sent, TAB hides its own scoreboard.
 Later, when the other plugin hides its scoreboard, TAB will send its scoreboard back to the player.
 
-This detection must be available on your platform.
-For that,
-see the Scoreboard section on [compatibility page](https://github.com/NEZNAMY/TAB/wiki/Compatibility#supported-features-per-platform).
-If it says ✔, the detection is available.
-If it says ❗, it means this detection is not available on your platform.
-As a result, when the other plugin hides its scoreboard, TAB will not be able to resend its own.
-
-If you want this detection,
-and it's not supported by your platform,
-you can achieve it
-using an alternate solution with conditions that will make TAB display no scoreboard if the condition is not met.
-For this, you'll need to have more information about when exactly do plugins send scoreboards and how to detect it.
-
-<details>
-  <summary>Example using PremiumVanish</summary>
-
-When you are vanished using PremiumVanish plugin, placeholder `%premiumvanish_isvanished%` will return `Yes` instead of the usual `No`. You can put this as a display condition to all defined scoreboards.  
-An original
-```
-  scoreboards:
-    scoreboard1:
-      title: Default
-      lines:
-      - 'Line of text'
-```
-would turn into
-```
-  scoreboards:
-    scoreboard1:
-      display-condition: "%premiumvanish_isvanished%=No"
-      title: Default
-      lines:
-      - 'Line of text'
-```
-Remember to add this condition to all of your scoreboards if you have more than 1
-(for those with an existing condition merge them using `;`).  
-Keep in mind [placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) apply to placeholders here as well,
-so if you configured a fancy output for that placeholder, you'll need to use it in the display condition as well.
-To see what exactly has placeholder returned, use `/tab parse <player> <placeholder>`.
-</details>
-
 # Additional info
 ## Additional note 1 - Text alignment
 **Title**:  
