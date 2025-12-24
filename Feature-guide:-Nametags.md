@@ -147,9 +147,9 @@ TAB does not have an option for configuring team color to avoid complexity, such
 # Commands
 | Command | Permission | Description |
 |---------|------------|-------------|
-| /tab bossbar show \<name\> \[player\] | `tab.bossbar.show` (for yourself) <br /> `tab.bossbar.show.other` (for others) | Shows the bossbar with the given `name`, either to yourself if no `player` was given, or to the given `player`. |
-| /tab bossbar \[on/off/toggle\] \[player\] \[options\] | `tab.bossbar.toggle` (for yourself) <br /> `tab.bossbar.toggle.other` (for others) | Shows / hides / toggles bossbar of specified player. If no player was given, command affects the sender. You can use `-s` as option for silent toggling (no chat message for affected player) |
- |/tab bossbar announce \<name\> \<duration\> | `tab.announce.bar` | Shows the bossbar with the given `name` to every player on the server for the given `duration`, in seconds. |
+| /tab nametag <show/hide/toggle> \[player\] \[viewer\] \[options\] | `tab.nametag.visibility` (for yourself) <br /> `tab.nametag.visibility.other` (for others) | Shows / hides / toggles nametag of a specified player. If viewer is specified, view is only affected for the viewer. You can use `-s` as option for silent toggling (no chat message for affected player). |
+| /tab nametag <showview/hideview/toggleview> \[viewer\] \[options\] | `tab.setcollision` | Shows / hides / toggles nametag VIEW a specified player. You can use `-s` as option for silent toggling (no chat message for affected player) |
+| /tab setcollision \<player\> \<true|false\> | `tab.announce.bar` | Forces collision rule for specified player, overriding configuration. |
 
 # Placeholders
 This feature does not offer any internal placeholders, only PlaceholderAPI placeholders.  
