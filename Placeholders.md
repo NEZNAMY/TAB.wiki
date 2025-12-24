@@ -100,25 +100,39 @@ placeholders:
   register-tab-expansion: true
 ```
 in **config.yml**.  
-Full list of placeholders:  
+Full list of placeholders (general + feature specific):  
+  
+**General**:
 | Identifier  | Description |
 | ------------- | ------------- |
-| %tab_tabprefix% | Current tabprefix with replaced placeholders |
-| %tab_tabsuffix% | Current tabsuffix with replaced placeholders |
-| %tab_tagprefix% | Current tagprefix with replaced placeholders |
-| %tab_tagsuffix% | Current tagsuffix with replaced placeholders |
-| %tab_customtabname% | Current customtabname with replaced placeholders |
-| %tab_tabprefix_raw% | Raw tabprefix containing raw placeholders |
-| %tab_tabsuffix_raw% | Raw tabsuffix containing raw placeholders |
-| %tab_tagprefix_raw% | Raw tagprefix containing raw placeholders |
-| %tab_tagsuffix_raw% | Raw tagsuffix containing raw placeholders |
-| %tab_customtabname_raw% | Raw customtabname containing raw placeholders |
 | %tab_scoreboard_name% | Returns name of player's currently displayed scoreboard or empty string if none is displayed due to no display condition being met |
 | %tab_scoreboard_visible% | "Enabled" if visible, "Disabled" if not |
-| %tab_bossbar_visible% | "Enabled" if visible, "Disabled" if not |
-| %tab_nametag_visibility% | "Enabled" if player can see nametags, "Disabled" if disabled using `/tab nametag toggleview` |
 | %tab_replace_\<placeholder\>% | Applies [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) to a PlaceholderAPI placeholder (for example %tab_replace_essentials_vanished%) |
 | %tab_placeholder_\<placeholder\>% | returns value of tab's internal placeholder (such as %tab_placeholder_animation:name% for %animation:name%) |
+
+**BossBar**:
+| Identifier  | Description |
+| ------------- | ------------- |
+| `%tab_bossbar_visible%` | "Enabled" if visible, "Disabled" if not |
+
+**NameTags**:
+| Identifier  | Description |
+| ------------- | ------------- |
+| `%tab_tagprefix%` | Player's current tagprefix with placeholders parsed. |
+| `%tab_tagsuffix%` | Player's current tagprefix with placeholders parsed. |
+| `%tab_tagprefix_raw%` | Player's current raw tagprefix with placeholder identifiers. |
+| `%tab_tagsuffix_raw%` | Player's current raw tagsuffix with placeholder identifiers. |
+| `%tab_nametag_visibility%` | "Enabled" if player can see nametags, "Disabled" if disabled using `/tab nametag toggleview` |
+
+**Tablist name formatting**:
+| Identifier  | Description |
+| ------------- | ------------- |
+| `%tab_tabprefix%` | Player's current tabprefix with placeholders parsed. |
+| `%tab_customtabname%` | Player's current customtabname with placeholders parsed. |
+| `%tab_tabsuffix%` | Player's current tabprefix with placeholders parsed. |
+| `%tab_tabprefix_raw%` | Player's current raw tabprefix with placeholder identifiers. |
+| `%tab_customtabname_raw%` | Player's current raw customtabname with placeholder identifiers. |
+| `%tab_tabsuffix_raw%` | Player's current raw tabsuffix with placeholder identifiers. |
 
 # Relational placeholders
 ## About
