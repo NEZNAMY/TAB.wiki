@@ -7,7 +7,7 @@
   * [Chaining layouts](#chaining-layouts)
   * [Skins](#skins)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
-* [Compatibility](#compatibility)
+* [Compatibility with other features](#compatibility-with-other-features)
   * [Playerlist objective incompatibility](#playerlist-objective-incompatibility)
   * [Global playerlist incompatibility](#global-playerlist-incompatibility)
   * [Per world playerlist incompatibility](#per-world-playerlist-incompatibility)
@@ -174,7 +174,7 @@ Currently, TAB supports these skin formats:
 This feature does not have any compatibility issues with other plugins.  
 When it comes to compatibility with vanish plugins, see [Additional information - Vanish detection](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection).  
 
-# Compatibility
+# Compatibility with other features
 ## Playerlist objective incompatibility
 To avoid showing fake players in tab-complete, TAB uses an empty string as the fake players' names.  
 Though Minecraft's scoreboard objectives (which help achieve the Playerlist objective feature) only use players' names and not players' UUIDs to define values.  
