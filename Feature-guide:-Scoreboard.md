@@ -4,6 +4,9 @@
   * [Scoreboard](#cscoreboard)
     * [Lines](#lines)
   * [Chaining scoreboards](#chaining-scoreboards)
+* [Commands](#commands)
+* [Placeholders](#placeholders)
+  * [PlaceholderAPI placeholders](#placeholderapi-placeholders)
 * [Announce command](#announce-command)
 * [Limitations](#limitations)
 * [Longer lines](#longer-lines)
@@ -168,6 +171,23 @@ If no suitable scoreboard is found (the last one has a condition requirement whi
 ```
 Scoreboard `scoreboard1` is checked first. If condition is not met, `scoreboard2` is checked. If that condition is not met, `scoreboard3` is displayed.  
 If a player meets both conditions (has defined permission and is in defined world), `scoreboard1` will be displayed, because it is defined first and therefore has the highest priority. You can switch scoreboards based on your priority needs.
+
+# Commands
+| Command | Permission | Description |
+|---------|------------|-------------|
+| `/tab scoreboard show <name> [player]` | `tab.scoreboard.show` (for yourself) <br /> `tab.scoreboard.show.other` (for others) | Shows the scoreboard with the given `name`, either to yourself if no `player` was given, or to the given `player`. |
+| `/tab scoreboard [on/off/toggle] [player] [options]` | `tab.scoreboard.toggle` (for yourself) <br /> `tab.scoreboard.toggle.other` (for others) | Shows / hides / toggles scoreboard of specified player. If no player was given, command affects the sender. You can use `-s` as option for silent toggling (no chat message for affected player) |
+| `/tab scoreboard announce <name> <duration>` | `tab.announce.scoreboard` | Shows the scoreboard with the given `name` to every player on the server for the given `duration`, in seconds. |
+
+# Placeholders
+This feature does not offer any internal placeholders, only PlaceholderAPI placeholders.
+
+## PlaceholderAPI placeholders
+Here are TAB's PlaceholderAPI placeholders you can use when this feature is enabled:
+| Placeholder | Description |
+|-------------|-------------|
+| `%tab_scoreboard_name%` | Returns name of player's currently displayed scoreboard or empty string if none is displayed due to no display condition being met. |
+| `%tab_scoreboard_visible%` | "Enabled" if visible, "Disabled" if not (toggled with a command) |
 
 # Announce command
 This takes priority over the current scoreboard.
