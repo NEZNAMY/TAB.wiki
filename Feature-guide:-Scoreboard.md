@@ -13,7 +13,7 @@
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
   * [Additional note 1 - Text alignment](#additional-note-1---text-alignment)
-* [Geyser / Bedrock issues](#geyser--bedrock-issues)
+  * [Additional note 2 - Geyser / Bedrock issues](#additional-note-2---geyser--bedrock-issues)
 * [API](#api)
   * [Creating custom scoreboards](#creating-custom-scoreboards)
   * [Showing custom scoreboards](#showing-custom-scoreboards)
@@ -286,7 +286,7 @@ you can try to bypass it by adding spaces before and after it to artificially in
 such as
 `- "          Centered text          "`.
 
-# Geyser / Bedrock issues
+## Additional note 2 - Geyser / Bedrock issues
 Currently, there is a great suspicion that there is a geyser bug causing scoreboard to not appear for Bedrock players ([Geyser #5304](https://github.com/GeyserMC/Geyser/issues/5304) and more). This affects other scoreboard plugins as well, not just TAB. If you are experiencing this issue, make sure it is not caused by TAB configuration (for example using %bedrock%=false as display condition). If that wasn't the case, consider making a high quality bug report on Geyser with steps to reproduce.
 
 # API
