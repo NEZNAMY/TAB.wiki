@@ -106,7 +106,7 @@ A scoreboard consists of the following options:
 ```
   
 ### Lines
-The lines is specified as a list of strings.  
+The lines are specified as a list of strings.  
   
 When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.  
   
