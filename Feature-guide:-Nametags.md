@@ -149,7 +149,7 @@ TAB does not have an option for configuring team color to avoid complexity, such
 |---------|------------|-------------|
 | /tab nametag <show/hide/toggle> \[player\] \[viewer\] \[options\] | `tab.nametag.visibility` (for yourself) <br /> `tab.nametag.visibility.other` (for others) | Shows / hides / toggles nametag of a specified player. If viewer is specified, view is only affected for the viewer. You can use `-s` as option for silent toggling (no chat message for affected player). |
 | /tab nametag <showview/hideview/toggleview> \[viewer\] \[options\] | `tab.setcollision` | Shows / hides / toggles nametag VIEW a specified player. You can use `-s` as option for silent toggling (no chat message for affected player) |
-| /tab setcollision \<player\> \<true|false\> | `tab.announce.bar` | Forces collision rule for specified player, overriding configuration. |
+| /tab setcollision \<player\> \<true\|false\> | `tab.announce.bar` | Forces collision rule for specified player, overriding configuration. |
 
 # Placeholders
 This feature does not offer any internal placeholders, only PlaceholderAPI placeholders.  
