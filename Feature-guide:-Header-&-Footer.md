@@ -79,8 +79,8 @@ When defining more than 1 design in config, the plugin will display the correct 
 The plugin goes through all defined designs, starting with the design on top.
 If the design's condition is met or not set, it is displayed.
 If not, the next defined design is checked and so on.
-If no suitable design is found (the last one has a condition requirement which wasn't met), none is displayed.
-Example:
+If no suitable design is found (the last one has a condition requirement which wasn't met), none is displayed.  
+**Example**:  
 ```
 header-footer:
   enabled: true
