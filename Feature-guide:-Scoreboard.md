@@ -189,19 +189,12 @@ Here are TAB's PlaceholderAPI placeholders you can use when this feature is enab
 | `%tab_scoreboard_name%` | Returns name of player's currently displayed scoreboard or empty string if none is displayed due to no display condition being met. |
 | `%tab_scoreboard_visible%` | "Enabled" if visible, "Disabled" if not (toggled with a command) |
 
-# Announce command
-This takes priority over the current scoreboard.
-Once the announcement is over, the previous scoreboard is restored.  
-`/tab scoreboard announce <name> <time>`  
-name - name of scoreboard to be displayed  
-time - number of seconds to display the scoreboard for
-
 # Limitations
-* [1.5 - 1.12.2] The title is limited to 32 characters (including color codes).
-* [1.5 - 1.12.2] Line length is limited to 28 characters (including color codes) (64 on lines with static text / [Longer lines](#longer-lines)).
-* [1.5 - 1.20.2] The red numbers on the right really cannot be removed from the plugin side (a client modification / resource pack is necessary).
-* The client only displays up to 15 lines. If a plugin sends more, only the top 15 scores will be displayed. Changing this would require a client modification (on versions below 1.8 the scoreboard won't appear at all if more than 15 lines are displayed).
+* [1.12.2-] The title is limited to 32 characters (including color codes).
+* [1.12.2-] Line length is limited to 28 characters (including color codes) (64 on lines with static text / [Longer lines](#longer-lines)).
+* [1.20.2-] The red numbers on the right really cannot be removed from the plugin side (a client modification / resource pack is necessary).
 * [Bedrock] Scoreboard lines may be cut off and show `...`, this can be bypassed by using [GeyserOptionalPack](https://github.com/GeyserMC/GeyserOptionalPack)
+* The client only displays up to 15 lines. If a plugin sends more, only the top 15 scores will be displayed. Changing this would require a client modification (on versions below 1.8 the scoreboard won't appear at all if more than 15 lines are sent).
 
 # Longer lines
 To make sure the scoreboard never flickers, it's only using prefix/suffix components to display text.
