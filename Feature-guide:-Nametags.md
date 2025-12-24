@@ -8,6 +8,7 @@
 * [Placeholders](#placeholders)
   * [PlaceholderAPI placeholders](#placeholderapi-placeholders)
 * [Limitations](#limitations)
+* [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
   * [Additional note 1 - NPC (in)compatibility](#additional-note-1---npc-incompatibility)
   * [Additional note 2 - Prefix/suffix on pets](#additional-note-2---prefixsuffix-on-pets)
@@ -177,6 +178,9 @@ If you want to avoid these at all costs, the only way is to create entities (arm
 * [DisplayNameTags](https://github.com/Matt-MX/DisplayNameTags)
 * [NotJustNamePlates](https://github.com/YouHaveTrouble/NotJustNameplates)
 * [CustomNameplates](https://polymart.org/product/2543/customnameplates)
+
+# Compatibility with other plugins
+Scoreboard teams is a feature that cannot be handled by multiple plugins at once. To make sure no other plugin sends their own teams when not disabled in the plugin's config properly, TAB will block players being added into teams coming from all other plugins if this feature is enabled (and not disabled for a player with a condition).
 
 # Additional info
 ## Additional note 1 - NPC (in)compatibility
