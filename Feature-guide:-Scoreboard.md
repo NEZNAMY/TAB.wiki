@@ -100,7 +100,8 @@ A scoreboard consists of the following options:
       title: "Scoreboard for world %world%"
       lines:
         - "Line1||Right side 1"
-        - "Line1||Right side 1"
+        - "Line2||Right side 2"
+        - "Line3||Right side 3"
 ```
   
 ### Lines
