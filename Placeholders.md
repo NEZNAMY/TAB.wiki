@@ -105,8 +105,6 @@ Full list of placeholders (general + feature specific):
 **General**:
 | Identifier  | Description |
 | ------------- | ------------- |
-| %tab_scoreboard_name% | Returns name of player's currently displayed scoreboard or empty string if none is displayed due to no display condition being met |
-| %tab_scoreboard_visible% | "Enabled" if visible, "Disabled" if not |
 | %tab_replace_\<placeholder\>% | Applies [Placeholder output replacements](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Placeholder-output-replacements) to a PlaceholderAPI placeholder (for example %tab_replace_essentials_vanished%) |
 | %tab_placeholder_\<placeholder\>% | returns value of tab's internal placeholder (such as %tab_placeholder_animation:name% for %animation:name%) |
 
@@ -123,6 +121,12 @@ Full list of placeholders (general + feature specific):
 | `%tab_tagprefix_raw%` | Player's current raw tagprefix with placeholder identifiers. |
 | `%tab_tagsuffix_raw%` | Player's current raw tagsuffix with placeholder identifiers. |
 | `%tab_nametag_visibility%` | "Enabled" if player can see nametags, "Disabled" if disabled using `/tab nametag toggleview` |
+
+**Scoreboard**:  
+| Identifier  | Description |
+| ------------- | ------------- |
+| `%tab_scoreboard_name%` | Returns name of player's currently displayed scoreboard or empty string if none is displayed due to no display condition being met. |
+| `%tab_scoreboard_visible%` | "Enabled" if visible, "Disabled" if not (toggled with a command) |
 
 **Tablist name formatting**:
 | Identifier  | Description |
