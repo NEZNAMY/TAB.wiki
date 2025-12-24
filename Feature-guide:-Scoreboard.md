@@ -7,7 +7,6 @@
 * [Commands](#commands)
 * [Placeholders](#placeholders)
   * [PlaceholderAPI placeholders](#placeholderapi-placeholders)
-* [Announce command](#announce-command)
 * [Limitations](#limitations)
 * [Longer lines](#longer-lines)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
