@@ -3,8 +3,6 @@
 * [Configuration](#configuration)
   * [Scoreboard](#cscoreboard)
     * [Lines](#lines)
-    * [Alignment](#alignment)
-    * [Empty placeholder output](#empty-placeholder-output)
   * [display-condition](#display-condition)
 * [Chaining scoreboards](#chaining-scoreboards)
 * [Announce command](#announce-command)
