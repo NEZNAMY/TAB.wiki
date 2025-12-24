@@ -10,7 +10,6 @@
 * [Placeholders](#placeholders)
   * [PlaceholderAPI placeholders](#placeholderapi-placeholders)
 * [Limitations](#limitations)
-* [Longer lines](#longer-lines)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
   * [Additional note 1 - Text alignment](#additional-note-1---text-alignment)
