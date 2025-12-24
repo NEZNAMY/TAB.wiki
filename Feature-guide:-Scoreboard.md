@@ -1,6 +1,7 @@
 # Content
 * [About](#about)
-* [Creating a scoreboard](#creating-a-scoreboard)
+* [Configuration](#configuration)
+  * [Scoreboard](#cscoreboard)
   * [title](#title)
   * [lines](#lines)
     * [Alignment](#alignment)
@@ -8,7 +9,6 @@
   * [display-condition](#display-condition)
 * [Chaining scoreboards](#chaining-scoreboards)
 * [Announce command](#announce-command)
-* [Additional settings](#additional-settings)
 * [Limitations](#limitations)
 * [Longer lines](#longer-lines)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
@@ -25,21 +25,85 @@
   * [Example 4 - Conditional lines](#example-4---conditional-lines)
 
 # About
-Scoreboard objective with SIDEBAR display slot.
+This features gives you control over Minecraft's scoreboard objective feature with SIDEBAR slot.
 
-This feature can be configured in **config.yml** under **scoreboard** section.
+# Configuration
+The feature can be configured in **config.yml** under **scoreboard** section.  
+This is how the default configuration looks:
+```
+scoreboard:
+  enabled: false
+  toggle-command: /sb
+  remember-toggle-choice: false
+  hidden-by-default: false
+  delay-on-join-milliseconds: 0
+  scoreboards:
+    scoreboard-1.20.3+:
+      title: "<#E0B11E>MyServer</#FF0000>"
+      display-condition: "%player-version-id%>=765;%bedrock%=false" # Only display it to players using 1.20.3+ AND NOT bedrock edition
+      lines:
+        - "&7%date%"
+        - "%animation:MyAnimation1%"
+        - "&6Online:"
+        - "* &eOnline&7:||%online%"
+        - "* &eCurrent World&7:||%worldonline%"
+        - "* &eStaff&7:||%staffonline%"
+        - ""
+        - "&6Personal Info:"
+        - "* &bRank&7:||%group%"
+        - "* &bPing&7:||%ping%&8ms"
+        - "* &bWorld&7:||%world%"
+        - "%animation:MyAnimation1%"
+    scoreboard:
+      title: "<#E0B11E>MyServer</#FF0000>"
+      lines:
+        - "&7%date%"
+        - "%animation:MyAnimation1%"
+        - "&6Online:"
+        - "* &eOnline&7: &f%online%"
+        - "* &eCurrent World&7: &f%worldonline%"
+        - "* &eStaff&7: &f%staffonline%"
+        - ""
+        - "&6Personal Info:"
+        - "* &bRank&7: &f%group%"
+        - "* &bPing&7: &f%ping%&8ms"
+        - "* &bWorld&7: &f%world%"
+        - "%animation:MyAnimation1%"
+```
+All of the options are explained in the following table.  
+| Option name                | Default value | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+|----------------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| enabled                    | false         | Enables / Disables the feature                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| toggle-command             | /sb           | Command that can be used to toggle scoreboard for the player running the command. Players need `tab.scoreboard.toggle` permission to use it. <br />**Note:** Commands are not supposed to be registered / unregistered dynamically at runtime. As such, you may run into small issues when changing the toggle command and reloading. After you modify the command to your liking, reconnect to properly see it in tabcomplete. If you don't use TAB on a proxy, consider restarting the server as well for the old command to actually be unregistered. |
+| remember-toggle-choice     | false         | When enabled, toggling decision is saved into a file to remember it even after reloads/restarts/reconnects                                                                                                                                                                                                                                                                                                                                                 |
+| hidden-by-default          | false         | If enabled, scoreboard will automatically be hidden on join until toggle command is used to show it.                                                                                                                                                                                                                                                                                                                                                       |
+| use-numbers                | false         | If enabled, numbers 1-15 will be used in the scoreboard. If disabled, `static-number` is shown everywhere. Will not be visible for 1.20.3+ players, instead, you can configure any text to show using `\|\|text` in the lines (scroll up for more info).                                                                                                                                                                                                   |
+| static-number              | 0             | If `use-numbers` is disabled, this is number to be in all lines.                                                                                                                                                                                                                                                                                                                                                                                           |
+| delay-on-join-milliseconds | 0             | Delay in milliseconds to send scoreboard after joining.                                                                                                                                                                                                                                                                                                                                                                                                    |
+| scoreboards                | *Map*         | Scoreboards to display based on conditions (see below for more info). 
+|
 
-# Creating a scoreboard
-Scoreboards can be created in `scoreboards` section. You can define as many scoreboards as you want. Each scoreboard can have a condition requirement, which must be met to display the scoreboard. If it's not met, the next defined scoreboard is checked and so on. If the last defined scoreboard has a condition requirement which isn't met, player won't see anything.
+## Scoreboard
+A scoreboard consists of the following options:  
+  
+| Option name | Description      |
+|-------------|------------------|
+| `display-condition` (optional) | [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either condition name or a conditional expression) <br /> that must be met for the design to be displayed. <br />If not defined, design will be displayed without any required condition. <br />If player does not meet condition, another design may be displayed <br /> based on chaining (see below for more info). |
+| `title `                       | Title of the scoreboard. Limited to 32 characters (including color codes) on Minecraft versions below 1.13. It is automatically centered by the client. |
+| `lines`                        | List of lines to display. See below for more info. |
 
-Each scoreboard defines up to 3 parameters:
-
-## title
-Title of the scoreboard.
-Limited to 32 characters on MineCraft versions below 1.13 (including color codes).
-It is automatically centered by the client.
-
-## lines
+**Example**:  
+```
+  scoreboards:
+    MyScoreboard:
+      display-condition: "%world%=world" # Only display it in world "world"
+      title: "Scoreboard for world %world%"
+      lines:
+        - "Line1||Right side 1"
+        - "Line1||Right side 1"
+```
+  
+### Lines
 Up to 15 lines of text. You can define more, but the client won't display them.
 
 Since 1.20.3, you can also configure the value on the right side, which no longer has to be a red number. To set it, use `||` sequence and put right-side text after it. Example:
@@ -126,17 +190,6 @@ Once the announcement is over, the previous scoreboard is restored.
 `/tab scoreboard announce <name> <time>`  
 name - name of scoreboard to be displayed  
 time - number of seconds to display the scoreboard for
-
-# Additional settings
-| Option name                | Default value | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-|----------------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| enabled                    | false         | Enables / Disables the feature                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| toggle-command             | /sb           | Command that can be used to toggle scoreboard for the player running the command. Players need `tab.scoreboard.toggle` permission to use it. <br />**Note:** Commands are not supposed to be registered / unregistered dynamically at runtime. As such, you may run into small issues when changing the toggle command and reloading. After you modify the command to your liking, reconnect to properly see it in tabcomplete. If you don't use TAB on a proxy, consider restarting the server as well for the old command to actually be unregistered. |
-| remember-toggle-choice     | false         | When enabled, toggling decision is saved into a file to remember it even after reloads/restarts/reconnects                                                                                                                                                                                                                                                                                                                                                 |
-| hidden-by-default          | false         | If enabled, scoreboard will automatically be hidden on join until toggle command is used to show it.                                                                                                                                                                                                                                                                                                                                                       |
-| use-numbers                | false         | If enabled, numbers 1-15 will be used in the scoreboard. If disabled, `static-number` is shown everywhere. Will not be visible for 1.20.3+ players, instead, you can configure any text to show using `\|\|text` in the lines (scroll up for more info).                                                                                                                                                                                                   |
-| static-number              | 0             | If `use-numbers` is disabled, this is number to be in all lines.                                                                                                                                                                                                                                                                                                                                                                                           |
-| delay-on-join-milliseconds | 0             | Delay in milliseconds to send scoreboard after joining.                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 # Limitations
 * [1.5 - 1.12.2] The title is limited to 32 characters (including color codes).
