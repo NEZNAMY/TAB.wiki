@@ -2,7 +2,9 @@
 * [About](#about)
 * [Configuration](#configuration)
   * [Scoreboard](#cscoreboard)
-    * [Lines](#lines)
+    * [Line syntax](#line-syntax)
+    * [Hiding a line](#hiding-a-line)
+    * [Longer lines](#longer-lines)
   * [Chaining scoreboards](#chaining-scoreboards)
 * [Commands](#commands)
 * [Placeholders](#placeholders)
@@ -104,10 +106,8 @@ A scoreboard consists of the following options:
         - "Line3||Right side 3"
 ```
   
-### Lines
+### Line syntax
 The lines are specified as a list of strings.  
-  
-When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.  
   
 Since 1.20.3, you can also configure the value on the right side, which no longer has to be a red number. To set it, use `||` sequence and put right-side text after it. Example:
 ```
@@ -143,6 +143,34 @@ Will give you
 
 
 The right side text will not be visible at 1.20.2 and lower, and numbers will be displayed instead.
+
+### Hiding a line
+When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.
+
+### Longer lines
+*Since 1.13 the line length is unlimited, so you don't need to worry about this if you use 1.13+.*  
+  
+To make sure the scoreboard never flickers, it's only using prefix/suffix components to display text.
+These can easily be changed without any visual issues.
+The player name part, however, cannot be changed.
+A line has to be completely removed and a new one added.
+There's a chance a frame is rendered between these 2 packets are sent,
+causing the scoreboard to have 1 line missing for 1 frame, causing the visual issue known as "flickering".
+
+However,
+if your scoreboard only has placeholders that don't change value often
+(pretty much any placeholder except animations, really),
+you can make TAB use player name part,
+allowing you to use an additional up to 40 characters.
+To do so, add `Long|` prefix to all lines that should use this bypass.
+```
+      lines:
+        - "Classic line with shorter limit"
+        - "Long|Long line with much higher character limit"
+```
+This bypass is automatically enabled for all lines that only use static text
+(since there's nothing to refresh and cause flickering),
+therefore doing it for such lines (like in the example above) has no effect.  
 
 ## Chaining scoreboards
 When defining more than 1 scoreboard in config, the plugin will display the correct scoreboard based on conditions.
@@ -194,29 +222,6 @@ Here are TAB's PlaceholderAPI placeholders you can use when this feature is enab
 * [1.20.2-] The red numbers on the right really cannot be removed from the plugin side (a client modification / resource pack is necessary).
 * [Bedrock] Scoreboard lines may be cut off and show `...`, this can be bypassed by using [GeyserOptionalPack](https://github.com/GeyserMC/GeyserOptionalPack)
 * The client only displays up to 15 lines. If a plugin sends more, only the top 15 scores will be displayed. Changing this would require a client modification (on versions below 1.8 the scoreboard won't appear at all if more than 15 lines are sent).
-
-# Longer lines
-To make sure the scoreboard never flickers, it's only using prefix/suffix components to display text.
-These can easily be changed without any visual issues.
-The player name part, however, cannot be changed.
-A line has to be completely removed and a new one added.
-There's a chance a frame is rendered between these 2 packets are sent,
-causing the scoreboard to have 1 line missing for 1 frame, causing the visual issue known as "flickering".
-
-However,
-if your scoreboard only has placeholders that don't change value often
-(pretty much any placeholder except animations, really),
-you can make TAB use player name part,
-allowing you to use an additional up to 40 characters.
-To do so, add `Long|` prefix to all lines that should use this bypass.
-```
-      lines:
-        - "Classic line with shorter limit"
-        - "Long|Long line with much higher character limit"
-```
-This bypass is automatically enabled for all lines that only use static text
-(since there's nothing to refresh and cause flickering),
-therefore doing it for such lines (like in the example above) has no effect.
 
 # Compatibility with other plugins
 TAB automatically detects scoreboard coming from other plugins, and when one is sent, TAB hides its own scoreboard.
