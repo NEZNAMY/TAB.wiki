@@ -2,8 +2,7 @@
 * [About](#about)
 * [Configuration](#configuration)
   * [Scoreboard](#cscoreboard)
-  * [title](#title)
-  * [lines](#lines)
+    * [Lines](#lines)
     * [Alignment](#alignment)
     * [Empty placeholder output](#empty-placeholder-output)
   * [display-condition](#display-condition)
@@ -12,6 +11,8 @@
 * [Limitations](#limitations)
 * [Longer lines](#longer-lines)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
+* [Additional info](#additional-info)
+  * [Additional note 1 - Text alignment](#additional-note-1---text-alignment)
 * [Geyser / Bedrock issues](#geyser--bedrock-issues)
 * [API](#api)
   * [Creating custom scoreboards](#creating-custom-scoreboards)
@@ -90,7 +91,7 @@ A scoreboard consists of the following options:
 |-------------|------------------|
 | `display-condition` (optional) | [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either condition name or a conditional expression) <br /> that must be met for the design to be displayed. <br />If not defined, design will be displayed without any required condition. <br />If player does not meet condition, another design may be displayed <br /> based on chaining (see below for more info). |
 | `title `                       | Title of the scoreboard. Limited to 32 characters (including color codes) on Minecraft versions below 1.13. It is automatically centered by the client. |
-| `lines`                        | List of lines to display. See below for more info. |
+| `lines`                        | List of lines to display. The client will only display up to 15 lines. See below for more information about syntax. |
 
 **Example**:  
 ```
@@ -105,8 +106,10 @@ A scoreboard consists of the following options:
 ```
   
 ### Lines
-Up to 15 lines of text. You can define more, but the client won't display them.
-
+The lines is specified as a list of strings.  
+  
+When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.  
+  
 Since 1.20.3, you can also configure the value on the right side, which no longer has to be a red number. To set it, use `||` sequence and put right-side text after it. Example:
 ```
       lines:
@@ -142,29 +145,13 @@ Will give you
 
 The right side text will not be visible at 1.20.2 and lower, and numbers will be displayed instead.
 
-### Alignment
-The left side of the text is automatically aligned to the left,
-while the right side is automatically aligned to the right.
-This is done by the client and is out of plugin's control.
-If you want to center a line, you'll need to do it manually.
-If dynamic placeholder output length is preventing your from doing it,
-you can try to bypass it by adding spaces before and after it to artificially increase and force the scoreboard width,
-such as
-`- "          Centered text          "` (or more spaces if needed).
-
-### Empty placeholder output
-When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.
-
-## display-condition
-A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met to display this scoreboard. If it isn't met for the player, the next scoreboard's condition is checked.
-
-# Chaining scoreboards
+## Chaining scoreboards
 When defining more than 1 scoreboard in config, the plugin will display the correct scoreboard based on conditions.
 The plugin goes through all defined scoreboards, starting with the scoreboard on top.
 If the scoreboard's condition is met or not set, it is displayed.
 If not, the next defined scoreboard is checked and so on.
-If no suitable scoreboard is found (the last one has a condition requirement which wasn't met), none is displayed.
-Example:
+If no suitable scoreboard is found (the last one has a condition requirement which wasn't met), none is displayed.  
+**Example**:  
 ```
   scoreboards:
     scoreboard1:
@@ -266,6 +253,21 @@ Keep in mind [placeholder output replacements](https://github.com/NEZNAMY/TAB/wi
 so if you configured a fancy output for that placeholder, you'll need to use it in the display condition as well.
 To see what exactly has placeholder returned, use `/tab parse <player> <placeholder>`.
 </details>
+
+# Additional info
+## Additional note 1 - Text alignment
+**Title**:  
+The title is always centered by the client. You cannot disable this. You can only pad it with spaces to move it towards your desired direction.  
+  
+**Lines**:  
+The left side of the text is automatically aligned to the left,
+while the right side is automatically aligned to the right.
+This is done by the client and is out of plugin's control.
+If you want to center a line, you'll need to do it manually.
+If dynamic placeholder output length is preventing your from doing it,
+you can try to bypass it by adding spaces before and after it to artificially increase and force the scoreboard width,
+such as
+`- "          Centered text          "`.
 
 # Geyser / Bedrock issues
 Currently, there is a great suspicion that there is a geyser bug causing scoreboard to not appear for Bedrock players ([Geyser #5304](https://github.com/GeyserMC/Geyser/issues/5304) and more). This affects other scoreboard plugins as well, not just TAB. If you are experiencing this issue, make sure it is not caused by TAB configuration (for example using %bedrock%=false as display condition). If that wasn't the case, consider making a high quality bug report on Geyser with steps to reproduce.
