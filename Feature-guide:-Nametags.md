@@ -22,7 +22,8 @@
   * [Manipulating visibility](#manipulating-visibility)
   * [Disabling team handling](#disabling-team-handling)
 * [Examples](#examples)
-  * [Example 1 - Taking values from permission plugin](#example-1---taking-values-from-permission-plugin)
+  * [Example 1 - Taking prefix/suffix from permission plugin](#example-1---taking-prefixsuffix-from-permission-plugin)
+  * [Example 2 - Making nametags invisible on a subserver]()
 
 # About
 Nametags are controlled by a feature called scoreboard teams. They offer 6 properties:
@@ -269,7 +270,7 @@ To get the original value set by the plugin based on configuration:
 * `NameTagManager#hasTeamHandlingPaused(TabPlayer)` - Returns `true` if handling is disabled using methods above, `false` if not.
   
 # Examples
-## Example 1 - Taking values from permission plugin
+## Example 1 - Taking prefix/suffix from permission plugin
 If you want TAB to only take prefixes/suffixes from the permission plugin,
 delete all groups from **groups.yml** and only keep this:
 ```
@@ -278,3 +279,19 @@ _DEFAULT_:
   tagsuffix: "%luckperms-suffix%"
 ```
 Or a PlaceholderAPI placeholder from your permission plugin if you use a different one.
+
+## Example 2 - Making nametags invisible on a subserver
+The config option `invisible-nametags` takes either a [condition or a conditional expression](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders).  
+We can use short format `%server%=<server name>`. If the server name is `server1`, it will look like this:  
+```
+invisible-nametags: "%server%=server1"
+```
+If we want to disable it in 2 servers, we separate them with `|` (OR). Result:  
+```
+invisible-nametags: "%server%=server1|%server%=server2"
+```
+
+> [!NOTE]
+> This is just an example, the plugin is not limited to making nametags invisible only based on server.
+> If you want to disable them in a world, use %world% with world name(s).
+> This works for any placeholder offered by TAB or by PlaceholderAPI.
