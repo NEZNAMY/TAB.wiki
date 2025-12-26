@@ -23,7 +23,7 @@
   * [Disabling team handling](#disabling-team-handling)
 * [Examples](#examples)
   * [Example 1 - Taking prefix/suffix from permission plugin](#example-1---taking-prefixsuffix-from-permission-plugin)
-  * [Example 2 - Making nametags invisible on a subserver]()
+  * [Example 2 - Making nametags invisible on a subserver](#example-2---making-nametags-invisible-on-a-subserver)
 
 # About
 Nametags are controlled by a feature called scoreboard teams. They offer 6 properties:
@@ -284,11 +284,11 @@ Or a PlaceholderAPI placeholder from your permission plugin if you use a differe
 The config option `invisible-nametags` takes either a [condition or a conditional expression](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders).  
 We can use short format `%server%=<server name>`. If the server name is `server1`, it will look like this:  
 ```
-invisible-nametags: "%server%=server1"
+  invisible-nametags: "%server%=server1"
 ```
 If we want to disable it in 2 servers, we separate them with `|` (OR). Result:  
 ```
-invisible-nametags: "%server%=server1|%server%=server2"
+  invisible-nametags: "%server%=server1|%server%=server2"
 ```
 
 > [!NOTE]
