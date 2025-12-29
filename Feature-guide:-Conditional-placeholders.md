@@ -15,7 +15,6 @@
 * [Examples](#examples)
   * [Example 1 - Chaining conditional placeholders](#example-1---chaining-conditional-placeholders)
   * [Example 2 - Combining AND and OR](#example-2---combining-and-and-or)
-  * [Example 3 - Negating expressions](#example-3---negating-expressions)
 
 # About
 Conditions / conditional placeholders allow you
@@ -205,32 +204,3 @@ conditions:
     type: AND
 ```
 Then, use condition `main` as the display condition (or as a placeholder - `%condition:main%`). Note that `true`/`false` values were not defined, as such, they default to `true` and `false`, respectively. Therefore, we use the placeholder from the condition and check if the result is `true`. Then, check if player is also in the specified server.
-
-## Example 3 - Negating expressions
-Most condition types contain their opposites, such as:
-* `=` -> `!=`
-* `permission:` -> `!permission:`
-* `>=` -> `<`
-* `>` -> `<=`
-* `|-` -> `!|-`
-* `-|` -> `!-|`
-* `<-` -> `!<-`
-
-You can achieve this by creating a full condition and check if it returned false.  
-**Example:**  
-Original:
-```
-display-condition: "%server%|-lobby"
-```
-Negated:
-```
-conditions:
-  lobby:
-    conditions:
-      - "%server%|-lobby"
-```
-...
-```
-display-condition: "%condition:lobby%=false"
-```
-This way, the display condition will pass if the nested condition returned `false` (player is not in any lobby).
