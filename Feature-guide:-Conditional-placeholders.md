@@ -20,8 +20,8 @@
 Conditions / conditional placeholders allow you
 to create output which depends on the output of other placeholders or permission requirement.  
 They have 2 main uses in the plugin:
-* Display condition which must be met to be able to see something (bossbar, scoreboard, layout)
-* Conditional placeholders which return defined outputs in both cases if the condition passes or fails
+* `display-condition` which must be met to be able to see something (bossbar, scoreboard, layout) or `disable-condition` for disabling a feature (scoreboard-teams, tablist-name-formatting, ...)
+* Conditional placeholders which return defined outputs based on if the condition passes or fails
 
 # Condition types
 ## Number comparisons
