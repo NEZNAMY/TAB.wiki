@@ -278,7 +278,10 @@ _DEFAULT_:
   tagprefix: "%luckperms-prefix%"
   tagsuffix: "%luckperms-suffix%"
 ```
-Or a PlaceholderAPI placeholder from your permission plugin if you use a different one.
+Or a PlaceholderAPI placeholder from your permission plugin if you use a different one.  
+  
+> [!NOTE]
+> When doing this, make sure you don't delete something you didn't mean to delete, for example ta**b**prefix and ta**b**suffix from tablist name formatting feature.
 
 ## Example 2 - Making nametags invisible on a subserver
 The config option `invisible-nametags` takes either a [condition or a conditional expression](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders).  
