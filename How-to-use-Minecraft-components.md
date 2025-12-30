@@ -158,7 +158,7 @@ See table below for behavior based on your setup.
 | Setup           | Legacy text decider | Displayed text for <1.21.9 players                                                                                                                                  |
 |-----------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Backend <1.21.9 | TAB                 | `<Object components were added in 1.21.9>` (even for 1.21.9+ players)                                                                                               |
-| Backend 1.21.9+ | ViaVersion          | ViaBackwards 5.5.0 - [Client disconnects with a packet decoding error](https://github.com/ViaVersion/ViaBackwards/issues/1107) <br /> ViaBackwards 5.5.1+ - (empty) |
+| Backend 1.21.9+ | ViaVersion          | (empty text) |
 | BungeeCord      | TAB                 | `<Object components were added in 1.21.9>`                                                                                                                          |
 | Velocity        | Velocity            | Client disconnects with a packet decoding error                                                                                                                     |
 
