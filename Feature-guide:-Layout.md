@@ -64,17 +64,17 @@ layout:
           slots:
             - 44-80
 ```
-All of the options are explained in the following table.  
+All the options are explained in the following table.
 
 | Option name                   | Default value        | Description                                                                                                                                                                                                                                                                |
 |-------------------------------|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| enabled                       | true                 | Enables / Disables the feature                                    |
+| enabled                       | true                 | Enables / Disables the feature                                                                                                                                                                                                                                             |
 | direction                     | COLUMNS              | Defines direction of slots. Options are COLUMNS (top to bottom, left to right) and ROWS (left to right, top to bottom). This does not only change the slot numbers in configuration, but will also affect the way players are being filled into player groups.             |
 | default-skin                  | "mineskin:383747683" | Default skin to display for fixed slots that do not define a skin, empty slots and fixed slots with invalid skin.                                                                                                                                                          |
-| enable-remaining-players-text | true                 | When enabled and there are more players in a player group than available slots, the last slot of player group will show how many more players there are, instead of using the last slot for one more player.                                                                                                                                 |
-| remaining-players-text        | "... and %s more"    | Text to show if option above is enabled. Use `%s` variable for defining how many more players there are.                                                                                                                                                                                                                                   |
+| enable-remaining-players-text | true                 | When enabled and there are more players in a player group than available slots, the last slot of player group will show how many more players there are, instead of using the last slot for one more player.                                                               |
+| remaining-players-text        | "... and %s more"    | Text to show if option above is enabled. Use `%s` variable for defining how many more players there are.                                                                                                                                                                   |
 | empty-slot-ping-value         | 1000                 | Ping value to use for fixed slots and empty slots. The ping intervals for bars are client sided and are as following: <br />- Negative value: ✖ <br />- 0 - 149: 5 bars <br />- 150 - 299: 4 bars <br />- 300 - 599: 3 bars <br />- 600 - 999: 2 bars <br />- 1000+: 1 bar |
-| layouts                       | *Map*                | Layouts to display based on conditions (see below for more info). | 
+| layouts                       | *Map*                | Layouts to display based on conditions (see below for more info).                                                                                                                                                                                                          | 
 
 ## Layout
 A layout consists of the following options:
@@ -92,7 +92,7 @@ They can be configured under `fixed-slots` option of each layout. The definition
 `SLOT` - The position of the fixed slot. It can be from 1 to 80. By default, the direction is set to columns, so the first column is 1-20.  
 `TEXT` - the text. It supports placeholders.  
 `SKIN` - layout's skin, see below for configuration.  
-Example:  
+Example:
 ```
     fixed-slots:
       - '1|&3RAM&f:'
@@ -102,7 +102,7 @@ Example:
       - '5|&b%tps%'
 ```
 If you do not wish to use any fixed slots, make it an empty list (`[]`).  
-Example:  
+Example:
 ```
   layouts:
     staff:
@@ -141,7 +141,7 @@ When defining more than 1 layout in config, the plugin will display the correct 
 The plugin goes through all defined layouts, starting with the design on top.
 If the layout's condition is met or not set, it is displayed.
 If not, the next defined layout is checked and so on.
-If no suitable layout is found (the last one has a condition requirement which wasn't met), no layout is displayed (player will see the normal tablist). 
+If no suitable layout is found (the last one has a condition requirement which wasn't met), no layout is displayed (player will see the normal tablist).
 Example:
 ```
 layouts:
@@ -160,8 +160,8 @@ layouts:
 In this example, players with `tab.staff` permission will see `staff` layout, others will see `default` layout.
 
 ## Skins
-*If you're wondering how to enable / disable heads in the tablist, see [FAQ](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions#6---how-to-make-player-heads-visible-in-tablist).*  
-  
+*If you're wondering how to enable / disable heads in the tablist, see [FAQ](https://github.com/NEZNAMY/TAB/wiki/Frequently-Asked-Questions#6---how-to-make-player-heads-visible-in-tablist).*
+
 For players, their skin is displayed. For fixed slots and empty slots, you can specify which skin to show using the same skin syntax.  
 Currently, TAB supports these skin formats:
 | Format | Example | Description |
@@ -172,7 +172,7 @@ Currently, TAB supports these skin formats:
 
 # Compatibility with other plugins
 This feature does not have any compatibility issues with other plugins.  
-When it comes to compatibility with vanish plugins, see [Additional information - Vanish detection](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection).  
+When it comes to compatibility with vanish plugins, see [Additional information - Vanish detection](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection).
 
 # Compatibility with other features
 ## Playerlist objective incompatibility
@@ -242,12 +242,12 @@ You can also replicate "ignore-effect-in-worlds" by creating a layout with condi
             - 1-80
 ```
 </details>
-  
+
 # Additional info
 ## Additional note 1 - [1.19.3 - 1.21.1] Entries in chat complete
 From 1.19.3 until 1.21.1 (inclusive), entries will also appear in chat complete.
 The mechanic used to hide them on <1.19.3 can no longer be used since 1.19.3.
-1.21.2 has added a new way of sorting players, which is being taken advantage of to restore empty chat complete.  
+1.21.2 has added a new way of sorting players, which is being taken advantage of to restore empty chat complete.
 
 ## Additional note 2 - [1.8 - 1.21.3] Second layer of skin missing
 Layout works by creating 80 fake entries, pushing real players out of the tablist.
@@ -260,17 +260,17 @@ which would require a rework of the feature, which is not planned.
 They will be visible for 1.21.4+ players.**
 
 ## Additional note 3 - Entry overlap
-Tablist entries automatically adapt their width based on the longest entry. 
+Tablist entries automatically adapt their width based on the longest entry.
 The final width is global for all columns, not just using the longest width in each respective column.
-When the requested width is higher than the game window can handle, the text in entries will start to overlap. 
+When the requested width is higher than the game window can handle, the text in entries will start to overlap.
 This is how it looks with 1/4 screen size, which is the default window size when launching Minecraft.  
 <img width="855" height="519" alt="image" src="https://github.com/user-attachments/assets/2a256b25-c672-49ea-8c8f-d670aa9efd43" />  
 This can be solved by increasing window size either manually, or by pressing the expand button on the top left, next to the "X".
-If it still looks the same for you even though you have the game in full screen, your GUI scale can be messed up.  
-  
-To fix it, go to `Esc -> Options -> Video Settings...` and set `GUI Scale: ` to a lower value.  
-  
-If you are looking for a more systematic solution that will automatically work for all of your players and not just you, the only way is to make the entries shorter. 
+If it still looks the same for you even though you have the game in full screen, your GUI scale can be messed up.
+
+To fix it, go to `Esc -> Options -> Video Settings...` and set `GUI Scale: ` to a lower value.
+
+If you are looking for a more systematic solution that will automatically work for all of your players and not just you, the only way is to make the entries shorter.
 Here are a few tips how to do that:
 * Avoid using suffix altogether
 * Do not use bold (`&l`) code
