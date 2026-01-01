@@ -1,7 +1,7 @@
 # Content
 * [About](#about)
 * [Configuration](#configuration)
-  * [Scoreboard](#cscoreboard)
+  * [Scoreboard](#scoreboard)
     * [Line syntax](#line-syntax)
     * [Hiding a line](#hiding-a-line)
     * [Longer lines](#longer-lines)
@@ -81,19 +81,19 @@ All of the options are explained in the following table.
 | use-numbers                | false         | If enabled, numbers 1-15 will be used in the scoreboard. If disabled, `static-number` is shown everywhere. Will not be visible for 1.20.3+ players, instead, you can configure any text to show using `\|\|text` in the lines (scroll up for more info).                                                                                                                                                                                                   |
 | static-number              | 0             | If `use-numbers` is disabled, this is number to be in all lines.                                                                                                                                                                                                                                                                                                                                                                                           |
 | delay-on-join-milliseconds | 0             | Delay in milliseconds to send scoreboard after joining.                                                                                                                                                                                                                                                                                                                                                                                                    |
-| scoreboards                | *Map*         | Scoreboards to display based on conditions (see below for more info). 
+| scoreboards                | *Map*         | Scoreboards to display based on conditions (see below for more info).
 |
 
 ## Scoreboard
-A scoreboard consists of the following options:  
-  
-| Option name | Description      |
-|-------------|------------------|
-| `display-condition` (optional) | [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either condition name or a conditional expression) <br /> that must be met for the design to be displayed. <br />If not defined, design will be displayed without any required condition. <br />If player does not meet condition, another design may be displayed <br /> based on chaining (see below for more info). |
-| `title `                       | Title of the scoreboard. Limited to 32 characters (including color codes) on Minecraft versions below 1.13. It is automatically centered by the client. |
-| `lines`                        | List of lines to display. The client will only display up to 15 lines. See below for more information about syntax. |
+A scoreboard consists of the following options:
 
-**Example**:  
+| Option name                    | Description                                                                                                                                                                                                                                                                                                                                                                                                      |
+|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `display-condition` (optional) | [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either condition name or a conditional expression) <br /> that must be met for the design to be displayed. <br />If not defined, design will be displayed without any required condition. <br />If player does not meet condition, another design may be displayed <br /> based on chaining (see below for more info). |
+| `title `                       | Title of the scoreboard. Limited to 32 characters (including color codes) on Minecraft versions below 1.13. It is automatically centered by the client.                                                                                                                                                                                                                                                          |
+| `lines`                        | List of lines to display. The client will only display up to 15 lines. See below for more information about syntax.                                                                                                                                                                                                                                                                                              |
+
+**Example**:
 ```
   scoreboards:
     MyScoreboard:
@@ -104,10 +104,10 @@ A scoreboard consists of the following options:
         - "Line2||Right side 2"
         - "Line3||Right side 3"
 ```
-  
+
 ### Line syntax
-The lines are specified as a list of strings.  
-  
+The lines are specified as a list of strings.
+
 Since 1.20.3, you can also configure the value on the right side, which no longer has to be a red number. To set it, use `||` sequence and put right-side text after it. Example:
 ```
       lines:
@@ -125,9 +125,9 @@ Since 1.20.3, you can also configure the value on the right side, which no longe
       - "||------------------Right 6"
 ```
 Will give you the following:  
-<img width="305" height="239" alt="image" src="https://github.com/user-attachments/assets/a712b5fb-21ea-4ee4-83ec-d962bd431a07" />  
-  
-Additionally, the following configuration:  
+<img width="305" height="239" alt="image" src="https://github.com/user-attachments/assets/a712b5fb-21ea-4ee4-83ec-d962bd431a07" />
+
+Additionally, the following configuration:
 ```
       lines:
       - "Left 1---||---Right 1"
@@ -138,7 +138,7 @@ Additionally, the following configuration:
       - "Left 6------------------||------------------Right 6"
 ```
 Will give you  
-<img width="583" height="131" alt="image" src="https://github.com/user-attachments/assets/15e809c6-4ecd-4234-a30e-744c2d413335" />  
+<img width="583" height="131" alt="image" src="https://github.com/user-attachments/assets/15e809c6-4ecd-4234-a30e-744c2d413335" />
 
 
 The right side text will not be visible at 1.20.2 and lower, and numbers will be displayed instead.
@@ -147,8 +147,8 @@ The right side text will not be visible at 1.20.2 and lower, and numbers will be
 When a line consists only of a placeholder that returned empty output, the line will be hidden completely. This is intentional to allow dynamic scoreboard size based on placeholder output. This is not the case if empty line is configured (`""`), to allow empty lines in configuration.
 
 ### Longer lines
-*Since 1.13 the line length is unlimited, so you don't need to worry about this if you use 1.13+.*  
-  
+*Since 1.13 the line length is unlimited, so you don't need to worry about this if you use 1.13+.*
+
 To make sure the scoreboard never flickers, it's only using prefix/suffix components to display text.
 These can easily be changed without any visual issues.
 The player name part, however, cannot be changed.
@@ -169,7 +169,7 @@ To do so, add `Long|` prefix to all lines that should use this bypass.
 ```
 This bypass is automatically enabled for all lines that only use static text
 (since there's nothing to refresh and cause flickering),
-therefore doing it for such lines (like in the example above) has no effect.  
+therefore doing it for such lines (like in the example above) has no effect.
 
 ## Chaining scoreboards
 When defining more than 1 scoreboard in config, the plugin will display the correct scoreboard based on conditions.
@@ -177,7 +177,7 @@ The plugin goes through all defined scoreboards, starting with the scoreboard on
 If the scoreboard's condition is met or not set, it is displayed.
 If not, the next defined scoreboard is checked and so on.
 If no suitable scoreboard is found (the last one has a condition requirement which wasn't met), none is displayed.  
-**Example**:  
+**Example**:
 ```
   scoreboards:
     scoreboard1:
@@ -199,11 +199,11 @@ Scoreboard `scoreboard1` is checked first. If condition is not met, `scoreboard2
 If a player meets both conditions (has defined permission and is in defined world), `scoreboard1` will be displayed, because it is defined first and therefore has the highest priority. You can switch scoreboards based on your priority needs.
 
 # Commands
-| Command | Permission | Description |
-|---------|------------|-------------|
-| `/tab scoreboard show <name> [player]` | `tab.scoreboard.show` (for yourself) <br /> `tab.scoreboard.show.other` (for others) | Shows the scoreboard with the given `name`, either to yourself if no `player` was given, or to the given `player`. |
+| Command                                              | Permission                                                                               | Description                                                                                                                                                                                      |
+|------------------------------------------------------|------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `/tab scoreboard show <name> [player]`               | `tab.scoreboard.show` (for yourself) <br /> `tab.scoreboard.show.other` (for others)     | Shows the scoreboard with the given `name`, either to yourself if no `player` was given, or to the given `player`.                                                                               |
 | `/tab scoreboard [on/off/toggle] [player] [options]` | `tab.scoreboard.toggle` (for yourself) <br /> `tab.scoreboard.toggle.other` (for others) | Shows / hides / toggles scoreboard of specified player. If no player was given, command affects the sender. You can use `-s` as option for silent toggling (no chat message for affected player) |
-| `/tab scoreboard announce <name> <duration>` | `tab.announce.scoreboard` | Shows the scoreboard with the given `name` to every player on the server for the given `duration`, in seconds. |
+| `/tab scoreboard announce <name> <duration>`         | `tab.announce.scoreboard`                                                                | Shows the scoreboard with the given `name` to every player on the server for the given `duration`, in seconds.                                                                                   |
 
 # Placeholders
 This feature does not offer any internal placeholders, only PlaceholderAPI placeholders.
@@ -229,8 +229,8 @@ Later, when the other plugin hides its scoreboard, TAB will send its scoreboard 
 # Additional info
 ## Additional note 1 - Text alignment
 **Title**:  
-The title is always centered by the client. You cannot disable this. You can only pad it with spaces to move it towards your desired direction.  
-  
+The title is always centered by the client. You cannot disable this. You can only pad it with spaces to move it towards your desired direction.
+
 **Lines**:  
 The left side of the text is automatically aligned to the left,
 while the right side is automatically aligned to the right.
