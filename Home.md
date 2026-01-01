@@ -14,8 +14,8 @@ A lot of examples on the wiki use PlaceholderAPI placeholders without explaining
 On order to not have to explain something every time it is mentioned, it will be explained here once.
 | Name           | Description           |
 |----------------|-----------------------|
-| proxy server   | Server running BungeeCord or Velocity software, which are used to connect multiple servers, allowing easy transfer between them |
-| modded server  | Fabric, Forge and NeoForge |
+| proxy server   | Server running BungeeCord or Velocity software, which are used to connect multiple servers, allowing easy transfer between them. |
+| modded server  | Fabric, Forge and NeoForge. |
 | backend server | Minecraft server that is actually being played on, not a proxy. This includes Bukkit (and its forks) and modded servers |
 
 # Limitations of plugins
