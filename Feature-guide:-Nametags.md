@@ -40,8 +40,8 @@ When enabling this feature, TAB will control all of these. It is not possible to
 # Configuration
 This feature is configured in 2 parts based on what you are configuring. Most settings are in the **config.yml**, but prefix/suffix is configured in **groups.yml** and **users.yml**.
 ## config.yml
-The first part can be configured in **config.yml** under **scoreboard-teams** section. It controls everything except prefix and suffix.  
-  
+The first part can be configured in **config.yml** under **scoreboard-teams** section. It controls everything except prefix and suffix.
+
 This is how the default configuration looks (excluding sorting options):
 ```
 scoreboard-teams:
@@ -56,23 +56,23 @@ All of the options are explained in the following table.
 |-----------------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | enabled                     | true                  | Enables / Disables the feature                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | enable-collision            | true                  | Controls collision rule. Available values are: <br />- `true` - Collision will be enabled permanently. <br />- `false` - Collision will be disabled permanently. <br /> - *Conditional expression* - Collision will be enabled if player meets the [short format](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders#short-format) conditional expression (for example `%world%=world` will result in collision only being enabled for players in world `world`). <br /> - *Condition name* - Uses name of a [defined condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for a player to have collision enabled.                                                                                        |
-| invisible-nametags          | false                 | Controls nametags visibility rule. Available values are: <br />- `true` - Nametags will be invisible. <br />- `false` - Nametags will be visible. <br /> - *Conditional expression* - Nametags will be invisible if player meets the [short format](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders#short-format) conditional expression. <br /> - *Condition name* - Uses name of a [defined condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). <br /> Option to hide nametags was added in minecraft **1.8**, therefore it will not work on 1.7. |
+| invisible-nametags          | false                 | Controls nametags visibility rule. Available values are: <br />- `true` - Nametags will be invisible. <br />- `false` - Nametags will be visible. <br /> - *Conditional expression* - Nametags will be invisible if player meets the [short format](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders#short-format) conditional expression. <br /> - *Condition name* - Uses name of a [defined condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders). <br /> Option to hide nametags was added in Minecraft **1.8**, therefore it will not work on 1.7. |
 | can-see-friendly-invisibles | false                 | Controls value of the team flag. It allows you to see invisible players in the same team as transparent instead of completely invisible. Since TAB places each player into an individual team, this option will only take effect in combination with plugins that spawn a dummy clone of the player (sit or disguise plugins).                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | disable-condition           | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 ## groups.yml and users.yml
-This part allows you to configure prefix and suffix. They are called `tagprefix` and `tagsuffix`, where "tag" refers to name tag, to allow separation from tablist settings.  
-  
+This part allows you to configure prefix and suffix. They are called `tagprefix` and `tagsuffix`, where "tag" refers to name tag, to allow separation from tablist settings.
+
 Properties can be applied in 2 ways: groups and users. Users can be defined by both username and their UUID. Values applied to users take priority over groups.
-  
-**groups.yml**  
+
+**groups.yml**
 ```
 admin:
   tagprefix: "&4&lAdmin &r"
 ```
-Or with an in-game command `/tab group admin tagprefix "&4&lAdmin &r"`.  
-  
-**users.yml**  
+Or with an in-game command `/tab group admin tagprefix "&4&lAdmin &r"`.
+
+**users.yml**
 ```
 _NEZNAMY_:
   tagprefix: "&6&lTAB &r"
@@ -81,8 +81,8 @@ _NEZNAMY_:
 237d8b55-3f97-4749-aa60-e9fe97b45062:
   tagprefix: "&6&lTAB &r"
 ```
-Or with in-game commands `/tab player _NEZNAMY_ tagprefix "&6&lTAB &r"` and `/tab playeruuid _NEZNAMY_ tagprefix "&6&lTAB &r"` (the player must be online for uuid option to work).  
-  
+Or with in-game commands `/tab player _NEZNAMY_ tagprefix "&6&lTAB &r"` and `/tab playeruuid _NEZNAMY_ tagprefix "&6&lTAB &r"` (the player must be online for uuid option to work).
+
 Properties can also be set as "default" for everyone who does not have them defined.
 For that purpose, a group keyword `_DEFAULT_` was made.  
 Example:  
@@ -93,7 +93,7 @@ admin:
 _DEFAULT_:
   tagprefix: "&7" # This will be displayed on everyone except admin
 ```
-  
+
 Values can also be applied per-world (and per-server on a proxy), where they can be defined per group/user. These values take priority over global settings. Example:  
 **groups.yml**
 ```
@@ -142,20 +142,21 @@ part of the value you are looking for.
 ## Name color
 On versions 1.12.2 and below, name color follows the last color of prefix. This also includes magic codes. On 1.13+, this is no longer the case. Instead, a new field called "team color" was created. This is an enum constant, where we need to pick from 22 options - 16 colors, 5 magic codes and reset. **As you can see, it doesn't allow for RGB colors**. This also means name can no longer have color and magic codes simultaneously.
 
-TAB does not have an option for configuring team color to avoid complexity, such as per-version configuration, or having to configure an additional field, while people are used to putting some color code at the end of prefix and expect the name to take it. For that reason, TAB detects the last used color code and uses that for team color.
+TAB does not have an option for configuring team color to avoid complexity, such as per-version configuration, or having to configure an additional field. 
+For that reason, TAB detects the last used color code and uses that for team color.
 > [!CAUTION]
-> An exception is when using MiniMessage syntax / using RGB codes on server which has MiniMessage library. In this scenario, it is not possible to detect reset (`&r`) as last used "color", because in minecraft components it is not a color, rather, it resets formatting by setting all magic codes to false / color to null. If you use `&r` (`<reset>`) and notice it not working, replace it with `&f` (`<white>`) (or add it after the reset to be safe). There seems to be no difference between setting color to `WHITE` versus `RESET`.
+> An exception is when using MiniMessage syntax / using RGB codes on server which has MiniMessage library. In this scenario, it is not possible to detect reset (`&r`) as last used "color", because in Minecraft components it is not a color, rather, it resets formatting by setting all magic codes to false / color to null. If you use `&r` (`<reset>`) and notice it not working, replace it with `&f` (`<white>`) (or add it after the reset to be safe). There seems to be no difference between setting color to `WHITE` versus `RESET`.
 
 # Commands
-| Command | Permission | Description |
-|---------|------------|-------------|
-| /tab nametag <show/hide/toggle> \[player\] \[viewer\] \[options\] | `tab.nametag.visibility` (for yourself) <br /> `tab.nametag.visibility.other` (for others) | Shows / hides / toggles nametag of a specified player. If viewer is specified, view is only affected for the viewer. You can use `-s` as option for silent toggling (no chat message for affected player). |
-| /tab nametag <showview/hideview/toggleview> \[viewer\] \[options\] | `tab.setcollision` | Shows / hides / toggles nametag VIEW a specified player. You can use `-s` as option for silent toggling (no chat message for affected player) |
-| /tab setcollision \<player\> \<true\|false\> | `tab.announce.bar` | Forces collision rule for specified player, overriding configuration. |
+| Command                                                            | Permission                                                                                 | Description                                                                                                                                                                                                |
+|--------------------------------------------------------------------|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| /tab nametag <show/hide/toggle> \[player\] \[viewer\] \[options\]  | `tab.nametag.visibility` (for yourself) <br /> `tab.nametag.visibility.other` (for others) | Shows / hides / toggles nametag of a specified player. If viewer is specified, view is only affected for the viewer. You can use `-s` as option for silent toggling (no chat message for affected player). |
+| /tab nametag <showview/hideview/toggleview> \[viewer\] \[options\] | `tab.nametag.view` (for yourself) <br /> `tab.nametag.view.other` (for others)             | Shows / hides / toggles nametag VIEW a specified player. You can use `-s` as option for silent toggling (no chat message for affected player)                                                              |
+| /tab setcollision \<player\> \<true\|false\>                       | `tab.setcollision`                                                                         | Forces collision rule for specified player, overriding configuration.                                                                                                                                      |
 
 # Placeholders
-This feature does not offer any internal placeholders, only PlaceholderAPI placeholders.  
-  
+This feature does not offer any internal placeholders, only PlaceholderAPI placeholders.
+
 ## PlaceholderAPI placeholders
 Here are TAB's PlaceholderAPI placeholders you can use when this feature is enabled:
 | Placeholder | Description |
@@ -181,11 +182,12 @@ If you want to avoid these at all costs, the only way is to create entities (arm
 * [CustomNameplates](https://polymart.org/product/2543/customnameplates)
 
 # Compatibility with other plugins
-Scoreboard teams is a feature that cannot be handled by multiple plugins at once. To make sure no other plugin sends their own teams when not disabled in the plugin's config properly, TAB will block players being added into teams coming from all other plugins if this feature is enabled (and not disabled for a player with a condition).
+Scoreboard teams is a feature that cannot be handled by multiple plugins at once. 
+To make sure no other plugin sends their own teams when not disabled in the plugin's config properly, TAB will block players being added into teams coming from all other plugins (if this feature is enabled and not disabled for a player with a condition).
 
 # Additional info
 ## Additional note 1 - NPC (in)compatibility
-Teams are bound to player names, not uuids or entity ids.
+Teams are bound to player names, not UUIDs or entity ids.
 Because of that, they will affect all player entities with that name.
 This includes NPCs with the same names as online players, and prefixes/suffixes will be displayed on those as well.
 To avoid it, make their names not match any online player and use holograms to display them instead
@@ -220,7 +222,8 @@ In config.yml. Keep in mind, you'll not be able to use any team features if you 
 ## Additional note 6 - Vanish hook
 When a player is [vanished](https://github.com/NEZNAMY/TAB/wiki/Additional-information#vanish-detection), their team is unregistered for all other players who do **not** have `tab.seevanished` permission.
 
-The purpose of this is to avoid players figuring out a staff member is still online but just vanished by "checking" registered teams and their members. The easiest way of "exploiting" this is to have a 3rd party client spawn a player entity with name of a chosen player (staff member) and seeing if their name is formatted (= team is registered = player is online) or not (offline).
+The purpose of this is to avoid players figuring out a staff member is still online but just vanished by "checking" registered teams and their members. 
+An example of "exploiting" this is to have a 3rd party client spawn a player entity with name of a chosen player (staff member) and seeing if their name is formatted (= team is registered = player is online) or not (offline).
 
 For this reason, make sure you give all of your staff members who can see vanished players the `tab.seevanished` permission, otherwise the vanished player will appear on top of the tablist (players without team are above players with team) and their nametag will not be formatted.
 
@@ -268,7 +271,7 @@ To get the original value set by the plugin based on configuration:
 * `NameTagManager#pauseTeamHandling(TabPlayer)` - Pauses team handling for a specific player. This will unregister the player's team and disable anti-override for teams.
 * `NameTagManager#resumeTeamHandling(TabPlayer)` - Resumes team handling for a specific player. This will register the player's team and enable anti-override for teams.
 * `NameTagManager#hasTeamHandlingPaused(TabPlayer)` - Returns `true` if handling is disabled using methods above, `false` if not.
-  
+
 # Examples
 ## Example 1 - Taking prefix/suffix from permission plugin
 If you want TAB to only take prefixes/suffixes from the permission plugin,
@@ -278,18 +281,18 @@ _DEFAULT_:
   tagprefix: "%luckperms-prefix%"
   tagsuffix: "%luckperms-suffix%"
 ```
-Or a PlaceholderAPI placeholder from your permission plugin if you use a different one.  
-  
+Or a PlaceholderAPI placeholder from your permission plugin if you use a different one.
+
 > [!NOTE]
 > When doing this, make sure you don't delete something you didn't mean to delete, for example ta**b**prefix and ta**b**suffix from tablist name formatting feature.
 
 ## Example 2 - Making nametags invisible on a subserver
 The config option `invisible-nametags` takes either a [condition or a conditional expression](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders).  
-We can use short format `%server%=<server name>`. If the server name is `server1`, it will look like this:  
+We can use short format `%server%=<server name>`. If the server name is `server1`, it will look like this:
 ```
   invisible-nametags: "%server%=server1"
 ```
-If we want to disable it in 2 servers, we separate them with `|` (OR). Result:  
+If we want to disable it in 2 servers, we separate them with `|` (OR). Result:
 ```
   invisible-nametags: "%server%=server1|%server%=server2"
 ```
