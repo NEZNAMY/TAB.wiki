@@ -50,9 +50,9 @@ If you want to allow pirates on your server,
 you can still display heads for players who bought the game by changing their connections to online connections.
 Most commonly used plugins for this are [FastLogin](https://www.spigotmc.org/resources/14153/) and [JPremium](https://www.spigotmc.org/resources/27766/),
 which change connections of premium players who enabled it to online connections.  
-The same goes for disabling heads - you cannot disable them if you have online mode enabled.  
-  
-Minecraft 1.21.9 has added [object components](https://github.com/NEZNAMY/TAB/wiki/How-to-use-Minecraft-components#object-components-1219), which allow you to display player heads. You can put for example `<head:name:%player%>` at the beginning of tabprefix to simulate this.  
+The same goes for disabling heads - you cannot disable them if you have online mode enabled.
+
+Minecraft 1.21.9 has added [object components](https://github.com/NEZNAMY/TAB/wiki/How-to-use-Minecraft-components#object-components-1219), which allow you to display player heads. You can put for example `<head:name:%player%>` at the beginning of tabprefix to simulate this.
 
 ## #7 - Where can i find current default config files?
 You can do any of the following:
@@ -72,7 +72,7 @@ Use "", for example `/tab group owner tabprefix "&2&lOwner&r "`
 
 ## #10 - Can I change/remove the green connection bar in tablist?
 The connection bar is client sided and cannot be re-textured or removed by TAB.
-You will need a custom minecraft client or a resource pack.
+You will need a custom Minecraft client or a resource pack.
 
 ## #11 - Placeholder is not working
 Most common reasons for a placeholder to not work include:
@@ -84,27 +84,27 @@ Most common reasons for a placeholder to not work include:
 The full list of reasons can be found on the [Placeholders](https://github.com/NEZNAMY/TAB/wiki/Placeholders#placeholder-is-not-working) page.
 
 ## #12 - How can I display images from resource pack plugin?
-Images work by mapping a chosen character to an image in a resource pack. 
+Images work by mapping a chosen character to an image in a resource pack.
 When the game receives this character, it displays the image instead of the character.
 What you need to do is send this character to the client.  
-Although resource pack plugins are not all the same, they all have things in common. 
-The first main functionality is offering placeholders. 
-You can use their PlaceholderAPI placeholders in TAB and they will return the symbol, which then the client displays as an image.
-The second main functionality is creating internal placeholders, which are different per plugin. 
-The plugin then listens to outgoing packets and replaces the internal placeholder with the symbol. 
-This can, however, fail. 
+Although resource pack plugins are not all the same, they all have things in common.
+The first main functionality is offering placeholders.
+You can use their PlaceholderAPI placeholders in TAB, and they will return the symbol, which then the client displays as an image.
+The second main functionality is creating internal placeholders, which are different per plugin.
+The plugin then listens to outgoing packets and replaces the internal placeholder with the symbol.
+This can, however, fail.
 Here are possible reasons why:
 * You have TAB on proxy, so backend plugin cannot modify packets sent by the proxy
 * TAB also listens to packets and modifies them to make sure no other plugin is overriding it. This mostly applies to [Tablist name formatting](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting). TAB then ends up having the last shot, overriding the resource pack plugin.
-  
+
 In order to make sure images display properly, use PlaceholderAPI placeholders instead of internal placeholders of your resource pack plugins.
 Here is some extra information for each resource pack plugin you might find useful:
 * ItemsAdder:
   * The PlaceholderAPI placeholders are formatted as `%img_<name>%`, internal placeholders (`:something:`) may not always work (see above).
   * If you are unable to change the placeholder references from internal placeholders to PlaceholderAPI placeholders (for example, because they are defined in permission plugin and used elsewhere as well, where PlaceholderAPI isn't supported), you can use [PlaceholderAPI](https://github.com/NEZNAMY/TAB/wiki/Quick-PlaceholderAPI-startup-guide)'s `imgfix` expansion that replaces format of given placeholders into the correct format.  
-Example: `%luckperms_prefix%` -> `%imgfix_{luckperms_prefix}%`
+    Example: `%luckperms_prefix%` -> `%imgfix_{luckperms_prefix}%`
 * Nexo:
-  * Here is a collection of tips from Nexo discord: <br /><img width="476" height="238" alt="image" src="https://github.com/user-attachments/assets/0eca8e9b-a73f-4e66-9c76-11a230e823b4" />  
+  * Here is a collection of tips from Nexo discord: <br /><img width="476" height="238" alt="image" src="https://github.com/user-attachments/assets/0eca8e9b-a73f-4e66-9c76-11a230e823b4" />
 
 
 ## #13 - How can I use UTF characters in configuration?
@@ -118,19 +118,19 @@ Using `''` will result in the text being display literally, not as a code.
 **Note:** Minecraft does not support every single UTF symbol and displays unsupported symbols as a box. You can try sending your symbol into chat and see if it works or not. If not, it's not supported by MC.
 
 ## #14 - Is there a way to remove all players from tablist?
-In Minecraft, for a player to be visible in-game, they also need to appear in the tablist. 
-Remember the issue with NPCs showing up in the tablist? It's the same underlying mechanic. 
-  
-If you're okay with players not being visible in the world, you can use a plugin that hides all players completely.  
-  
+In Minecraft, for a player to be visible in-game, they also need to appear in the tablist.
+Remember the issue with NPCs showing up in the tablist? It's the same underlying mechanic.
+
+If you're okay with players not being visible in the world, you can use a plugin that hides all players completely.
+
 Since Minecraft 1.19.3, this limitation has been lifted — it's now possible to have entities in the game without showing them in the tablist.
-However, the TAB plugin does **not** support removing all players from the tablist in any version of Minecraft.  
-  
+However, the TAB plugin does **not** support removing all players from the tablist in any version of Minecraft.
+
 An alternative solution using TAB is putting a lot of empty lines into header,
 which will push all players out of the screen.
 
 ## #15 - How to add images to tablist?
-You can check out [this reddit post](https://www.reddit.com/r/admincraft/comments/llrgty/comment/gnswdcz/?utm_source=share&utm_medium=web2x&context=3).
+You can check out [this Reddit post](https://www.reddit.com/r/admincraft/comments/llrgty/comment/gnswdcz/?utm_source=share&utm_medium=web2x&context=3).
 When using the symbol in configuration using \u format, remember to use `""` in config instead of `''`.
 
 ## #16 - Is MiniMessage supported?
@@ -160,8 +160,8 @@ If you have TAB installed on the proxy, use `%online%` placeholder.
 If you have TAB installed on the backend servers, use `%bungee_total%` from [PlaceholderAPI](https://github.com/NEZNAMY/TAB/wiki/Quick-PlaceholderAPI-startup-guide). This placeholder has an internal cooldown, which can be configured in `plugins/PlaceholderAPI/config.yml` under `expansions` -> `bungee` -> `check_interval`, default value is 30 (seconds).
 
 ## #20 - Why is LuckPerms prefix/suffix not updating on a network?
-In order for LuckPerms instances to pick up the changes to player data in real time, it needs to communicate the changes between proxy <-> backend.  
-If you notice changes not taking effect in TAB, try running `/lpb user <player> info` (or `/lpv` on velocity). If running the command updates it in TAB, that's the problem - LuckPerms instances not communicating in real time.  
-  
+In order for LuckPerms instances to pick up the changes to player data in real time, it needs to communicate the changes between proxy ↔ backend.  
+If you notice changes not taking effect in TAB, try running `/lpb user <player> info` (or `/lpv` on velocity). If running the command updates it in TAB, that's the problem - LuckPerms instances not communicating in real time.
+
 This is controlled by a LuckPerms setting called [messaging-service](https://luckperms.net/wiki/Syncing-data-between-servers#messaging-services). Set it to `pluginmsg` to make changes update immediately.  
 Additionally, make sure `auto-push-updates` is still `true` (it is by default already).
