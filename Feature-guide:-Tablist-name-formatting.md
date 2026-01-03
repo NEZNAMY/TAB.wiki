@@ -187,7 +187,7 @@ If you want TAB to only take prefixes/suffixes from the permission plugin,
 delete all groups from **groups.yml** and only keep this:
 ```
 _DEFAULT_:
-  tagbprefix: "%luckperms-prefix%"
+  tabprefix: "%luckperms-prefix%"
   tabsuffix: "%luckperms-suffix%"
 ```
 Or a PlaceholderAPI placeholder from your permission plugin if you use a different one.
