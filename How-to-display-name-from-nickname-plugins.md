@@ -84,7 +84,7 @@ conditions:
 ```
 Then, use `%condition:nick%` in your `customtabname` instead of the placeholder directly.
 
-# Tip 2 - Sorting nicked players with the lowest priority
+## Tip 2 - Sorting nicked players with the lowest priority
 Let's say your sorting list looks like this:
 ```
   sorting-types:
