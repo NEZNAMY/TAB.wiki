@@ -3,6 +3,7 @@
 * [Configuration](#configuration)
   * [config.yml](#configyml)
   * [groups.yml and users.yml](#groupsyml-and-usersyml)
+    * [Per-world / per-server](#per-world--per-server)
   * [Name color](#name-color)
 * [Commands](#commands)
 * [Placeholders](#placeholders)
@@ -94,6 +95,7 @@ _DEFAULT_:
   tagprefix: "&7" # This will be displayed on everyone except admin
 ```
 
+### Per-world / per-server
 Values can also be applied per-world (and per-server on a proxy), where they can be defined per group/user. These values take priority over global settings. Example:  
 **groups.yml**
 ```
