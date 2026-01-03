@@ -3,7 +3,10 @@
 * [Configuration](#configuration)
   * [config.yml](#configyml)
   * [groups.yml and users.yml](#groupsyml-and-usersyml)
+    * [Format structure](#format-structure)
+    * [Global settings](#global-settings)
     * [Per-world / per-server](#per-world--per-server)
+    * [Priorities](#priorities)
 * [Placeholders](#placeholders)
   * [PlaceholderAPI placeholders](#placeholderapi-placeholders)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
@@ -39,6 +42,7 @@ All of the options are explained in the following table.
 | disable-condition           | %world%=disabledworld | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) that must be met for disabling the feature for players. Set to empty for not disabling the feature ever.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 ## groups.yml and users.yml
+### Format structure
 The display name is split into 3 parts for convenience:  
 `tabprefix` - first part of the text, this is where prefix is usually configured  
 `customtabname` - second part of the text, it will be used as player name. If customtabname is not defined at all (not just setting empty value!), player's original name will be used instead  
@@ -48,13 +52,12 @@ These values are then merged and displayed in the tablist.
 ![image](https://user-images.githubusercontent.com/6338394/205877510-e40f93ce-80df-46f2-84f0-c113e0e813e8.png)
 
 You are free to use the 3 properties in any way you want since they are only split for convenience.
-However, it is still a good idea to use them for their designed purpose to not get lost a poor configuration.
+However, it is still a good idea to use them for their designed purpose to not get lost in a poor configuration.
 This means that the text which should appear before player's name should be put into `tabprefix`,
 any placeholder that is supposed to display player's name (such as from a nickname plugin)
 should go into `customtabname` and any text that should appear after player's name should be put into `tabsuffix`.
 
-This part allows you to configure prefix, name and suffix. They are called `tabprefix` and `tabsuffix`, where "tab" refers to tablist, to allow separation from nametag settings.
-
+### Global settings
 Properties can be applied in 2 ways: groups and users. Users can be defined by both username and their UUID. Values applied to users take priority over groups.
 
 **groups.yml**
@@ -113,6 +116,7 @@ per-world:
       tabsuffix: "Suffix in all worlds starting with lobby-"
 ```
 
+### Priorities
 The full list of priorities to choose correct prefix/name/suffix for a player looks like this:
 1. value set using the [API](#api)
 2. per-world / per-server applied to username
