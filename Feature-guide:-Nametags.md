@@ -168,7 +168,7 @@ Here are TAB's PlaceholderAPI placeholders you can use when this feature is enab
 | `%tab_nametag_visibility%` | "Enabled" if player can see nametags, "Disabled" if disabled using `/tab nametag toggleview` |
 
 # Limitations
-* [<1.12.2] Prefix/suffix length is limited to 16 characters (including color codes). Any characters beyond that will be cut to prevent players getting disconnected.
+* [1.12.2-] Prefix/suffix length is limited to 16 characters (including color codes). Any characters beyond that will be cut to prevent players getting disconnected.
 * [1.13+] Name color is controlled by a chat format enum constant. This means:
   * Name can only have one code. That is either color or magic code (such as &4 or &l), but not both.
   * Name does not support RGB codes. Any used RGB colors will be rounded to the nearest legacy code.
