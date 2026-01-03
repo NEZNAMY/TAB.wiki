@@ -3,7 +3,9 @@
 * [Configuration](#configuration)
   * [config.yml](#configyml)
   * [groups.yml and users.yml](#groupsyml-and-usersyml)
+    * [Global settings](#global-settings)
     * [Per-world / per-server](#per-world--per-server)
+    * [Priorities](#priorities)
   * [Name color](#name-color)
 * [Commands](#commands)
 * [Placeholders](#placeholders)
@@ -64,6 +66,7 @@ All of the options are explained in the following table.
 ## groups.yml and users.yml
 This part allows you to configure prefix and suffix. They are called `tagprefix` and `tagsuffix`, where "tag" refers to name tag, to allow separation from tablist settings.
 
+### Global settings
 Properties can be applied in 2 ways: groups and users. Users can be defined by both username and their UUID. Values applied to users take priority over groups.
 
 **groups.yml**
@@ -122,6 +125,7 @@ per-world:
       tagsuffix: "Suffix in all worlds starting with lobby-"
 ```
 
+### Priorities
 The full list of priorities to choose correct prefix/suffix for a player looks like this:
 1. value set using the [API](#api)
 2. per-world / per-server applied to username
