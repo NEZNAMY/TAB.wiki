@@ -3,6 +3,7 @@
 * [Configuration](#configuration)
   * [config.yml](#configyml)
   * [groups.yml and users.yml](#groupsyml-and-usersyml)
+    * [Per-world / per-server](#per-world--per-server)
 * [Placeholders](#placeholders)
   * [PlaceholderAPI placeholders](#placeholderapi-placeholders)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
@@ -85,6 +86,7 @@ _DEFAULT_:
   tabprefix: "&7" # This will be displayed on everyone except admin
 ```
 
+### Per-world / per-server
 Values can also be applied per-world (and per-server on a proxy), where they can be defined per group/user. These values take priority over global settings. Example:  
 **groups.yml**
 ```
