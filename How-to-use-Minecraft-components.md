@@ -110,6 +110,7 @@ Example:
     - 'Diamond boots: <sprite:"minecraft:items":"minecraft:item/diamond_boots">'
 ```
 <img width="386" height="101" alt="image" src="https://github.com/user-attachments/assets/e9a66305-2ae4-44f4-9d8e-a227fb7591e4" />  
+  
 > [!IMPORTANT]
 > These values change over MC versions (for example items were in "blocks" atlas in 1.21.9 - 1.21.10, but got moved to "items" in 1.21.11), so make sure you are using the correct values for your MC version. For proxy installations, you may need to use conditional placeholders and check for player's version. On backend, ViaVersion may or may not automatically translate these.  
   
