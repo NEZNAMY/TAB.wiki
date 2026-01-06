@@ -100,3 +100,11 @@ playerlist-objective:
 > This works for any placeholder offered by TAB or by PlaceholderAPI.
 
 ## Example 2 - Displaying hearts
+In order to display the value as hearts, set `render-type` to `HEARTS`.  
+Then, set `value` to a placeholder that returns player's health. If you have TAB on a backend server, use `%health%`. If you have TAB on a proxy, use PlaceholderAPI's `%player_health_rounded%`.
+
+```
+  value: "%health%"
+  render-type: HEARTS
+```
+When using `HEARTS` render type, `fancy-value` is not displayed by the client, so it doesn't matter what is it set to.
