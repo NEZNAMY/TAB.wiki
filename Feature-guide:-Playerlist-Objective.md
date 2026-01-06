@@ -7,6 +7,7 @@
   * [Additional note 1 - Spectator gamemode](#additional-note-1---spectator-gamemode)
 * [Examples](#examples)
   * [Example 1 - Per-world values](#example-1---per-world-values)
+  * [Example 2 - Displaying hearts](#example-2---displaying-hearts)
 
 # About
 This features gives you control over Minecraft's scoreboard objective feature with PLAYER_LIST slot.
@@ -97,3 +98,5 @@ playerlist-objective:
 > This is just an example, the plugin is not limited to displaying different values only per world.
 > If you want per server values on proxy, use %server% with server names.
 > This works for any placeholder offered by TAB or by PlaceholderAPI.
+
+## Example 2 - Displaying hearts
