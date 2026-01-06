@@ -108,6 +108,6 @@ Example configuration:
   value: "%health%"
   render-type: HEARTS
 ```
-When using `HEARTS` render type, `fancy-value` is not displayed by the client, so it doesn't matter what is it set to.  
+When using `HEARTS` render type, `fancy-value` is not displayed by the client, so it doesn't matter what it is set to.  
 Final result:  
 ![](https://images-ext-2.discordapp.net/external/RxWu_5hBSLUWqS7vCvSPY9PnNxkYfAMQQXwkbi6GEyU/https/image.prntscr.com/image/edpM4XpOT1q3SsQ5vYNjzQ.png)
