@@ -107,4 +107,6 @@ Then, set `value` to a placeholder that returns player's health. If you have TAB
   value: "%health%"
   render-type: HEARTS
 ```
-When using `HEARTS` render type, `fancy-value` is not displayed by the client, so it doesn't matter what is it set to.
+When using `HEARTS` render type, `fancy-value` is not displayed by the client, so it doesn't matter what is it set to.  
+Final result:  
+![](https://images-ext-2.discordapp.net/external/RxWu_5hBSLUWqS7vCvSPY9PnNxkYfAMQQXwkbi6GEyU/https/image.prntscr.com/image/edpM4XpOT1q3SsQ5vYNjzQ.png)
