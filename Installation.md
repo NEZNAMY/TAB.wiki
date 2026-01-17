@@ -60,5 +60,5 @@ TAB will automatically convert your existing configuration files to the latest f
 (most notably 2.9.2 → 3.0.0, but any other changes as well).
 
 Downgrading is completely unsupported, as an old plugin version cannot know what the future config format is / will be.
-Just like Minecraft itself.
-There is no reason for downgrading anyway, as every version is superior to older versions released before it.  
+Just like Minecraft itself, although TAB won't fail with an error message like Minecraft does, but you will get warnings and / or features not working correctly.  
+There is no reason for downgrading anyway, since in general, every version is typically superior to older versions released before it.  
