@@ -57,7 +57,7 @@ layout:
         - '43|&8&m                       '
       groups:
         staff:
-          condition: permission:tab.staff
+          display-condition: permission:tab.staff
           slots:
             - 24-40
         players:
@@ -80,9 +80,9 @@ All the options are explained in the following table.
 A layout consists of the following options:
 | Option name | Description      |
 |-------------|------------------|
-| `condition` (optional) | [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either condition name or a conditional expression) that must be met for the layout to be displayed. If not defined, layout will be displayed without any required condition. If player does not meet condition, another layout may be displayed based on chaining (see below for more info). |
+| `display-condition` (optional) | [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either condition name or a conditional expression) that must be met for the layout to be displayed. If not defined, layout will be displayed without any required condition. If player does not meet condition, another layout may be displayed based on chaining (see below for more info). |
 | `default-skin` (optional)      | Overrides global `default-skin` setting for this layout. |
-| `slot-count` (optional)        | Amount of slots to show in this layout. If not specified, defaults to `80`. **This option is coming in TAB v5.5.0**. |
+| `slot-count` (optional)        | Amount of slots to show in this layout. If not specified, defaults to `80`. |
 | `fixed-slots`                  | List of fixed slots, see below for more info. |
 | `player-groups`                | Map of player groups, see below for more info. |
 
@@ -112,7 +112,7 @@ Example:
 ### Player groups
 These are groups of players that meet the specified condition. They consist of 2 parts - condition and slots.
 
-**1. Condition**  
+**1. Display Condition**  
 The condition players must meet to be displayed in the group.
 If a player doesn't meet condition for a group, the next group's condition is checked
 (groups are checked in the order they are defined in config).
@@ -127,7 +127,7 @@ Example:
     myLayout:
       groups:
         staff:
-          condition: permission:tab.staff
+          display-condition: permission:tab.staff
           slots:
             - '24-40'
         players:
@@ -146,7 +146,7 @@ Example:
 ```
 layouts:
   staff:
-    condition: "permission:tab.staff"
+    display-condition: "permission:tab.staff"
     fixed-slots:
       ...
     groups:
@@ -206,11 +206,11 @@ Each layout only displays players in that world.
       fixed-slots: []
       groups:
         players:
-          condition: "%world%=world1"
+          display-condition: "%world%=world1"
           slots:
             - 1-80
     layout2:
-      condition: "%world%=world2"
+      display-condition: "%world%=world2"
       fixed-slots: []
       groups:
         players:
@@ -222,11 +222,11 @@ You can also merge multiple worlds into a group.
 ```
   layouts:
     layout1:
-      condition: "%world%=world1|%world%=world2"
+      display-condition: "%world%=world1|%world%=world2"
       fixed-slots: []
       groups:
         players:
-          condition: "%world%=world1|%world%=world2"
+          display-condition: "%world%=world1|%world%=world2"
           slots:
             - 1-80
 ```
@@ -234,7 +234,7 @@ You can also replicate "ignore-effect-in-worlds" by creating a layout with condi
 ```
   layouts:
     globalWorld:
-      condition: "%world%=globalWorld"
+      display-condition: "%world%=globalWorld"
       fixed-slots: []
       groups:
         players: # No condition here to show all players
@@ -297,19 +297,19 @@ layout:
       - "61|&2&lSkyblock"
       groups:
         lobby:
-          condition: "%server%=lobby"
+          display-condition: "%server%=lobby"
           slots:
           - 2-20
         survival:
-          condition: "%server%=survival"
+          display-condition: "%server%=survival"
           slots:
           - 22-40
         creative:
-          condition: "%server%=creative"
+          display-condition: "%server%=creative"
           slots:
           - 42-60
         skyblock:
-          condition: "%server%=skyblock"
+          display-condition: "%server%=skyblock"
           slots:
           - 62-80
 ```
