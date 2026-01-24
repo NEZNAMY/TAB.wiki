@@ -202,7 +202,7 @@ Each layout only displays players in that world.
 ```
   layouts:
     layout1:
-      condition: "%world%=world1"
+      display-condition: "%world%=world1"
       fixed-slots: []
       groups:
         players:
@@ -214,7 +214,7 @@ Each layout only displays players in that world.
       fixed-slots: []
       groups:
         players:
-          condition: "%world%=world2"
+          display-condition: "%world%=world2"
           slots:
             - 1-80
 ```
