@@ -49,7 +49,7 @@ TAB's shared module is compiled with Java 8. For the platforms themselves, TAB d
         </tr>
         <tr>
             <td rowspan=1><a href="https://minecraftforge.net">Forge</a></td>
-            <td>✔ (1.21.9 - 1.21.10)<sup>1</sup></td>
+            <td>✔ (1.21.11)<sup>1</sup></td>
         </tr>
         <tr>
             <td rowspan=1><a href="https://neoforged.net/">NeoForge</a></td>
