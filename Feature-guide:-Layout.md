@@ -82,7 +82,7 @@ A layout consists of the following options:
 |-------------|------------------|
 | `display-condition` (optional) | [Condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (either condition name or a conditional expression) that must be met for the layout to be displayed. If not defined, layout will be displayed without any required condition. If player does not meet condition, another layout may be displayed based on chaining (see below for more info). |
 | `default-skin` (optional)      | Overrides global `default-skin` setting for this layout. |
-| `slot-count` (optional)        | Amount of slots to show in this layout. If not specified, defaults to `80`. |
+| `slot-count` (optional)        | Amount of slots to show in this layout. If not specified, defaults to `80`. **Only works on 1.19.3+**. |
 | `fixed-slots`                  | List of fixed slots, see below for more info. |
 | `player-groups`                | Map of player groups, see below for more info. |
 
