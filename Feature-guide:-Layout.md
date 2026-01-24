@@ -17,6 +17,7 @@
   * [Additional note 3 - Entry overlap](#additional-note-3---entry-overlap)
 * [Examples](#examples)
   * [Example 1 - Per-server columns](#example-1---per-server-columns)
+  * [Example 2 - Per-world playerlist](#example-2---per-word-playerlist)
 
 # About
 This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported ([here's why](https://gist.github.com/NEZNAMY/3dfcbf7d44283735d3c18266a2851651)). This feature can be enabled and configured in **config.yml** file under **layout** section.
@@ -315,3 +316,47 @@ layout:
 ```
 You can also remove the last condition (in this case `display-condition: "%server=skyblock%"`) and the columns will be used for all other servers, instead of just a specified one.  
 ![image](https://github.com/NEZNAMY/TAB/assets/6338394/81016b5a-9b40-445e-8bfc-58204f5457f5)
+
+
+## Example 2 - Per-world playerlist
+If you want to reproduce the per-world-playerlist feature but with layouts, you can use relational conditions to check the viewer's world (%viewer:world%) with the target player's world (%world%) like so:
+```yml
+layout:
+  enabled: true
+  direction: COLUMNS
+  default-skin: mineskin:383747683
+  enable-remaining-players-text: true
+  remaining-players-text: '... and %s more'
+  empty-slot-ping-value: 1000
+  layouts:
+    default:
+      slot-count: 80
+      fixed-slots:
+        - '1|&3Website&f:'
+        - '2|&bmyserver.net'
+        - '3|&8&m                       '
+        - '4|&3Name&f:'
+        - '5|&b%player%'
+        - '7|&3Rank&f:'
+        - '8|Rank: %group%'
+        - '10|&3World&f:'
+        - '11|&b%world%'
+        - '13|&3Time&f:'
+        - '14|&b%time%'
+        - '21|&3Teamspeak&f:'
+        - '22|&bts.myserver.net'
+        - '23|&8&m                       '
+        - '41|&3Store&f:'
+        - '42|&bshop.myserver.net'
+        - '43|&8&m                       '
+      groups:
+        players:
+          display-condition: "%viewer:world%=%world%"
+          slots:
+            - 24-40
+            - 44-80
+```
+> [!NOTE]
+> This is just an example, relational condiitons are not limited to displaying only players in your world.
+> If you want players in your server on proxy, use `%viewer:server%=%server%` in `display-condition`.
+> This works for any placeholder offered by TAB or by PlaceholderAPI.
