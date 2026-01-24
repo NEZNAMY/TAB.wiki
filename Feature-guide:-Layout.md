@@ -319,7 +319,7 @@ You can also remove the last condition (in this case `display-condition: "%serve
 
 
 ## Example 2 - Per-world playerlist
-If you want to reproduce the per-world-playerlist feature but with layouts, you can use relational conditions to check the viewer's world (%viewer:world%) with the target player's world (%world%) like so:
+If you want to reproduce the per-world-playerlist feature but with layouts, you can use relational conditions to check the viewer's world (`%viewer:world%`) with the target player's world (`%world%`) like so:
 ```yml
 layout:
   enabled: true
@@ -357,6 +357,6 @@ layout:
             - 44-80
 ```
 > [!NOTE]
-> This is just an example, relational condiitons are not limited to displaying only players in your world.
+> This is just an example, relational conditions are not limited to displaying only players in your world.
 > If you want players in your server on proxy, use `%viewer:server%=%server%` in `display-condition`.
 > This works for any placeholder offered by TAB or by PlaceholderAPI.
