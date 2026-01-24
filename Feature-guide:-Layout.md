@@ -17,7 +17,7 @@
   * [Additional note 3 - Entry overlap](#additional-note-3---entry-overlap)
 * [Examples](#examples)
   * [Example 1 - Per-server columns](#example-1---per-server-columns)
-  * [Example 2 - Per-world playerlist](#example-2---per-word-playerlist)
+  * [Example 2 - Per-world playerlist](#example-2---per-world-playerlist)
 
 # About
 This feature allows you to customize all 80 tablist slots. Displaying less than 4 columns is currently not supported ([here's why](https://gist.github.com/NEZNAMY/3dfcbf7d44283735d3c18266a2851651)). This feature can be enabled and configured in **config.yml** file under **layout** section.
