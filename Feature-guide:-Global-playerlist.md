@@ -83,8 +83,8 @@ server-groups:
 ```yaml
 server-groups:
   lobbies:
-    - Lobby-*      # Matches: Lobby-1, Lobby-2, Lobby-Hub, etc.
-    - *-lobby      # Matches: eu-lobby, us-lobby, etc.
+    - "Lobby-*"      # Matches: Lobby-1, Lobby-2, Lobby-Hub, etc.
+    - "*-lobby"      # Matches: eu-lobby, us-lobby, etc.
 ```
 
 **Regex Patterns** - Use `regex:` prefix for advanced pattern matching:
