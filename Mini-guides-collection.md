@@ -215,9 +215,20 @@ conditions:
   head:
     conditions:
       - "%viewer:player-version-id%>=773"
-    true: "<head:name:%player%>"
+    true: "<head:name:%player%> "
     false: ""  # Show nothing
-
 ```
 The `773` is the protocol version of 1.21.9, so we can use a simple math operation instead of comparing strings. You can check [TAB's source code](https://github.com/NEZNAMY/TAB/blob/master/shared/src/main/java/me/neznamy/tab/shared/ProtocolVersion.java) for the full list. This condition will return head component of the **target** player if the **viewer** is 1.21.9+, empty value otherwise.  
-Use this condition with `%rel_condition:head%`. The rel is important, so TAB knows the placeholder is a relational placeholder. If you forget to, the condition will return a warning message instead of configured value.
+[If you want to use this head syntax, you'll need to disable MiniMessage support](https://github.com/NEZNAMY/TAB/wiki/How-to-use-Minecraft-components#player-sprite), or use a syntax supported by MiniMessage (which is currently extremely limited).  
+Use this condition with `%rel_condition:head%`. The rel is important, so TAB knows the placeholder is a relational placeholder. If you forget to, the condition will return a warning message instead of configured value.  
+To showcase it, I have this in **groups.yml** (to show player versions as well):  
+```
+_DEFAULT_:
+  tabprefix: "%rel_condition:head%"
+  tabsuffix: " %player-version% (%player-version-id%)"
+```
+1.21.11 player's view:
+<img width="634" height="103" alt="image" src="https://github.com/user-attachments/assets/4c762fae-3166-4247-865f-c87d1916afd7" />
+
+1.21.8 player's view:
+<img width="581" height="106" alt="image" src="https://github.com/user-attachments/assets/cb7ab93d-0db5-4968-bcfe-60004125ddf1" />
