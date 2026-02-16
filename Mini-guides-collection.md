@@ -227,8 +227,8 @@ _DEFAULT_:
   tabprefix: "%rel_condition:head%"
   tabsuffix: " %player-version% (%player-version-id%)"
 ```
-1.21.11 player's view:
+1.21.11 player's view:  
 <img width="634" height="103" alt="image" src="https://github.com/user-attachments/assets/4c762fae-3166-4247-865f-c87d1916afd7" />
 
-1.21.8 player's view:
+1.21.8 player's view:  
 <img width="581" height="106" alt="image" src="https://github.com/user-attachments/assets/cb7ab93d-0db5-4968-bcfe-60004125ddf1" />
