@@ -106,7 +106,8 @@ This is how you can achieve it using the following popular NPC plugins:
 ### [26.1] Visible on all entities
 In Minecraft version 26.1, Mojang "fixed" [MC-99647](https://bugs.mojang.com/browse/MC/issues/MC-99647), which reported that belowname is not visible on non-player entities. As a result, the belowname is now visible on all entities with a custom name (this even includes invisible armor stands and more). A new bug report was made for this: [MC-307012](https://bugs.mojang.com/browse/MC/issues/MC-307012).  
   
-If you are on 26.1 (or support players with this version through ViaVersion), this might be a deal breaker for you. If that's the case, either disable this feature entirely, or set
+**This is a client-sided bug. You will experience it on 26.1 regardless of the server version**.  
+If your server is on 26.1 or you support players with this version through ViaVersion, this might be a deal breaker for you. If that's the case, either disable this feature entirely, or set
 ```
 disable-condition: "%player-version-id%>=775"
 ```
