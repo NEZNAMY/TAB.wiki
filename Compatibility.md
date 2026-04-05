@@ -20,10 +20,11 @@ The table below shows which server software and Minecraft versions are supported
 The plugin is being developed for the latest Minecraft version, so support for older versions may be dropped at some point in the future.  
 If you want to use TAB on an unsupported version, you can try using an older version of the plugin or request a backport.  
 Explanation of values in the table:
-* ✔ = Supported by the latest release
-* ❌ = Not supported at all
-* `/` = Software does not exist for this Minecraft version, so support is not possible
-* `<version>` = Latest version of TAB that supports this version
+* ✔ = Supported by the latest release.
+* ❌ = Not supported at all.
+* `/` = Software does not exist for this Minecraft version, so support is not possible.
+* `<version>` = Latest version of TAB that supports this version.
+* `<version> backport` = A backport of this TAB version was made to support an older MC version and uploaded to [Modrinth](https://modrinth.com/plugin/tab-was-taken). Use its download filter to find the correct jar for your server software and version.
 
 | Minecraft version \ Server software | Bukkit | Fabric         | Forge          | NeoForge       | Sponge |
 |-------------------------------------|--------|----------------|----------------|----------------|--------|
