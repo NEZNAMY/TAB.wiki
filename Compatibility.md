@@ -24,7 +24,7 @@ Explanation of values in the table:
 * ❌ = Not supported at all.
 * `/` = Software does not exist for this Minecraft version, so support is not possible.
 * `<version>` = Latest version of TAB that supports this version.
-* `<version> backport` = A backport of this TAB version was made to support an older MC version and uploaded to [Modrinth](https://modrinth.com/plugin/tab-was-taken). Use its download filter to find the correct jar for your server software and version.
+* `<version> backport` = Latest version of TAB that supports this version. A backport of this TAB version was made to support an older MC version and uploaded to [Modrinth](https://modrinth.com/plugin/tab-was-taken). Use its download filter to find the correct jar for your server software and version.
 
 | Minecraft version \ Server software | Bukkit | Fabric         | Forge          | NeoForge       | Sponge |
 |-------------------------------------|--------|----------------|----------------|----------------|--------|
