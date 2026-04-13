@@ -202,6 +202,7 @@ You can achieve this on `1.20.3+` using `healthbar` expansion from PlaceholderAP
 ```
 belowname-objective:
   fancy-value: "%healthbar_healthbar%"
+  title: ""
 ```
 <img width="130" height="159" alt="image" src="https://github.com/user-attachments/assets/cef217ec-0a39-41ad-8457-f8f67a1e4b02" />  
 
