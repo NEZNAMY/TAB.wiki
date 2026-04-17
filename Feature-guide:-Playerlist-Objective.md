@@ -76,6 +76,7 @@ To get started, run `/tab dump <any player>` (this feature doesn't contain per-p
   * Make sure your client is on 1.20.3+.
   * Make sure your server is on 1.20.3+ (using TAB on proxy counts as being latest).
   * Make sure you are not using a 3rd party client that removed this feature from 1.20.3+, such as Lunar or Feather.
+* If you have TAB on Velocity, install [VelocityScoreboardAPI](https://github.com/NEZNAMY/VelocityScoreboardAPI/releases) (and make sure it is not outdated).
 
 # Examples
 ## Example 1 - Per-world values
