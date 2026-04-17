@@ -133,6 +133,7 @@ To get started, run `/tab dump <any player>` (this feature doesn't contain per-p
   * Make sure your server is on 1.20.3+ (using TAB on proxy counts as being latest).
   * Make sure you are not using a 3rd party client that removed this feature from 1.20.3+, such as Lunar or Feather.
 * Keep in mind `title` parses for viewer and is visible on all other players, it does not parse for each target player. Do not use placeholders with strictly per-player results in `title`.
+* If you have TAB on Velocity, install [VelocityScoreboardAPI](https://github.com/NEZNAMY/VelocityScoreboardAPI/releases) (and make sure it is not outdated).
 
 # Examples
 ## Example 1 - Per-world values
