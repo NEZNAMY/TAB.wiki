@@ -205,7 +205,7 @@ If not, it is most likely a misconfiguration issue.
 # Troubleshooting
 There are many possible reasons why sorting may not work as desired, let's name them all.  
 To get started, run `/tab dump <some player>` and open the generated link. Scroll down to `features` -> `Sorting`.  
-If it says `Sorting: Disabled`, it means you disabled sorting. See [Enabling](#enabling).  
+If it says `Sorting: Feature is disabled`, it means you disabled sorting. See [Enabling](#enabling).  
 Check the table of players in the `Sorting` section. The players are listed in the order they should appear in the tablist. Does it match the in-game result?  
 **Option 1 - Players are listed in the same order they appear in game** - This means you did not configure sorting correctly. Check the table of all values for all players and see what is different than you expected:
 * Your group is wrong (shown in the table as well as on top of the dump):
