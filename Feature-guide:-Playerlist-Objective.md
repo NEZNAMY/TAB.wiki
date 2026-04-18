@@ -63,7 +63,7 @@ The feature will not be visible on players with spectator gamemode. To resolve t
 
 # Troubleshooting
 This is a collection of tips to help you figure out why the feature isn't working as you expect.  
-To get started, run `/tab dump <any player>` (this feature doesn't contain per-player content) and open the generated link. Scroll down to `features` -> `PlayerlistObjective` and check the content:
+To get started, run `/tab dump <any player>` (this feature doesn't contain per-player content in dump output) and open the generated link. Scroll down to `features` -> `PlayerlistObjective` and check the content:
 * If it says `PlayerlistObjective: Feature is disabled`, it means you disabled the feature. Enable it by setting  
   ```
   playerlist-objective:
