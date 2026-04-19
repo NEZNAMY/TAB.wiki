@@ -3,8 +3,6 @@
 * [Configuration](#configuration)
 * [Commands](#commands)
 * [Placeholders](#placeholders)
-    * [Internal placeholders](#internal-placeholders)
-    * [PlaceholderAPI placeholders](#placeholderapi-placeholders)
 * [Limitations](#limitations)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
@@ -82,7 +80,6 @@ Here is an example using all 6 properties:
 | /tab bossbar announce \<name\> \<duration\>           | `tab.announce.bar`                                                                 | Shows the bossbar with the given `name` to every player on the server for the given `duration`, in seconds.                                                                                   |
 
 # Placeholders
-## Internal placeholders
 Here are TAB's internal placeholders you can use when this feature is enabled:
 | Placeholder | Description |
 |-------------|-------------|
@@ -91,7 +88,6 @@ Here are TAB's internal placeholders you can use when this feature is enabled:
 
 You can further use these placeholders in progress, for example, using Math expansion from PlaceholderAPI, such as `%math_{tab_placeholder_bossbar_announce_time_left_<bossbar>}/{tab_placeholder_bossbar_announce_time_total_<bossbar>}*100%` (remember to replace `<bossbar>` with the actual name of the bossbar).
 
-## PlaceholderAPI placeholders
 Here are TAB's PlaceholderAPI placeholders you can use when this feature is enabled:
 | Placeholder | Description |
 |-------------|-------------|
