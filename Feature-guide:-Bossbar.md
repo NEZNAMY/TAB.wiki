@@ -9,6 +9,7 @@
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
     * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
+* [Troubleshooting](#troubleshooting)
 * [API](#api)
 * [Examples](#examples)
     * [Example 1 - Changing text](#example-1---changing-text)
@@ -120,6 +121,9 @@ Here is how to do it:
 * Use GIMP or any other Photo editing software and remove the White bars in the file. Save the file and move it to `assets/minecraft/textures/gui/`.
 
 Finally, set your Bossbar color in TAB Config to `WHITE`. Now the line will be invisible!
+
+# Troubleshooting
+TODO
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
