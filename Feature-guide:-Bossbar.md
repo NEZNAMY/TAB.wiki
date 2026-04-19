@@ -7,7 +7,7 @@
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
     * [Additional note 1 - Hiding bar itself](#additional-note-1---hiding-bar-itself)
-* ~Troubleshooting~
+* [Troubleshooting](#troubleshooting)
 * [API](#api)
 * [Examples](#examples)
     * [Example 1 - Changing text](#example-1---changing-text)
@@ -118,6 +118,19 @@ Here is how to do it:
 * Use GIMP or any other Photo editing software and remove the White bars in the file. Save the file and move it to `assets/minecraft/textures/gui/`.
 
 Finally, set your Bossbar color in TAB Config to `WHITE`. Now the line will be invisible!
+
+# Troubleshooting
+This is a collection of tips to help you figure out why the feature isn't working as you expect.  
+To get started, run `/tab dump <affected player` and open the generated link. Scroll down to `features` -> `BossBar` and check the content:
+* If it says `BossBar: Feature is disabled`, it means you disabled the feature. Enable it by setting  
+  ```
+  bossbar:
+    enabled: true
+  ```
+* Check the `configuration` section and compare it with your config file. If it's different, you either forgot to reload TAB, or uploaded the config to the wrong server (or did not upload it at all).
+* Check the `bossbar conditions` section and for each bossbar and analyze the `display-condition` options (the value, with placeholders parsed, whether it is met or not) if it matches what you expect. If not, you may have made a mistake in your conditions.
+* [Coming in TAB 6.0.2] Check `bossbars visible` value to make sure user did not toggle the bossbar(s).
+
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
