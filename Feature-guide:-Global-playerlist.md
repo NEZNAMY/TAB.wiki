@@ -9,6 +9,7 @@
 * [Placeholders](#placeholders)
 * ~Limitations~
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
+* ~Additional Info~
 * ~Troubleshooting~
 * ~API~
 * ~Examples~
