@@ -1,11 +1,14 @@
 # Content
 * [About](#about)
 * [Configuration](#configuration)
+* ~Commands~
+* ~Placeholders~
 * [Limitations](#limitations)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
   * [Additional note 1 - Spectator gamemode](#additional-note-1---spectator-gamemode)
 * [Troubleshooting](#troubleshooting)
+* ~API~
 * [Examples](#examples)
   * [Example 1 - Per-world values](#example-1---per-world-values)
   * [Example 2 - Displaying hearts](#example-2---displaying-hearts)
