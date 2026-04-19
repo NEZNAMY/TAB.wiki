@@ -1,4 +1,5 @@
 # Content
+* ~About~
 * [Enabling](#enabling)
 * [Methods of sorting](#methods-of-sorting)
   * [GROUPS](#groups)
@@ -11,12 +12,17 @@
 * [Multiple elements with the same priority](#multiple-elements-with-the-same-priority)
 * [Combining multiple sorting types](#combining-multiple-sorting-types)
 * [Additional settings](#additional-settings)
+* ~Commands~
+* ~Placeholders~
+* ~Limitations~
+* ~Compatibility with other plugins~
 * [Additional info](#additional-info)
   * [Additional note 1 - Limitations](#additional-note-1---limitations)
   * [Additional note 2 - per-world sorting](#additional-note-2---per-world-sorting)
   * [Additional note 3 - Compatibility issues with other plugins](#additional-note-3---compatibility-issues-with-other-plugins)
 * [Troubleshooting](#troubleshooting)
 * [API](#api)
+* ~Examples~
 
 # Enabling
 To enable sorting, you must have either [Nametags](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags) or [Layout](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout) (or both) enabled.
