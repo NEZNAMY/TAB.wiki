@@ -1,6 +1,8 @@
 # Content
 * [About](#about)
 * [Configuration](#configuration)
+* ~Commands~
+* ~Placeholders~
 * [Limitations](#limitations)
 * [Compatibility with other plugins](#compatibility-with-other-plugins)
 * [Additional info](#additional-info)
@@ -10,6 +12,7 @@
     * [[26.1+] Visible on all entities](#261-visible-on-all-entities)
   * [Additional note 4 - Compatibility with modified clients](#additional-note-4---compatibility-with-modified-clients)
 * [Troubleshooting](#troubleshooting)
+* ~API~
 * [Examples](#examples)
   * [Example 1 - Per-world values](#example-1---per-world-values)
   * [Example 2 - Hiding `title` for 1.20.3+ players](#example-2---hiding-title-for-1203-players)
