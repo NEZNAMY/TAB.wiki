@@ -130,6 +130,7 @@ To get started, run `/tab dump <affected player` and open the generated link. Sc
 * Check the `configuration` section and compare it with your config file. If it's different, you either forgot to reload TAB, or uploaded the config to the wrong server (or did not upload it at all).
 * Check the `bossbar conditions` section and for each bossbar and analyze the `display-condition` options (the value, with placeholders parsed, whether it is met or not) if it matches what you expect. If not, you may have made a mistake in your conditions.
 * [Coming in TAB 6.0.2] Check `bossbars visible` value to make sure user did not toggle the bossbar(s).
+* [Coming in TAB 6.0.2] Check `currently displayed bossbars` section and compare it with your expectations, as well as the actual in-game result. If it doesn't match your expectations, you didn't configure something correctly. If the output doesn't match the in-game result, it might be a bug.
 
 
 # API
