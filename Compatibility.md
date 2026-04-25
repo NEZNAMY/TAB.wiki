@@ -11,7 +11,7 @@ TAB does not depend on any other plugins. The experience can however be enhanced
 
 ## Java
 TAB's shared module is compiled with Java 8. For the platforms themselves, TAB does have a higher requirement, however, it does not require a Java version higher than the server software itself does. Specifically:
-* Fabric, Forge and NeoForge require Java 21
+* Fabric and NeoForge require Java 25
 * Velocity requires Java 17
 * Bukkit and BungeeCord are ok with Java 8
 
@@ -28,8 +28,8 @@ Explanation of values in the table:
 
 | Minecraft version \ Server software | Bukkit | Fabric         | Forge          | NeoForge       | Sponge |
 |-------------------------------------|--------|----------------|----------------|----------------|--------|
-| 26.1 / 26.1.1                       | ✔      | ❌              | ❌              | ❌              | ❌      |
-| 1.21.11                             | ✔      | ✔              | ✔              | ✔              | ❌      |
+| 26.1 - 26.1.2                       | ✔      | ✔              | ❌              | ✔              | ❌      |
+| 1.21.11                             | ✔      | 6.0.1              | 6.0.1              | 6.0.1              | ❌      |
 | 1.21.10                             | ✔      | 5.5.0 backport | 5.5.0 backport | 5.5.0 backport | 5.3.2  |
 | 1.21.9                              | ✔      | 5.5.0 backport | 5.5.0 backport | 5.5.0 backport | 5.3.2  |
 | 1.21.8                              | ✔      | 5.5.0 backport | 5.5.0 backport | 5.5.0 backport | 5.2.5  |
