@@ -29,7 +29,7 @@ Explanation of values in the table:
 | Minecraft version \ Server software | Bukkit | Fabric         | Forge          | NeoForge       | Sponge |
 |-------------------------------------|--------|----------------|----------------|----------------|--------|
 | 26.1 - 26.1.2                       | ✔      | ✔              | ❌              | ✔              | ❌      |
-| 1.21.11                             | ✔      | 6.0.1              | 6.0.1              | 6.0.1              | ❌      |
+| 1.21.11                             | ✔      | 6.0.1          | 6.0.1          | 6.0.1          | ❌      |
 | 1.21.10                             | ✔      | 5.5.0 backport | 5.5.0 backport | 5.5.0 backport | 5.3.2  |
 | 1.21.9                              | ✔      | 5.5.0 backport | 5.5.0 backport | 5.5.0 backport | 5.3.2  |
 | 1.21.8                              | ✔      | 5.5.0 backport | 5.5.0 backport | 5.5.0 backport | 5.2.5  |
