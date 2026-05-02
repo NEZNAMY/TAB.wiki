@@ -108,10 +108,10 @@ This is how you can achieve it using the following popular NPC plugins:
     You can also add more lines if you want. See [FancyNpcs's wiki](https://docs.fancyinnovations.com/fancyholograms/commands/hologram/#text-hologram-modification) for more commands & info.
 
 ### [26.1.x] Visible on all entities
-In Minecraft version 26.1, Mojang "fixed" [MC-99647](https://bugs.mojang.com/browse/MC/issues/MC-99647), which reported that belowname is not visible on non-player entities. As a result, the belowname is now visible on all entities with a custom name (this even includes invisible armor stands, holograms and more). A new bug report was made for this: [MC-307012](https://bugs.mojang.com/browse/MC/issues/MC-307012).  
-  
+In Minecraft version 26.1, Mojang "fixed" [MC-99647](https://bugs.mojang.com/browse/MC/issues/MC-99647), which reported that belowname is not visible on non-player entities. As a result, the belowname is now visible on all entities with a custom name (this even includes invisible armor stands, holograms and more). A new bug report was made for this: [MC-307012](https://bugs.mojang.com/browse/MC/issues/MC-307012).
+
 **This is a client-sided bug. You will experience it on 26.1.x regardless of the server version**.  
-If your server is on 26.1.x or you support players with this version through ViaVersion, this might be a deal breaker for you. If that's the case, either disable this feature entirely, or set
+If your server is on 26.1.x, or you support players with this version through ViaVersion, this might be a dealbreaker for you. If that's the case, either disable this feature entirely, or set
 ```
 disable-condition: "%player-version-id%=775"
 ```
@@ -124,7 +124,7 @@ Sadly, this feature is suffering from bugs introduced by third party clients suc
 # Troubleshooting
 This is a collection of tips to help you figure out why the feature isn't working as you expect.  
 To get started, run `/tab dump <any player>` (this feature doesn't contain per-player content in dump output) and open the generated link. Scroll down to `features` -> `BelowName` and check the content:
-* If it says `BelowName: Feature is disabled`, it means you disabled the feature. Enable it by setting  
+* If it says `BelowName: Feature is disabled`, it means you disabled the feature. Enable it by setting
   ```
   belowname-objective:
     enabled: true
