@@ -115,7 +115,7 @@ When under a BungeeCord network and having TAB installed on backend server and s
 * Install TAB on BungeeCord and disable header/footer on the server.
 * Install a plugin that sends some, or even empty header/footer on join.
 
-Velocity sends reset packet, so it isn't a problem there.
+Velocity sends a reset packet on server switch, so it isn't a problem there. It is also not a problem since configuration phase was added in 1.20.2.
 
 # API
 *To get started with the API, see [Developer API](https://github.com/NEZNAMY/TAB/wiki/Developer-API) page.*
