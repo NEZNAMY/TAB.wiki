@@ -11,7 +11,7 @@
     * [Example 1 - Adding brackets to placeholder output if it returns non-empty value](#example-1---adding-brackets-to-placeholder-output-if-it-returns-non-empty-value)
     * [Example 2 - Replicating PlaceholderAPI's %player_colored_ping%](#example-2---replicating-placeholderapis-player_colored_ping)
     * [Example 3 - Using both original and replaced output](#example-3---using-both-original-and-replaced-output)
-    * [Example 4 - Replacing identifier with custom text]()
+    * [Example 4 - Replacing identifier with custom text](#example-4---replacing-identifier-with-custom-text)
 
 # About
 Most placeholders don't have fully configurable output, making you unable to customize it as you'd like.
