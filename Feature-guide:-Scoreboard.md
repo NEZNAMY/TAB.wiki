@@ -79,8 +79,7 @@ All of the options are explained in the following table.
 | remember-toggle-choice     | false         | When enabled, toggling decision is saved into a file to remember it even after reloads/restarts/reconnects                                                                                                                                                                                                                                                                                                                                                 |
 | hidden-by-default          | false         | If enabled, scoreboard will automatically be hidden on join until toggle command is used to show it.                                                                                                                                                                                                                                                                                                                                                       |
 | delay-on-join-milliseconds | 0             | Delay in milliseconds to send scoreboard after joining.                                                                                                                                                                                                                                                                                                                                                                                                    |
-| scoreboards                | *Map*         | Scoreboards to display based on conditions (see below for more info).
-|
+| scoreboards                | *Map*         | Scoreboards to display based on conditions (see below for more info). |
 
 ## Scoreboard
 A scoreboard consists of the following options:
