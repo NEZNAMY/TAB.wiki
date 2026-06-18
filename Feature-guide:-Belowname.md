@@ -251,8 +251,8 @@ Here is an example of hiding it if target player has less than 10 health (5 hear
 conditions:
   belowname-health:
     conditions:
-      "%viewer:player-version-id>=776"  # 26.2 uses 776, check for viewer's version, not target player's
-      "%health%<10"  # This should check target player's health
+      - "%viewer:player-version-id%>=776"  # 26.2 uses 776, check for viewer's version, not target player's
+      - "%health%<10"  # This should check target player's health
     type: AND
     true: ""  # Viewer is on 26.2+ and target has less than 10 health, return empty string to hide it
     false: "%health%"  # Display health as normal
