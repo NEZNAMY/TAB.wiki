@@ -175,7 +175,9 @@ TAB has [MiniMessage](https://docs.advntr.dev/minimessage/format.html) hook, how
 * It **is** included in **Paper 1.18.2+** and **Velocity**.
 * It **is not** included in **Spigot**, any server software for **1.18.1-**, **BungeeCord**, **Fabric**, **Forge** and **NeoForge**.
 
-When MiniMessage is detected on your server, it is automatically used unless support is disabled. All codes are translated to MiniMessage syntax and then parsed by MiniMessage.
+When MiniMessage is detected on your server, it is automatically used unless support is disabled. All codes are translated to MiniMessage syntax and then parsed by MiniMessage.  
+  
+TAB creates a modified MiniMessage parser that also accepts `<head_texture:TEXTURE>` for defining head by texture, similar to TAB's `<head:texture:TEXTURE>`.
 
 # Config options
 | Option name              | Default value | Description                                                                                                                                |
