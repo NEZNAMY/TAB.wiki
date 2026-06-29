@@ -9,6 +9,11 @@
   * [#6 - [All platforms] Increase permission refresh interval](#6---all-platforms-increase-permission-refresh-interval)
   * [#7 - [Proxies] Disable TAB expansion](#7---proxies-disable-tab-expansion)
   * [#8 - [Proxies] Disable update-latency option in global playerlist](#8---proxies-disable-update-latency-option-in-global-playerlist)
+* [Netty false positive in spark reports](#netty-false-positive-in-spark-reports)
+  * [Why there is a false positive](#why-there-is-a-false-positive)
+  * [How to read the real value](#how-to-read-the-real-value)
+    * [Packet listening usage](#packet-listening-usage)
+    * [Sending packets](#sending-packets)
 
 # About
 This guide will explain all primary ways you can reduce plugin's CPU usage besides the obvious things like "don't spam animations" or "disable features you don't want".  
@@ -96,3 +101,55 @@ placeholders:
 ```
 ## #8 - [Proxies] Disable update-latency option in global playerlist
 When [Global playerlist](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist) is enabled, you can enable / disable [update-latency](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist#:~:text=other%20unlisted%20servers.-,update%2Dlatency,-false) option (open the link for detailed description of the option). Disabling this option massively improves performance.  
+
+# Netty false positive in spark reports
+When taking a spark report with all threads monitored instead of just the server thread using `--thread *` argument (or on a proxy where this is enabled by default since there is no main thread to monitor by default), you may notice high usage (both CPU and RAM) in netty thread when grouping threads by plugin. **Vast majority of that usage is false positive.** Let's go over why this is the case and how to read the real value.
+
+## Why there is a false positive
+When listening to an event, the server fires the events in a loop, where each event is the end point. As such, measuring every event handler individually is accurate. Here is how the hierarchy looks with example numbers:
+```
+Event processing in loop (6ms total)
+↳ Plugin 1 (1ms)
+↳ Plugin 2 (2ms)
+↳ Plugin 3 (3ms)
+End of loop
+```
+As such, the measured values are accurate and spark is able to separate each event handler based on plugin. Command executions and repeating tasks are even simpler.  
+  
+The issue is with netty injection. The purpose is to listen to outgoing packets, react to them and possibly modify them. Unlike with events, these are not processed in parallel, but every handler forwards the packet to the next one (or doesn't if it should be cancelled). As such, the hierarchy looks like this (simplified version):
+```
+Beginning (12ms total)
+↳ Plugin 1 (1ms self, 12ms total)
+  ↳ Plugin 2 (1ms self, 11ms total)
+    ↳ Plugin 3 (1ms self, 10ms total)
+      ↳ Minecraft encoder (10ms self)
+```
+As such, spark will show 12ms total for Plugin 1, even though its own usage is only 1ms. This is due to a limitation of the design of Spark in combination with how netty handlers work. This is only the case for plugins with their own netty injection, it does not apply to plugins that use ProtocolLib, because that one offers event-like functionality explained above. In this case, the usage shown in spark report is 100% accurate.
+
+## How to read the real value
+An actual usage of the netty threads can be split into 2 parts:
+* Listening to outgoing packets
+* Sending packets, which causes it to go though the pipeline and then encode
+
+### Packet listening usage
+This one is simple and accurate. Take the shown number, expand the call stack and subtract `io.netty.channel.ChannelDuplexHandler.write()` usage, which is forwarding the packet to the next handler and would be there even if that plugin wasn't injected.  
+Let's take a look at a practical example:
+<img width="1091" height="266" alt="image" src="https://github.com/user-attachments/assets/6d9e8c25-8375-413b-ab9b-31b52ff9262c" />  
+
+Here, spark reports `31.71%` usage by TAB. However, `30.87%` of it is forwarding it to the next handler (`io.netty.channel.ChannelDuplexHandler.write()`), which forwards it to the next one, until eventually the server encodes the packet. Therefore, TAB's real usage by listening to outgoing packets in this repoort is `31.71%` - `30.87%` = `0.84%`. Much less than what you originally see.
+
+### Sending packets
+Sadly, this one is impossible to calculate directly. When a packet is scheduled for sending, it is only added to a queue, then consumed by a netty thread, not the caller thread. At that point we are losing information about where a packet comes from.  
+There is some good news though.
+  
+First, vast majority of plugins barely send any packets. For example PlaceholderAPI is just an interface between plugins, chat plugins only modify chat message packets that would be sent anyway, ViaVersion same thing, and so on...
+  
+
+Second, plugins that send a lot of packets usually send the kind that the server either doesn't send at all, or not much. Expanding the data from the previously shown report gives us this:
+<img width="1083" height="496" alt="image" src="https://github.com/user-attachments/assets/c6157e78-ef6a-4d9c-b4b7-7c7b32dd14f8" />  
+
+Here we can see that encoding team packets took 0.99%. Since TAB is the only team plugin you need for managing players, it is safe to assume most, if not all of it comes from TAB.  
+Same here - 0.13% from header and footer.
+<img width="1085" height="93" alt="image" src="https://github.com/user-attachments/assets/559dce56-83d3-49b2-9f4b-29b6124f944c" />
+  
+Sadly there are other operations needed than just encoding packets, such as allocating buffers and other, so this part is not that simple anymore.
