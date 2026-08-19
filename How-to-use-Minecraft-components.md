@@ -12,7 +12,7 @@
 * [Object components (1.21.9+)](#object-components-1219)
   * [Atlas sprite](#atlas-sprite)
   * [Player sprite](#player-sprite)
-  * [Compatibility with < 1.21.9](#compatibility-with--1219)
+  * [Compatibility with <1.21.9](#compatibility-with--1219)
 * [MiniMessage](#minimessage)
 * [Config options](#config-options)
 * [Tips & Tricks](#tips--tricks)
@@ -150,7 +150,7 @@ Here is an example for all types:
 
 <img width="331" height="111" alt="image" src="https://github.com/user-attachments/assets/5912975a-a892-42c3-b9ab-7eab33ee42b6" />
 
-## Compatibility with < 1.21.9
+## Compatibility with <1.21.9
 You may be wondering what happens when you try to use these and the client is below 1.21.9.  
 See table below for behavior based on your setup.
 
