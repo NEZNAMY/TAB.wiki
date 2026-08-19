@@ -12,7 +12,7 @@
 * [Object components (1.21.9+)](#object-components-1219)
   * [Atlas sprite](#atlas-sprite)
   * [Player sprite](#player-sprite)
-  * [Compatibility with <1.21.9](#compatibility-with--1219)
+  * [Compatibility with <1.21.9](#compatibility-with-1219)
 * [MiniMessage](#minimessage)
 * [Config options](#config-options)
 * [Tips & Tricks](#tips--tricks)
