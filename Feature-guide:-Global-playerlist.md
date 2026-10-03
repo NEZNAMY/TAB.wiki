@@ -117,6 +117,8 @@ global-playerlist:
     test2:
       - isolatedServer2
 ```
+  
+This is not needed when `isolate-unlisted-servers` is set to `true`, in which case all unlisted servers are isolated by default.  
 
 ## Seeing all players on the network from some server
 If, despite configuring server groups,
