@@ -22,7 +22,7 @@ To use it, you need TAB installed on Bukkit server. This feature is not availabl
 |--------------------------------|---------------|-------------------------------------------------------------------------------------------------------------|
 | enabled                        | false         | Enables / Disables the feature.                                                                             |
 | allow-bypass-permission        | false         | If enabled, players with `tab.bypass` permission will see everyone in tablist despite this feature enabled. |
-| ignore-effect-in-worlds        | *List*        | List of worlds where players will see everyone in tablist, not just players in the same world / world group |
+| disable-condition              | %world%=ignoredworld|%world%=build | A [condition](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Conditional-placeholders) (name of a condition or a conditional expression) that must be met for the feature to be disabled for the viewer and allow them to see all players despite this feature being enabled. |
 | shared-playerlist-world-groups | *Map*         | See [Grouping playerlist from multiple worlds](#grouping-playerlist-from-multiple-worlds)                   |
 
 ## Grouping playerlist from multiple worlds
