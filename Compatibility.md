@@ -29,7 +29,11 @@ Currently, the latest release supports the following versions:
 * 1.16.5
 * 1.17.1
 * 1.18.2
-* 1.19.4 - 26.3
+* 1.19.4 - 1.20.4
+* Paper 1.20.5 - 1.20.6
+* 1.21.1
+* Paper 1.20.2 - 1.21.10
+* 1.21.11 - 26.4.1
   
 If you want a jar with support for a 1.x version that is no longer supported, you can use TAB v5.5.0, which supports all MC 1.x versions. For 1.5.2 - 1.6.4, use TAB v5.2.5.  
 
